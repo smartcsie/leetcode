@@ -10,7 +10,8 @@ solutions:
   - tree-dfs-path
   time: O(log²N)
   space: O(logN)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
   attempts:
   - date: '2026-09-26'
     result: 對
@@ -19,5 +20,26 @@ solutions:
     result: 錯
     reason: 批次補紀錄：目前標記為「再練習」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-10-23'
+    result: 對
+    reason: null
+  - date: '2026-11-30'
+    result: 對
+    reason: null
+  - date: '2026-11-30'
+    result: 對
+    reason: null
+- file: Solution_0222_1.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Binary Search
+  topics:
+  - binary-search
+  time: O(log²N)
+  space: O(1)
+  familiarity: 易忘
+  is_best: true
+  official_solution: synced
+  attempts:
+  - date: '2026-11-30'
     result: 對
     reason: null
