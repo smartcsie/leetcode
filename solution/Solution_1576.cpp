@@ -13,17 +13,14 @@
 class Solution {
 public:
     string modifyString(string s) {
-        if(s.size() == 1 && s[0] == '?') {
-            s[0] = 'a';
-            return s;
-        }
-        for(int i = 0; i < s.size(); i++) {
+        constexpr array<char, 3> chs = {'a', 'b', 'c'};
+        int n = s.size();
+        for(int i = 0; i < n; i++) {
             if(s[i] == '?') {
-                for(char c = 'a'; c <= 'c'; c++) {
+                for(char c : chs) {
                     if(i > 0 && s[i - 1] == c) continue;
-                    if(i < s.size() && s[i + 1] == c) continue;
+                    if(i < n - 1 && s[i + 1] == c) continue;
                     s[i] = c;
-                    break;
                 }
             }
         }
