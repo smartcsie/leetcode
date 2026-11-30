@@ -28,6 +28,9 @@ solutions:
   - date: '2026-11-30'
     result: 對
     reason: null
+  - date: '2026-11-30'
+    result: 對
+    reason: null
 - file: Solution_0222_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -37,9 +40,15 @@ solutions:
   time: O(log²N)
   space: O(1)
   familiarity: 易忘
+  note: '> **先計算前d層節點數，(1 << d) - 1**<br>
+
+    > **最後一層用binary search**<br>'
   is_best: true
   official_solution: synced
   attempts:
+  - date: '2026-11-30'
+    result: 對
+    reason: null
   - date: '2026-11-30'
     result: 對
     reason: null
