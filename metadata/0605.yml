@@ -10,12 +10,16 @@ solutions:
   - greedy
   time: O(N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: better
   tricks:
   - 由左到右貪心種花
   - 檢查左右鄰居時注意邊界
   - 種下後直接修改陣列避免重複檢查
   attempts:
   - date: '2026-10-28'
+    result: 對
+    reason: null
+  - date: '2026-11-30'
     result: 對
     reason: null
