@@ -1,12 +1,11 @@
 # tree-dfs-backtracking
 
-## 🔴 生疏（3）
+## 🔴 生疏（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 113 | [Path Sum II](https://leetcode.com/problems/path-sum-ii) | 🟡 M | Tree Dfs Backtracking, DFS, Backtracking | [C++](../problems/0113.md) | O(N) | O(H) |  |
 | 257 | [Binary Tree Paths](https://leetcode.com/problems/binary-tree-path) | 🟢 E | Tree Dfs Backtracking, DFS | [C++](../problems/0257.md) | O(N²) | O(H²) |  |
-| 988 | [Smallest String Starting From Leaf](https://leetcode.com/problems/smallest-string-starting-from-leaf/) | 🟡 M | Tree Dfs Backtracking, DFS | [C++](../problems/0988.md) | O(N) | O(H) |  |
 
 ## 🟠 再練習（0）
 
@@ -16,6 +15,8 @@
 
 目前沒有標記為易忘的解法。
 
-## 🟢 熟悉（0）
+## 🟢 熟悉（1）
 
-目前沒有標記為熟悉的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 988 | [Smallest String Starting From Leaf](https://leetcode.com/problems/smallest-string-starting-from-leaf/) | 🟡 M | Tree Dfs Backtracking | [C++](../problems/0988.md) | O(N) | O(H) | ✅ 已同步官方解答 |
