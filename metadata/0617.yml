@@ -6,13 +6,12 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Tree Dfs Path
-  - DFS
-  - Recursion
   topics:
   - tree-dfs-path
   time: O(min(N,M))
   space: O(min(N,M))
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
   attempts:
   - date: '2026-09-25'
     result: 對
@@ -26,5 +25,22 @@ solutions:
   - date: '2026-10-04'
     result: 對
     reason: null
+  - date: '2026-11-30'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Tree merge
+- file: Solution_0617_1.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Tree Dfs Path
+  topics:
+  - tree-dfs-path
+  time: O(min(n1, n2))
+  space: O(min(n1, n2))
+  familiarity: 再練習
+  official_solution: synced
+  attempts:
+  - date: '2026-11-30'
+    result: 對
+    reason: null
