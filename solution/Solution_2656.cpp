@@ -25,6 +25,6 @@ public:
     int maximizeSum(std::vector<int>& nums, int k) {
         int mx = 0;
         for(const int& x : nums) mx = max(mx, x);
-        return (mx + mx + k - 1) * k / 2;
+        return mx * k + (k - 1) * k / 2;
     }
 };
