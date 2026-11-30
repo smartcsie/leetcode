@@ -15,21 +15,24 @@
 
 class Solution {
 public:
-    bool lemonadeChange(std::vector<int>& bills) {
-        int coin5 = 0, coin10 = 0;
-        for (int bill : bills) {
-            if (bill == 5) {
+    bool lemonadeChange(vector<int>& bills) {
+        int coin5 = 0;
+        int coin10 = 0;
+        for(const int& bill : bills) {
+            if(bill == 5) {
                 coin5++;
-            } else if (bill == 10) {
-                if (coin5 == 0) return false;
-                coin5--;
-                coin10++;
-            } else { // bill == 20
-                // 優先使用 10 元找零，這樣 5 元可以留給找 10 元的客人用
-                if (coin10 > 0 && coin5 > 0) {
+            } else if(bill == 10) {
+                if(coin5 >= 1) {
+                    coin10++;
+                    coin5--;
+                } else {
+                    return false;
+                }
+            } else if(bill == 20) {
+                if(coin5 >= 1 && coin10 >= 1) {
                     coin10--;
                     coin5--;
-                } else if (coin5 >= 3) {
+                } else if(coin5 >= 3) {
                     coin5 -= 3;
                 } else {
                     return false;
