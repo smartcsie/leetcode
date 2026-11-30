@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：614 題　🟠 再練習：78 題　🟣 易忘：38 題　🟢 熟練：267 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：613 題　🟠 再練習：79 題　🟣 易忘：38 題　🟢 熟練：267 題　⚪ 未標記：0 題
 
 ---
 
@@ -785,6 +785,7 @@
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟠 再練習 | 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays) | 🟡 M | Greedy | [C++](problems/0624.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 984 | [String Without AAA or BBB](https://leetcode.com/problems/string-without-aaa-or-bbb/) | 🟡 M | Greedy String Construction | [C++](problems/0984.md) | O(A + B) | O(A + B) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1005 | [Maximize Sum Of Array After K Negations](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | 🟢 E | Greedy Sorting Decision | [C++](problems/1005.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | 🟡 M | Greedy | [C++](problems/0045.md) | O(N) | O(1) |  |
@@ -804,7 +805,6 @@
 | 🔴 生疏 | 556 | [Next Greater Element III](https://leetcode.com/problems/next-greater-element-iii/) | 🟡 M | Greedy Digit Construction | [C++](problems/0556.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 🟢 E | Greedy | [C++](problems/0605.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | 🟡 M | Greedy Sorting Decision | [C++](problems/0621.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays) | 🟡 M | Greedy | [C++](problems/0624.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 630 | [Course Schedule III](https://leetcode.com/problems/course-schedule-iii/) | 🔴 H | Greedy Job Sequencing | [C++](problems/0630.md) | O(N log N) | O(N) |  |
 | 🔴 生疏 | 670 | [Maximum Swap](https://leetcode.com/problems/maximum-swap/) | 🟡 M | Greedy Digit Construction | [C++](problems/0670.md) | O(D) | O(D) |  |
 | 🔴 生疏 | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | 🟡 M | Greedy Validity Repair | [C++](problems/0678.md) | O(N) | O(1) |  |
@@ -996,7 +996,7 @@
 | [graph-dfs](topics/graph-dfs.md) | 2 | 0 | 0 | 0 | 0 | 2 |
 | [graph-mst](topics/graph-mst.md) | 1 | 0 | 0 | 0 | 0 | 1 |
 | [graph-shortest-path](topics/graph-shortest-path.md) | 1 | 0 | 0 | 0 | 0 | 1 |
-| [greedy](topics/greedy.md) | 17 | 0 | 1 | 1 | 0 | 19 |
+| [greedy](topics/greedy.md) | 16 | 1 | 1 | 1 | 0 | 19 |
 | [greedy-coin-change](topics/greedy-coin-change.md) | 1 | 0 | 0 | 0 | 0 | 1 |
 | [greedy-digit-construction](topics/greedy-digit-construction.md) | 9 | 0 | 0 | 0 | 0 | 9 |
 | [greedy-fractional-knapsack](topics/greedy-fractional-knapsack.md) | 4 | 0 | 0 | 0 | 0 | 4 |
