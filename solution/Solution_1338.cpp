@@ -28,20 +28,20 @@
 class Solution {
 public:
     int minSetSize(vector<int>& arr) {
-        int half = arr.size() / 2;
-        vector<int> counts(100001, 0);
-        for(const int&x : arr) counts[x]++;
-        erase_if(counts, [](int x) {
+        int n = arr.size();
+        vector<uint16_t> freqs(100001, 0);
+        for(const int& x : arr) freqs[x]++;
+        erase_if(freqs, [](int x) {
             return x == 0; // 當回傳 true 時就會被移除
         });
-        sort(counts.begin(), counts.end(), greater<>());
+        sort(freqs.begin(), freqs.end(), greater<>());
         int sum = 0;
-        int items = 0;
-        for(const int& count : counts) {
-            items++;
-            sum += count;
-            if(sum >= half) break;
+        int elemens = 0;
+        for(const int& freq : freqs) {
+            sum += freq;
+            elemens++;
+            if(sum >= (n / 2)) break;
         }
-        return items;
+        return elemens;
     }
 };
