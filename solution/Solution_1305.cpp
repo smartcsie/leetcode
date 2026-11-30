@@ -14,25 +14,28 @@
 
 class Solution {
 private:
-    void dfs(TreeNode* root, vector<int>& v) {
+    void inorder(TreeNode* root, vector<int>& nums) {
         if(!root) return;
-        dfs(root->left, v);
-        v.push_back(root->val);
-        dfs(root->right, v);
+        inorder(root->left, nums);
+        nums.push_back(root->val);
+        inorder(root->right, nums);
+
     }
 public:
     vector<int> getAllElements(TreeNode* root1, TreeNode* root2) {
-        vector<int> v1, v2, ans;
-        dfs(root1, v1);
-        dfs(root2, v2);
-        ans.reserve(v1.size() + v2.size());
-        int i = 0, j = 0;
-        while(i < v1.size() && j < v2.size()) {
-            if(v1[i] < v2[j]) ans.push_back(v1[i++]);
-            else ans.push_back(v2[j++]);
+        vector<int> nums1, nums2;
+        inorder(root1, nums1);
+        inorder(root2, nums2);
+        int i = nums1.size() - 1;
+        int j = nums2.size() - 1;
+        int k = nums1.size() + nums2.size() - 1;
+        nums1.resize(k + 1);
+        while(i >=0 && j >= 0) {
+            if(nums1[i] > nums2[j]) nums1[k--] = nums1[i--];
+            else nums1[k--] = nums2[j--];
         }
-        while(i < v1.size()) ans.push_back(v1[i++]);
-        while(j < v2.size()) ans.push_back(v2[j++]);
-        return ans;
+        while(i >=0) nums1[k--] = nums1[i--];
+        while(j >=0) nums1[k--] = nums2[j--];
+        return nums1;
     }
 };

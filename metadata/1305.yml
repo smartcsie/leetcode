@@ -6,17 +6,20 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Tree Dfs Path
-  - In-order Traversal
-  - Two Pointers
   topics:
   - tree-dfs-path
   time: O(N+M)
   space: O(N+M)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-11-30'
+  official_solution: synced
   tricks:
   - two way merge
   attempts:
   - date: '2026-09-25'
+    result: 對
+    reason: null
+  - date: '2026-11-30'
     result: 對
     reason: null
   is_representative: true
