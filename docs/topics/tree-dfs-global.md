@@ -1,12 +1,11 @@
 # tree-dfs-global
 
-## 🔴 生疏（7）
+## 🔴 生疏（6）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum) | 🔴 H | Tree Dfs Global, Recursion, DP | [C++](../problems/0124.md) | O(N) | O(H) |  |
 | 437 | [Path Sum III](https://leetcode.com/problems/path-sum-iii/) | 🟡 M | Tree Dfs Global, DFS, Prefix Sum | [C++](../problems/0437.md) | O(N) | O(H) |  |
-| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | 🟢 E | Tree Dfs Global, DFS | [C++](../problems/0543.md) | O(N) | O(H) |  |
 | 563 | [Binary Tree Tilt](https://leetcode.com/problems/binary-tree-tilt/) | 🟢 E | Tree Dfs Global, DFS, Post-order | [C++](../problems/0563.md) | O(N) | O(H) |  |
 | 652 | [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) | 🟡 M | Tree Dfs Global, DFS, Hash Table, Serialization | [C++](../problems/0652.md) | O(N²) | O(N²) |  |
 | 687 | [Longest Univalue Path](https://leetcode.com/problems/longest-univalue-path/) | 🟡 M | Tree Dfs Global, DFS | [C++](../problems/0687.md) | O(N) | O(H) |  |

@@ -5,13 +5,13 @@ solutions:
 - file: Solution_0543.cpp
   difficulty: 🟢 Easy
   tags:
-  - Tree Dfs Global
-  - DFS
+  - Tree Dfs Path
   topics:
-  - tree-dfs-global
+  - tree-dfs-path
   time: O(N)
   space: O(H)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
   related:
   - 563
   attempts:
@@ -19,6 +19,9 @@ solutions:
     result: 錯
     reason: 批次補紀錄：目前標記為「易忘」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-10-24'
+    result: 對
+    reason: null
+  - date: '2026-12-01'
     result: 對
     reason: null
   is_representative: true
