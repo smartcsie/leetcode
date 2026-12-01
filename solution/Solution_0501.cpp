@@ -18,27 +18,24 @@
 
 class Solution {
 private:
-    void inorder(TreeNode* root, int& prev, int& count, int& mx, vector<int>& ans) {
+    void inorder(TreeNode* root, int& pre, int& count, int& mx, vector<int>& ans) {
         if(!root) return;
-        inorder(root->left, prev, count, mx, ans);
-        if(prev == root->val) count++;
-        else count = 1;
-        if(count > mx) {
-            mx = count;
-            ans = {root->val};
-        } else if (count == mx) {
+        inorder(root->left, pre, count, mx, ans);
+        count = (root->val == pre) ? count + 1 : 1;
+        if(count == mx) {
             ans.push_back(root->val);
+        } else if(count > mx) {
+            ans = {root->val};
+            mx = count;
         }
-        prev = root->val;
-        inorder(root->right, prev, count, mx, ans);
+        pre = root->val;
+        inorder(root->right, pre, count, mx, ans);
     }
 public:
     vector<int> findMode(TreeNode* root) {
         vector<int> ans;
-        int count = 1;
-        int mx = INT_MIN;
-        int prev = INT_MIN;
-        inorder(root, prev, count, mx, ans);
+        int pre = INT_MIN, count = 1, mx = 1;
+        inorder(root, pre, count, mx, ans);
         return ans;
     }
 };
