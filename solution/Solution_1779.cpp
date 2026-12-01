@@ -22,17 +22,20 @@
 
 class Solution {
 public:
-    int nearestValidPoint(int x, int y, std::vector<std::vector<int>>& points) {
-        iint mn = INT_MAX;
+    int nearestValidPoint(int x, int y, vector<vector<int>>& points) {
+        int mn = INT_MAX;
         int idx = -1;
         for(int i = 0; i < points.size(); i++) {
-            if(x == points[i][0] && abs(y - points[i][1]) < mn ) {
-                mn = abs(y - points[i][1]);
-                idx = i;
+            if(x != points[i][0] && y != points[i][1]) continue;
+            int x1 = points[i][0];
+            int y1 = points[i][1];
+            if(x1 == x && abs(y - y1) < mn) {
+                mn = abs(y - y1);
+                idx =i;
             }
-            if(y == points[i][1] &&  abs(x - points[i][0]) < mn) {
-                mn = abs(x - points[i][0]);
-                idx = i;
+            if(y1 == y && abs(x - x1) < mn) {
+                mn = abs(x - x1);
+                idx =i;
             }
         }
         return idx;
