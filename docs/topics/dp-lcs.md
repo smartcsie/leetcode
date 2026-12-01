@@ -25,6 +25,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 E | Dp Lcs | [C++](../problems/0392.md) | O(S\*T) | O(S\*T) | ✅ 已同步官方解答 |
 
+## 🔵 鞏固中（0）
+
+目前沒有標記為鞏固中的解法。
+
 ## 🟢 熟悉（0）
 
 目前沒有標記為熟悉的解法。

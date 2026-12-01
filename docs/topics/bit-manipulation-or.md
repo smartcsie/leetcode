@@ -20,6 +20,10 @@
 | 1863 | [Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals/) | 🟢 E | Bit Manipulation Or | [C++](../problems/1863.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2317 | [Maximum XOR After Operations](https://leetcode.com/problems/maximum-xor-after-operations) | 🟡 M | Bit Manipulation Or | [C++](../problems/2317.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
+## 🔵 鞏固中（0）
+
+目前沒有標記為鞏固中的解法。
+
 ## 🟢 熟悉（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

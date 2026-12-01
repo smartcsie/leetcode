@@ -19,6 +19,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E | Math Combination | [C++](../problems/1588.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
+## 🔵 鞏固中（0）
+
+目前沒有標記為鞏固中的解法。
+
 ## 🟢 熟悉（0）
 
 目前沒有標記為熟悉的解法。

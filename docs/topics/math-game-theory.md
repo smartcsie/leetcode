@@ -19,6 +19,10 @@
 | 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | 🟢 E | Math Game Theory | [C++](../problems/0292.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | 🟢 E | Math Game Theory | [C++](../problems/1025.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
+## 🔵 鞏固中（0）
+
+目前沒有標記為鞏固中的解法。
+
 ## 🟢 熟悉（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

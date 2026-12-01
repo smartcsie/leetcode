@@ -10,7 +10,7 @@ solutions:
   - 2d-array
   time: O(M*N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 鞏固中
   note: '> **用兩個bool紀錄 col[0]和cow[0]是否有0，把每個row和col有0的紀錄在cow[0]和col[0]，之後set 0，最後set
     col[0]和cow[0]是**<br>'
   official_solution: synced
@@ -19,5 +19,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-19'
+    result: 對
+    reason: null
+  - date: '2026-12-01'
     result: 對
     reason: null

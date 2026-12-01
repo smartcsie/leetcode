@@ -21,6 +21,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | 🟢 E | Dp Game Theory | [C++](../problems/1025.md) | O(n^2) | O(n) | ❌ 官方沒有解答 |
 
+## 🔵 鞏固中（0）
+
+目前沒有標記為鞏固中的解法。
+
 ## 🟢 熟悉（0）
 
 目前沒有標記為熟悉的解法。

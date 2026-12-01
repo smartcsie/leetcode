@@ -16,6 +16,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string) | 🟢 E | String Substring | [C++](../problems/0796.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
+## 🔵 鞏固中（0）
+
+目前沒有標記為鞏固中的解法。
+
 ## 🟢 熟悉（0）
 
 目前沒有標記為熟悉的解法。
