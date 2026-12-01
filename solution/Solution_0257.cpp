@@ -13,19 +13,23 @@
 
 class Solution {
 private:
-    void inorder(TreeNode* root, string path, vector<string>& ans) {
+    void dfs(TreeNode* root, string cur, vector<string>& ans) {
         if(!root) return;
-        path += path.empty() ? to_string(root->val) : "->" + to_string(root->val);
+        cur.append(to_string(root->val));
         if(!root->left && !root->right) {
-            ans.push_back(path);
+            ans.push_back(cur);
+            return;
+        } else {
+            cur.push_back('-');
+            cur.push_back('>');
         }
-        inorder(root->left, path, ans);
-        inorder(root->right, path, ans);
+        dfs(root->left, cur, ans);
+        dfs(root->right, cur, ans);
     }
 public:
     vector<string> binaryTreePaths(TreeNode* root) {
         vector<string> ans;
-        inorder(root, "", ans);
+        dfs(root, "", ans);
         return ans;
     }
 };

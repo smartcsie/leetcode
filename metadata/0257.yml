@@ -6,15 +6,19 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Tree Dfs Backtracking
-  - DFS
   topics:
   - tree-dfs-backtracking
   time: O(N²)
   space: O(H²)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-01'
+  official_solution: synced
   related:
   - 129
   attempts:
   - date: '2026-09-25'
+    result: 對
+    reason: null
+  - date: '2026-12-01'
     result: 對
     reason: null
