@@ -6,14 +6,16 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Tree Dfs Global
-  - DFS
-  - Post-order
   topics:
   - tree-dfs-global
   time: O(N)
   space: O(H)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
   attempts:
   - date: '2026-10-23'
+    result: 對
+    reason: null
+  - date: '2026-12-01'
     result: 對
     reason: null

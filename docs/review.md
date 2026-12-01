@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：602 題　🟠 再練習：83 題　🟣 易忘：38 題　🟢 熟練：274 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：601 題　🟠 再練習：84 題　🟣 易忘：38 題　🟢 熟練：274 題　⚪ 未標記：0 題
 
 ---
 
@@ -330,6 +330,7 @@
 | 🟠 再練習 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree) | 🟡 M | Tree Dfs Path | [C++](problems/0236.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Bfs Level Order | [C++](problems/0404.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | 🟢 E | Tree Dfs Path | [C++](problems/0543.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| 🟠 再練習 | 563 | [Binary Tree Tilt](https://leetcode.com/problems/binary-tree-tilt/) | 🟢 E | Tree Dfs Global | [C++](problems/0563.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 617 | [Merge Two Binary Trees](https://leetcode.com/problems/merge-two-binary-trees) | 🟢 E | Tree Dfs Path | [C++](problems/0617.md) | O(min(N,M)) | O(min(N,M)) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 617 | [Merge Two Binary Trees](https://leetcode.com/problems/merge-two-binary-trees) | 🟢 E | Tree Dfs Path | [C++](problems/0617.md) | O(min(n1, n2)) | O(min(n1, n2)) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree) | 🟡 M | Binary Search Tree | [C++](problems/0701.md) | O(H) | O(H) | ✅ 已同步官方解答 |
@@ -353,7 +354,6 @@
 | 🔴 生疏 | 421 | [Maximum XOR of Two Numbers in an Array](https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/) | 🟡 M | Trie | [C++](problems/0421.md) | O(N\*L) | O(N\*L) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 437 | [Path Sum III](https://leetcode.com/problems/path-sum-iii/) | 🟡 M | Tree Dfs Global, DFS, Prefix Sum | [C++](problems/0437.md) | O(N) | O(H) |  |
 | 🔴 生疏 | 538 | [Convert BST to Greater Tree](https://leetcode.com/problems/convert-bst-to-greater-tree/) | 🟡 M | Tree Traversal, BST, Reverse In-order Traversal | [C++](problems/0538.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 563 | [Binary Tree Tilt](https://leetcode.com/problems/binary-tree-tilt/) | 🟢 E | Tree Dfs Global, DFS, Post-order | [C++](problems/0563.md) | O(N) | O(H) |  |
 | 🔴 生疏 | 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree) | 🟢 E | Tree Dfs Path | [C++](problems/0572.md) | O(N\*M) | O(H) |  |
 | 🔴 生疏 | 606 | [Construct String from Binary Tree](https://leetcode.com/problems/construct-string-from-binary-tree/) | 🟢 E | Tree Dfs Path | [C++](problems/0606.md) | O(N) | O(H) |  |
 | 🔴 生疏 | 648 | [Replace Words](https://leetcode.com/problems/replace-words/) | 🟡 M | Trie | [C++](problems/0648.md) | O(N\*L+M\*K) | O(D\*L) |  |
@@ -1050,7 +1050,7 @@
 | [tree-bfs-level-order](topics/tree-bfs-level-order.md) | 3 | 3 | 2 | 8 | 0 | 16 |
 | [tree-construction](topics/tree-construction.md) | 3 | 0 | 0 | 0 | 0 | 3 |
 | [tree-dfs-backtracking](topics/tree-dfs-backtracking.md) | 1 | 0 | 0 | 2 | 0 | 3 |
-| [tree-dfs-global](topics/tree-dfs-global.md) | 6 | 0 | 0 | 0 | 0 | 6 |
+| [tree-dfs-global](topics/tree-dfs-global.md) | 5 | 1 | 0 | 0 | 0 | 6 |
 | [tree-dfs-path](topics/tree-dfs-path.md) | 6 | 10 | 2 | 15 | 0 | 33 |
 | [tree-traversal](topics/tree-traversal.md) | 2 | 0 | 2 | 3 | 0 | 7 |
 | [trie](topics/trie.md) | 2 | 0 | 0 | 0 | 0 | 2 |

@@ -8,24 +8,18 @@
  */
 
 class Solution {
-    // dfs 函數負責回傳該節點的「子樹總和」，並透過 res 累加傾斜度
-    int dfs(TreeNode* root, int& res) {
-        if (!root) return 0;
-        
-        int leftSum = dfs(root->left, res);
-        int rightSum = dfs(root->right, res);
-        
-        // 當前節點的 Tilt = 左子樹和 - 右子樹和 的絕對值
-        res += std::abs(leftSum - rightSum);
-        
-        // 回傳以當前節點為根的子樹總和
+private:
+    int dfs(TreeNode* root, int& tile) {
+        if(!root) return 0;
+        int leftSum = dfs(root->left, tile);
+        int rightSum = dfs(root->right, tile);
+        tile += abs(leftSum - rightSum);
         return root->val + leftSum + rightSum;
     }
-
 public:
     int findTilt(TreeNode* root) {
-        int res = 0;
-        dfs(root, res);
-        return res;
+        int tile = 0;
+        dfs(root, tile);
+        return tile;
     }
 };
