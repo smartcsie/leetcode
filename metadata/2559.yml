@@ -6,13 +6,16 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Array Prefix Sum
-  - Prefix Sum
   topics:
   - array-prefix-sum
   time: O(N+Q)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
   attempts:
   - date: '2026-09-24'
+    result: 對
+    reason: null
+  - date: '2026-12-01'
     result: 對
     reason: null
