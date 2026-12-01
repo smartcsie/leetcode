@@ -20,14 +20,14 @@
 
 class Solution {
 public:
-    int countHillValley(std::vector<int>& nums) {
-        int ans = 0;
-        for(int i = 1, prev = 0; i < nums.size() - 1; i++) {
+    int countHillValley(vector<int>& nums) {
+        int count = 0;
+        for(int i = 1, prev = nums[0] ; i < nums.size() - 1; i++) {
             if(nums[i] == nums[i + 1]) continue;
-            if(nums[prev] < nums[i] && nums[i] > nums[i + 1]) ans++;
-            if(nums[prev] > nums[i] && nums[i] < nums[i + 1]) ans++;
-            prev = i;
+            if(prev < nums[i] && nums[i] > nums[i + 1]) count++;
+            if(prev > nums[i] && nums[i] < nums[i + 1]) count++;
+            prev = nums[i];
         }
-        return ans;
+        return count;
     }
 };
