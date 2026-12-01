@@ -14,12 +14,8 @@
 class Solution {
 public:
     int countEven(int num) {
-        bool odd_digit = false;
-        int x = num;
-        while(x > 0) {
-            odd_digit ^= (x & 1);
-            x /= 10;
-        }
-        return odd_digit ? (num - 1) / 2 : num / 2;
+        int digitSum = 0;
+        for(int x = num; x > 0; x /= 10) digitSum += x % 10;   // num 自己的數位和
+        return (num - (digitSum & 1)) / 2;   
     }
 };

@@ -10,10 +10,11 @@ solutions:
   - math-digit-decomposition
   time: O(D)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 易忘
   note: '**如果digit sum是odd，return (sum - 1) / 2**<br>
 
     **如果digit sum是even，return sum / 2**<br>'
+  official_solution: no-solution
   attempts:
   - date: '2026-10-04'
     result: 錯
@@ -21,4 +22,6 @@ solutions:
   - date: '2026-11-09'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-01'
+    result: 對
+    reason: null
