@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：591 題　🟠 再練習：87 題　🟣 易忘：39 題　🟢 熟練：280 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：590 題　🟠 再練習：88 題　🟣 易忘：39 題　🟢 熟練：280 題　⚪ 未標記：0 題
 
 ---
 
@@ -258,6 +258,7 @@
 | 🟠 再練習 | 2559 | [Count Vowel Strings in Ranges](https://leetcode.com/problems/count-vowel-strings-in-ranges) | 🟡 M | Array Prefix Sum | [C++](problems/2559.md) | O(N+Q) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2574 | [Left and Right Sum Differences](https://leetcode.com/problems/left-and-right-sum-differences/) | 🟢 E | Array Prefix Sum | [C++](problems/2574.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2643 | [Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/) | 🟢 E | Array Linear Scan | [C++](problems/2643.md) | O(M\*N) | O(1) | ❌ 官方沒有解答 |
+| 🟠 再練習 | 2670 | [Find the Distinct Difference Array](https://leetcode.com/problems/find-the-distinct-difference-array/) | 🟢 E | Array Suffix Sum | [C++](problems/2670.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2965 | [Find Missing and Repeated Values](https://leetcode.com/problems/find-missing-and-repeated-values/) | 🟢 E | Array Negative Marking | [C++](problems/2965.md) | O(n²) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 3417 | [Zigzag Grid Traversal With Skip](https://leetcode.com/problems/zigzag-grid-traversal-with-skip/) | 🟢 E | 2d Array | [C++](problems/3417.md) | O(M\*N) | O(M\*N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | 🔴 H | Array Negative Marking, Math | [C++](problems/0041.md) | O(N) | O(1) |  |
@@ -298,7 +299,6 @@
 | 🔴 生疏 | 2133 | [Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers) | 🟢 E | 2d Array | [C++](problems/2133.md) | O(N²) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](problems/2256.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2609 | [Find the Longest Balanced Substring](https://leetcode.com/problems/find-the-longest-balanced-substring-of-a-binary-string/) | 🟢 E | Greedy, Two Counters | [C++](problems/2609.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2670 | [Find the Distinct Difference Array](https://leetcode.com/problems/find-the-distinct-difference-array/) | 🟢 E | Array Suffix Sum, Hash Set | [C++](problems/2670.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | 🟢 E | Array, Two Pointers, Sorting | [C++](problems/2824.md) | O(N²) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 3069 | [Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | 🟢 E | Array, Simulation | [C++](problems/3069.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 3084 | [Count Substrings...](https://leetcode.com/problems/count-substrings-starting-and-ending-with-given-character/) | 🟢 E | Array Continuous Counting | [C++](problems/3084.md) | O(N) | O(1) | ❌ 官方沒有解答 |
@@ -943,7 +943,7 @@
 | [array-min-max](topics/array-min-max.md) | 1 | 1 | 0 | 6 | 0 | 8 |
 | [array-negative-marking](topics/array-negative-marking.md) | 2 | 1 | 1 | 3 | 0 | 7 |
 | [array-prefix-sum](topics/array-prefix-sum.md) | 15 | 2 | 0 | 2 | 0 | 19 |
-| [array-suffix-sum](topics/array-suffix-sum.md) | 1 | 0 | 0 | 1 | 0 | 2 |
+| [array-suffix-sum](topics/array-suffix-sum.md) | 0 | 1 | 0 | 1 | 0 | 2 |
 | [backtracking-combination](topics/backtracking-combination.md) | 17 | 0 | 0 | 0 | 0 | 17 |
 | [backtracking-constraint](topics/backtracking-constraint.md) | 3 | 0 | 0 | 0 | 0 | 3 |
 | [backtracking-grid](topics/backtracking-grid.md) | 3 | 0 | 0 | 0 | 0 | 3 |
