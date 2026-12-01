@@ -5042,11 +5042,12 @@
 
 <h1 id="1780-check-if-number-is-a-sum-of-powers-of-three">1780. Check if Number is a Sum of Powers of Three<a class="headerlink" href="#1780-check-if-number-is-a-sum-of-powers-of-three" title="Permanent link">&para;</a></h1>
 <p><a href="https://leetcode.com/problems/check-if-number-is-a-sum-of-powers-of-three/">在 LeetCode 上查看</a></p>
-<p><strong>難度:</strong> 🟡 M　<strong>標籤:</strong> Math　<strong>時間:</strong> O(log₃N)　<strong>空間:</strong> O(1)　<strong>熟悉度:</strong> 🔴 生疏</p>
+<p><strong>難度:</strong> 🟡 M　<strong>標籤:</strong> Math　<strong>時間:</strong> O(log₃N)　<strong>空間:</strong> O(1)　<strong>熟悉度:</strong> 🟠 再練習</p>
 <p><strong>📅 練習歷程:</strong></p>
 <ul>
 <li>❌ <strong>2026-10-04</strong> 錯　批次補紀錄：目前標記為「再練習」，先留一筆紀錄方便之後追蹤複習</li>
 <li>✅ <strong>2026-10-08</strong> 對</li>
+<li>✅ <strong>2026-12-01</strong> 對</li>
 </ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="cm">/**</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="cm"> * 題目：1780. Check if Number is a Sum of Powers of Three</span>
@@ -5068,7 +5069,7 @@
 <a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">        </span><span class="c1">// 不斷將 n 除以 3，檢測每一位數是否包含 2</span>
 <a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">        </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="w">            </span><span class="c1">// 若餘數為 2，表示該位數使用了 2 個 3^k，不符合條件</span>
-<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">                </span><span class="k">return</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span>
 <a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="w">            </span><span class="p">}</span>
 <a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a><span class="w">            </span><span class="n">n</span><span class="w"> </span><span class="o">/=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span>
@@ -5079,7 +5080,7 @@
 </code></pre></div>
 <blockquote>
 <p><strong>連除3，過程中，if(n % 3 == 2) return false;</strong><br>
-<strong>題目如果改成Powers of k，if(n % k &gt;= 2) return false;</strong><br></p>
+<strong>題目如果改成Powers of k，if(n % k &gt; 1) return false;</strong><br></p>
 </blockquote>
 
 
