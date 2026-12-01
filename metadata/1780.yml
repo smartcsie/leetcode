@@ -10,14 +10,18 @@ solutions:
   - math
   time: O(log₃N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 再練習
   note: '> **連除3，過程中，if(n % 3 == 2) return false;**<br>
 
-    > **題目如果改成Powers of k，if(n % k >= 2) return false;**<br>'
+    > **題目如果改成Powers of k，if(n % k > 1) return false;**<br>'
+  official_solution: null
   attempts:
   - date: '2026-10-04'
     result: 錯
     reason: 批次補紀錄：目前標記為「再練習」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-10-08'
+    result: 對
+    reason: null
+  - date: '2026-12-01'
     result: 對
     reason: null
