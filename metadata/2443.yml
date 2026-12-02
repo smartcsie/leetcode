@@ -6,19 +6,20 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Math Digit Decomposition
-  - Simulation
   topics:
   - math-digit-decomposition
   time: O(NlogN)
   space: O(1)
-  familiarity: 生疏
-  note: '> **注意 if(num == 0) return true;**<br>
-
-    > **注意 for(int x = num / 2; x <= num; x++)**<br>'
+  familiarity: 熟練
+  mastered_date: '2026-12-02'
+  note: '> **注意 num == 0 所以 x <= num 而不是 x < num;**<br>'
+  official_solution: no-solution
   tricks:
   - reverse integer
   attempts:
   - date: '2026-09-17'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-02'
+    result: 對
+    reason: null

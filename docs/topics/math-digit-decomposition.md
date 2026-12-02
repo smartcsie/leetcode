@@ -1,6 +1,6 @@
 # math-digit-decomposition
 
-## 🔴 生疏（17）
+## 🔴 生疏（16）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8,7 +8,6 @@
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi) | 🟡 M | Math Digit Decomposition, Math | [C++](../problems/0008.md) | O(N) | O(1) |  |
 | 868 | [Binary Gap](https://leetcode.com/problems/binary-gap/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0868.md) | O(logN) | O(1) |  |
 | 1399 | [Count Largest Group](https://leetcode.com/problems/count-largest-group/) | 🟢 E | Math Digit Decomposition, Digit Manipulation, Counting | [C++](../problems/1399.md) | O(N \* D) | O(1) |  |
-| 2443 | [Sum of Number and Its Reverse](https://leetcode.com/problems/sum-of-number-and-its-reverse/) | 🟡 M | Math Digit Decomposition, Simulation | [C++](../problems/2443.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
 | 2553 | [Separate the Digits in an Array](https://leetcode.com/problems/separate-the-digits-in-an-array) | 🟢 E | Math Digit Decomposition, Math | [C++](../problems/2553.md) | O(N\*log(max_VAL)) | O(N\*log(max_VAL)) |  |
 | 2843 | [Count Symmetric Integers](https://leetcode.com/problems/count-symmetric-integers/) | 🟢 E | Math Digit Decomposition, Simulation | [C++](../problems/2843.md) | O(N\*D) | O(1) |  |
 | 3079 | [Find the Sum of Encrypted Integers](https://leetcode.com/problems/find-the-sum-of-encrypted-integers/) | 🟢 E | Math Digit Decomposition, Digit Manipulation | [C++](../problems/3079.md) | O(N\*D) | O(D) | ❌ 官方沒有解答 |
@@ -41,7 +40,7 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（23）
+## 🟢 熟悉（24）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,6 +56,7 @@
 | 1837 | [Sum of Digits in Base K](https://leetcode.com/problems/sum-of-digits-in-base-k) | 🟢 E | Math Digit Decomposition | [C++](../problems/1837.md) | O(logₖN) | O(1) | ❌ 官方沒有解答 |
 | 1880 | [Check if Word Equals Summation of Two Words](https://leetcode.com/problems/check-if-word-equals-summation-of-two-words/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1880.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2160 | [Minimum Sum of Four Digit Number After Splitting Digits](https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/) | 🟢 E | Math Digit Decomposition | [C++](../problems/2160.md) | O(1) | O(1) | ❌ 官方沒有解答 |
+| 2443 | [Sum of Number and Its Reverse](https://leetcode.com/problems/sum-of-number-and-its-reverse/) | 🟡 M | Math Digit Decomposition | [C++](../problems/2443.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/2520.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 2535 | [Difference Between Element Sum and Digit Sum of an Array](https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/) | 🟢 E | Math Digit Decomposition | [C++](../problems/2535.md) | O(N\*logM) | O(1) | ❌ 官方沒有解答 |
 | 2544 | [Alternating Digit Sum](https://leetcode.com/problems/alternating-digit-sum/) | 🟢 E | Math Digit Decomposition | [C++](../problems/2544.md) | O(logN) | O(logN) | ❌ 官方沒有解答 |
