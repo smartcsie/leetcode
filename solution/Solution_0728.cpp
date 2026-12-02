@@ -11,21 +11,22 @@
  */
 
 class Solution {
+private:
+    bool selfDivide(int& num) {
+        int n = num;
+        while(n > 0) {
+            int digit = n % 10;
+            if(digit == 0 || (num % digit)) return false;
+            n /= 10;
+        }
+        return true;
+    }
 public:
     vector<int> selfDividingNumbers(int left, int right) {
         vector<int> ans;
+        ans.reserve(right - left + 1);
         for(int x = left; x <= right; x++) {
-            int y = x;
-            bool divide = true;
-            while(y > 0) {
-                int digit = y % 10;
-                if(digit == 0 || (x % digit) != 0 ) {
-                    divide = false;
-                    break;
-                }
-                y /= 10;
-            }
-            if(divide) ans.push_back(x);
+            if(selfDivide(x)) ans.push_back(x);
         }
         return ans;
     }

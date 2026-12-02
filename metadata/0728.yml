@@ -6,13 +6,14 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Math Digit Decomposition
-  - Simulation
   topics:
   - math-digit-decomposition
   time: O(N*D)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-02'
   note: '> **一定要用 x % digit**<br>'
+  official_solution: synced
   attempts:
   - date: '2026-09-17'
     result: 對
@@ -21,5 +22,8 @@ solutions:
     result: 錯
     reason: 批次補紀錄：目前標記為「易忘」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-10-23'
+    result: 對
+    reason: null
+  - date: '2026-12-02'
     result: 對
     reason: null
