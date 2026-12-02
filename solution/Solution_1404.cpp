@@ -27,8 +27,8 @@ public:
         int steps = 0;
         int carry = 0;
         for(auto it = s.rbegin(); it!= s.rend() - 1; it++) {
-            int cur_bit = (*it - '0') + carry;
-            if(cur_bit & 1) {
+            int cur = (*it - '0') + carry;
+            if(cur & 1) {
                 steps += 2;
                 carry = 1;
             } else {

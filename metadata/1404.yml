@@ -10,10 +10,11 @@ solutions:
   - math-digit-decomposition
   time: O(N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 易忘
   note: '> **odd需要+1和shift，所以steps+2，carry+1(因為1+1進位)**<br>
 
     > **even只需要shift，所以steps+1**<br>'
+  official_solution: synced
   attempts:
   - date: '2026-10-04'
     result: 錯
@@ -22,5 +23,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-09'
+    result: 對
+    reason: null
+  - date: '2026-12-02'
     result: 對
     reason: null
