@@ -1,6 +1,6 @@
 # math
 
-## 🔴 生疏（11）
+## 🔴 生疏（10）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,6 @@
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | 🟢 E | Math, Brute Force | [C++](../problems/2652.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2745 | [Construct the Longest New String](https://leetcode.com/problems/construct-the-longest-new-string/) | 🟡 M | Math | [C++](../problems/2745.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 3084 | [Count Substrings...](https://leetcode.com/problems/count-substrings-starting-and-ending-with-given-character/) | 🟢 E | Math | [C++](../problems/3084.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 3131 | [Find the Integer Added to Array I](https://leetcode.com/problems/find-the-integer-added-to-array-i/) | 🟢 E | Math, Array | [C++](../problems/3131.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（5）
 
@@ -50,7 +49,7 @@
 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](../problems/0507.md) | O(√N) | O(1) | ✅ 已同步官方解答 |
 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](../problems/0507.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 
-## 🟢 熟悉（18）
+## 🟢 熟悉（19）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -72,3 +71,4 @@
 | 2455 | [Average Value of Even Numbers That Are Divisible by Three](https://leetcode.com/problems/average-value-of-even-numbers-that-are-divisible-by-three/) | 🟢 E | Math | [C++](../problems/2455.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | 🟢 E | Math | [C++](../problems/2469.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/pivot-integer/) | 🟢 E | Math | [C++](../problems/2485.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| 3131 | [Find the Integer Added to Array I](https://leetcode.com/problems/find-the-integer-added-to-array-i/) | 🟢 E | Math | [C++](../problems/3131.md) | O(N) | O(1) | ❌ 官方沒有解答 |

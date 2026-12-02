@@ -39,7 +39,7 @@
 | 2413 | 👑 **lcm**<br>[Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | 🟢 E | Math Gcd | [C++](problems/2413.md) | O(1) | O(1) |
 | 2521 | 👑 **Prime Factorization**<br>[Distinct Prime Factors of Product of Array](https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/) | 🟡 M | Math Factor Enumeration | [C++](problems/2521.md) | O(N\*sqrt(M)) | O(K) |
 | 2761 | 👑 **Sieve Algorithm**<br>[Prime Pairs With Target Sum](https://leetcode.com/problems/prime-pairs-with-target-sum/) | 🟡 M | Math Prime, Sieve | [C++](problems/2761.md) | O(NloglogN) | O(N) |
-| 3131 | 👑 **max_element**<br>[Find the Integer Added to Array I](https://leetcode.com/problems/find-the-integer-added-to-array-i/) | 🟢 E | Math, Array | [C++](problems/3131.md) | O(N) | O(1) |
+| 3131 | 👑 **max_element**<br>[Find the Integer Added to Array I](https://leetcode.com/problems/find-the-integer-added-to-array-i/) | 🟢 E | Math | [C++](problems/3131.md) | O(N) | O(1) |
 | 3227 | 👑 **any_of lemma**<br>[Vowels Game in a String](https://leetcode.com/problems/vowels-game-in-a-string/) | 🟡 M | Math Game Theory | [C++](problems/3227.md) | O(N) | O(1) |
 
 ---
