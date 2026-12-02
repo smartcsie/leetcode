@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：582 題　🟠 再練習：88 題　🟣 易忘：43 題　🔵 鞏固中：1 題　🟢 熟練：283 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：581 題　🟠 再練習：88 題　🟣 易忘：44 題　🔵 鞏固中：1 題　🟢 熟練：283 題　⚪ 未標記：0 題
 
 ---
 
@@ -74,7 +74,6 @@
 | 🔴 生疏 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | 🟢 E | Math | [C++](problems/1185.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1375 | [Number of Times Binary String Is Prefix-Aligned](https://leetcode.com/problems/number-of-times-binary-string-is-prefix-aligned/) | 🟡 M | Math, Simulation, Greedy | [C++](problems/1375.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1399 | [Count Largest Group](https://leetcode.com/problems/count-largest-group/) | 🟢 E | Math Digit Decomposition, Digit Manipulation, Counting | [C++](problems/1399.md) | O(N \* D) | O(1) |  |
-| 🔴 生疏 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Math | [C++](problems/1753.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E | Math | [C++](problems/1925.md) | O(N²) | O(1) |  |
 | 🔴 生疏 | 1927 | [Sum Game](https://leetcode.com/problems/sum-game/) | 🟡 M | Math Game Theory, Game Theory | [C++](problems/1927.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | 🟢 E | Math Gcd, GCD | [C++](problems/1979.md) | O(N) | O(1) |  |
@@ -138,6 +137,7 @@
 | 🟣 易忘 | 1492 | [The kth Factor of n](https://leetcode.com/problems/the-kth-factor-of-n/) | 🟡 M | Math Factor Enumeration | [C++](problems/1492.md) | O(√N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 1551 | [Minimum Operations to Make Array Equal](https://leetcode.com/problems/minimum-operations-to-make-array-equal/) | 🟡 M | Math Formula | [C++](problems/1551.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E | Math Combination | [C++](problems/1588.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🟣 易忘 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Math | [C++](problems/1753.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 2180 | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | 🟢 E | Math Digit Decomposition | [C++](problems/2180.md) | O(D) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
@@ -820,7 +820,6 @@
 | 🔴 生疏 | 1631 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | 🟡 M | Greedy Graph | [C++](problems/1631.md) | O(M\*N log(M\*N)) | O(M\*N) |  |
 | 🔴 生疏 | 1696 | [Jump Game VI](https://leetcode.com/problems/jump-game-vi/) | 🟡 M | Greedy Selection Constraints | [C++](problems/1696.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 1710 | [Maximum Units on a Truck](https://leetcode.com/problems/maximum-units-on-a-truck/) | 🟢 E | Greedy Sorting Decision | [C++](problems/1710.md) | O(N log N) | O(1) |  |
-| 🔴 生疏 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Greedy Priority Queue | [C++](problems/1753.md) | O((a+b+c) log 3) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1770 | [Maximum Score From Performing Multiplication Operations](https://leetcode.com/problems/maximum-score-from-performing-multiplication-operations/) | 🔴 H | Greedy Selection Constraints | [C++](problems/1770.md) | O(M²) | O(M²) |  |
 | 🔴 生疏 | 1785 | [Minimum Elements to Add to Form a Given Sum](https://leetcode.com/problems/minimum-elements-to-add-to-form-a-given-sum/) | 🟡 M | Greedy | [C++](problems/1785.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1851 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | 🔴 H | Greedy Priority Queue | [C++](problems/1851.md) | O((N+Q) log N) | O(N) | ❌ 官方沒有解答 |
@@ -851,6 +850,7 @@
 | 🔴 生疏 | 3216 | [Lexicographically Smallest String After a Swap](https://leetcode.com/problems/lexicographically-smallest-string-after-a-swap/) | 🟢 E | Greedy String Construction, String | [C++](problems/3216.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/description/) | 🟢 E | Greedy, Math | [C++](problems/3536.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | 🟡 M | Greedy Sorting Decision | [C++](problems/3727.md) | O(nlogn) | O(1) |  |
+| 🟣 易忘 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Greedy Priority Queue | [C++](problems/1753.md) | O((a+b+c) log 3) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-backtracking"></a>
 #### 🔢 Backtracking（31）
@@ -991,7 +991,7 @@
 | [greedy-optimal-partitioning](topics/greedy-optimal-partitioning.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [greedy-parity-contribution](topics/greedy-parity-contribution.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [greedy-prefix-suffix](topics/greedy-prefix-suffix.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [greedy-priority-queue](topics/greedy-priority-queue.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
+| [greedy-priority-queue](topics/greedy-priority-queue.md) | 3 | 0 | 1 | 0 | 0 | 0 | 4 |
 | [greedy-selection-constraints](topics/greedy-selection-constraints.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [greedy-sorting-decision](topics/greedy-sorting-decision.md) | 13 | 2 | 0 | 0 | 1 | 0 | 16 |
 | [greedy-string-construction](topics/greedy-string-construction.md) | 4 | 2 | 0 | 0 | 1 | 0 | 7 |
@@ -1004,7 +1004,7 @@
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 5 | 2 | 0 | 0 | 13 | 0 | 20 |
 | [linked-list](topics/linked-list.md) | 15 | 2 | 0 | 0 | 0 | 0 | 17 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [math](topics/math.md) | 17 | 4 | 7 | 0 | 12 | 0 | 40 |
+| [math](topics/math.md) | 16 | 4 | 8 | 0 | 12 | 0 | 40 |
 | [math-combination](topics/math-combination.md) | 4 | 0 | 1 | 0 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 21 | 1 | 4 | 0 | 17 | 0 | 43 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 3 | 0 | 1 | 0 | 0 | 0 | 4 |
