@@ -26,14 +26,12 @@
 class Solution {
 public:
     bool hasSameDigits(string s) {
-        string t = s;
-        while(t.size() > 2) {
-            string u;
-            for(int i = 0; i < t.size() -1; i++) {
-                u.push_back(((t[i] - '0') + (t[i + 1] - '0')) % 10 + '0');
+        while(s.size() > 2) {
+            for(int i = 0; i < s.size() - 1; i++) {
+                s[i] = (s[i] - '0' + s[i + 1] - '0') % 10 + '0';
             }
-            t = u;
+            s.pop_back();
         }
-        return t[0] == t[1];
+        return s[0] == s[1];
     }
 };

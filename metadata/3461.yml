@@ -6,14 +6,17 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Math Digit Decomposition
-  - Simulation
-  - Digit Manipulation
   topics:
   - math-digit-decomposition
   time: O(N²)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-02'
+  official_solution: synced
   attempts:
   - date: '2026-09-17'
+    result: 對
+    reason: null
+  - date: '2026-12-02'
     result: 對
     reason: null
