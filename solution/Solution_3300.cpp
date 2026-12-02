@@ -10,22 +10,17 @@
  * 空間複雜度：O(1)
  */
 
-#include <vector>
-#include <algorithm>
-#include <climits>
-
 class Solution {
 public:
-    int minElement(std::vector<int>& nums) {
+    int minElement(vector<int>& nums) {
         int mn = 37;
-        for(const int& x : nums) {
-            int digitSum = 0;
-            int t = x;
-            while(t > 0) {
-                digitSum += t %10;
-                t /= 10;
+        for(int num : nums) {
+            int sum = 0;
+            while(num > 0) {
+                sum += num % 10;
+                num /= 10;
             }
-            mn = min(mn, digitSum);
+            mn = min(sum, mn);
         }
         return mn;
     }
