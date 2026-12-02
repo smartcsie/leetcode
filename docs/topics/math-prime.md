@@ -1,6 +1,6 @@
 # math-prime
 
-## 🔴 生疏（8）
+## 🔴 生疏（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11,7 +11,6 @@
 | 3618 | [Split Array by Prime Indices](https://leetcode.com/problems/split-array-by-prime-indices/) | 🟢 E | Math Prime, Sieve | [C++](../problems/3618.md) | O(N+RloglogR) | O(R) | ❌ 官方沒有解答 |
 | 3765 | [Complete Prime Number](https://leetcode.com/problems/complete-prime-number/) | 🟢 E | Math Prime | [C++](../problems/3765.md) | O(D\*sqrt(N)) | O(D) | ❌ 官方沒有解答 |
 | 3770 | [Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/) | 🟡 M | Math Prime, Prefix Sum | [C++](../problems/3770.md) | O(RloglogR) | O(R) | ❌ 官方沒有解答 |
-| 3918 | [Sum of Primes Between Number and Its Reverse](https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse/) | 🟡 M | Math Prime, Sieve | [C++](../problems/3918.md) | O(RloglogR) | O(R) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（0）
 
@@ -25,7 +24,7 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（5）
+## 🟢 熟悉（6）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -34,3 +33,4 @@
 | 2523 | [Closest Prime Numbers in Range](https://leetcode.com/problems/closest-prime-numbers-in-range/) | 🟡 M | Math Prime | [C++](../problems/2523.md) | O(NloglogN) | O(N) | ✅ 已同步官方解答 |
 | 2614 | [Prime In Diagonal](https://leetcode.com/problems/prime-in-diagonal/) | 🟢 E | Math Prime | [C++](../problems/2614.md) | O(N\*sqrt(M)) | O(1) | ❌ 官方沒有解答 |
 | 3591 | [Check if Any Element Has Prime Frequency](https://leetcode.com/problems/check-if-any-element-has-prime-frequency/) | 🟢 E | Math Prime | [C++](../problems/3591.md) | O(N+KloglogK) | O(K) | ❌ 官方沒有解答 |
+| 3918 | [Sum of Primes Between Number and Its Reverse](https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse/) | 🟡 M | Math Prime | [C++](../problems/3918.md) | O(RloglogR) | O(R) | ❌ 官方沒有解答 |

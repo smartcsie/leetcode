@@ -13,25 +13,29 @@
 
 class Solution {
 private:
+    int getReverse(int n) {
+        int m = 0;
+        while(n > 0) {
+            m = m *10 + n % 10;
+            n /= 10;
+        }
+        return m;
+    }
     bool isPrime(int n) {
         if(n < 2) return false;
         if(n == 2 || n == 3) return true;
         if(n % 2 == 0 || n % 3 == 0) return false;
-        for(int i = 5; i * i <= n; i += 6) {
-            if(n % i == 0 || n % (i + 2) == 0) return false;
+        for(int p = 5; p * p <= n; p += 6) {
+            if(n % p == 0 || n % (p + 2) == 0) return false;
         }
         return true;
     }
 public:
     int sumOfPrimesInRange(int n) {
-        int r = 0;
-        int temp = n;
-        while(temp > 0) {
-            r = r * 10 + temp % 10;
-            temp /= 10;
-        }
+        int m = getReverse(n);
+        if(m > n) swap(m, n);
         int sum = 0;
-        for(int x = min(n, r); x <= max(n, r); x++) {
+        for(int x = m ; x <= n; x++) {
             if(isPrime(x)) sum += x;
         }
         return sum;
