@@ -6,18 +6,21 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Math Digit Decomposition
-  - Digit Extraction
   topics:
   - math-digit-decomposition
   time: O(logN)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-02'
   note: '> **跟 3697很像，差異是digit != 0 才 res += base * digit; base *= 10;**<br>'
   is_best: true
+  official_solution: no-solution
   tricks:
   - digit scan
   attempts:
   - date: '2026-09-17'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-02'
+    result: 對
+    reason: null
