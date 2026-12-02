@@ -1,10 +1,9 @@
 # math-gcd
 
-## 🔴 生疏（3）
+## 🔴 生疏（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 365 | [Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | 🟡 M | Math Gcd | [C++](../problems/0365.md) | O(log(min(x,y))) | O(1) | ❌ 官方沒有解答 |
 | 914 | [X of a Kind in a Deck of Cards](https://leetcode.com/problems/x-of-a-kind-in-a-deck-of-cards/) | 🟢 E | Math Gcd | [C++](../problems/0914.md) | O(N) | O(N) |  |
 | 3867 | [Sum of GCD of Formed Pairs](leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | 🟡 M | Math Gcd, GCD | [C++](../problems/3867.md) | O(NlogN) | O(N) |  |
 
@@ -14,10 +13,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | 🟢 E | Math Gcd | [C++](../problems/2427.md) | O(min(A,B)) | O(1) | ❌ 官方沒有解答 |
 
-## 🟣 易忘（2）
+## 🟣 易忘（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 365 | [Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | 🟡 M | Math Gcd | [C++](../problems/0365.md) | O(log(min(x,y))) | O(1) | ❌ 官方沒有解答 |
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | 🟢 E | Math Gcd | [C++](../problems/1071.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | 1250 | [Check If It Is a Good Array](https://leetcode.com/problems/check-if-it-is-a-good-array/) | 🔴 H | Math Gcd | [C++](../problems/1250.md) | O(N log M) | O(1) | ❌ 官方沒有解答 |
 

@@ -10,8 +10,9 @@ solutions:
   - math-gcd
   time: O(log(min(x,y)))
   space: O(1)
-  familiarity: 生疏
+  familiarity: 易忘
   note: '> **貝祖定理的應用 (Bézout''s Identity)**<br>'
+  official_solution: no-solution
   related:
   - 1250
   attempts:
@@ -27,6 +28,8 @@ solutions:
   - date: '2026-10-16'
     result: 對
     reason: null
+  - date: '2026-12-02'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Bézout's Identity
-  official_solution: no-solution
