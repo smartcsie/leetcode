@@ -12,14 +12,13 @@
  * 空間複雜度：O(1)
  */
 
-#include <string>
-
 class Solution {
 public:
-    std::string trafficSignal(int timer) {
-        if(timer == 0) return "Green";
-        else if(timer == 30) return "Orange";
-        else if(timer > 30 && timer <= 90) return "Red";
-        else return "Invalid";
+    string trafficSignal(int timer) {
+        static const array<string, 4> strs = {"Green", "Orange", "Red", "Invalid"};
+        if(timer == 0) return strs[0];
+        else if(timer == 30) return strs[1];
+        else if(timer > 30 && timer <= 90) return strs[2];
+        return strs[3];
     }
 };
