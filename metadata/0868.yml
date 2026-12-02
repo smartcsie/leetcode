@@ -10,9 +10,14 @@ solutions:
   - math-digit-decomposition
   time: O(logN)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-02'
   note: '> **pre 紀錄上一次1的index，mx紀錄相鄰1的index最大值**<br>'
+  official_solution: better
   attempts:
   - date: '2026-09-26'
+    result: 對
+    reason: null
+  - date: '2026-12-02'
     result: 對
     reason: null

@@ -13,19 +13,16 @@
 class Solution {
 public:
     int binaryGap(int n) {
-        int pre = -1;
-        int idx = 0;
-        int mx = 0;
-        while(n > 0) {
-            if(n & 1) {
+        int distance = 0;
+        for(int idx = 0, pre = -1; n > 0; n >>= 1, idx++) {
+            int digit = n & 1;
+            if(digit) {
                 if(pre != -1) {
-                    mx = max (mx, idx - pre);
+                    distance = max(distance, idx - pre);
                 }
                 pre = idx;
             }
-            n >>= 1;
-            idx++;
         }
-        return mx;
+        return distance;
     }
 };
