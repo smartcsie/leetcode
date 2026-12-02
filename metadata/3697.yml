@@ -10,8 +10,10 @@ solutions:
   - math-digit-decomposition
   time: O(logN)
   space: '[Note](#3697-compute-decimal-representation)'
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-02'
   is_best: true
+  official_solution: no-solution
   attempts:
   - date: '2026-09-17'
     result: 對
@@ -22,4 +24,6 @@ solutions:
   - date: '2026-10-23'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-02'
+    result: 對
+    reason: null

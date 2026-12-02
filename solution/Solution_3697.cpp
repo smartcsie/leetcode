@@ -14,12 +14,14 @@ class Solution {
 public:
     vector<int> decimalRepresentation(int n) {
         vector<int> ans;
-        int pow = 1;
+        int multipler = 1;
         while(n > 0) {
-            int d = n % 10;
-            if(d > 0) ans.push_back(d * pow);
+            int digit = n % 10;
+            if(digit != 0) {
+                ans.push_back(digit * multipler);
+            }
+            if(multipler <= 1e8) multipler *= 10;
             n /= 10;
-            if(n > 0) pow *= 10;
         }
         reverse(ans.begin(), ans.end());
         return ans;
