@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：573 題　🟠 再練習：89 題　🟣 易忘：46 題　🔵 鞏固中：1 題　🟢 熟練：288 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：572 題　🟠 再練習：89 題　🟣 易忘：46 題　🔵 鞏固中：2 題　🟢 熟練：288 題　⚪ 未標記：0 題
 
 ---
 
@@ -60,8 +60,6 @@
 | 🔴 生疏 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | 🟢 E | Math Formula | [C++](problems/0367.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 396 | [Rotate Function](https://leetcode.com/problems/rotate-function/) | 🟡 M | Math, Array | [C++](problems/0396.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | 🟢 E | Math Formula | [C++](problems/0441.md) | O(logN) | O(1) | ⏳ 尚未同步 |
-| 🔴 生疏 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](problems/0507.md) | O(√N) | O(1) |  |
-| 🔴 生疏 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](problems/0507.md) | O(1) | O(1) |  |
 | 🔴 生疏 | 728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | 🟢 E | Math Digit Decomposition, Simulation | [C++](problems/0728.md) | O(N\*D) | O(1) |  |
 | 🔴 生疏 | 810 | [Chalkboard XOR Game](https://leetcode.com/problems/chalkboard-xor-game/) | 🔴 H | Math Game Theory | [C++](problems/0810.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E | Math Formula | [C++](problems/0812.md) | O(N³) | O(1) | ❌ 官方沒有解答 |
@@ -135,6 +133,8 @@
 | 🟣 易忘 | 2169 | [Count Operations to Obtain Zero](https://leetcode.com/problems/count-operations-to-obtain-zero/) | 🟢 E | Math Factor Enumeration | [C++](problems/2169.md) | O(log(min(NUM1,NUM2))) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 2180 | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | 🟢 E | Math Digit Decomposition | [C++](problems/2180.md) | O(D) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
+| 🔵 鞏固中 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](problems/0507.md) | O(√N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](problems/0507.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-bit-manipulation"></a>
 #### 📊 Bit Manipulation（53）
@@ -999,7 +999,7 @@
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 5 | 2 | 0 | 0 | 13 | 0 | 20 |
 | [linked-list](topics/linked-list.md) | 15 | 2 | 0 | 0 | 0 | 0 | 17 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [math](topics/math.md) | 15 | 4 | 8 | 0 | 13 | 0 | 40 |
+| [math](topics/math.md) | 14 | 4 | 8 | 1 | 13 | 0 | 40 |
 | [math-combination](topics/math-combination.md) | 3 | 0 | 2 | 0 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 21 | 1 | 4 | 0 | 18 | 0 | 44 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 4 |
