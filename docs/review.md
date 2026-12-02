@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：570 題　🟠 再練習：89 題　🟣 易忘：47 題　🔵 鞏固中：2 題　🟢 熟練：289 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：569 題　🟠 再練習：89 題　🟣 易忘：48 題　🔵 鞏固中：2 題　🟢 熟練：289 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 778 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
+目前共有 777 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（100）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（60）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（20）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（20）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（77）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（99）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（60）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（20）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（20）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（77）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -30,7 +30,7 @@
 | 🔴 生疏 | 2667 | [Create Hello World Function](https://leetcode.com/problems/create-hello-world-function/) | 🟢 E | Greedy, Closure, Function Design | [C++](problems/2667.md) | O(1) | O(1) |  |
 
 <a id="review-math"></a>
-#### 🔢 Math（100）
+#### 🔢 Math（99）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -67,7 +67,6 @@
 | 🔴 生疏 | 914 | [X of a Kind in a Deck of Cards](https://leetcode.com/problems/x-of-a-kind-in-a-deck-of-cards/) | 🟢 E | Math Gcd | [C++](problems/0914.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 949 | [Largest Time for Given Digits](https://leetcode.com/problems/largest-time-for-given-digits/) | 🟡 M | Math Permutation | [C++](problems/0949.md) | O(1) | O(1) |  |
 | 🔴 生疏 | 970 | [Powerful Integers](https://leetcode.com/problems/powerful-integers/) | 🟡 M | Math, Hash Table | [C++](problems/0970.md) | O(MN) | O(S) |  |
-| 🔴 生疏 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | 🟢 E | Math | [C++](problems/1185.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1375 | [Number of Times Binary String Is Prefix-Aligned](https://leetcode.com/problems/number-of-times-binary-string-is-prefix-aligned/) | 🟡 M | Math, Simulation, Greedy | [C++](problems/1375.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1399 | [Count Largest Group](https://leetcode.com/problems/count-largest-group/) | 🟢 E | Math Digit Decomposition, Digit Manipulation, Counting | [C++](problems/1399.md) | O(N \* D) | O(1) |  |
 | 🔴 生疏 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E | Math | [C++](problems/1925.md) | O(N²) | O(1) |  |
@@ -998,7 +997,7 @@
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 5 | 2 | 0 | 0 | 13 | 0 | 20 |
 | [linked-list](topics/linked-list.md) | 15 | 2 | 0 | 0 | 0 | 0 | 17 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [math](topics/math.md) | 13 | 4 | 9 | 1 | 13 | 0 | 40 |
+| [math](topics/math.md) | 12 | 4 | 10 | 1 | 13 | 0 | 40 |
 | [math-combination](topics/math-combination.md) | 3 | 0 | 2 | 0 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 20 | 1 | 4 | 0 | 19 | 0 | 44 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 4 |
