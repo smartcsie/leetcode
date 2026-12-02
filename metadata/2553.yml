@@ -6,16 +6,13 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Math Digit Decomposition
-  - Math
   topics:
   - math-digit-decomposition
   time: O(N*log(max_VAL))
   space: O(N*log(max_VAL))
-  familiarity: 生疏
-  note: '> [Separate the Digits in an Array](https://leetcode.com/problems/separate-the-digits-in-an-array)
-    <br>
-
-    > 方法一<br>
+  familiarity: 熟練
+  mastered_date: '2026-12-02'
+  note: '> 方法一<br>
 
     > **for(int i = nums.size() - 1 ; i >= 0; i--)** {<br>
 
@@ -42,7 +39,11 @@ solutions:
     <br>
 
     > **}** <br>'
+  official_solution: synced
   attempts:
   - date: '2026-09-16'
+    result: 對
+    reason: null
+  - date: '2026-12-02'
     result: 對
     reason: null
