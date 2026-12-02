@@ -10,12 +10,14 @@ solutions:
   - math-prime
   time: O(NloglogN)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-02'
   note: '> **先用Sieve Algorithm 算出 1 ~ right**<br>
 
     > 初始化變數 vector<int> ans = {-1, -1};  int prev = -1; int mn = INT_MAX;<br>
 
     > for loop i = left ~ right，更新prev，更新mn，更新ans<br>'
+  official_solution: synced
   tricks:
   - Sieve
   attempts:
@@ -23,5 +25,8 @@ solutions:
     result: 錯
     reason: 批次補紀錄：目前標記為「再練習」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-10-08'
+    result: 對
+    reason: null
+  - date: '2026-12-02'
     result: 對
     reason: null
