@@ -45,7 +45,7 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（18）
+## 🟢 熟悉（19）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -60,6 +60,7 @@
 | 1837 | [Sum of Digits in Base K](https://leetcode.com/problems/sum-of-digits-in-base-k) | 🟢 E | Math Digit Decomposition | [C++](../problems/1837.md) | O(logₖN) | O(1) | ❌ 官方沒有解答 |
 | 1880 | [Check if Word Equals Summation of Two Words](https://leetcode.com/problems/check-if-word-equals-summation-of-two-words/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1880.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2160 | [Minimum Sum of Four Digit Number After Splitting Digits](https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/) | 🟢 E | Math Digit Decomposition | [C++](../problems/2160.md) | O(1) | O(1) | ❌ 官方沒有解答 |
+| 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/2520.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 2535 | [Difference Between Element Sum and Digit Sum of an Array](https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/) | 🟢 E | Math Digit Decomposition | [C++](../problems/2535.md) | O(N\*logM) | O(1) | ❌ 官方沒有解答 |
 | 2544 | [Alternating Digit Sum](https://leetcode.com/problems/alternating-digit-sum/) | 🟢 E | Math Digit Decomposition | [C++](../problems/2544.md) | O(logN) | O(logN) | ❌ 官方沒有解答 |
 | 3340 | [Check Balanced String](https://leetcode.com/problems/check-balanced-string/) | 🟢 E | Math Digit Decomposition | [C++](../problems/3340.md) | O(N) | O(1) | ❌ 官方沒有解答 |
