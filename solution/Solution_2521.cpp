@@ -14,17 +14,15 @@
 class Solution {
 public:
     int distinctPrimeFactors(vector<int>& nums) {
-        unordered_set<int> fators;
-        for(int num : nums) {
-            for(int p = 2; p * p <= num; p++) {
-                if(!(num % p )) {
-                    fators.insert(p);
-                    while(!(num % p)) num /= p;
-                }
-                
+        bitset<1001> distincts;
+        for(int x : nums) {
+            for(int p = 2; p * p <= x; p++) {
+                if(x % p) continue;
+                distincts.set(p);
+                while((x % p) == 0) x /= p;
             }
-            if(num > 1) fators.insert(num);
+            if(x > 1) distincts.set(x);
         }
-        return fators.size();
+        return distincts.count();
     }
 };

@@ -7,9 +7,11 @@
 | 2507 | [Smallest Value After Replacing With Sum of Prime Factors](https://leetcode.com/problems/smallest-value-after-replacing-with-sum-of-prime-factors/) | 🟡 M | Math Factor Enumeration, Prime Factorization | [C++](../problems/2507.md) | O(logN\*sqrt(N)) | O(1) | ❌ 官方沒有解答 |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | 🟢 E | Math Factor Enumeration, Digit Manipulation | [C++](../problems/2520.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（0）
+## 🟠 再練習（1）
 
-目前沒有標記為再練習的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2521 | [Distinct Prime Factors of Product of Array](https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/) | 🟡 M | Math Factor Enumeration | [C++](../problems/2521.md) | O(N\*sqrt(M)) | O(K) | ❌ 官方沒有解答 |
 
 ## 🟣 易忘（2）
 

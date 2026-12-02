@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：578 題　🟠 再練習：88 題　🟣 易忘：46 題　🔵 鞏固中：1 題　🟢 熟練：284 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：577 題　🟠 再練習：89 題　🟣 易忘：46 題　🔵 鞏固中：1 題　🟢 熟練：284 題　⚪ 未標記：0 題
 
 ---
 
@@ -40,6 +40,7 @@
 | 🟠 再練習 | 1780 | [Check if Number is a Sum of Powers of Three](https://leetcode.com/problems/check-if-number-is-a-sum-of-powers-of-three/) | 🟡 M | Math | [C++](problems/1780.md) | O(log₃N) | O(1) |  |
 | 🟠 再練習 | 2001 | [Number of Pairs of Interchangeable Rectangles](https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles) | 🟡 M | Math | [C++](problems/2001.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | 🟢 E | Math Gcd | [C++](problems/2427.md) | O(min(A,B)) | O(1) | ❌ 官方沒有解答 |
+| 🟠 再練習 | 2521 | [Distinct Prime Factors of Product of Array](https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/) | 🟡 M | Math Factor Enumeration | [C++](problems/2521.md) | O(N\*sqrt(M)) | O(K) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | 🟢 E | Math | [C++](problems/2894.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 M | Math Digit Decomposition | [C++](problems/0007.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi) | 🟡 M | Math Digit Decomposition, Math | [C++](problems/0008.md) | O(N) | O(1) |  |
@@ -83,7 +84,6 @@
 | 🔴 生疏 | 2443 | [Sum of Number and Its Reverse](https://leetcode.com/problems/sum-of-number-and-its-reverse/) | 🟡 M | Math Digit Decomposition, Simulation | [C++](problems/2443.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2507 | [Smallest Value After Replacing With Sum of Prime Factors](https://leetcode.com/problems/smallest-value-after-replacing-with-sum-of-prime-factors/) | 🟡 M | Math Factor Enumeration, Prime Factorization | [C++](problems/2507.md) | O(logN\*sqrt(N)) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | 🟢 E | Math Factor Enumeration, Digit Manipulation | [C++](problems/2520.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2521 | [Distinct Prime Factors of Product of Array](https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/) | 🟡 M | Math Prime, Prime Factorization | [C++](problems/2521.md) | O(N\*sqrt(M)) | O(K) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2523 | [Closest Prime Numbers in Range](https://leetcode.com/problems/closest-prime-numbers-in-range/) | 🟡 M | Math Prime | [C++](problems/2523.md) | O(NloglogN) | O(N) |  |
 | 🔴 生疏 | 2553 | [Separate the Digits in an Array](https://leetcode.com/problems/separate-the-digits-in-an-array) | 🟢 E | Math Digit Decomposition, Math | [C++](problems/2553.md) | O(N\*log(max_VAL)) | O(N\*log(max_VAL)) |  |
 | 🔴 生疏 | 2614 | [Prime In Diagonal](https://leetcode.com/problems/prime-in-diagonal/) | 🟢 E | Math Prime, Trial Division | [C++](problems/2614.md) | O(N\*sqrt(M)) | O(1) | ❌ 官方沒有解答 |
@@ -1006,14 +1006,14 @@
 | [math](topics/math.md) | 15 | 4 | 8 | 0 | 13 | 0 | 40 |
 | [math-combination](topics/math-combination.md) | 3 | 0 | 2 | 0 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 21 | 1 | 4 | 0 | 17 | 0 | 43 |
-| [math-factor-enumeration](topics/math-factor-enumeration.md) | 2 | 0 | 2 | 0 | 0 | 0 | 4 |
+| [math-factor-enumeration](topics/math-factor-enumeration.md) | 2 | 1 | 2 | 0 | 0 | 0 | 5 |
 | [math-formula](topics/math-formula.md) | 5 | 0 | 3 | 0 | 1 | 0 | 9 |
 | [math-game-theory](topics/math-game-theory.md) | 3 | 0 | 2 | 0 | 1 | 0 | 6 |
 | [math-gcd](topics/math-gcd.md) | 4 | 1 | 2 | 0 | 2 | 0 | 9 |
 | [math-geometry](topics/math-geometry.md) | 1 | 0 | 0 | 0 | 2 | 0 | 3 |
 | [math-palindrome](topics/math-palindrome.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [math-permutation](topics/math-permutation.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [math-prime](topics/math-prime.md) | 11 | 0 | 0 | 0 | 3 | 0 | 14 |
+| [math-prime](topics/math-prime.md) | 10 | 0 | 0 | 0 | 3 | 0 | 13 |
 | [math-simulation](topics/math-simulation.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [monotonic-queue](topics/monotonic-queue.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [monotonic-stack](topics/monotonic-stack.md) | 8 | 0 | 0 | 0 | 0 | 0 | 8 |

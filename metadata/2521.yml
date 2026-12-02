@@ -5,13 +5,15 @@ solutions:
 - file: Solution_2521.cpp
   difficulty: 🟡 Medium
   tags:
-  - Math Prime
-  - Prime Factorization
+  - Math Factor Enumeration
   topics:
-  - math-prime
+  - math-factor-enumeration
   time: O(N*sqrt(M))
   space: O(K)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: no-solution
+  tricks:
+  - Prime Factorization
   attempts:
   - date: '2026-09-24'
     result: 對
@@ -19,6 +21,8 @@ solutions:
   - date: '2026-10-04'
     result: 錯
     reason: 批次補紀錄：目前標記為「易忘」，先留一筆紀錄方便之後追蹤複習
+  - date: '2026-12-02'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Prime Factorization
-  official_solution: no-solution
