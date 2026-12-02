@@ -1,33 +1,26 @@
-/**
- * 題目：357. Count Numbers with Unique Digits
- * 難度：中等 (Medium)
- * 描述：給定一個非負整數 n，計算在 [0, 10^n) 範圍內，所有各位數字都不重複的數字個數。
- *
- * 時間複雜度：O(N)
- * 空間複雜度：O(1)
- *
- * 解法思路：
- * （排列計數）：
- * - 0 位數：只有 0，貢獻 1。
- * - 1 位數：0~9，共 9 個（不含 0 已算在上面）。
- * - 2 位數：首位 9 種（1~9），第二位 9 種（0~9 排除首位），共 9*9。
- * - 3 位數：9 * 9 * 8。
- * - k 位數：9 * 9 * 8 * 7 * ... * (10 - k + 1)。
- *
- * cur 記錄當前位數的不重複數字個數，每輪乘以 (10 - i) 累進：
- * i=1: cur = 9        （1 位數）
- * i=2: cur = 9 * 9    （2 位數）
- * i=3: cur = 9 * 9 * 8（3 位數）
- */
+// 題目：357. Count Numbers with Unique Digits
+// 難度：Medium
+// 時間複雜度：O(n)
+// 空間複雜度：O(1)
+// 分類主題：math-permutation
+// 技巧：乘法原理 / 排列計數：依位數累加「剛好 k 位且數字不重複」的個數
+
 class Solution {
 public:
     int countNumbersWithUniqueDigits(int n) {
-        int ans = 1;   // 0 本身
-        int cur = 9;   // 當前位數的不重複數字個數，從 1 位數的 9 開始
-        for (int i = 1; i <= n; i++) {
-            ans += cur;
-            cur *= 10 - i;  // 下一位的可選數字減少一個
+        // 範圍是 [0, 10^n)，0 本身數字不重複，先算進去
+        int total = 1;
+        // ways = 「剛好 digits 位」且各位數字都不重複的個數
+        // 1 位數：1~9，共 9 種（0 已經在 total 裡，不重複算）
+        int ways = 9;
+        for(int digits = 1; digits <= n; digits++) {
+            total += ways;   // 加上剛好 digits 位的個數
+            // 準備算下一個位數（digits + 1 位）：
+            // 前面 digits 位已經用掉 digits 個不同數字，
+            // 新增的那一位可以從剩下的 10 - digits 個數字中選（此時可以選 0）
+            // 例：digits = 1 -> 乘 9（第二位從剩下 9 個選）；digits = 2 -> 乘 8
+            ways *= (10 - digits);
         }
-        return ans;
+        return total;
     }
 };
