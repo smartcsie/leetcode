@@ -1,6 +1,6 @@
 # math-digit-decomposition
 
-## 🔴 生疏（12）
+## 🔴 生疏（11）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,6 @@
 | 3345 | [Smallest Divisible Digit Product I](https://leetcode.com/problems/smallest-divisible-digit-product-i/) | 🟢 E | Math Digit Decomposition, Brute Force, Digit Manipulation | [C++](../problems/3345.md) | O(K×D) | O(1) |  |
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/) | 🟢 E | Math Digit Decomposition | [C++](../problems/3754.md) | O(N) | O(1) |  |
 | 3783 | [Mirror Distance of an Integer](https://leetcode.com/problems/mirror-distance-of-an-integer/) | 🟢 E | Math Digit Decomposition, Simulation | [C++](../problems/3783.md) | O(log10(N)) | O(1) |  |
-| 3959 | [Check Good Integer](https://leetcode.com/problems/check-good-integer/) | 🟢 E | Math Digit Decomposition, Digit Manipulation | [C++](../problems/3959.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 3982 | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | 🟢 E | Math Digit Decomposition, Array | [C++](../problems/3982.md) | O(N\*D) | O(N) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（1）
@@ -36,7 +35,7 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（28）
+## 🟢 熟悉（29）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -68,3 +67,4 @@
 | 3908 | [Valid Digit Number](https://leetcode.com/problems/valid-digit-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/3908.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 3945 | [Digit Frequency Score](https://leetcode.com/problems/digit-frequency-score/) | 🟢 E | Math Digit Decomposition | [C++](../problems/3945.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 3950 | [Exactly One Consecutive Set Bits Pair](https://leetcode.com/problems/exactly-one-consecutive-set-bits-pair/) | 🟢 E | Math Digit Decomposition | [C++](../problems/3950.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
+| 3959 | [Check Good Integer](https://leetcode.com/problems/check-good-integer/) | 🟢 E | Math Digit Decomposition | [C++](../problems/3959.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
