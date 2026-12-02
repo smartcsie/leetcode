@@ -29,22 +29,13 @@
  * 4. 餘 1 的情況要求 n / 3 >= 1，n >= 4 時成立（n <= 3 已在前面處理）。
  * 5. 溢位檢查：我印象中 n 最大約 58，最大乘積約 1.5 × 10^9，仍在 int 範圍內。
  */
+
 class Solution {
 public:
     int integerBreak(int n) {
-        // 至少要拆成兩份：n = 2 → 1 + 1，n = 3 → 1 + 2
-        if (n <= 3) {
-            return n - 1;
-        }
-        // 全部拆成 3
-        if (n % 3 == 0) {
-            return pow(3, n / 3);
-        }
-        // 多出一個 1：把一個 3 與這個 1 合併成 4（2 + 2），不要留 3 + 1
-        if (n % 3 == 1) {
-            return pow(3, n / 3 - 1) * 4;
-        }
-        // 多出一個 2：直接乘上去
+        if (n <= 3) return n - 1;
+        if (n % 3 == 0) return pow(3, n / 3);
+        if (n % 3 == 1) return pow(3, n / 3 - 1) * 4;
         return pow(3, n / 3) * 2;
     }
 };
