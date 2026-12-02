@@ -14,14 +14,13 @@
 class Solution {
 public:
     bool validDigit(int n, int x) {
-        int d;
-        int m = n;
-        bool valid = false;
-        while(m > 0) {
-            d = m % 10;
-            if(d == x) valid = true;
-            m /= 10;
+        bool appear = false;
+        int digit;
+        while(n > 0) {
+            digit = n % 10;
+            if(digit == x) appear = true;
+            n /= 10;
         }
-        return valid && (d != x);
+        return (digit != x) && appear;
     }
 };
