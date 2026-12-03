@@ -5,10 +5,14 @@ solutions:
 - file: Solution_1209.cpp
   difficulty: 🟡 Medium
   tags:
-  - String
   - Stack
   topics:
   - stack
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
+  attempts:
+  - date: '2026-12-03'
+    result: 對
+    reason: null
