@@ -1,6 +1,6 @@
 # greedy
 
-## 🔴 生疏（14）
+## 🔴 生疏（13）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | 2600 | [K Items With the Maximum Sum](https://leetcode.com/problems/k-items-with-the-maximum-sum/) | 🟢 E | Greedy | [C++](../problems/2600.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 2815 | [Max Pair Sum in an Array](https://leetcode.com/problems/max-pair-sum-in-an-array/) | 🟢 E | Greedy | [C++](../problems/2815.md) | O(N\*D) | O(1) | ❌ 官方沒有解答 |
 | 3014 | [Minimum Number of Pushes to Type Word I](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/) | 🟡 M | Greedy | [C++](../problems/3014.md) | O(1) | O(1) |  |
-| 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/description/) | 🟢 E | Greedy, Math | [C++](../problems/3536.md) | O(logN) | O(1) |  |
 
 ## 🟠 再練習（2）
 
@@ -34,10 +33,11 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（3）
+## 🟢 熟悉（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 961 | [N-Repeated Element](https://leetcode.com/problems/n-repeated-element-in-size-2n-array/) | 🟢 E | Greedy | [C++](../problems/0961.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1551 | [Minimum Operations to Make Array Equal](https://leetcode.com/problems/minimum-operations-to-make-array-equal/) | 🟡 M | Greedy | [C++](../problems/1551.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2656 | [Maximum Sum With Exactly K Elements](https://leetcode.com/problems/maximum-sum-with-exactly-k-elements/) | 🟢 E | Greedy | [C++](../problems/2656.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/description/) | 🟢 E | Greedy | [C++](../problems/3536.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
