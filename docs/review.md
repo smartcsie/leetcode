@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：551 題　🟠 再練習：89 題　🟣 易忘：52 題　🔵 鞏固中：2 題　🟢 熟練：303 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：550 題　🟠 再練習：90 題　🟣 易忘：52 題　🔵 鞏固中：2 題　🟢 熟練：303 題　⚪ 未標記：0 題
 
 ---
 
@@ -68,7 +68,6 @@
 | 🔴 生疏 | 2310 | [Sum of Numbers With Units Digit K](https://leetcode.com/problems/sum-of-numbers-with-units-digit-k/) | 🟡 M | Math, Enumeration | [C++](problems/2310.md) | O(10) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2396 | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | 🟡 M | Math Palindrome | [C++](problems/2396.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2507 | [Smallest Value After Replacing With Sum of Prime Factors](https://leetcode.com/problems/smallest-value-after-replacing-with-sum-of-prime-factors/) | 🟡 M | Math Factor Enumeration, Prime Factorization | [C++](problems/2507.md) | O(logN\*sqrt(N)) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Math Formula | [C++](problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | 🟢 E | Math, Brute Force | [C++](problems/2652.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2745 | [Construct the Longest New String](https://leetcode.com/problems/construct-the-longest-new-string/) | 🟡 M | Math | [C++](problems/2745.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2761 | [Prime Pairs With Target Sum](https://leetcode.com/problems/prime-pairs-with-target-sum/) | 🟡 M | Math Prime, Sieve | [C++](problems/2761.md) | O(NloglogN) | O(N) | ❌ 官方沒有解答 |
@@ -116,6 +115,7 @@
 | 🟣 易忘 | 2063 | [Vowels of All Substrings](https://leetcode.com/problems/vowels-of-all-substrings/) | 🟡 M | Math Combination | [C++](problems/2063.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 2169 | [Count Operations to Obtain Zero](https://leetcode.com/problems/count-operations-to-obtain-zero/) | 🟢 E | Math Factor Enumeration | [C++](problems/2169.md) | O(log(min(NUM1,NUM2))) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 2180 | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | 🟢 E | Math Digit Decomposition | [C++](problems/2180.md) | O(D) | O(1) | ❌ 官方沒有解答 |
+| 🟣 易忘 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Math Formula | [C++](problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔵 鞏固中 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](problems/0507.md) | O(√N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](problems/0507.md) | O(1) | O(1) | ✅ 已同步官方解答 |
@@ -758,6 +758,7 @@
 | 🟠 再練習 | 976 | [Largest Perimeter Triangle](https://leetcode.com/problems/largest-perimeter-triangle/) | 🟢 E | Greedy Sorting Decision | [C++](problems/0976.md) | O(N log N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 984 | [String Without AAA or BBB](https://leetcode.com/problems/string-without-aaa-or-bbb/) | 🟡 M | Greedy String Construction | [C++](problems/0984.md) | O(A + B) | O(A + B) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1005 | [Maximize Sum Of Array After K Negations](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | 🟢 E | Greedy Sorting Decision | [C++](problems/1005.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
+| 🟠 再練習 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Greedy Validity Repair | [C++](problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | 🟡 M | Greedy | [C++](problems/0045.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 M | Greedy | [C++](problems/0055.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | 🟡 M | Greedy Prefix Suffix | [C++](problems/0134.md) | O(N) | O(1) |  |
@@ -818,7 +819,6 @@
 | 🔴 生疏 | 2571 | [Minimum Operations to Reduce an Integer to 0](https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/) | 🟡 M | Greedy | [C++](problems/2571.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2578 | [Split With Minimum Sum](https://leetcode.com/problems/split-with-minimum-sum/) | 🟢 E | Greedy Digit Construction | [C++](problems/2578.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2600 | [K Items With the Maximum Sum](https://leetcode.com/problems/k-items-with-the-maximum-sum/) | 🟢 E | Greedy | [C++](problems/2600.md) | O(1) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Greedy Validity Repair | [C++](problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2815 | [Max Pair Sum in an Array](https://leetcode.com/problems/max-pair-sum-in-an-array/) | 🟢 E | Greedy | [C++](problems/2815.md) | O(N\*D) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2966 | [Divide Array Into Arrays With Max Difference](https://leetcode.com/problems/divide-array-into-arrays-with-max-difference/) | 🟡 M | Greedy Sorting Decision | [C++](problems/2966.md) | O(NlogN) | O(1) |  |
 | 🔴 生疏 | 3011 | [Find if Array Can Be Sorted](https://leetcode.com/problems/find-if-array-can-be-sorted/) | 🟡 M | Array, Greedy, Bit Manipulation | [C++](problems/3011.md) | O(N) | O(1) |  |
@@ -974,7 +974,7 @@
 | [greedy-selection-constraints](topics/greedy-selection-constraints.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [greedy-sorting-decision](topics/greedy-sorting-decision.md) | 13 | 2 | 0 | 0 | 1 | 0 | 16 |
 | [greedy-string-construction](topics/greedy-string-construction.md) | 4 | 2 | 0 | 0 | 1 | 0 | 7 |
-| [greedy-validity-repair](topics/greedy-validity-repair.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
+| [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 1 | 0 | 0 | 0 | 0 | 3 |
 | [hamming-distance](topics/hamming-distance.md) | 0 | 1 | 1 | 0 | 2 | 0 | 4 |
 | [hash-table-counting](topics/hash-table-counting.md) | 6 | 6 | 2 | 0 | 15 | 0 | 29 |
 | [hash-table-existence](topics/hash-table-existence.md) | 9 | 4 | 0 | 0 | 7 | 0 | 20 |
@@ -987,7 +987,7 @@
 | [math-combination](topics/math-combination.md) | 2 | 0 | 3 | 0 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 10 | 1 | 4 | 0 | 29 | 0 | 44 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 4 |
-| [math-formula](topics/math-formula.md) | 4 | 0 | 4 | 0 | 1 | 0 | 9 |
+| [math-formula](topics/math-formula.md) | 3 | 1 | 4 | 0 | 1 | 0 | 9 |
 | [math-game-theory](topics/math-game-theory.md) | 3 | 0 | 2 | 0 | 1 | 0 | 6 |
 | [math-gcd](topics/math-gcd.md) | 2 | 1 | 3 | 0 | 3 | 0 | 9 |
 | [math-geometry](topics/math-geometry.md) | 1 | 0 | 0 | 0 | 2 | 0 | 3 |

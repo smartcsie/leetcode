@@ -12,20 +12,15 @@
  * 所以只要相鄰字元「不遞增」(word[i] <= word[i-1])，就必須開新的一組。
  *   k = 1（第一組） + 「不遞增」的相鄰位置數
  */
+
 class Solution {
 public:
     int addMinimum(string word) {
-        int n = word.size();
-
-        // 至少需要一組 "abc"（word 長度 >= 1）
-        int k = 1;
-
-        // 相鄰字元沒有嚴格遞增（如 "aa"、"ba"、"cb"）→ 後者無法接在前者同一組，需另開新組
+        const int n = word.size();
+        int group = 1;
         for(int i = 1; i < n; i++) {
-            if(word[i] <= word[i - 1]) k++;
+            if(word[i - 1] >= word[i]) group++;
         }
-
-        // 總長度 3k 減去已有的 n 個字元，就是要補的數量
-        return 3 * k - n;
+        return 3 * group - n;
     }
 };

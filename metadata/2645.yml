@@ -10,7 +10,8 @@ solutions:
   - greedy-validity-repair
   time: O(N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: no-solution
   attempts:
   - date: '2026-10-24'
     result: 對
@@ -21,7 +22,9 @@ solutions:
   - date: '2026-10-24'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-03'
+    result: 對
+    reason: null
 - file: Solution_2645_1.cpp
   difficulty: 🟡 Medium
   tags:
@@ -30,7 +33,8 @@ solutions:
   - math-formula
   time: O(N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 易忘
+  official_solution: no-solution
   attempts:
   - date: '2026-10-24'
     result: 對
@@ -38,4 +42,6 @@ solutions:
   - date: '2026-10-24'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-03'
+    result: 對
+    reason: null
