@@ -14,27 +14,27 @@
 class Solution {
 public:
     vector<int> closestPrimes(int left, int right) {
-        vector<int> isPrime(right + 1, true);
-        isPrime[0] = isPrime[1] = false;
-        for(int p = 2 ; p * p <= right; p++) {
+        int n = right;
+        bitset<1000001> isPrime;
+        isPrime.set();
+        isPrime[0] = isPrime[1] = 0;
+        for(int p = 2; p * p <= n; p++) {
             if(isPrime[p]) {
-                for(int i = p * p ; i <= right; i += p) {
-                    isPrime[i] = false; 
+                for(int i = p * p; i <= n; i += p) {
+                    isPrime[i] = 0;
                 }
             }
         }
-        vector<int> ans(2, -1);
-        int mn = INT_MAX;
-        int prev = -1;
+        vector<int> primes;
         for(int x = left; x <= right; x++) {
-            if(isPrime[x]) {
-                if(prev != -1) {
-                    if(x - prev < mn) {
-                        mn = x - prev;
-                        ans = {prev, x};
-                    }
-                }
-                prev = x;
+            if(isPrime[x]) primes.push_back(x);
+        }
+        int mn = INT_MAX;
+        vector<int> ans(2, -1);
+        for(int i = 1; i < primes.size(); i++) {
+            if(primes[i] - primes[i - 1] < mn) {
+                mn = primes[i] - primes[i - 1];
+                ans = {primes[i - 1], primes[i]};
             }
         }
         return ans;
