@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：553 題　🟠 再練習：89 題　🟣 易忘：51 題　🔵 鞏固中：2 題　🟢 熟練：302 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：552 題　🟠 再練習：89 題　🟣 易忘：52 題　🔵 鞏固中：2 題　🟢 熟練：302 題　⚪ 未標記：0 題
 
 ---
 
@@ -49,7 +49,6 @@
 | 🔴 生疏 | 60 | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | 🟡 M | Math Permutation, Factorial | [C++](problems/0060.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 60 | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | 🟡 M | Math Permutation | [C++](problems/0060.md) | O(N × N!) | O(N) |  |
 | 🔴 生疏 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 M | Math Combination | [C++](problems/0062.md) | O(min(M,N)) | O(1) |  |
-| 🔴 生疏 | 89 | [Gray Code](https://leetcode.com/problems/gray-code/) | 🟡 M | Math Formula | [C++](problems/0089.md) | O(2ᴺ) | O(1) |  |
 | 🔴 生疏 | 119 | [Pascal's Triangle II](https://leetcode.com/problems/pascal-triangle-ii/) | 🟢 E | Math Combination | [C++](problems/0119.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 202 | [Happy Number](https://leetcode.com/problems/happy-number) | 🟢 E | Math | [C++](problems/0202.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 204 | [Count Primes](https://leetcode.com/problems/count-primes/) | 🟡 M | Math Prime | [C++](problems/0204.md) | O(NloglogN) | O(N) | ✅ 已同步官方解答 |
@@ -89,6 +88,7 @@
 | 🔴 生疏 | 3783 | [Mirror Distance of an Integer](https://leetcode.com/problems/mirror-distance-of-an-integer/) | 🟢 E | Math Digit Decomposition, Simulation | [C++](problems/3783.md) | O(log10(N)) | O(1) |  |
 | 🔴 生疏 | 3867 | [Sum of GCD of Formed Pairs](leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | 🟡 M | Math Gcd, GCD | [C++](problems/3867.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 3982 | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | 🟢 E | Math Digit Decomposition, Array | [C++](problems/3982.md) | O(N\*D) | O(N) | ❌ 官方沒有解答 |
+| 🟣 易忘 | 89 | [Gray Code](https://leetcode.com/problems/gray-code/) | 🟡 M | Math Formula | [C++](problems/0089.md) | O(2ᴺ) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | 🟡 M | Math | [C++](problems/0137.md) | O(N) | O(N) |  |
 | 🟣 易忘 | 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes) | 🟡 M | Math Formula | [C++](problems/0172.md) | O(log₅N) | O(1) |  |
 | 🟣 易忘 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | 🟢 E | Math | [C++](problems/0231.md) | O(1) | O(1) | ✅ 已同步官方解答 |
@@ -988,7 +988,7 @@
 | [math-combination](topics/math-combination.md) | 2 | 0 | 3 | 0 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 10 | 1 | 4 | 0 | 29 | 0 | 44 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 4 |
-| [math-formula](topics/math-formula.md) | 5 | 0 | 3 | 0 | 1 | 0 | 9 |
+| [math-formula](topics/math-formula.md) | 4 | 0 | 4 | 0 | 1 | 0 | 9 |
 | [math-game-theory](topics/math-game-theory.md) | 3 | 0 | 2 | 0 | 1 | 0 | 6 |
 | [math-gcd](topics/math-gcd.md) | 2 | 1 | 3 | 0 | 3 | 0 | 9 |
 | [math-geometry](topics/math-geometry.md) | 1 | 0 | 0 | 0 | 2 | 0 | 3 |
