@@ -6,13 +6,13 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Greedy Sorting Decision
-  - Sorting
-  - Counting
   topics:
   - greedy-sorting-decision
   time: O(N+26log26)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-03'
+  official_solution: synced
   attempts:
   - date: '2026-09-25'
     result: 對
@@ -26,6 +26,9 @@ solutions:
   - date: '2026-10-24'
     result: 對
     reason: null
+  - date: '2026-12-03'
+    result: 對
+    reason: null
 - file: Solution_3014_1.cpp
   difficulty: 🟡 Medium
   tags:
@@ -34,7 +37,9 @@ solutions:
   - greedy
   time: O(1)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-03'
+  official_solution: synced
   attempts:
   - date: '2026-09-25'
     result: 對
@@ -46,5 +51,8 @@ solutions:
     result: 錯
     reason: 批次補紀錄：目前標記為「易忘」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-10-24'
+    result: 對
+    reason: null
+  - date: '2026-12-03'
     result: 對
     reason: null
