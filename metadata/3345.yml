@@ -6,14 +6,14 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Math Digit Decomposition
-  - Brute Force
-  - Digit Manipulation
   topics:
   - math-digit-decomposition
   time: O(K×D)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-03'
   note: '> **針對每個num，digit decomposition取得每個digit，做product，看是否可被t整除**<br>'
+  official_solution: synced
   tricks:
   - digit product
   attempts:
@@ -21,5 +21,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-09-23'
+    result: 對
+    reason: null
+  - date: '2026-12-03'
     result: 對
     reason: null
