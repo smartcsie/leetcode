@@ -11,20 +11,12 @@
  */
 
 class Solution {
-private:
-    // 預判函數：由於整數在 32 位元內，1 的個數最多僅為 32，直接查表最快
-    bool isPrime(int n) {
-        // 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31 均為質數
-        return (n == 2 || n == 3 || n == 5 || n == 7 || 
-                n == 11 || n == 13 || n == 17 || n == 19);
-    }
-
 public:
     int countPrimeSetBits(int left, int right) {
         int count = 0;
-        for (int i = left; i <= right; ++i) {
-            // __builtin_popcount 為編譯器內建函數，效能極高
-            if (isPrime(__builtin_popcount(i))) {
+        for(int x = left ; x <= right; x++) {
+            int n = __builtin_popcount(x);
+            if(n == 2 || n == 3 || n == 5 || n == 7 || n == 11 || n == 13 || n == 17 || n == 19) {
                 count++;
             }
         }
