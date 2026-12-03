@@ -15,19 +15,21 @@ class Solution {
 public:
     long long splitArray(vector<int>& nums) {
         int n = nums.size();
-        vector<bool> isPrime(n + 1, true);
-        isPrime[0] = isPrime[1] = false;
+        bitset<100001> isPrime;
+        isPrime.set(); 
+        isPrime[0] = isPrime[1] = 0;
         for(int p = 2; p * p <= n; p++) {
             if(isPrime[p]) {
-                for(int i = p * p; i<= n; i += p) {
-                    isPrime[i] = false;
+                for(int i = p * p; i <= n; i += p) {
+                    isPrime[i] = 0;
                 }
             }
         }
-        long long ans = 0;
+        long long sum = 0;
         for(int i = 0; i < n; i++) {
-            ans += isPrime[i] ? nums[i] : - nums[i];
+            if(isPrime[i]) sum += nums[i];
+            else sum -= nums[i];
         }
-        return labs(ans);
+        return labs(sum);
     }
 };
