@@ -10,23 +10,24 @@
  * 1. 使用 bitset 的 .count() 函數取代手動迴圈統計。
  * 2. 篩選時精準控制邊界為 n-1。
  */
-class Solution {
 
+class Solution {
 public:
     int countPrimes(int n) {
-        vector<bool> isPrime(n + 1, true);
+        bitset<5000001> isPrime;
+        isPrime.set();
         isPrime[0] = isPrime[1] = false;
-        for(int p = 2; p * p <= n; p++) {
+        for(int p = 2 ; p * p <= n; p++) {
             if(isPrime[p]) {
-                for(int i =  p * p; i <= n; i += p) {
+                for(int i = p * p ; i <= n; i += p) {
                     isPrime[i] = false;
-                }
+                }   
             }
         }
-        int ans = 0;
-        for(int x = 1; x < n; x++) {
-            if(isPrime[x]) ans++;
+        int count = 0;
+        for(int x = 0; x < n; x++) {
+            if(isPrime[x]) count++;
         }
-        return ans;
+        return count;
     }
 };
