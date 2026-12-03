@@ -19,7 +19,7 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（10）
+## 🟢 熟悉（11）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -33,3 +33,4 @@
 | 2215 | [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | 🟢 E | Hash Table Intersection | [C++](../problems/2215.md) | O(N+M) | O(N+M) | 🌟 優於官方解答 |
 | 2248 | [Intersection of Multiple Arrays](https://leetcode.com/problems/intersection-of-multiple-arrays/) | 🟢 E | Hash Table Intersection | [C++](../problems/2248.md) | O(N\*M) | O(N) | ❌ 官方沒有解答 |
 | 2287 | [Rearrange Characters to Make Target String](https://leetcode.com/problems/rearrange-characters-to-make-target-string/) | 🟢 E | Hash Table Intersection | [C++](../problems/2287.md) | O(N+M) | O(1) | ❌ 官方沒有解答 |
+| 2657 | [Find the Prefix Common Array of Two Arrays](https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/) | 🟡 M | Hash Table Intersection | [C++](../problems/2657.md) | O(N) | O(1) | 🌟 優於官方解答 |

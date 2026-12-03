@@ -1,0 +1,22 @@
+number: 2657
+title: Find the Prefix Common Array of Two Arrays
+url: https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/
+solutions:
+- file: Solution_2657.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Hash Table Intersection
+  topics:
+  - hash-table-intersection
+  time: O(N)
+  space: O(1)
+  familiarity: 熟練
+  mastered_date: '2026-12-03'
+  official_solution: better
+  tricks:
+  - bitset
+  - count
+  attempts:
+  - date: '2026-12-03'
+    result: 對
+    reason: null
