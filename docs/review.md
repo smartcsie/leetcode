@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：542 題　🟠 再練習：91 題　🟣 易忘：53 題　🔵 鞏固中：2 題　🟢 熟練：309 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：541 題　🟠 再練習：92 題　🟣 易忘：53 題　🔵 鞏固中：2 題　🟢 熟練：309 題　⚪ 未標記：0 題
 
 ---
 
@@ -756,6 +756,7 @@
 | 🟠 再練習 | 984 | [String Without AAA or BBB](https://leetcode.com/problems/string-without-aaa-or-bbb/) | 🟡 M | Greedy String Construction | [C++](problems/0984.md) | O(A + B) | O(A + B) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1005 | [Maximize Sum Of Array After K Negations](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | 🟢 E | Greedy Sorting Decision | [C++](problems/1005.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Greedy Validity Repair | [C++](problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 🟠 再練習 | 3016 | [Minimum Number of Pushes to Type Word II](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | 🟡 M | Greedy Sorting Decision | [C++](problems/3016.md) | O(N+26log26) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | 🟡 M | Greedy | [C++](problems/0045.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 M | Greedy | [C++](problems/0055.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | 🟡 M | Greedy Prefix Suffix | [C++](problems/0134.md) | O(N) | O(1) |  |
@@ -817,7 +818,6 @@
 | 🔴 生疏 | 2600 | [K Items With the Maximum Sum](https://leetcode.com/problems/k-items-with-the-maximum-sum/) | 🟢 E | Greedy | [C++](problems/2600.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2966 | [Divide Array Into Arrays With Max Difference](https://leetcode.com/problems/divide-array-into-arrays-with-max-difference/) | 🟡 M | Greedy Sorting Decision | [C++](problems/2966.md) | O(NlogN) | O(1) |  |
 | 🔴 生疏 | 3011 | [Find if Array Can Be Sorted](https://leetcode.com/problems/find-if-array-can-be-sorted/) | 🟡 M | Array, Greedy, Bit Manipulation | [C++](problems/3011.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 3016 | [Minimum Number of Pushes to Type Word II](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | 🟡 M | Greedy Sorting Decision | [C++](problems/3016.md) | O(N+26log26) | O(1) |  |
 | 🔴 生疏 | 3114 | [Latest Time You Can Obtain After Replacing Characters](https://leetcode.com/problems/latest-time-you-can-obtain-after-replacing-characters/) | 🟢 E | Greedy | [C++](problems/3114.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 3216 | [Lexicographically Smallest String After a Swap](https://leetcode.com/problems/lexicographically-smallest-string-after-a-swap/) | 🟢 E | Greedy String Construction, String | [C++](problems/3216.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | 🟡 M | Greedy Sorting Decision | [C++](problems/3727.md) | O(nlogn) | O(1) |  |
@@ -965,7 +965,7 @@
 | [greedy-prefix-suffix](topics/greedy-prefix-suffix.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [greedy-priority-queue](topics/greedy-priority-queue.md) | 3 | 0 | 1 | 0 | 0 | 0 | 4 |
 | [greedy-selection-constraints](topics/greedy-selection-constraints.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [greedy-sorting-decision](topics/greedy-sorting-decision.md) | 11 | 2 | 0 | 0 | 2 | 0 | 15 |
+| [greedy-sorting-decision](topics/greedy-sorting-decision.md) | 10 | 3 | 0 | 0 | 2 | 0 | 15 |
 | [greedy-string-construction](topics/greedy-string-construction.md) | 4 | 2 | 0 | 0 | 1 | 0 | 7 |
 | [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 1 | 0 | 0 | 0 | 0 | 3 |
 | [hamming-distance](topics/hamming-distance.md) | 0 | 1 | 1 | 0 | 2 | 0 | 4 |

@@ -23,17 +23,17 @@
  *    - 兩題演算法邏輯完全相同，本題（II）只是把 word 長度的資料規模放大，
  *      驗證此貪婪解法在更大輸入下依然是 O(N) 等級、效能足夠。
  */
+
 class Solution {
 public:
     int minimumPushes(string word) {
-        int ans = 0;
-        vector<int> counts(26, 0);
+        int sum = 0;
+        array<int, 26> counts{};
         for(const char& c : word) counts[c - 'a']++;
         sort(counts.begin(), counts.end(), greater<>());
-        for(int i = 0; i < 26; i++) {
-            if(counts[i] == 0) break;
-            ans += counts[i] * (i / 8 + 1);
+        for(int i = 0; i < 26 && counts[i]; i++) {
+            sum += (i / 8 + 1) * counts[i];
         }
-        return ans;
+        return sum;
     }
 };
