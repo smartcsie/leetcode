@@ -1,10 +1,9 @@
 # math-prime
 
-## 🔴 生疏（7）
+## 🔴 生疏（6）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 204 | [Count Primes](https://leetcode.com/problems/count-primes/) | 🟡 M | Math Prime | [C++](../problems/0204.md) | O(NloglogN) | O(N) | ✅ 已同步官方解答 |
 | 866 | [Prime Palindrome](https://leetcode.com/problems/prime-palindrome/) | 🟡 M | Math Prime | [C++](../problems/0866.md) | O(sqrt(10^9)) | O(1) | 🌟 優於官方解答 |
 | 2761 | [Prime Pairs With Target Sum](https://leetcode.com/problems/prime-pairs-with-target-sum/) | 🟡 M | Math Prime, Sieve | [C++](../problems/2761.md) | O(NloglogN) | O(N) | ❌ 官方沒有解答 |
 | 3556 | [Sum of Largest Prime Substrings](https://leetcode.com/problems/sum-of-largest-prime-substrings/) | 🟡 M | Math Prime | [C++](../problems/3556.md) | O(N²\*sqrt(M)) | O(1) | ❌ 官方沒有解答 |
@@ -24,10 +23,11 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（6）
+## 🟢 熟悉（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 204 | [Count Primes](https://leetcode.com/problems/count-primes/) | 🟡 M | Math Prime | [C++](../problems/0204.md) | O(NloglogN) | O(N) | ✅ 已同步官方解答 |
 | 762 | [Prime Number of Set Bits](https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation/) | 🟢 E | Math Prime | [C++](../problems/0762.md) | O(NlogK) | O(1) | ❌ 官方沒有解答 |
 | 1952 | [Three Divisors](https://leetcode.com/problems/three-divisors) | 🟢 E | Math Prime | [C++](../problems/1952.md) | O(√N) | O(1) | ❌ 官方沒有解答 |
 | 2523 | [Closest Prime Numbers in Range](https://leetcode.com/problems/closest-prime-numbers-in-range/) | 🟡 M | Math Prime | [C++](../problems/2523.md) | O(NloglogN) | O(N) | ✅ 已同步官方解答 |
