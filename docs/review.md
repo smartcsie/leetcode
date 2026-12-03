@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：548 題　🟠 再練習：90 題　🟣 易忘：52 題　🔵 鞏固中：2 題　🟢 熟練：305 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：547 題　🟠 再練習：90 題　🟣 易忘：52 題　🔵 鞏固中：2 題　🟢 熟練：306 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 761 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
+目前共有 760 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（60）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（20）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（20）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（77）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（60）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（20）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（20）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（76）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -747,7 +747,7 @@
 | 🟣 易忘 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | 🟢 E | Dp Game Theory | [C++](problems/1025.md) | O(n^2) | O(n) | ❌ 官方沒有解答 |
 
 <a id="review-greedy"></a>
-#### 🧩 Greedy（77）
+#### 🧩 Greedy（76）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -784,7 +784,6 @@
 | 🔴 生疏 | 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | 🟡 M | Greedy Frequency Merging | [C++](problems/0846.md) | O(N log N) | O(N) |  |
 | 🔴 生疏 | 871 | [Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/) | 🔴 H | Greedy Fractional Knapsack | [C++](problems/0871.md) | O(N log N) | O(N) |  |
 | 🔴 生疏 | 899 | [Orderly Queue](https://leetcode.com/problems/orderly-queue/) | 🔴 H | Greedy String Construction | [C++](problems/0899.md) | O(N²) | O(N) |  |
-| 🔴 生疏 | 945 | [Minimum Increment to Make Array Unique](https://leetcode.com/problems/minimum-increment-to-make-array-unique/) | 🟡 M | Greedy Sorting Decision | [C++](problems/0945.md) | O(NlogN) | O(1) |  |
 | 🔴 生疏 | 1029 | [Two City Scheduling](https://leetcode.com/problems/two-city-scheduling/) | 🟡 M | Greedy Sorting Decision | [C++](problems/1029.md) | O(NlogN) | O(1) |  |
 | 🔴 生疏 | 1061 | [Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | 🟡 M | Greedy String Construction | [C++](problems/1061.md) | O(N + M \* α(26)) | O(26) |  |
 | 🔴 生疏 | 1210 | [Minimum Moves to Reach Target With Rotations](https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations/) | 🔴 H | Greedy Coin Change | [C++](problems/1210.md) | O(N²) | O(N²) | ❌ 官方沒有解答 |
@@ -970,7 +969,7 @@
 | [greedy-prefix-suffix](topics/greedy-prefix-suffix.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [greedy-priority-queue](topics/greedy-priority-queue.md) | 3 | 0 | 1 | 0 | 0 | 0 | 4 |
 | [greedy-selection-constraints](topics/greedy-selection-constraints.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [greedy-sorting-decision](topics/greedy-sorting-decision.md) | 13 | 2 | 0 | 0 | 1 | 0 | 16 |
+| [greedy-sorting-decision](topics/greedy-sorting-decision.md) | 12 | 2 | 0 | 0 | 2 | 0 | 16 |
 | [greedy-string-construction](topics/greedy-string-construction.md) | 4 | 2 | 0 | 0 | 1 | 0 | 7 |
 | [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 1 | 0 | 0 | 0 | 0 | 3 |
 | [hamming-distance](topics/hamming-distance.md) | 0 | 1 | 1 | 0 | 2 | 0 | 4 |

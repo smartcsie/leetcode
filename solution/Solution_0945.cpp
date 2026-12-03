@@ -14,13 +14,13 @@
 class Solution {
 public:
     int minIncrementForUnique(vector<int>& nums) {
-        int ans = 0;
-        int minAvailable = 0;
+        int count = 0;
+        int available = 0;
         sort(nums.begin(), nums.end());
         for(const int& x : nums) {
-            ans += max(minAvailable - x, 0);
-            minAvailable = max(minAvailable, x) + 1;
+            count += max(available - x, 0);
+            available = max(available, x) + 1;
         }
-        return ans;
+        return count;
     }
 };
