@@ -7,12 +7,16 @@ solutions:
   tags:
   - Greedy
   topics:
-  - greedy-digit-construction
+  - greedy
   time: O(1)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-03'
+  official_solution: no-solution
   attempts:
   - date: '2026-10-24'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-03'
+    result: 對
+    reason: null

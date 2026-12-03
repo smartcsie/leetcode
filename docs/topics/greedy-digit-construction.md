@@ -1,6 +1,6 @@
 # greedy-digit-construction
 
-## 🔴 生疏（8）
+## 🔴 生疏（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11,7 +11,6 @@
 | 1881 | [Maximum Value after Insertion](https://leetcode.com/problems/maximum-value-after-insertion/) | 🟡 M | Greedy Digit Construction | [C++](../problems/1881.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2259 | [Remove Digit From Number to Maximize Result](https://leetcode.com/problems/remove-digit-from-number-to-maximize-result/) | 🟢 E | Greedy Digit Construction | [C++](../problems/2259.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 2578 | [Split With Minimum Sum](https://leetcode.com/problems/split-with-minimum-sum/) | 🟢 E | Greedy Digit Construction | [C++](../problems/2578.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
-| 3114 | [Latest Time You Can Obtain After Replacing Characters](https://leetcode.com/problems/latest-time-you-can-obtain-after-replacing-characters/) | 🟢 E | Greedy | [C++](../problems/3114.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（0）
 
