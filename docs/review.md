@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 997 題　🔴 生疏：543 題　🟠 再練習：91 題　🟣 易忘：53 題　🔵 鞏固中：2 題　🟢 熟練：308 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 997 題　🔴 生疏：542 題　🟠 再練習：91 題　🟣 易忘：53 題　🔵 鞏固中：2 題　🟢 熟練：309 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 757 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
+目前共有 756 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（60）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（20）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（19）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（74）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（60）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（20）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（19）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（73）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -746,7 +746,7 @@
 | 🟣 易忘 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | 🟢 E | Dp Game Theory | [C++](problems/1025.md) | O(n^2) | O(n) | ❌ 官方沒有解答 |
 
 <a id="review-greedy"></a>
-#### 🧩 Greedy（74）
+#### 🧩 Greedy（73）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -815,7 +815,6 @@
 | 🔴 生疏 | 2571 | [Minimum Operations to Reduce an Integer to 0](https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/) | 🟡 M | Greedy | [C++](problems/2571.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2578 | [Split With Minimum Sum](https://leetcode.com/problems/split-with-minimum-sum/) | 🟢 E | Greedy Digit Construction | [C++](problems/2578.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2600 | [K Items With the Maximum Sum](https://leetcode.com/problems/k-items-with-the-maximum-sum/) | 🟢 E | Greedy | [C++](problems/2600.md) | O(1) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2815 | [Max Pair Sum in an Array](https://leetcode.com/problems/max-pair-sum-in-an-array/) | 🟢 E | Greedy | [C++](problems/2815.md) | O(N\*D) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2966 | [Divide Array Into Arrays With Max Difference](https://leetcode.com/problems/divide-array-into-arrays-with-max-difference/) | 🟡 M | Greedy Sorting Decision | [C++](problems/2966.md) | O(NlogN) | O(1) |  |
 | 🔴 生疏 | 3011 | [Find if Array Can Be Sorted](https://leetcode.com/problems/find-if-array-can-be-sorted/) | 🟡 M | Array, Greedy, Bit Manipulation | [C++](problems/3011.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 3016 | [Minimum Number of Pushes to Type Word II](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | 🟡 M | Greedy Sorting Decision | [C++](problems/3016.md) | O(N+26log26) | O(1) |  |
@@ -953,7 +952,7 @@
 | [graph-dfs](topics/graph-dfs.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [graph-mst](topics/graph-mst.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [graph-shortest-path](topics/graph-shortest-path.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [greedy](topics/greedy.md) | 12 | 2 | 2 | 0 | 3 | 0 | 19 |
+| [greedy](topics/greedy.md) | 11 | 2 | 2 | 0 | 4 | 0 | 19 |
 | [greedy-coin-change](topics/greedy-coin-change.md) | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [greedy-digit-construction](topics/greedy-digit-construction.md) | 8 | 0 | 0 | 0 | 1 | 0 | 9 |
 | [greedy-fractional-knapsack](topics/greedy-fractional-knapsack.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |

@@ -10,8 +10,10 @@ solutions:
   - greedy
   time: O(N*D)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-03'
   note: '> **注意ans初始值-1**<br>'
+  official_solution: no-solution
   attempts:
   - date: '2026-09-17'
     result: 對
@@ -22,4 +24,6 @@ solutions:
   - date: '2026-10-30'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-03'
+    result: 對
+    reason: null

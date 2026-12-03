@@ -11,23 +11,24 @@
  */
 
 class Solution {
+private:
+    int maxDigit(int n) {
+        int mx = 0;
+        while(n > 0) {
+            int digit = n % 10;
+            mx = max(mx, digit);
+            n /= 10;
+        }
+        return mx;
+    }
 public:
     int maxSum(vector<int>& nums) {
-        array<int, 10> mx = {};
-        array<int, 10> sum = {};
+        vector<int> mxSum(10, 0);
         int ans = -1;
-        for(const int& x : nums) {
-            int y = x;
-            int d = -1;
-            while(y > 0) {
-                d = max(d, y % 10);
-                y /= 10;
-            }
-            if(mx[d] != 0) {
-                sum[d] = max(sum[d], mx[d] + x);
-                ans = max(ans, sum[d]);
-            }
-            mx[d] = max(mx[d], x);
+        for(const int& num : nums) {
+            int idx = maxDigit(num);
+            if(mxSum[idx]) ans = max(ans, mxSum[idx] + num);
+            mxSum[idx] = max(mxSum[idx], num);
         }
         return ans;
     }
