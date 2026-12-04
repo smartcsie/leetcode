@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 998 題　🔴 生疏：533 題　🟠 再練習：92 題　🟣 易忘：54 題　🔵 鞏固中：7 題　🟢 熟練：312 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 998 題　🔴 生疏：532 題　🟠 再練習：93 題　🟣 易忘：54 題　🔵 鞏固中：7 題　🟢 熟練：312 題　⚪ 未標記：0 題
 
 ---
 
@@ -428,6 +428,7 @@
 | 🟠 再練習 | 328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | 🟡 M | Two Pointers Same | [C++](problems/0328.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string) | 🟢 E | Two Pointers Swap | [C++](problems/0345.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 E | Two Pointers Same | [C++](problems/0392.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🟠 再練習 | 922 | [Sort Array By Parity II](https://leetcode.com/problems/sort-array-by-parity-ii) | 🟢 E | Two Pointers Swap | [C++](problems/0922.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 941 | [Valid Mountain Array](https://leetcode.com/problems/valid-mountain-array) | 🟢 E | Two Pointers Opposite | [C++](problems/0941.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | 🟢 E | Two Pointers Swap | [C++](problems/0977.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1750 | [Minimum Length of String After Deleting Similar Ends](https://leetcode.com/problems/minimum-length-of-string-after-deleting-similar-ends) | 🟡 M | Two Pointers Opposite | [C++](problems/1750.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -460,7 +461,6 @@
 | 🔴 生疏 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | 🟢 E | Two Pointers Opposite | [C++](problems/0680.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 777 | [Swap Adjacent in LR String](https://leetcode.com/problems/swap-adjacent-in-lr-string/) | 🟡 M | Two Pointers Same, Two Pointers | [C++](problems/0777.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare) | 🟢 E | Two Pointers Same | [C++](problems/0844.md) | O(N+M) | O(1) |  |
-| 🔴 生疏 | 922 | [Sort Array By Parity II](https://leetcode.com/problems/sort-array-by-parity-ii) | 🟢 E | Two Pointers Swap, Two Pointers | [C++](problems/0922.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 942 | [DI String Match](https://leetcode.com/problems/di-string-match/) | 🟢 E | Two Pointers Opposite, Two Pointers | [C++](problems/0942.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 1089 | [Duplicate Zeros](https://leetcode.com/problems/duplicate-zeros) | 🟢 E | Array, Two Pointers | [C++](problems/1089.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1332 | [Remove Palindromic Subsequences](https://leetcode.com/problems/remove-palindromic-subsequences/) | 🟢 E | Two Pointers Opposite | [C++](problems/1332.md) | O(N) | O(1) |  |
@@ -1021,7 +1021,7 @@
 | [two-pointers-other](topics/two-pointers-other.md) | 1 | 1 | 0 | 0 | 0 | 0 | 2 |
 | [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 2 | 0 | 0 | 1 | 0 | 3 |
 | [two-pointers-same](topics/two-pointers-same.md) | 11 | 6 | 0 | 0 | 4 | 0 | 21 |
-| [two-pointers-swap](topics/two-pointers-swap.md) | 2 | 2 | 0 | 0 | 10 | 0 | 14 |
+| [two-pointers-swap](topics/two-pointers-swap.md) | 1 | 3 | 0 | 0 | 10 | 0 | 14 |
 | [union-find](topics/union-find.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [variable-size-sliding-window](topics/variable-size-sliding-window.md) | 11 | 0 | 0 | 0 | 0 | 0 | 11 |
 
