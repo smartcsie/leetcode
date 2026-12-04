@@ -12,13 +12,17 @@
 class Solution {
 public:
     int minAddToMakeValid(string s) {
-        int left = 0, right = 0;
+        int open = 0; //要補幾個(
+        int close = 0; //要補幾個)
         for(const char& c : s) {
-            if(c == '(') left++;
-            else
-                if(left > 0) left--;
-                else right++;
+            if(c == '(') {
+                open++;
+            }
+            else {
+                if(open) open--;
+                else close++;
+            }
         }
-        return left + right;
+        return open + close;
     }
 };
