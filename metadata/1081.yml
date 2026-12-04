@@ -12,7 +12,12 @@ solutions:
   space: O(1)
   familiarity: 再練習
   official_solution: synced
+  related:
+  - 316
   attempts:
+  - date: '2026-12-04'
+    result: 對
+    reason: null
   - date: '2026-12-04'
     result: 對
     reason: null
