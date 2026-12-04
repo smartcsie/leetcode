@@ -15,14 +15,13 @@
 | 2745 | [Construct the Longest New String](https://leetcode.com/problems/construct-the-longest-new-string/) | 🟡 M | Math | [C++](../problems/2745.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 3084 | [Count Substrings...](https://leetcode.com/problems/count-substrings-starting-and-ending-with-given-character/) | 🟢 E | Math | [C++](../problems/3084.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（4）
+## 🟠 再練習（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 E | Math | [C++](../problems/0066.md) | O(N) | O(1) |  |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 E | Math | [C++](../problems/0066.md) | O(n) | O(1) | ✅ 已同步官方解答 |
 | 2001 | [Number of Pairs of Interchangeable Rectangles](https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles) | 🟡 M | Math | [C++](../problems/2001.md) | O(N) | O(N) | ❌ 官方沒有解答 |
-| 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | 🟢 E | Math | [C++](../problems/2894.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（12）
 
@@ -41,13 +40,14 @@
 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Math | [C++](../problems/1753.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](../problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
-## 🔵 鞏固中（3）
+## 🔵 鞏固中（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](../problems/0507.md) | O(√N) | O(1) | ✅ 已同步官方解答 |
 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](../problems/0507.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1780 | [Check if Number is a Sum of Powers of Three](https://leetcode.com/problems/check-if-number-is-a-sum-of-powers-of-three/) | 🟡 M | Math | [C++](../problems/1780.md) | O(log₃N) | O(1) |  |
+| 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | 🟢 E | Math | [C++](../problems/2894.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟢 熟悉（19）
 
