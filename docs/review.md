@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 998 題　🔴 生疏：534 題　🟠 再練習：92 題　🟣 易忘：54 題　🔵 鞏固中：6 題　🟢 熟練：312 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 998 題　🔴 生疏：533 題　🟠 再練習：93 題　🟣 易忘：54 題　🔵 鞏固中：6 題　🟢 熟練：312 題　⚪ 未標記：0 題
 
 ---
 
@@ -751,6 +751,7 @@
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟠 再練習 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | 🟢 E | Greedy Frequency Merging | [C++](problems/0409.md) | O(N) | O(K) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 🟢 E | Greedy | [C++](problems/0605.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays) | 🟡 M | Greedy | [C++](problems/0624.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 976 | [Largest Perimeter Triangle](https://leetcode.com/problems/largest-perimeter-triangle/) | 🟢 E | Greedy Sorting Decision | [C++](problems/0976.md) | O(N log N) | O(1) | ✅ 已同步官方解答 |
@@ -765,7 +766,6 @@
 | 🔴 生疏 | 397 | [Integer Replacement](https://leetcode.com/problems/integer-replacement/) | 🟡 M | Greedy, Bit Manipulation | [C++](problems/0397.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 402 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | 🟡 M | Greedy Digit Construction | [C++](problems/0402.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 406 | [Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/) | 🟡 M | Greedy Sorting Decision | [C++](problems/0406.md) | O(N²) | O(N) |  |
-| 🔴 生疏 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | 🟢 E | Greedy Frequency Merging | [C++](problems/0409.md) | O(N) | O(K) |  |
 | 🔴 生疏 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | 🔴 H | Greedy Optimal Partitioning | [C++](problems/0410.md) | O(N log(sum(nums))) | O(1) |  |
 | 🔴 生疏 | 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | 🟡 M | Greedy Interval Scheduling | [C++](problems/0452.md) | O(N log N) | O(1) |  |
 | 🔴 生疏 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | 🟢 E | Greedy Parity Contribution | [C++](problems/0453.md) | O(N) | O(1) |  |
@@ -955,7 +955,7 @@
 | [greedy-coin-change](topics/greedy-coin-change.md) | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [greedy-digit-construction](topics/greedy-digit-construction.md) | 7 | 0 | 0 | 0 | 1 | 0 | 8 |
 | [greedy-fractional-knapsack](topics/greedy-fractional-knapsack.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [greedy-frequency-merging](topics/greedy-frequency-merging.md) | 4 | 0 | 0 | 0 | 1 | 0 | 5 |
+| [greedy-frequency-merging](topics/greedy-frequency-merging.md) | 3 | 1 | 0 | 0 | 1 | 0 | 5 |
 | [greedy-graph](topics/greedy-graph.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [greedy-interval-scheduling](topics/greedy-interval-scheduling.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [greedy-job-sequencing](topics/greedy-job-sequencing.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |

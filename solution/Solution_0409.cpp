@@ -13,20 +13,10 @@
 class Solution {
 public:
     int longestPalindrome(string s) {
-        if(s.size() == 1) return 1;
-        array<int, 128> counts = {};
+        array<uint16_t, 128> counts{};
         for(const char& c : s) counts[c]++;
-        int longest = 0;
-        bool odd = false;
-        for(int i = 0; i < 128; i++) {
-            if(counts[i] == 0) continue;
-            if(counts[i] & 1) {
-                longest += (counts[i] - 1);
-                odd = true;
-            } else {
-                longest += counts[i];
-            }
-        }
-        return odd ? longest + 1 : longest;
+        int pairs = 0;
+        for(const int& count : counts) pairs += count & ~1;
+        return static_cast<int>(s.size()) == pairs ? pairs : pairs + 1;
     }
 };
