@@ -15,29 +15,22 @@
 class Solution {
 public:
     string removeDuplicateLetters(string s) {
-        int count[256] = {0};       // 記錄字元總剩餘數
-        bool inStack[256] = {false}; // 記錄字元是否在堆疊中
-        string res = "0";          // 使用 "0" 作為哨兵避免判斷 res.empty()
-        
-        for (unsigned char c : s) ++count[c];
-        
-        for (unsigned char c : s) {
-            --count[c];
-            
-            // 若該字元已在結果中，跳過
-            if (inStack[c]) continue;
-            
-            // 維護單調遞增棧：如果當前字元比堆疊頂部小，且堆疊頂部在後面還會出現
-            while (c < res.back() && count[res.back()] > 0) {
-                inStack[res.back()] = false;
-                res.pop_back();
+        int n = s.size();
+        array<int, 26> last{};
+        last.fill(-1);
+        string t;
+        bitset<26> seen;
+        for(int i = 0 ; i < n; i++) last[s[i] - 'a'] = i;
+        for(int i = 0 ; i < n; i++) {
+            char c = s[i];
+            if(seen.test(c - 'a')) continue; 
+            while(!t.empty() && t.back() > c && i < last[t.back() - 'a']) {
+                seen.reset(t.back() - 'a');
+                t.pop_back();
             }
-            
-            // 加入當前字元
-            res += c;
-            inStack[c] = true;
+            t.push_back(c);
+            seen.set(c - 'a');
         }
-        
-        return res.substr(1); // 移除哨兵 "0"
+        return t;
     }
 };
