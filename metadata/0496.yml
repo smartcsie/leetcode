@@ -5,12 +5,14 @@ solutions:
 - file: Solution_0496.cpp
   difficulty: 🟢 Easy
   tags:
-  - Array
-  - Hash Table
-  - Stack
   - Monotonic Stack
   topics:
   - monotonic-stack
   time: O(N+M)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
+  attempts:
+  - date: '2026-12-04'
+    result: 對
+    reason: null

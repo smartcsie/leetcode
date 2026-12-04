@@ -10,31 +10,21 @@
 class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {
-        stack<int> st;
-        unordered_map<int, int> nextGreaterMap;
-        
-        // 從右往左遍歷，維護一個單調遞減堆疊
-        for (int i = nums2.size() - 1; i >= 0; --i) {
-            int cur = nums2[i];
-            
-            // 彈出所有小於等於當前值的元素，保持堆疊單調遞減
-            while (!st.empty() && st.top() <= cur) {
-                st.pop();
+        int n = nums1.size();
+        array<int, 10001> nextGreater{};
+        nextGreater.fill(-1);
+        vector<int> st;
+        for(const int& x : nums2) {
+            while(!st.empty() && st.back() < x) {
+                nextGreater[st.back()] = x;
+                st.pop_back();
             }
-            
-            // 若堆疊為空，代表右側無更大元素；否則堆疊頂端即為下一個更大值
-            nextGreaterMap[cur] = st.empty() ? -1 : st.top();
-            
-            st.push(cur);
+            st.push_back(x);
         }
-        
-        // 根據 nums1 的查詢對應結果
-        vector<int> res;
-        res.reserve(nums1.size());
-        for (int num : nums1) {
-            res.push_back(nextGreaterMap[num]);
+        vector<int> ans(n);
+        for(int i = 0 ; i < n; i++) {
+            ans[i] = nextGreater[nums1[i]];
         }
-        
-        return res;
+        return ans;
     }
 };
