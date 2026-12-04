@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 998 題　🔴 生疏：533 題　🟠 再練習：93 題　🟣 易忘：54 題　🔵 鞏固中：6 題　🟢 熟練：312 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 998 題　🔴 生疏：533 題　🟠 再練習：92 題　🟣 易忘：54 題　🔵 鞏固中：7 題　🟢 熟練：312 題　⚪ 未標記：0 題
 
 ---
 
@@ -293,7 +293,6 @@
 | 🟠 再練習 | 109 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | 🟡 M | Binary Search Tree | [C++](problems/0109.md) | O(NlogN) | O(logN) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 109 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | 🟡 M | Binary Search Tree | [C++](problems/0109.md) | O(n) | O(logn) | ⏳ 尚未同步 |
 | 🟠 再練習 | 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | 🟢 E | Tree Dfs Path | [C++](problems/0110.md) | O(N²) | O(H) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree) | 🟢 E | Tree Dfs Path | [C++](problems/0111.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | 🟡 M | Tree Dfs Path | [C++](problems/0199.md) | O(n) | O(h) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E | Tree Dfs Path | [C++](problems/0222.md) | O(log²N) | O(logN) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](problems/0235.md) | O(H) | O(1) | ✅ 已同步官方解答 |
@@ -348,6 +347,7 @@
 | 🟣 易忘 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Dfs Path | [C++](problems/0404.md) | O(n) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 513 | [Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value) | 🟡 M | Tree Dfs Path | [C++](problems/0513.md) | O(n) | O(n) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/0662.md) | O(N) | O(W) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree) | 🟢 E | Tree Dfs Path | [C++](problems/0111.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 
 <a id="review-binary-search"></a>
 #### 🔍 Binary Search（35）
@@ -1013,7 +1013,7 @@
 | [tree-construction](topics/tree-construction.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [tree-dfs-backtracking](topics/tree-dfs-backtracking.md) | 1 | 0 | 0 | 0 | 2 | 0 | 3 |
 | [tree-dfs-global](topics/tree-dfs-global.md) | 5 | 1 | 0 | 0 | 0 | 0 | 6 |
-| [tree-dfs-path](topics/tree-dfs-path.md) | 6 | 10 | 2 | 0 | 15 | 0 | 33 |
+| [tree-dfs-path](topics/tree-dfs-path.md) | 6 | 9 | 2 | 1 | 15 | 0 | 33 |
 | [tree-traversal](topics/tree-traversal.md) | 2 | 0 | 2 | 0 | 3 | 0 | 7 |
 | [trie](topics/trie.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [two-pointers-center-expansion](topics/two-pointers-center-expansion.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |

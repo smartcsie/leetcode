@@ -10,7 +10,7 @@ solutions:
   - tree-dfs-path
   time: O(N)
   space: O(H)
-  familiarity: 再練習
+  familiarity: 鞏固中
   official_solution: synced
   attempts:
   - date: '2026-09-14'
@@ -20,6 +20,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-27'
+    result: 對
+    reason: null
+  - date: '2026-12-04'
     result: 對
     reason: null
   is_representative: true
