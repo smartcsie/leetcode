@@ -1,6 +1,6 @@
 # monotonic-stack
 
-## 🔴 生疏（8）
+## 🔴 生疏（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,12 +10,13 @@
 | 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii) | 🟡 M | Array, Stack, Monotonic Stack | [C++](../problems/0503.md) | O(N) | O(N) |  |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures) | 🟡 M | Stack, Monotonic Stack | [C++](../problems/0739.md) | O(N) | O(N) |  |
 | 1019 | [Next Greater Node In Linked List](https://leetcode.com/problems/next-greater-node-in-linked-list/) | 🟡 M | Linked List, Monotonic Stack | [C++](../problems/1019.md) | O(N) | O(N) |  |
-| 1081 | [Smallest Subsequence of Distinct Characters](https://leetcode.com/problems/smallest-subsequence-of-distinct-characters/) | 🟡 M | Monotonic Stack, Greedy | [C++](../problems/1081.md) | O(N) | O(1) |  |
 | 1475 | [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop) | 🟢 E | Array, Stack, Monotonic Stack | [C++](../problems/1475.md) | O(N) | O(N) |  |
 
-## 🟠 再練習（0）
+## 🟠 再練習（1）
 
-目前沒有標記為再練習的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1081 | [Smallest Subsequence of Distinct Characters](https://leetcode.com/problems/smallest-subsequence-of-distinct-characters/) | 🟡 M | Monotonic Stack | [C++](../problems/1081.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（0）
 

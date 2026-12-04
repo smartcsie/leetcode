@@ -17,26 +17,23 @@
 
 class Solution {
 public:
-    std::string smallestSubsequence(std::string s) {
-        std::vector<int> last(26, 0);
-        std::vector<bool> visit(26, false);
-        std::string ans;
-        // 紀錄每個字元最後出現的位置
-        for (int i = 0; i < s.size(); i++) {
-            last[s[i] - 'a'] = i;
-        }
-        for (int i = 0; i < s.size(); i++) {
+    string smallestSubsequence(string s) {
+        array<int, 26> last;
+        for(int i = 0; i < s.size(); i++) last[s[i] - 'a'] = i;
+
+        bitset<26> seen;                                     // 目前是否已經在 t 裡
+        string t;                                            // 單調 stack
+        for(int i = 0; i < s.size(); i++) {
             char c = s[i];
-            // 若該字元已經在結果中，則跳過
-            if (visit[c - 'a']) continue;
-            // 嘗試維持單調遞增，若當前字元更小，且舊字元之後還能補回來，就彈出舊字元
-            while (!ans.empty() && c < ans.back() && i < last[ans.back() - 'a']) {
-                visit[ans.back() - 'a'] = false;
-                ans.pop_back();
+            if(seen.test(c - 'a')) continue;                 // 已在答案裡，跳過
+            while(!t.empty() && t.back() > c && last[t.back() - 'a'] > i) {
+                seen.reset(t.back() - 'a');                  // 頂端比較大，且後面還會再出現：可以先彈出
+                t.pop_back();
             }
-            ans.push_back(c);
-            visit[c - 'a'] = true;
+            t.push_back(c);
+            seen.set(c - 'a');
         }
-        return ans;
+        return t;
+
     }
 };

@@ -6,9 +6,13 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Monotonic Stack
-  - Greedy
   topics:
   - monotonic-stack
   time: O(N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
+  attempts:
+  - date: '2026-12-04'
+    result: 對
+    reason: null
