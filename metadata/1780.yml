@@ -10,7 +10,7 @@ solutions:
   - math
   time: O(log₃N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 鞏固中
   note: '> **連除3，過程中，if(n % 3 == 2) return false;**<br>
 
     > **題目如果改成Powers of k，if(n % k > 1) return false;**<br>'
@@ -23,5 +23,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-01'
+    result: 對
+    reason: null
+  - date: '2026-12-04'
     result: 對
     reason: null
