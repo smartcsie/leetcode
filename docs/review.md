@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 998 題　🔴 生疏：530 題　🟠 再練習：92 題　🟣 易忘：54 題　🔵 鞏固中：10 題　🟢 熟練：312 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 998 題　🔴 生疏：529 題　🟠 再練習：92 題　🟣 易忘：54 題　🔵 鞏固中：11 題　🟢 熟練：312 題　⚪ 未標記：0 題
 
 ---
 
@@ -449,7 +449,6 @@
 | 🔴 生疏 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list) | 🟡 M | Fast Slow Pointers | [C++](problems/0019.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 M | Array, Two Pointers | [C++](problems/0031.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 86 | [Partition List](https://leetcode.com/problems/partition-list/) | 🟡 M | Linked List, Two Pointers | [C++](problems/0086.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | 🟢 E | Two Pointers Opposite, Two Pointers | [C++](problems/0125.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | 🟡 M | Linked List, Fast-Slow Pointers | [C++](problems/0142.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 M | Two Pointers Same | [C++](problems/0151.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 M | Two Pointers Same | [C++](problems/0151.md) | O(N) | O(1) |  |
@@ -468,6 +467,7 @@
 | 🔴 生疏 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same, Two Pointers | [C++](problems/2109.md) | O(N+M) | O(N+M) |  |
 | 🔴 生疏 | 3794 | [Reverse String Prefix](https://leetcode.com/problems/reverse-string-prefix/) | 🟢 E | Two Pointers Swap, Two Pointers | [C++](problems/3794.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M | Fast Slow Pointers | [C++](problems/0287.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | 🟢 E | Two Pointers Opposite | [C++](problems/0125.md) | O(N) | O(1) |  |
 
 <a id="review-hash-table"></a>
 #### 🔑 Hash Table（39）
@@ -1016,7 +1016,7 @@
 | [tree-traversal](topics/tree-traversal.md) | 2 | 0 | 2 | 0 | 3 | 0 | 7 |
 | [trie](topics/trie.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [two-pointers-center-expansion](topics/two-pointers-center-expansion.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [two-pointers-opposite](topics/two-pointers-opposite.md) | 9 | 3 | 0 | 0 | 4 | 0 | 16 |
+| [two-pointers-opposite](topics/two-pointers-opposite.md) | 8 | 3 | 0 | 1 | 4 | 0 | 16 |
 | [two-pointers-other](topics/two-pointers-other.md) | 0 | 2 | 0 | 0 | 0 | 0 | 2 |
 | [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 2 | 0 | 0 | 1 | 0 | 3 |
 | [two-pointers-same](topics/two-pointers-same.md) | 11 | 6 | 0 | 0 | 4 | 0 | 21 |
