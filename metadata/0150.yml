@@ -10,11 +10,15 @@ solutions:
   - stack
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 鞏固中
+  official_solution: synced
   attempts:
   - date: '2026-09-26'
     result: 對
     reason: null
   - date: '2026-09-26'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
     result: 對
     reason: null

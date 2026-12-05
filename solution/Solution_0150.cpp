@@ -16,16 +16,20 @@ class Solution {
 public:
     int evalRPN(vector<string>& tokens) {
         stack<int> st;
-        for(const string s : tokens) {
-            if(s == "+" || s == "-" || s == "*" || s == "/") {
-                int y = st.top(); st.pop();
-                int x = st.top(); st.pop();
-                if(s == "+") st.push(x + y);
-                else if(s == "-") st.push(x - y);
-                else if(s == "*") st.push(x * y);
-                else if(s == "/") st.push(x / y);
+        for(const string& token : tokens) {
+            char c = token[0];
+            if(token.size() == 1 && (c == '+' || c == '-' || c == '*' || c == '/')) {
+                int b = st.top(); st.pop();
+                int & a = st.top();
+                switch(c) {
+                    case '+' : a += b; break;
+                    case '-' : a -= b; break;
+                    case '*' : a *= b; break;
+                    case '/' : a /= b; break;
+                }
+            } else {
+                st.push(stoi(token));
             }
-            else st.push(stoi(s));
         }
         return st.top();
     }
