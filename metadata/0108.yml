@@ -10,7 +10,7 @@ solutions:
   - binary-search-tree
   time: O(N)
   space: O(logN)
-  familiarity: 再練習
+  familiarity: 鞏固中
   official_solution: synced
   related:
   - 1382
@@ -22,6 +22,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-27'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
     result: 對
     reason: null
   is_representative: true

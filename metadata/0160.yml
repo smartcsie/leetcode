@@ -10,8 +10,12 @@ solutions:
   - two-pointers-other
   time: O(N+M)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 再練習
+  note: '> **令list A 長度為a +c，list B 長度為b +c**<br>
+
+    > **演算法原理為a + c + b = b + c + a**<br>'
   is_best: true
+  official_solution: synced
   attempts:
   - date: '2026-10-04'
     result: 錯
@@ -28,6 +32,9 @@ solutions:
   - date: '2026-10-21'
     result: 對
     reason: null
+  - date: '2026-12-05'
+    result: 對
+    reason: null
 - file: Solution_0160_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -36,12 +43,16 @@ solutions:
   - stack
   time: O(M + N)
   space: O(M + N)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
   attempts:
   - date: '2026-10-21'
     result: 對
     reason: null
   - date: '2026-10-21'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
     result: 對
     reason: null
 - file: Solution_0160_2.cpp
@@ -52,11 +63,15 @@ solutions:
   - hash-table-existence
   time: O(M + N)
   space: O(M)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
   attempts:
   - date: '2026-10-21'
     result: 對
     reason: null
   - date: '2026-10-21'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
     result: 對
     reason: null

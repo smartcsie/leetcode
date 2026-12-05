@@ -1,21 +1,21 @@
 # stack
 
-## 🔴 生疏（7）
+## 🔴 生疏（6）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 32 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses) | 🔴 H | String, Stack, DP | [C++](../problems/0032.md) | O(N) | O(N) |  |
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | 🟡 M | Stack | [C++](../problems/0150.md) | O(N) | O(N) |  |
-| 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Stack | [C++](../problems/0160.md) | O(M + N) | O(M + N) |  |
 | 445 | [Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii) | 🟡 M | Stack | [C++](../problems/0445.md) | O(N+M) | O(N+M) |  |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | 🟢 E | Stack | [C++](../problems/1021.md) | O(N) | O(1) |  |
 | 1963 | [Minimum Number of Swaps to Make the String Balanced](https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced) | 🟡 M | Stack, Greedy | [C++](../problems/1963.md) | O(N) | O(1) |  |
 | 3174 | [Clear Digits](https://leetcode.com/problems/clear-digits/) | 🟢 E | Stack | [C++](../problems/3174.md) | O(N) | O(N) |  |
 
-## 🟠 再練習（2）
+## 🟠 再練習（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Stack | [C++](../problems/0160.md) | O(M + N) | O(M + N) | ✅ 已同步官方解答 |
 | 1078 | [Occurrences After Bigram](https://leetcode.com/problems/occurrences-after-bigram/) | 🟢 E | Stack | [C++](../problems/1078.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 1209 | [Remove All Adjacent Duplicates in String II](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii) | 🟡 M | Stack | [C++](../problems/1209.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
