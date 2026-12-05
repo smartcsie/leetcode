@@ -38,6 +38,12 @@ solutions:
   - date: '2026-12-05'
     result: 對
     reason: null
+  - date: '2026-12-05'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
+    result: 對
+    reason: null
 - file: Solution_0160_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -46,13 +52,20 @@ solutions:
   - stack
   time: O(M + N)
   space: O(M + N)
-  familiarity: 再練習
+  familiarity: 熟練
+  mastered_date: '2026-12-05'
   official_solution: synced
   attempts:
   - date: '2026-10-21'
     result: 對
     reason: null
   - date: '2026-10-21'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
     result: 對
     reason: null
   - date: '2026-12-05'
@@ -69,13 +82,20 @@ solutions:
   - hash-table-existence
   time: O(M + N)
   space: O(M)
-  familiarity: 再練習
+  familiarity: 熟練
+  mastered_date: '2026-12-05'
   official_solution: synced
   attempts:
   - date: '2026-10-21'
     result: 對
     reason: null
   - date: '2026-10-21'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
     result: 對
     reason: null
   - date: '2026-12-05'
@@ -95,6 +115,12 @@ solutions:
   familiarity: 再練習
   official_solution: synced
   attempts:
+  - date: '2026-12-05'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
+    result: 對
+    reason: null
   - date: '2026-12-05'
     result: 對
     reason: null
