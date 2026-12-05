@@ -17,12 +17,12 @@
 
 class Solution {
 public:
-    std::vector<int> diStringMatch(std::string s) {
-        int n = s.size() + 1;
-        int left = 0, right = n - 1;
-        vector<int> ans(n);
-        for(int i = 0 ; i < n; i++) {
-            ans[i] = (s[i] == 'I') ? left++ : right--;
+    vector<int> diStringMatch(string s) {
+        int n = s.size();
+        int low = 0, high = n;
+        vector<int> ans(n + 1);
+        for(int i = 0; i < n + 1; i++) {
+            ans[i] = (s[i] == 'I') ?  low++ : high--;
         }
         return ans;
     }
