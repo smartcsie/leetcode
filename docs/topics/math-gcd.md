@@ -7,11 +7,9 @@
 | 914 | [X of a Kind in a Deck of Cards](https://leetcode.com/problems/x-of-a-kind-in-a-deck-of-cards/) | 🟢 E | Math Gcd | [C++](../problems/0914.md) | O(N) | O(N) |  |
 | 3867 | [Sum of GCD of Formed Pairs](leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | 🟡 M | Math Gcd, GCD | [C++](../problems/3867.md) | O(NlogN) | O(N) |  |
 
-## 🟠 再練習（1）
+## 🟠 再練習（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | 🟢 E | Math Gcd | [C++](../problems/2427.md) | O(min(A,B)) | O(1) | ❌ 官方沒有解答 |
+目前沒有標記為再練習的解法。
 
 ## 🟣 易忘（3）
 
@@ -21,9 +19,11 @@
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | 🟢 E | Math Gcd | [C++](../problems/1071.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | 1250 | [Check If It Is a Good Array](https://leetcode.com/problems/check-if-it-is-a-good-array/) | 🔴 H | Math Gcd | [C++](../problems/1250.md) | O(N log M) | O(1) | ❌ 官方沒有解答 |
 
-## 🔵 鞏固中（0）
+## 🔵 鞏固中（1）
 
-目前沒有標記為鞏固中的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | 🟢 E | Math Gcd | [C++](../problems/2427.md) | O(min(A,B)) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟢 熟悉（3）
 

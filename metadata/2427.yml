@@ -10,7 +10,7 @@ solutions:
   - math-gcd
   time: O(min(A,B))
   space: O(1)
-  familiarity: 再練習
+  familiarity: 鞏固中
   official_solution: no-solution
   attempts:
   - date: '2026-10-04'
@@ -20,5 +20,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-25'
+    result: 對
+    reason: null
+  - date: '2026-12-05'
     result: 對
     reason: null
