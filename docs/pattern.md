@@ -206,14 +206,6 @@ bool canRemove(char a, char c) {
 // 3. 若要重複消除（k 個相同才消，如 1209），stack 要改存 (字元, 連續次數)
 ```
 
-## Stack_Adjacent_Removal.cpp:Zone.Identifier
-
-```cpp
-[ZoneTransfer]
-ZoneId=3
-HostUrl=https://claude.ai/
-```
-
 ## Transport_Matrix.cpp
 
 ```cpp
@@ -266,14 +258,6 @@ vector<int> levelOrder(TreeNode *root) {
     }
     return vec;
 }
-```
-
-## generate_site.py:Zone.Identifier
-
-```cpp
-[ZoneTransfer]
-ZoneId=3
-HostUrl=https://claude.ai/
 ```
 
 ## getPrimeFactor
