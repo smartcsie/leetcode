@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：511 題　🟠 再練習：93 題　🟣 易忘：59 題　🔵 鞏固中：19 題　🟢 熟練：317 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：511 題　🟠 再練習：93 題　🟣 易忘：59 題　🔵 鞏固中：20 題　🟢 熟練：316 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 747 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
+目前共有 748 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（45）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（59）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（21）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（20）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（45）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（59）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（21）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（21）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -506,7 +506,7 @@
 | 🟣 易忘 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | 🟢 E | Hash Table Counting | [C++](problems/1832.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-stack"></a>
-#### 📚 Stack（20）
+#### 📚 Stack（21）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -527,6 +527,7 @@
 | 🟣 易忘 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | 🟢 E | Stack Adjacent Removal | [C++](problems/1047.md) | O(N) | O(N) |  |
 | 🔵 鞏固中 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | 🟡 M | Stack | [C++](problems/0150.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | 🟡 M | Stack | [C++](problems/0921.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 1003 | [Check If Word Is Valid After Substitutions](https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/) | 🟡 M | Stack Adjacent Removal | [C++](problems/1003.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔵 鞏固中 | 2390 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string) | 🟡 M | Stack Adjacent Removal | [C++](problems/2390.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2696 | [Minimum String Length After Removing Substrings](https://leetcode.com/problems/minimum-string-length-after-removing-substrings/) | 🟢 E | Stack Adjacent Removal | [C++](problems/2696.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 3174 | [Clear Digits](https://leetcode.com/problems/clear-digits/) | 🟢 E | Stack Adjacent Removal | [C++](problems/3174.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -992,8 +993,8 @@
 | [sorting-implementation](topics/sorting-implementation.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [sorting-radix-sort](topics/sorting-radix-sort.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [sql](topics/sql.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [stack](topics/stack.md) | 4 | 3 | 0 | 2 | 2 | 0 | 11 |
-| [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 0 | 1 | 3 | 1 | 0 | 5 |
+| [stack](topics/stack.md) | 4 | 3 | 0 | 2 | 1 | 0 | 10 |
+| [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 0 | 1 | 4 | 1 | 0 | 6 |
 | [stack-parentheses](topics/stack-parentheses.md) | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [string](topics/string.md) | 13 | 4 | 1 | 0 | 19 | 0 | 37 |
 | [string-character-classification](topics/string-character-classification.md) | 3 | 4 | 0 | 0 | 23 | 0 | 30 |

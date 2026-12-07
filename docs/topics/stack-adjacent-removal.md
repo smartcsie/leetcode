@@ -14,10 +14,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | 🟢 E | Stack Adjacent Removal | [C++](../problems/1047.md) | O(N) | O(N) |  |
 
-## 🔵 鞏固中（3）
+## 🔵 鞏固中（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1003 | [Check If Word Is Valid After Substitutions](https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/) | 🟡 M | Stack Adjacent Removal | [C++](../problems/1003.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 2390 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string) | 🟡 M | Stack Adjacent Removal | [C++](../problems/2390.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 2696 | [Minimum String Length After Removing Substrings](https://leetcode.com/problems/minimum-string-length-after-removing-substrings/) | 🟢 E | Stack Adjacent Removal | [C++](../problems/2696.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 3174 | [Clear Digits](https://leetcode.com/problems/clear-digits/) | 🟢 E | Stack Adjacent Removal | [C++](../problems/3174.md) | O(N) | O(1) | ✅ 已同步官方解答 |

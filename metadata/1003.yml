@@ -5,13 +5,12 @@ solutions:
 - file: Solution_1003.cpp
   difficulty: 🟡 Medium
   tags:
-  - Stack
+  - Stack Adjacent Removal
   topics:
-  - stack
+  - stack-adjacent-removal
   time: O(N)
   space: O(N)
-  familiarity: 熟練
-  mastered_date: '2026-11-17'
+  familiarity: 鞏固中
   official_solution: no-solution
   tricks:
   - string stack
@@ -26,5 +25,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-17'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null

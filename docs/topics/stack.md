@@ -27,10 +27,9 @@
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | 🟡 M | Stack | [C++](../problems/0150.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | 🟡 M | Stack | [C++](../problems/0921.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
-## 🟢 熟悉（3）
+## 🟢 熟悉（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Stack | [C++](../problems/0160.md) | O(M + N) | O(M + N) | ✅ 已同步官方解答 |
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game) | 🟢 E | Stack | [C++](../problems/0682.md) | O(N) | O(N) | ✅ 已同步官方解答 |
-| 1003 | [Check If Word Is Valid After Substitutions](https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/) | 🟡 M | Stack | [C++](../problems/1003.md) | O(N) | O(N) | ❌ 官方沒有解答 |

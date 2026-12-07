@@ -22,19 +22,19 @@
  * 5. 最終驗證：
  *    - 走訪完整個字串後，若堆疊為空，代表所有字元都成功配對成完整的 "abc" 區塊，回傳 true。
  */
+
 class Solution {
 public:
     bool isValid(string s) {
-        string t;
-        for(const unsigned char c : s) {
-            if(c != 'c') {
-                t.push_back(c);
+        int top = 0;
+        for(char c : s) {
+            if(c == 'c') {
+                if(top < 2 || s[top - 1] != 'b' || s[top - 2]  != 'a') return false;
+                top -= 2;
             } else {
-                if(t.size() < 2 || t.back() != 'b' || t[t.size() - 2] != 'a') return false;
-                t.pop_back();
-                t.pop_back();
+                s[top++] = c;
             }
         }
-        return t.empty();
+        return top == 0;
     }
 };
