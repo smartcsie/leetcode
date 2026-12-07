@@ -31,6 +31,9 @@ solutions:
   - date: '2026-12-07'
     result: 對
     reason: null
+  - date: '2026-12-07'
+    result: 對
+    reason: null
 - file: Solution_3174_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -43,6 +46,9 @@ solutions:
   is_best: true
   official_solution: synced
   attempts:
+  - date: '2026-12-07'
+    result: 對
+    reason: null
   - date: '2026-12-07'
     result: 對
     reason: null
