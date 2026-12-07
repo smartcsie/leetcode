@@ -21,13 +21,9 @@
 class Solution {
 public:
     int minMoves(vector<int>& nums) {
-        long sum = 0;
-        int n = 0,  mn = INT_MAX;
-        for(const int& x : nums) {
-            sum += x;
-            mn = min(mn,x);
-            n++;
-        }
+        long sum = accumulate(nums.begin(), nums.end(), 0L);
+        int mn = ranges::min(nums);
+        int n = nums.size();
         return static_cast<int>(sum - 1L * n * mn);
     }
 };
