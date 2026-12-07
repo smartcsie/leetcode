@@ -5,9 +5,9 @@ solutions:
 - file: Solution_0020.cpp
   difficulty: 🟢 Easy
   tags:
-  - Stack
+  - Stack Parentheses
   topics:
-  - stack
+  - stack-parentheses
   time: O(N)
   space: O(N)
   familiarity: 熟練
@@ -29,6 +29,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-24'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
   is_representative: true
