@@ -10,9 +10,13 @@ solutions:
   - bit-manipulation-or
   time: O(N*log(max_VAL))
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-07'
   official_solution: no-solution
   attempts:
   - date: '2026-11-11'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null

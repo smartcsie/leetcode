@@ -17,14 +17,14 @@ class Solution {
 public:
     int findKOr(vector<int>& nums, int k) {
         int ans = 0;
+        int shift = 1;
         for(int i = 0; i < 31; i++) {
             int count = 0;
-            for(int num : nums) {
-                if(((num >> i) & 1) && ++count >=k) {
-                    ans |= 1 << i;
-                    break;
-                }
+            for(int x : nums) {
+                if(x & shift) count++;
             }
+            if(count >= k) ans |= shift;
+            shift = shift << 1;
         }
         return ans;
     }
