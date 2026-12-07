@@ -8,9 +8,11 @@
 
 目前沒有標記為再練習的解法。
 
-## 🟣 易忘（0）
+## 🟣 易忘（1）
 
-目前沒有標記為易忘的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | 🟢 E | Stack Adjacent Removal | [C++](../problems/1047.md) | O(N) | O(N) |  |
 
 ## 🔵 鞏固中（1）
 

@@ -5,9 +5,9 @@ solutions:
 - file: Solution_1047.cpp
   difficulty: 🟢 Easy
   tags:
-  - Stack
+  - Stack Adjacent Removal
   topics:
-  - stack
+  - stack-adjacent-removal
   time: O(N)
   space: O(N)
   familiarity: 易忘
@@ -25,6 +25,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-26'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
   is_representative: true

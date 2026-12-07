@@ -16,11 +16,9 @@
 | 1078 | [Occurrences After Bigram](https://leetcode.com/problems/occurrences-after-bigram/) | 🟢 E | Stack | [C++](../problems/1078.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 1209 | [Remove All Adjacent Duplicates in String II](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii) | 🟡 M | Stack | [C++](../problems/1209.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
-## 🟣 易忘（1）
+## 🟣 易忘（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | 🟢 E | Stack | [C++](../problems/1047.md) | O(N) | O(N) |  |
+目前沒有標記為易忘的解法。
 
 ## 🔵 鞏固中（2）
 
