@@ -96,7 +96,7 @@ GROUPS = [
     (r'^fast-slow-pointers$', '👥 Pointers'),
     (r'^two-pointers', '👥 Pointers'),
     (r'^hash-table', '🔑 Hash Table'),
-    (r'^stack$', '📚 Stack'),
+    (r'^stack', '📚 Stack'),
     (r'^monotonic-stack$', '📚 Stack'),
     (r'^priority-queue$', '📚 Priority Queue'),
     (r'^queue$', '📚 Queue'),

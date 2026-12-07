@@ -991,6 +991,7 @@
 | [sorting-radix-sort](topics/sorting-radix-sort.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [sql](topics/sql.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [stack](topics/stack.md) | 4 | 3 | 1 | 3 | 5 | 0 | 16 |
+| [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
 | [string](topics/string.md) | 13 | 4 | 1 | 0 | 20 | 0 | 38 |
 | [string-character-classification](topics/string-character-classification.md) | 3 | 4 | 0 | 0 | 23 | 0 | 30 |
 | [string-kmp](topics/string-kmp.md) | 2 | 0 | 1 | 0 | 0 | 0 | 3 |
