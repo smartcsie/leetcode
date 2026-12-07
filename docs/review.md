@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 998 題　🔴 生疏：527 題　🟠 再練習：94 題　🟣 易忘：54 題　🔵 鞏固中：11 題　🟢 熟練：312 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 998 題　🔴 生疏：526 題　🟠 再練習：94 題　🟣 易忘：54 題　🔵 鞏固中：12 題　🟢 熟練：312 題　⚪ 未標記：0 題
 
 ---
 
@@ -145,7 +145,6 @@
 | 🔴 生疏 | 2044 | [Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/) | 🟡 M | Bit Manipulation Or | [C++](problems/2044.md) | O(n\*M) | O(M) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 2133 | [Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers) | 🟢 E | Bit Manipulation | [C++](problems/2133.md) | O(N²) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2206 | [Divide Array Into Equal Pairs](https://leetcode.com/problems/divide-array-into-equal-pairs) | 🟢 E | Bit Manipulation, Hash Table, Counting | [C++](problems/2206.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 2275 | [Largest Combination With Bitwise AND Greater Than Zero](https://leetcode.com/problems/largest-combination-with-bitwise-and-greater-than-zero/) | 🟡 M | Bit Manipulation And, Greedy | [C++](problems/2275.md) | O(32\*N) | O(1) |  |
 | 🔴 生疏 | 2397 | [Maximum Rows Covered by Columns](https://leetcode.com/problems/maximum-rows-covered-by-columns/) | 🟡 M | Bit Bitmask Subset Enumeration | [C++](problems/2397.md) | O(2ᴺ\*M+M\*N) | O(M) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2411 | [Smallest Subarrays With Maximum Bitwise OR](https://leetcode.com/problems/smallest-subarrays-with-maximum-bitwise-or/) | 🟡 M | Bit Manipulation Or | [C++](problems/2411.md) | O(N×30) | O(30) |  |
 | 🔴 生疏 | 2419 | [Longest Subarray With Maximum Bitwise AND](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/) | 🟡 M | Bit Manipulation And, Greedy, Array | [C++](problems/2419.md) | O(N) | O(1) |  |
@@ -177,6 +176,7 @@
 | 🟣 易忘 | 2317 | [Maximum XOR After Operations](https://leetcode.com/problems/maximum-xor-after-operations) | 🟡 M | Bit Manipulation Or | [C++](problems/2317.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 3226 | [Number of Bit Changes to Make Two Integers Equal](https://leetcode.com/problems/number-of-bit-changes-to-make-two-integers-equal/) | 🟢 E | Hamming Distance | [C++](problems/3226.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E | Bit Manipulation | [C++](problems/3370.md) |  |  | 🌟 優於官方解答 |
+| 🔵 鞏固中 | 2275 | [Largest Combination With Bitwise AND Greater Than Zero](https://leetcode.com/problems/largest-combination-with-bitwise-and-greater-than-zero/) | 🟡 M | Bit Manipulation And | [C++](problems/2275.md) | O(32\*N) | O(1) |  |
 
 <a id="review-string"></a>
 #### 🔗 String（33）
@@ -922,7 +922,7 @@
 | [binary-search-tree](topics/binary-search-tree.md) | 4 | 5 | 0 | 1 | 5 | 0 | 15 |
 | [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [bit-manipulation](topics/bit-manipulation.md) | 13 | 5 | 9 | 0 | 9 | 0 | 36 |
-| [bit-manipulation-and](topics/bit-manipulation-and.md) | 3 | 1 | 1 | 0 | 2 | 0 | 7 |
+| [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 1 | 1 | 1 | 2 | 0 | 7 |
 | [bit-manipulation-mask](topics/bit-manipulation-mask.md) | 1 | 0 | 2 | 0 | 0 | 0 | 3 |
 | [bit-manipulation-or](topics/bit-manipulation-or.md) | 3 | 0 | 3 | 0 | 3 | 0 | 9 |
 | [bit-manipulation-xor](topics/bit-manipulation-xor.md) | 7 | 0 | 2 | 0 | 9 | 0 | 18 |

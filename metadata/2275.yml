@@ -6,14 +6,17 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Bit Manipulation And
-  - Greedy
   topics:
   - bit-manipulation-and
   time: O(32*N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 鞏固中
   note: '> **針對每個bit，算最多1就是，最多bit為1，bit數就是最多AND大於0的number個數**<br>'
+  official_solution: null
   attempts:
   - date: '2026-09-26'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
