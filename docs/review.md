@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 998 題　🔴 生疏：523 題　🟠 再練習：94 題　🟣 易忘：54 題　🔵 鞏固中：12 題　🟢 熟練：315 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 998 題　🔴 生疏：522 題　🟠 再練習：95 題　🟣 易忘：54 題　🔵 鞏固中：12 題　🟢 熟練：315 題　⚪ 未標記：0 題
 
 ---
 
@@ -11,7 +11,7 @@
 
 目前共有 750 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（50）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（60）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（21）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（39）](#review-hash-table)　[📚 Stack（18）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（49）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（60）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（21）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（18）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -119,7 +119,7 @@
 | 🔵 鞏固中 | 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | 🟢 E | Math | [C++](problems/2894.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-bit-manipulation"></a>
-#### 📊 Bit Manipulation（50）
+#### 📊 Bit Manipulation（49）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -132,7 +132,6 @@
 | 🟠 再練習 | 3750 | [Minimum Number of Flips to Reverse Binary String](https://leetcode.com/problems/minimum-number-of-flips-to-reverse-binary-string/) | 🟢 E | Hamming Distance | [C++](problems/3750.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | 🟡 M | Bit Manipulation, Math | [C++](problems/0029.md) | O(log²N) | O(1) |  |
 | 🔴 生疏 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | 🟡 M | Bit Manipulation | [C++](problems/0029.md) | O(log²N) | O(1) |  |
-| 🔴 生疏 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku) | 🟡 M | Bit Manipulation | [C++](problems/0036.md) | O(1) | O(1) |  |
 | 🔴 生疏 | 78 | [Subsets](https://leetcode.com/problems/subsets) | 🟡 M | Bit Bitmask Subset Enumeration | [C++](problems/0078.md) | O(n2ᴺ) | O(n) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 260 | [Single Number III](https://leetcode.com/problems/single-number-iii) | 🟡 M | Bit Manipulation | [C++](problems/0260.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers) | 🟡 M | Bit Manipulation | [C++](problems/0371.md) | O(1) | O(1) |  |
@@ -466,10 +465,11 @@
 | 🔵 鞏固中 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | 🟢 E | Two Pointers Opposite | [C++](problems/0125.md) | O(N) | O(1) |  |
 
 <a id="review-hash-table"></a>
-#### 🔑 Hash Table（39）
+#### 🔑 Hash Table（40）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟠 再練習 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku) | 🟡 M | Hash Table Existence | [C++](problems/0036.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram) | 🟢 E | Hash Table Intersection | [C++](problems/0242.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern) | 🟢 E | Hash Table Mapping | [C++](problems/0290.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 819 | [Most Common Word](https://leetcode.com/problems/most-common-word/) | 🟢 E | Hash Table Counting | [C++](problems/0819.md) | O(M+N) | O(M+N) |  |
@@ -917,7 +917,7 @@
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 4 | 0 | 0 | 0 | 1 | 0 | 5 |
 | [binary-search-tree](topics/binary-search-tree.md) | 4 | 5 | 0 | 1 | 5 | 0 | 15 |
 | [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [bit-manipulation](topics/bit-manipulation.md) | 12 | 5 | 9 | 0 | 10 | 0 | 36 |
+| [bit-manipulation](topics/bit-manipulation.md) | 11 | 5 | 9 | 0 | 10 | 0 | 35 |
 | [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 1 | 1 | 1 | 2 | 0 | 7 |
 | [bit-manipulation-mask](topics/bit-manipulation-mask.md) | 0 | 0 | 2 | 0 | 1 | 0 | 3 |
 | [bit-manipulation-or](topics/bit-manipulation-or.md) | 3 | 0 | 3 | 0 | 3 | 0 | 9 |
@@ -964,7 +964,7 @@
 | [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 1 | 0 | 0 | 0 | 0 | 3 |
 | [hamming-distance](topics/hamming-distance.md) | 0 | 1 | 1 | 0 | 2 | 0 | 4 |
 | [hash-table-counting](topics/hash-table-counting.md) | 6 | 6 | 2 | 0 | 15 | 0 | 29 |
-| [hash-table-existence](topics/hash-table-existence.md) | 8 | 5 | 0 | 0 | 7 | 0 | 20 |
+| [hash-table-existence](topics/hash-table-existence.md) | 8 | 6 | 0 | 0 | 7 | 0 | 21 |
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 11 | 0 | 13 |
 | [hash-table-mapping](topics/hash-table-mapping.md) | 3 | 2 | 1 | 0 | 3 | 0 | 9 |
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 5 | 2 | 0 | 0 | 13 | 0 | 20 |

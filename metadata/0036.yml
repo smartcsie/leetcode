@@ -5,13 +5,14 @@ solutions:
 - file: Solution_0036.cpp
   difficulty: 🟡 Medium
   tags:
-  - Bit Manipulation
+  - Hash Table Existence
   topics:
-  - bit-manipulation
+  - hash-table-existence
   time: O(1)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 再練習
   note: '> **int b = r / 3 * 3 + c / 3;**<br>'
+  official_solution: synced
   attempts:
   - date: '2026-10-04'
     result: 錯
@@ -23,5 +24,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-10-18'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
