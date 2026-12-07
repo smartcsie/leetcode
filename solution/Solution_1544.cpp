@@ -14,11 +14,12 @@
 class Solution {
 public:
     string makeGood(string s) {
-        string ans;
+        int top = 0;
         for(const char& c : s) {
-            if(!ans.empty() && abs(c - ans.back()) == 32) ans.pop_back();
-            else ans.push_back(c);
+            if(top > 0 && abs(c - s[top - 1]) == 32) top--;
+            else s[top++] = c;
         }
-        return ans;
+        s.resize(top);
+        return s;
     }
 };

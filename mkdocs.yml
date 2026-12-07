@@ -116,6 +116,7 @@ nav:
       - linked-list: topics/linked-list.md
       - linked-list-circular: topics/linked-list-circular.md
   - 📚 Stack:
+      - stack-parentheses: topics/stack-parentheses.md
       - stack: topics/stack.md
       - monotonic-stack: topics/monotonic-stack.md
       - stack-adjacent-removal: topics/stack-adjacent-removal.md
