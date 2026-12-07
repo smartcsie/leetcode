@@ -4,11 +4,9 @@
 
 目前沒有標記為生疏的解法。
 
-## 🟠 再練習（1）
+## 🟠 再練習（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 3750 | [Minimum Number of Flips to Reverse Binary String](https://leetcode.com/problems/minimum-number-of-flips-to-reverse-binary-string/) | 🟢 E | Hamming Distance | [C++](../problems/3750.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
+目前沒有標記為再練習的解法。
 
 ## 🟣 易忘（1）
 
@@ -20,9 +18,10 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（2）
+## 🟢 熟悉（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance) | 🟢 E | Bit Manipulation | [C++](../problems/0461.md) | O(K) | O(1) | 🌟 優於官方解答 |
 | 2220 | [Minimum Bit Flips to Convert Number](https://leetcode.com/problems/minimum-bit-flips-to-convert-number) | 🟢 E | Hamming Distance | [C++](../problems/2220.md) | O(log(max(START,GOAL))) | O(1) | 🌟 優於官方解答 |
+| 3750 | [Minimum Number of Flips to Reverse Binary String](https://leetcode.com/problems/minimum-number-of-flips-to-reverse-binary-string/) | 🟢 E | Hamming Distance | [C++](../problems/3750.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
