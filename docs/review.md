@@ -527,7 +527,7 @@
 | 🟣 易忘 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | 🟢 E | Stack | [C++](problems/1047.md) | O(N) | O(N) |  |
 | 🔵 鞏固中 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | 🟡 M | Stack | [C++](problems/0150.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | 🟡 M | Stack | [C++](problems/0921.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 🔵 鞏固中 | 3174 | [Clear Digits](https://leetcode.com/problems/clear-digits/) | 🟢 E | Stack | [C++](problems/3174.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 3174 | [Clear Digits](https://leetcode.com/problems/clear-digits/) | 🟢 E | Stack Adjacent Removal | [C++](problems/3174.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-priority-queue"></a>
 #### 📚 Priority Queue（7）
@@ -990,7 +990,7 @@
 | [sorting-implementation](topics/sorting-implementation.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [sorting-radix-sort](topics/sorting-radix-sort.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [sql](topics/sql.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [stack](topics/stack.md) | 4 | 3 | 1 | 3 | 5 | 0 | 16 |
+| [stack](topics/stack.md) | 4 | 3 | 1 | 2 | 5 | 0 | 15 |
 | [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
 | [string](topics/string.md) | 13 | 4 | 1 | 0 | 20 | 0 | 38 |
 | [string-character-classification](topics/string-character-classification.md) | 3 | 4 | 0 | 0 | 23 | 0 | 30 |
