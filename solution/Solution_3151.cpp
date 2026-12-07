@@ -10,11 +10,9 @@
 class Solution {
 public:
     bool isArraySpecial(vector<int>& nums) {
-        if(nums.size() == 1) return true;
-        bool odd = nums[0] & 1;
         for(int i = 1; i < nums.size(); i++) {
-            odd = !odd;
-            if((nums[i] & 1) != odd) return false;
+            if((nums[i - 1] & 1) == (nums[i] & 1)) 
+                return false; 
         }
         return true;
     }

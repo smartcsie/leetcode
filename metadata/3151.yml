@@ -6,18 +6,22 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Bit Manipulation
-  - Bit Manipulation
   topics:
   - bit-manipulation
   time: O(N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-07'
   note: '> **element size = 1 直接 return true**<br>
 
     > **直接檢查相鄰兩數是否一個even一個odd**<br>
 
     > **檢查方式 兩數互斥或再&1一定是1**<br>'
+  official_solution: synced
   attempts:
   - date: '2026-09-17'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
