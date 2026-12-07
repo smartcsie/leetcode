@@ -38,7 +38,7 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（22）
+## 🟢 熟悉（21）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,7 +57,6 @@
 | 2042 | [Check if Numbers Are Ascending in a Sentence](https://leetcode.com/problems/check-if-numbers-are-ascending-in-a-sentence) | 🟢 E | String | [C++](../problems/2042.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2114 | [Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences) | 🟢 E | String | [C++](../problems/2114.md) | O(N\*M) | O(1) | ❌ 官方沒有解答 |
 | 2264 | [Largest 3-Same-Digit Number in String](https://leetcode.com/problems/largest-3-same-digit-number-in-string/) | 🟢 E | String | [C++](../problems/2264.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 2390 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string) | 🟡 M | String | [C++](../problems/2390.md) | O(n) | O(1) | 🌟 優於官方解答 |
 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words) | 🟢 E | String | [C++](../problems/2828.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2937 | [Make Three Strings Equal](https://leetcode.com/problems/make-three-strings-equal/) | 🟢 E | String | [C++](../problems/2937.md) | O(min(L1,L2,L3)) | O(1) | ❌ 官方沒有解答 |
 | 2942 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character/) | 🟢 E | String | [C++](../problems/2942.md) | O(N\*L) | O(1) | ✅ 已同步官方解答 |

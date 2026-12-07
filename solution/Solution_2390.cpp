@@ -21,12 +21,11 @@ class Solution {
 public:
     string removeStars(string s) {
         int top = 0;
-        for(char c : s) {
-            if(top > 0 && c == '*') {
-                top--;
-            }
+        for(const char& c : s) {
+            if(c == '*') top--;
             else s[top++] = c;
         }
-        return s.substr(0, top);
+        s.resize(top);
+        return s;
     }
 };
