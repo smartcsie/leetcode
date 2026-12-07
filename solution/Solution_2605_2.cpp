@@ -38,11 +38,11 @@ public:
         bitset<10> bits1, bits2;
         for(const int& x : nums1) bits1.set(x);
         for(const int& x : nums2) bits2.set(x);
-        int mn1 = 10, mn2= 10;
+        int mn1 = 0, mn2= 0;
         for(int i = 1; i <= 9; i++) {
             if(bits1.test(i) && bits2.test(i)) return i;
-            if(mn1 == 10 && bits1.test(i)) mn1 = i;
-            if(mn2 == 10 && bits2.test(i)) mn2 = i;
+            if(mn1 == 0 && bits1.test(i)) mn1 = i;
+            if(mn2 == 0 && bits2.test(i)) mn2 = i;
         }
         return min(mn1 * 10 + mn2, mn2 * 10 + mn1);
     }

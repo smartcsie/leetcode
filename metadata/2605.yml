@@ -10,7 +10,8 @@ solutions:
   - bit-manipulation-mask
   time: O(1)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-07'
   note: '> [Form Smallest Number From Two Digit Arrays](https://leetcode.com/problems/form-smallest-number-from-two-digit-arrays/)
     <br>
 
@@ -66,6 +67,9 @@ solutions:
   - date: '2026-11-11'
     result: 對
     reason: null
+  - date: '2026-12-07'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: __builtin_ctz
 - file: Solution_2605_2.cpp
@@ -76,7 +80,8 @@ solutions:
   - bit-manipulation-mask
   time: O(1)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-07'
   official_solution: no-solution
   attempts:
   - date: '2026-09-17'
@@ -95,5 +100,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-11'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
