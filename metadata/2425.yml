@@ -10,7 +10,8 @@ solutions:
   - bit-manipulation-xor
   time: O(N+M)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-07'
   note: '> **如果nums1 size是奇數，把所有nums2的element xor到 ans**<br>
 
     > **如果nums2 size是奇數，把所有nums1的element xor到 ans**<br>
@@ -25,5 +26,8 @@ solutions:
     result: 錯
     reason: 批次補紀錄：目前標記為「易忘」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-11-11'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
