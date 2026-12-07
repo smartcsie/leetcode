@@ -1,0 +1,20 @@
+number: 2696
+title: Minimum String Length After Removing Substrings
+url: https://leetcode.com/problems/minimum-string-length-after-removing-substrings/
+solutions:
+- file: Solution_2696.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Stack Adjacent Removal
+  topics:
+  - stack-adjacent-removal
+  time: O(N)
+  space: O(1)
+  familiarity: 鞏固中
+  official_solution: synced
+  tricks:
+  - in-place stack（寫入指標 top）
+  attempts:
+  - date: '2026-12-07'
+    result: 對
+    reason: null
