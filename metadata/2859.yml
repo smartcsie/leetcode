@@ -6,16 +6,19 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Bit Manipulation
-  - Built-in Function
   topics:
   - bit-manipulation
   time: O(N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-07'
+  official_solution: no-solution
   tricks:
   - __builtin_popcount
   attempts:
   - date: '2026-09-17'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-07'
+    result: 對
+    reason: null
