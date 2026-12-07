@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 998 題　🔴 生疏：526 題　🟠 再練習：94 題　🟣 易忘：54 題　🔵 鞏固中：12 題　🟢 熟練：312 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 998 題　🔴 生疏：525 題　🟠 再練習：94 題　🟣 易忘：54 題　🔵 鞏固中：12 題　🟢 熟練：313 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 754 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
+目前共有 753 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（54）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（60）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（21）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（39）](#review-hash-table)　[📚 Stack（18）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（60）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（21）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（39）](#review-hash-table)　[📚 Stack（18）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -119,7 +119,7 @@
 | 🔵 鞏固中 | 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | 🟢 E | Math | [C++](problems/2894.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-bit-manipulation"></a>
-#### 📊 Bit Manipulation（54）
+#### 📊 Bit Manipulation（53）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -150,7 +150,6 @@
 | 🔴 生疏 | 2419 | [Longest Subarray With Maximum Bitwise AND](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/) | 🟡 M | Bit Manipulation And, Greedy, Array | [C++](problems/2419.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2425 | [Bitwise XOR of All Pairings](https://leetcode.com/problems/bitwise-xor-of-all-pairings/) | 🟡 M | Bit Manipulation Xor | [C++](problems/2425.md) | O(N+M) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 2429 | [Minimize XOR](https://leetcode.com/problems/minimize-xor/) | 🟡 M | Bit Manipulation, Greedy | [C++](problems/2429.md) | O(1) | O(1) |  |
-| 🔴 生疏 | 2433 | [Find The Original Array of Prefix Xor](https://leetcode.com/problems/find-the-original-array-of-prefix-xor/) | 🟡 M | Bit Manipulation Xor, Prefix XOR Inverse | [C++](problems/2433.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 2605 | [Form Smallest Number From Two Digit Arrays](https://leetcode.com/problems/form-smallest-number-from-two-digit-arrays/) | 🟢 E | Bit Manipulation Mask | [C++](problems/2605.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2605 | [Form Smallest Number From Two Digit Arrays](https://leetcode.com/problems/form-smallest-number-from-two-digit-arrays/) | 🟢 E | Bit Manipulation Mask | [C++](problems/2605.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2859 | [Sum of Values at Indices With K Set Bits](https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/) | 🟢 E | Bit Manipulation, Built-in Function | [C++](problems/2859.md) | O(N) | O(1) | ❌ 官方沒有解答 |
@@ -925,7 +924,7 @@
 | [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 1 | 1 | 1 | 2 | 0 | 7 |
 | [bit-manipulation-mask](topics/bit-manipulation-mask.md) | 1 | 0 | 2 | 0 | 0 | 0 | 3 |
 | [bit-manipulation-or](topics/bit-manipulation-or.md) | 3 | 0 | 3 | 0 | 3 | 0 | 9 |
-| [bit-manipulation-xor](topics/bit-manipulation-xor.md) | 7 | 0 | 2 | 0 | 9 | 0 | 18 |
+| [bit-manipulation-xor](topics/bit-manipulation-xor.md) | 6 | 0 | 2 | 0 | 10 | 0 | 18 |
 | [design](topics/design.md) | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | [dp-bitmask](topics/dp-bitmask.md) | 7 | 0 | 0 | 0 | 0 | 0 | 7 |
 | [dp-digit](topics/dp-digit.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
