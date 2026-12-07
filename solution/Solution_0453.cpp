@@ -17,15 +17,17 @@
  *    - 再掃描一次陣列，把每個元素與 minVal 的差值 (num - minVal) 加總，
  *      總和即為最終答案（把每個元素都拉到跟最小值一樣所需要的總操作次數）。
  */
+
 class Solution {
 public:
     int minMoves(vector<int>& nums) {
-        int n = nums.size();
-        int sum = 0, mn = INT_MAX;
+        long sum = 0;
+        int n = 0,  mn = INT_MAX;
         for(const int& x : nums) {
             sum += x;
-            mn = min(mn, x);
+            mn = min(mn,x);
+            n++;
         }
-        return sum - n * mn;
+        return static_cast<int>(sum - 1L * n * mn);
     }
 };

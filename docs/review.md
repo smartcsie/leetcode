@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 998 題　🔴 生疏：513 題　🟠 再練習：93 題　🟣 易忘：59 題　🔵 鞏固中：15 題　🟢 熟練：318 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 998 題　🔴 生疏：512 題　🟠 再練習：93 題　🟣 易忘：59 題　🔵 鞏固中：16 題　🟢 熟練：318 題　⚪ 未標記：0 題
 
 ---
 
@@ -758,7 +758,6 @@
 | 🔴 生疏 | 406 | [Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/) | 🟡 M | Greedy Sorting Decision | [C++](problems/0406.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | 🔴 H | Greedy Optimal Partitioning | [C++](problems/0410.md) | O(N log(sum(nums))) | O(1) |  |
 | 🔴 生疏 | 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | 🟡 M | Greedy Interval Scheduling | [C++](problems/0452.md) | O(N log N) | O(1) |  |
-| 🔴 生疏 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | 🟢 E | Greedy Parity Contribution | [C++](problems/0453.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | 🟢 E | Greedy Fractional Knapsack | [C++](problems/0455.md) | O(N log N) | O(1) |  |
 | 🔴 生疏 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | 🟡 M | Greedy Sorting Decision | [C++](problems/0462.md) | O(N log N) | O(1) |  |
 | 🔴 生疏 | 502 | [IPO](https://leetcode.com/problems/ipo/) | 🔴 H | Greedy Job Sequencing | [C++](problems/0502.md) | O(N log N) | O(N) |  |
@@ -812,6 +811,7 @@
 | 🔴 生疏 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | 🟡 M | Greedy Sorting Decision | [C++](problems/3727.md) | O(nlogn) | O(1) |  |
 | 🟣 易忘 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Greedy Priority Queue | [C++](problems/1753.md) | O((a+b+c) log 3) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 3014 | [Minimum Number of Pushes to Type Word I](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/) | 🟡 M | Greedy | [C++](problems/3014.md) | O(n) | O(1) | ⏳ 尚未同步 |
+| 🔵 鞏固中 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | 🟢 E | Greedy Parity Contribution | [C++](problems/0453.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-backtracking"></a>
 #### 🔢 Backtracking（31）
@@ -950,7 +950,7 @@
 | [greedy-interval-scheduling](topics/greedy-interval-scheduling.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [greedy-job-sequencing](topics/greedy-job-sequencing.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [greedy-optimal-partitioning](topics/greedy-optimal-partitioning.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [greedy-parity-contribution](topics/greedy-parity-contribution.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [greedy-parity-contribution](topics/greedy-parity-contribution.md) | 1 | 0 | 0 | 1 | 0 | 0 | 2 |
 | [greedy-prefix-suffix](topics/greedy-prefix-suffix.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [greedy-priority-queue](topics/greedy-priority-queue.md) | 3 | 0 | 1 | 0 | 0 | 0 | 4 |
 | [greedy-selection-constraints](topics/greedy-selection-constraints.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |

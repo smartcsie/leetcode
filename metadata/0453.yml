@@ -10,8 +10,13 @@ solutions:
   - greedy-parity-contribution
   time: O(N)
   space: O(1)
-  familiarity: 生疏
-  note: '> **每個數減去最小數的總和**<br>'
+  familiarity: 鞏固中
+  note: '> **每個數減去最小數的總和**<br>
+
+    > **測資有overflow*<br>'
+  official_solution: synced
+  tricks:
+  - overflow handle
   attempts:
   - date: '2026-10-04'
     result: 錯
@@ -20,5 +25,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-10-25'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
