@@ -47,6 +47,9 @@ solutions:
   - date: '2026-12-07'
     result: 對
     reason: null
+  - date: '2026-12-07'
+    result: 對
+    reason: null
 - file: Solution_2133_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -55,7 +58,7 @@ solutions:
   - array-negative-marking
   time: O(N²)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 易忘
   is_best: true
   official_solution: no-solution
   attempts:
@@ -89,17 +92,21 @@ solutions:
   - date: '2026-12-07'
     result: 對
     reason: null
+  - date: '2026-12-07'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: 2D Negative Marking
 - file: Solution_2133_2.cpp
   difficulty: 🟢 Easy
   tags:
-  - Array Negative Marking
+  - Bit Manipulation
   topics:
-  - array-negative-marking
+  - bit-manipulation
   time: O(N²)
   space: O(N)
-  familiarity: 易忘
+  familiarity: 熟練
+  mastered_date: '2026-12-07'
   official_solution: no-solution
   attempts:
   - date: '2026-10-16'
@@ -117,5 +124,7 @@ solutions:
   - date: '2026-12-07'
     result: 對
     reason: null
+  - date: '2026-12-07'
+    result: 對
+    reason: null
   is_representative: true
-  representative_tag: Negative Marking Two Dimension

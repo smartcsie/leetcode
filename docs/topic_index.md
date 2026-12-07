@@ -85,6 +85,7 @@
 | 461 | 👑 **__builtin_popcount**<br>[Hamming Distance](https://leetcode.com/problems/hamming-distance) | 🟢 E | Bit Manipulation | [C++](problems/0461.md) | O(K) | O(1) |
 | 461 | 👑 **Hamming Distance**<br>[Hamming Distance](https://leetcode.com/problems/hamming-distance) | 🟢 E | Bit Manipulation Xor | [C++](problems/0461.md) | O(N) | O(1) |
 | 476 | 👑 **__builtin_clz**<br>[Number Complement](https://leetcode.com/problems/number-complement) | 🟢 E | Bit Manipulation | [C++](problems/0476.md) | O(1) | O(1) |
+| 2133 | 👑<br>[Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers) | 🟢 E | Bit Manipulation | [C++](problems/2133.md) | O(N²) | O(N) |
 | 2206 | 👑 **Number Frequency is Even**<br>[Divide Array Into Equal Pairs](https://leetcode.com/problems/divide-array-into-equal-pairs) | 🟢 E | Bit Manipulation, Hash Table, Counting | [C++](problems/2206.md) | O(N) | O(1) |
 | 2235 | 👑 **Add Two Integers By Shift**<br>[Add Two Integers](https://leetcode.com/problems/add-two-integers) | 🟢 E | Bit Manipulation | [C++](problems/2235.md) | O(1) | O(1) |
 | 2317 | 👑 **Accumulate OR**<br>[Maximum XOR After Operations](https://leetcode.com/problems/maximum-xor-after-operations) | 🟡 M | Bit Manipulation Or | [C++](problems/2317.md) | O(N) | O(1) |
@@ -119,7 +120,6 @@
 | 2022 | 👑 **1D 2D transform**<br>[Convert 1D Array Into 2D Array](https://leetcode.com/problems/convert-1d-array-into-2d-array) | 🟢 E | 2d Array | [C++](problems/2022.md) | O(M\*N) | O(1) |
 | 2089 | 👑 **vector iota**<br>[Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | 🟢 E | Array Linear Scan | [C++](problems/2089.md) | O(N) | O(1) |
 | 2133 | 👑 **2D Negative Marking**<br>[Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers) | 🟢 E | Array Negative Marking | [C++](problems/2133.md) | O(N²) | O(1) |
-| 2133 | 👑 **Negative Marking Two Dimension**<br>[Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers) | 🟢 E | Array Negative Marking | [C++](problems/2133.md) | O(N²) | O(N) |
 | 2923 | 👑 **Vector Count**<br>[Find Champion I](https://leetcode.com/problems/find-champion-i/) | 🟢 E | 2d Array | [C++](problems/2923.md) | O(N²) | O(1) |
 | 3084 | 👑 **Direct Frequency Counting**<br>[Count Substrings...](https://leetcode.com/problems/count-substrings-starting-and-ending-with-given-character/) | 🟢 E | Array Continuous Counting | [C++](problems/3084.md) | O(N) | O(1) |
 | 3512 | 👑 **Accumulate Sum**<br>[Minimum Operations to Make Array Sum Divisible by K](https://leetcode.com/problems/minimum-operations-to-make-array-sum-divisible-by-k/) | 🟢 E | Array Linear Scan | [C++](problems/3512.md) | O(N) | O(1) |
