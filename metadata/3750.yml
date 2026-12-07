@@ -10,8 +10,7 @@ solutions:
   - hamming-distance
   time: O(logN)
   space: O(1)
-  familiarity: 熟練
-  mastered_date: '2026-12-07'
+  familiarity: 鞏固中
   note: '> **先求n的reverse，取n和r的Hamming Distance**<br>'
   official_solution: no-solution
   attempts:
@@ -25,6 +24,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-20'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
   - date: '2026-12-07'
