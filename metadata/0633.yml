@@ -6,12 +6,12 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Two Pointers Opposite
-  - Two Pointers
   topics:
   - two-pointers-opposite
   time: O(√C)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 鞏固中
+  official_solution: synced
   attempts:
   - date: '2026-09-29'
     result: 對
@@ -23,6 +23,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-04'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
   is_representative: true

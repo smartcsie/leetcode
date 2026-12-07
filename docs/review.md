@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 998 題　🔴 生疏：514 題　🟠 再練習：93 題　🟣 易忘：59 題　🔵 鞏固中：14 題　🟢 熟練：318 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 998 題　🔴 生疏：513 題　🟠 再練習：93 題　🟣 易忘：59 題　🔵 鞏固中：15 題　🟢 熟練：318 題　⚪ 未標記：0 題
 
 ---
 
@@ -446,7 +446,6 @@
 | 🔴 生疏 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | 🟡 M | Two Pointers | [C++](problems/0443.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 541 | [Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | 🟢 E | Two Pointers Same | [C++](problems/0541.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 611 | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | 🟡 M | Two Pointers Opposite | [C++](problems/0611.md) | O(N²) | O(1) |  |
-| 🔴 生疏 | 633 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡 M | Two Pointers Opposite, Two Pointers | [C++](problems/0633.md) | O(√C) | O(1) |  |
 | 🔴 生疏 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 M | Two Pointers Center Expansion, DP | [C++](problems/0647.md) | O(N²) | O(N²) |  |
 | 🔴 生疏 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | 🟢 E | Two Pointers Opposite | [C++](problems/0680.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 777 | [Swap Adjacent in LR String](https://leetcode.com/problems/swap-adjacent-in-lr-string/) | 🟡 M | Two Pointers Same, Two Pointers | [C++](problems/0777.md) | O(N) | O(1) | ❌ 官方沒有解答 |
@@ -458,6 +457,7 @@
 | 🟣 易忘 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M | Fast Slow Pointers | [C++](problems/0287.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | 🟢 E | Two Pointers Opposite | [C++](problems/0125.md) | O(N) | O(1) |  |
 | 🔵 鞏固中 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 E | Two Pointers Same | [C++](problems/0392.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 633 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡 M | Two Pointers Opposite | [C++](problems/0633.md) | O(√C) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-hash-table"></a>
 #### 🔑 Hash Table（40）
@@ -1007,7 +1007,7 @@
 | [tree-traversal](topics/tree-traversal.md) | 2 | 0 | 2 | 0 | 3 | 0 | 7 |
 | [trie](topics/trie.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [two-pointers-center-expansion](topics/two-pointers-center-expansion.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [two-pointers-opposite](topics/two-pointers-opposite.md) | 7 | 4 | 0 | 1 | 4 | 0 | 16 |
+| [two-pointers-opposite](topics/two-pointers-opposite.md) | 6 | 4 | 0 | 2 | 4 | 0 | 16 |
 | [two-pointers-other](topics/two-pointers-other.md) | 0 | 2 | 0 | 0 | 0 | 0 | 2 |
 | [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 2 | 0 | 0 | 1 | 0 | 3 |
 | [two-pointers-same](topics/two-pointers-same.md) | 11 | 5 | 1 | 0 | 4 | 0 | 21 |
