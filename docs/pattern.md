@@ -248,7 +248,7 @@ vector<int> levelOrder(TreeNode *root) {
     vector<int> vec;
     while (!q.empty()) {
         // 每一個level 開始
-	      for(int = q.size() - 1; i >=0; i--) {
+	      for(int i = q.size() - 1; i >= 0; i--) {
             TreeNode *node = q.front();
             q.pop();              
             vec.push_back(node->val); 
@@ -265,8 +265,8 @@ vector<int> levelOrder(TreeNode *root) {
 ```cpp
 unordered_set<int> getPrimeFactor(int n) {
     unordered_set<int> fators;
-    for(int p = 2; p * p <= n; x++) {
-        while(n % x == 0) {
+    for(int p = 2; p * p <= n; p++) {
+        while(n % p == 0) {
             fators.insert(p);
             n /= p;
         }
@@ -303,14 +303,13 @@ std::vector<int> getPrimeFactors(long long n) {
 
 ```cpp
 vector<bool> getPrimes(int n) {
-    bitset<n + 1> isPrime;
-    isPrime.set();
-    isPrime.reset(0);
-    isPrime.reset(1);
-    for(int p = 2; p *p <= n; p++) {
+    vector<bool> isPrime(n + 1, true);
+    isPrime[0] = false;
+    if (n >= 1) isPrime[1] = false;
+    for(int p = 2; p * p <= n; p++) {
         if(isPrime[p]) {
-            for(int i = p*p; i <= n; i += p) {
-                isPrime.reset(i);;
+            for(int i = p * p; i <= n; i += p) {
+                isPrime[i] = false;
             }
         }
     }
@@ -352,8 +351,8 @@ bool isPrime(int n) {
 
 ```cpp
 static bool isVowel(char c) {
-    int lower = c | 0x20;
-    return (0x104111 >> (c - 'a')) & 1;
+    unsigned d = (c | 0x20) - 'a';             // 轉小寫後的字母序號
+    return d < 26 && ((0x104111 >> d) & 1);    // bit 0,4,8,14,20 = a,e,i,o,u
 }
 ```
 

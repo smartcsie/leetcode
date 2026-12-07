@@ -21,7 +21,7 @@ vector<int> levelOrder(TreeNode *root) {
     vector<int> vec;
     while (!q.empty()) {
         // 每一個level 開始
-	      for(int = q.size() - 1; i >=0; i--) {
+	      for(int i = q.size() - 1; i >= 0; i--) {
             TreeNode *node = q.front();
             q.pop();              
             vec.push_back(node->val); 

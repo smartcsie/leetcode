@@ -1,7 +1,7 @@
 unordered_set<int> getPrimeFactor(int n) {
     unordered_set<int> fators;
-    for(int p = 2; p * p <= n; x++) {
-        while(n % x == 0) {
+    for(int p = 2; p * p <= n; p++) {
+        while(n % p == 0) {
             fators.insert(p);
             n /= p;
         }
