@@ -42,19 +42,21 @@
 class Solution {
 public:
     bool checkValid(vector<vector<int>>& matrix) {
-        int n = matrix.size();
+        const int n = matrix.size();
         for(int i = 0; i < n; i++) {
             for(int j = 0; j < n; j++) {
                 int idx = abs(matrix[i][j]) - 1;
                 if(matrix[i][idx] < 0) return false;
-                matrix[i][idx] *= -1;
+                matrix[i][idx] = -matrix[i][idx];
             }
         }
+        for(auto& row : matrix)                           
+            for(int& x : row) x = abs(x);
         for(int i = 0; i < n; i++) {
             for(int j = 0; j < n; j++) {
                 int idx = abs(matrix[j][i]) - 1;
-                if(matrix[idx][i] > 0) return false;
-                matrix[idx][i] *= -1;
+                if(matrix[idx][i] < 0) return false;
+                matrix[idx][i] = -matrix[idx][i];
             }
         }
         return true;
