@@ -118,6 +118,7 @@ nav:
   - 📚 Stack:
       - stack: topics/stack.md
       - monotonic-stack: topics/monotonic-stack.md
+      - stack-adjacent-removal: topics/stack-adjacent-removal.md
   - 📚 Queue:
       - monotonic-queue: topics/monotonic-queue.md
       - queue: topics/queue.md
