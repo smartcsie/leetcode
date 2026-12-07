@@ -10,7 +10,8 @@ solutions:
   - bit-manipulation
   time: O(1)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 易忘
+  official_solution: synced
   tricks:
   - Format
   attempts:
@@ -21,5 +22,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-10-22'
+    result: 對
+    reason: null
+  - date: '2026-12-07'
     result: 對
     reason: null
