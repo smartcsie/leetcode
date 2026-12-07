@@ -15,15 +15,16 @@
  * 3. 判斷結果：
  * - 如果 i 最終移動到了 s 的末尾 (i == s.length())，代表 s 的所有字元都在 t 中按順序出現了。
  */
+
 class Solution {
 public:
     bool isSubsequence(string s, string t) {
         if(s.empty()) return true;
         int idx = 0;
-        for(const char c : t) {
-            if(c == s[idx]) idx++;
-            if(idx == s.size()) return true;
+        int n = s.size();
+        for(const char& c : t) {
+            if(idx < n && s[idx] == c) idx++;
         }
-        return false;
+        return idx == n;
     }
 };
