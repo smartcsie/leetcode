@@ -15,10 +15,11 @@ public:
     vector<int> rowAndMaximumOnes(vector<vector<int>>& mat) {
         vector<int> ans(2, -1);
         for(int i = 0; i < mat.size(); i++) {
-            int sum = accumulate(mat[i].begin(), mat[i].end(), 0);
-            if(sum > ans[1]) {
-                ans[0] = i;
-                ans[1] = sum;
+            int sum = 0;
+            for(int x : mat[i]) sum += x;
+            if(sum > ans.back()) {
+                ans.back() = sum;
+                ans.front() = i;
             }
         }
         return ans;

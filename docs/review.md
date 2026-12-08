@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：506 題　🟠 再練習：95 題　🟣 易忘：59 題　🔵 鞏固中：23 題　🟢 熟練：316 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：506 題　🟠 再練習：94 題　🟣 易忘：59 題　🔵 鞏固中：24 題　🟢 熟練：316 題　⚪ 未標記：0 題
 
 ---
 
@@ -223,7 +223,6 @@
 | 🟠 再練習 | 2210 | [Count Hills and Valleys in an Array](https://leetcode.com/problems/count-hills-and-valleys-in-an-array/) | 🟢 E | Array Continuous Counting | [C++](problems/2210.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2559 | [Count Vowel Strings in Ranges](https://leetcode.com/problems/count-vowel-strings-in-ranges) | 🟡 M | Array Prefix Sum | [C++](problems/2559.md) | O(N+Q) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2574 | [Left and Right Sum Differences](https://leetcode.com/problems/left-and-right-sum-differences/) | 🟢 E | Array Prefix Sum | [C++](problems/2574.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 2643 | [Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/) | 🟢 E | Array Linear Scan | [C++](problems/2643.md) | O(M\*N) | O(1) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2670 | [Find the Distinct Difference Array](https://leetcode.com/problems/find-the-distinct-difference-array/) | 🟢 E | Array Suffix Sum | [C++](problems/2670.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2965 | [Find Missing and Repeated Values](https://leetcode.com/problems/find-missing-and-repeated-values/) | 🟢 E | Array Negative Marking | [C++](problems/2965.md) | O(n²) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 3417 | [Zigzag Grid Traversal With Skip](https://leetcode.com/problems/zigzag-grid-traversal-with-skip/) | 🟢 E | 2d Array | [C++](problems/3417.md) | O(M\*N) | O(M\*N) | ❌ 官方沒有解答 |
@@ -273,6 +272,7 @@
 | 🟣 易忘 | 2133 | [Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers) | 🟢 E | Array Negative Marking | [C++](problems/2133.md) | O(N²) | O(1) | ❌ 官方沒有解答 |
 | 🔵 鞏固中 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | 🟡 M | 2d Array | [C++](problems/0073.md) | O(M\*N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | 🟢 E | Array | [C++](problems/0997.md) | O(n + T) | O(n) |  |
+| 🔵 鞏固中 | 2643 | [Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/) | 🟢 E | Array Linear Scan | [C++](problems/2643.md) | O(M\*N) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-tree"></a>
 #### 🌳 Tree（60）
@@ -899,7 +899,7 @@
 | [array-continuous-counting](topics/array-continuous-counting.md) | 6 | 1 | 0 | 0 | 8 | 0 | 15 |
 | [array-difference-array](topics/array-difference-array.md) | 0 | 0 | 0 | 0 | 3 | 0 | 3 |
 | [array-interval](topics/array-interval.md) | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| [array-linear-scan](topics/array-linear-scan.md) | 5 | 2 | 0 | 0 | 17 | 0 | 24 |
+| [array-linear-scan](topics/array-linear-scan.md) | 5 | 1 | 0 | 1 | 17 | 0 | 24 |
 | [array-min-max](topics/array-min-max.md) | 1 | 1 | 0 | 0 | 6 | 0 | 8 |
 | [array-negative-marking](topics/array-negative-marking.md) | 1 | 1 | 2 | 0 | 3 | 0 | 7 |
 | [array-prefix-sum](topics/array-prefix-sum.md) | 14 | 2 | 1 | 0 | 2 | 0 | 19 |
