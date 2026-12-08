@@ -10,7 +10,9 @@ solutions:
   - two-pointers-same
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 再練習
+  is_best: true
+  official_solution: better
   attempts:
   - date: '2026-10-03'
     result: 對
@@ -19,6 +21,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-04'
+    result: 對
+    reason: null
+  - date: '2026-12-08'
     result: 對
     reason: null
 - file: Solution_0151_1.cpp
@@ -31,6 +36,7 @@ solutions:
   space: O(1)
   familiarity: 生疏
   is_best: true
+  official_solution: null
   related:
   - 557
   attempts:
@@ -41,6 +47,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-04'
+    result: 對
+    reason: null
+  - date: '2026-12-08'
     result: 對
     reason: null
   is_representative: true

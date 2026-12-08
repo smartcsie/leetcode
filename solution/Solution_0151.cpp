@@ -11,26 +11,22 @@
  * 2. 使用 vector 儲存單字後，利用反向迭代器 (reverse_iterator) 拼接，減少迴圈中手動檢查空格的邏輯。
  */
 
-#include <sstream>
-#include <vector>
-#include <string>
-
 class Solution {
 public:
     string reverseWords(string s) {
-        istringstream iss(s);
-        string word;
-        string ans;
-        vector<string> words;
-        while(iss >> word) {
-            words.push_back(word);
+        while(!s.empty() && s.back() == ' ') s.pop_back();
+        reverse(s.begin(), s.end());
+        while(s.back() == ' ') s.pop_back();
+        s.erase(unique(s.begin(), s.end(), [](char a, char b) {
+            return a == b && a == ' ';
+        }), s.end());
+        int n = s.size();
+        for(int i  = 0, start = 0; i <= n; i++) {
+            if(i == n || s[i] == ' ') {
+                reverse(s.begin() + start, s.begin() + i);
+                start = i + 1;
+            }
         }
-        reverse(words.begin(), words.end());
-        for(const string word : words) {
-            ans += word;
-            ans.push_back(' ');
-        }
-        ans.pop_back();
-        return ans;
+        return s;
     }
 };
