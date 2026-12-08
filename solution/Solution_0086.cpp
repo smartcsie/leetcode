@@ -15,26 +15,24 @@
 class Solution {
 public:
     ListNode* partition(ListNode* head, int x) {
-        // 使用虛擬節點簡化邊界處理
-        ListNode leftDummy(0), rightDummy(0);
-        ListNode *lTail = &leftDummy, *rTail = &rightDummy;
+        ListNode* frontHead = new ListNode(0);
+        ListNode* backHead = new ListNode(0);
+        ListNode* front = frontHead;
+        ListNode* back = backHead;
 
-        while (head) {
-            if (head->val < x) {
-                lTail->next = head;
-                lTail = lTail->next;
+        ListNode* cur = head;
+        while(cur) {
+            if(cur->val < x) {
+                front->next = cur;
+                front = front->next;
             } else {
-                rTail->next = head;
-                rTail = rTail->next;
+                back->next = cur;
+                back = back->next;
             }
-            head = head->next;
+            cur = cur->next;
         }
-
-        // 合併兩個鏈結串列
-        lTail->next = rightDummy.next;
-        // 重要：必須將右側串列尾端指向空，避免產生循環鏈結 (Cycle)
-        rTail->next = nullptr;
-        
-        return leftDummy.next;
+        back->next = nullptr;                 
+        front->next = backHead->next;            
+        return frontHead->next;
     }
 };

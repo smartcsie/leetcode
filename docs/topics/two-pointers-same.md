@@ -1,12 +1,11 @@
 # two-pointers-same
 
-## 🔴 生疏（12）
+## 🔴 生疏（11）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H | Two Pointers Same | [C++](../problems/0004.md) | O(log(M+N)) | O(1) |  |
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 M | Array, Two Pointers | [C++](../problems/0031.md) | O(N) | O(1) |  |
-| 86 | [Partition List](https://leetcode.com/problems/partition-list/) | 🟡 M | Linked List, Two Pointers | [C++](../problems/0086.md) | O(N) | O(1) |  |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 M | Two Pointers Same | [C++](../problems/0151.md) | O(N) | O(N) |  |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 M | Two Pointers Same | [C++](../problems/0151.md) | O(N) | O(1) |  |
 | 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges) | 🟢 E | Array, Two Pointers | [C++](../problems/0228.md) | O(N) | O(1) |  |
@@ -17,10 +16,11 @@
 | 1089 | [Duplicate Zeros](https://leetcode.com/problems/duplicate-zeros) | 🟢 E | Array, Two Pointers | [C++](../problems/1089.md) | O(N) | O(1) |  |
 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same, Two Pointers | [C++](../problems/2109.md) | O(N+M) | O(N+M) |  |
 
-## 🟠 再練習（5）
+## 🟠 再練習（6）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 86 | [Partition List](https://leetcode.com/problems/partition-list/) | 🟡 M | Linked List | [C++](../problems/0086.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | 🟡 M | Two Pointers Same | [C++](../problems/0328.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1957 | [Delete Characters...](https://leetcode.com/problems/delete-characters-to-make-fancy-string/) | 🟢 E | Two Pointers Same | [C++](../problems/1957.md) | O(n) | O(1) | ✅ 已同步官方解答 |
 | 2570 | [Merge Two 2D Arrays by Summing Values](https://leetcode.com/problems/merge-two-2d-arrays-by-summing-values/) | 🟢 E | Two Pointers Same | [C++](../problems/2570.md) | O(m + n) | O(1) | ✅ 已同步官方解答 |
