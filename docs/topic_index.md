@@ -170,7 +170,6 @@
 | 27 | 👑 **Fast Slow Pointer With Replace**<br>[Remove Element](https://leetcode.com/problems/remove-element/) | 🟢 E | Fast Slow Pointers | [C++](problems/0027.md) | O(N) | O(1) |
 | 75 | 👑 **Dutch National Flag Problem**<br>[Sort Colors](https://leetcode.com/problems/sort-colors) | 🟡 M | Two Pointers Partition | [C++](problems/0075.md) | O(N) | O(1) |
 | 141 | 👑 **Floyd's Cycle Finding Algorithm**<br>[Linked List Cycle](https://leetcode.com/problems/linked-list-cycle) | 🟢 E | Fast Slow Pointers | [C++](problems/0141.md) | O(N) | O(1) |
-| 151 | 👑 **String reverse**<br>[Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 M | Two Pointers Same | [C++](problems/0151.md) | O(N) | O(1) |
 | 167 | 👑 **Two Pointers Opposite**<br>[Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted) | 🟡 M | Two Pointers Opposite | [C++](problems/0167.md) | O(N) | O(1) |
 | 283 | 👑 **Fast Slow Pointer With Swap**<br>[Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 E | Fast Slow Pointers | [C++](problems/0283.md) | O(N) | O(1) |
 | 287 | 👑 **Floyd's Tortoise and Hare**<br>[Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M | Fast Slow Pointers | [C++](problems/0287.md) | O(N) | O(1) |
