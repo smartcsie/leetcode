@@ -10,7 +10,7 @@ solutions:
   - two-pointers-swap
   time: O(N)
   space: O(N)
-  familiarity: 再練習
+  familiarity: 鞏固中
   note: '> **注意while(left <= right) 是**<br>'
   official_solution: synced
   attempts:
@@ -27,6 +27,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-21'
+    result: 對
+    reason: null
+  - date: '2026-12-08'
     result: 對
     reason: null
   is_representative: true
