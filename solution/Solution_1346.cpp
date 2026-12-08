@@ -18,10 +18,11 @@
 class Solution {
 public:
     bool checkIfExist(vector<int>& arr) {
-        unordered_set<int> seen;
-        for(const int& num : arr) {
-            if((seen.count(num / 2) && (num & 1) == 0) || seen.count(num * 2)) return true;
-            seen.insert(num);
+        array<uint16_t, 4001> counts{};
+        for(const int& x : arr) counts[x + 2000]++;
+        for(const int& x : arr) {
+            if(x == 0 && counts[2000] >= 2) return true;
+            if(x != 0 && counts[2 * x + 2000]) return true;
         }
         return false;
     }
