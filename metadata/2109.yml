@@ -10,7 +10,7 @@ solutions:
   - two-pointers-same
   time: O(N+M)
   space: O(N+M)
-  familiarity: 再練習
+  familiarity: 鞏固中
   official_solution: synced
   attempts:
   - date: '2026-10-04'
@@ -19,6 +19,23 @@ solutions:
   - date: '2026-10-20'
     result: 對
     reason: null
+  - date: '2026-12-08'
+    result: 對
+    reason: null
+  - date: '2026-12-08'
+    result: 對
+    reason: null
+- file: Solution_2109_1.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - String
+  topics:
+  - string
+  time: O(n + m)
+  space: O(n + m)
+  familiarity: 鞏固中
+  official_solution: synced
+  attempts:
   - date: '2026-12-08'
     result: 對
     reason: null

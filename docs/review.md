@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：507 題　🟠 再練習：96 題　🟣 易忘：59 題　🔵 鞏固中：21 題　🟢 熟練：316 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：507 題　🟠 再練習：95 題　🟣 易忘：59 題　🔵 鞏固中：22 題　🟢 熟練：316 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 747 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
+目前共有 748 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（45）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（59）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（21）](#review-linked-list)　[👥 Pointers（45）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（21）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（83）](#review-math)　[📊 Bit Manipulation（45）](#review-bit-manipulation)　[🔗 String（34）](#review-string)　[🍱 Array（59）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（21）](#review-linked-list)　[👥 Pointers（45）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（21）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -170,7 +170,7 @@
 | 🔵 鞏固中 | 3750 | [Minimum Number of Flips to Reverse Binary String](https://leetcode.com/problems/minimum-number-of-flips-to-reverse-binary-string/) | 🟢 E | Hamming Distance | [C++](problems/3750.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-string"></a>
-#### 🔗 String（33）
+#### 🔗 String（34）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -207,6 +207,7 @@
 | 🟣 易忘 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string) | 🟢 E | String Substring | [C++](problems/0796.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string) | 🟢 E | String Kmp | [C++](problems/0796.md) | O(n) | O(n) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words) | 🟢 E | String | [C++](problems/2828.md) |  |  | ❌ 官方沒有解答 |
+| 🔵 鞏固中 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | String | [C++](problems/2109.md) | O(n + m) | O(n + m) | ✅ 已同步官方解答 |
 
 <a id="review-array"></a>
 #### 🍱 Array（59）
@@ -428,7 +429,6 @@
 | 🟠 再練習 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | 🟢 E | Two Pointers Swap | [C++](problems/0977.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1750 | [Minimum Length of String After Deleting Similar Ends](https://leetcode.com/problems/minimum-length-of-string-after-deleting-similar-ends) | 🟡 M | Two Pointers Opposite | [C++](problems/1750.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1957 | [Delete Characters...](https://leetcode.com/problems/delete-characters-to-make-fancy-string/) | 🟢 E | Two Pointers Same | [C++](problems/1957.md) | O(n) | O(1) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same | [C++](problems/2109.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Fast Slow Pointers | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2460 | [Apply Operations to an Array](https://leetcode.com/problems/apply-operations-to-an-array) | 🟢 E | Fast Slow Pointers | [C++](problems/2460.md) | O(N) | O(1) |  |
 | 🟠 再練習 | 2570 | [Merge Two 2D Arrays by Summing Values](https://leetcode.com/problems/merge-two-2d-arrays-by-summing-values/) | 🟢 E | Two Pointers Same | [C++](problems/2570.md) | O(m + n) | O(1) | ✅ 已同步官方解答 |
@@ -457,6 +457,7 @@
 | 🔵 鞏固中 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 E | Two Pointers Same | [C++](problems/0392.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 541 | [Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | 🟢 E | Two Pointers Same | [C++](problems/0541.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 633 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡 M | Two Pointers Opposite | [C++](problems/0633.md) | O(√C) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same | [C++](problems/2109.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 
 <a id="review-hash-table"></a>
 #### 🔑 Hash Table（40）
@@ -995,7 +996,7 @@
 | [stack](topics/stack.md) | 4 | 3 | 0 | 2 | 1 | 0 | 10 |
 | [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 0 | 1 | 4 | 1 | 0 | 6 |
 | [stack-parentheses](topics/stack-parentheses.md) | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [string](topics/string.md) | 13 | 4 | 1 | 0 | 19 | 0 | 37 |
+| [string](topics/string.md) | 13 | 4 | 1 | 1 | 19 | 0 | 38 |
 | [string-character-classification](topics/string-character-classification.md) | 3 | 4 | 0 | 0 | 23 | 0 | 30 |
 | [string-kmp](topics/string-kmp.md) | 2 | 0 | 1 | 0 | 0 | 0 | 3 |
 | [string-state-machine](topics/string-state-machine.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
@@ -1014,7 +1015,7 @@
 | [two-pointers-opposite](topics/two-pointers-opposite.md) | 6 | 4 | 0 | 2 | 4 | 0 | 16 |
 | [two-pointers-other](topics/two-pointers-other.md) | 0 | 2 | 0 | 0 | 0 | 0 | 2 |
 | [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 2 | 0 | 0 | 1 | 0 | 3 |
-| [two-pointers-same](topics/two-pointers-same.md) | 7 | 8 | 1 | 1 | 4 | 0 | 21 |
+| [two-pointers-same](topics/two-pointers-same.md) | 7 | 7 | 1 | 2 | 4 | 0 | 21 |
 | [two-pointers-swap](topics/two-pointers-swap.md) | 1 | 3 | 0 | 0 | 10 | 0 | 14 |
 | [union-find](topics/union-find.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [variable-size-sliding-window](topics/variable-size-sliding-window.md) | 11 | 0 | 0 | 0 | 0 | 0 | 11 |
