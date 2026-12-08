@@ -13,11 +13,10 @@
 | 3162 | [Find the Number of Good Pairs I](https://leetcode.com/problems/find-the-number-of-good-pairs-i/) | 🟢 E | Array, Brute Force | [C++](../problems/3162.md) | O(N\*M) | O(1) | ❌ 官方沒有解答 |
 | 3969 | [Valid Subarrays With Matching Sum Digits I](https://leetcode.com/problems/valid-subarrays-with-matching-sum-digits-i/) | 🟢 E | Array, Brute Force | [C++](../problems/3969.md) | O(N²) | O(1) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（3）
+## 🟠 再練習（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | 🟢 E | Array | [C++](../problems/0997.md) | O(n + T) | O(n) |  |
 | 1299 | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side) | 🟢 E | Array | [C++](../problems/1299.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | 🟢 E | Array | [C++](../problems/1470.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
@@ -25,9 +24,11 @@
 
 目前沒有標記為易忘的解法。
 
-## 🔵 鞏固中（0）
+## 🔵 鞏固中（1）
 
-目前沒有標記為鞏固中的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | 🟢 E | Array | [C++](../problems/0997.md) | O(n + T) | O(n) |  |
 
 ## 🟢 熟悉（15）
 

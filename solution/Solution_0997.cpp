@@ -32,10 +32,10 @@
 class Solution {
 public:
     int findJudge(int n, vector<vector<int>>& trust) {
-        vector<int> counts(n + 1, 0);
-        for(const auto& v : trust) {
-            counts[v.front()]--;
-            counts[v.back()]++;
+        array<int, 1001> counts{};
+        for(const vector<int>& t : trust) {
+            counts[t.front()]--;
+            counts[t.back()]++;
         }
         for(int i = 1; i <= n; i++) {
             if(counts[i] == n - 1) return i;
