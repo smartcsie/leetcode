@@ -25,6 +25,9 @@ solutions:
   - date: '2026-11-17'
     result: 對
     reason: null
+  - date: '2026-12-08'
+    result: 對
+    reason: null
 - file: Solution_2965_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -37,5 +40,8 @@ solutions:
   official_solution: better
   attempts:
   - date: '2026-11-17'
+    result: 對
+    reason: null
+  - date: '2026-12-08'
     result: 對
     reason: null
