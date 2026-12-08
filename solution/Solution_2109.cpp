@@ -17,13 +17,14 @@ class Solution {
 public:
     string addSpaces(string s, vector<int>& spaces) {
         string ans;
-        for(int cIdx = 0, sIdx = 0; cIdx < s.size(); cIdx++) {
-            if(sIdx < spaces.size() && cIdx == spaces[sIdx]) {
-                ans.push_back(' ');
-                sIdx++;
-            }
-            ans.push_back(s[cIdx]);
+        ans.reserve(s.size() + spaces.size());
+        int start = 0;
+        for(const int& space : spaces) {
+            ans.append(s, start, space - start);
+            ans.push_back(' ');
+            start = space;
         }
+        ans.append(s, start, string::npos); 
         return ans;
     }
 };

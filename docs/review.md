@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：508 題　🟠 再練習：95 題　🟣 易忘：59 題　🔵 鞏固中：21 題　🟢 熟練：316 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：507 題　🟠 再練習：96 題　🟣 易忘：59 題　🔵 鞏固中：21 題　🟢 熟練：316 題　⚪ 未標記：0 題
 
 ---
 
@@ -428,6 +428,7 @@
 | 🟠 再練習 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | 🟢 E | Two Pointers Swap | [C++](problems/0977.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1750 | [Minimum Length of String After Deleting Similar Ends](https://leetcode.com/problems/minimum-length-of-string-after-deleting-similar-ends) | 🟡 M | Two Pointers Opposite | [C++](problems/1750.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1957 | [Delete Characters...](https://leetcode.com/problems/delete-characters-to-make-fancy-string/) | 🟢 E | Two Pointers Same | [C++](problems/1957.md) | O(n) | O(1) | ✅ 已同步官方解答 |
+| 🟠 再練習 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same | [C++](problems/2109.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Fast Slow Pointers | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2460 | [Apply Operations to an Array](https://leetcode.com/problems/apply-operations-to-an-array) | 🟢 E | Fast Slow Pointers | [C++](problems/2460.md) | O(N) | O(1) |  |
 | 🟠 再練習 | 2570 | [Merge Two 2D Arrays by Summing Values](https://leetcode.com/problems/merge-two-2d-arrays-by-summing-values/) | 🟢 E | Two Pointers Same | [C++](problems/2570.md) | O(m + n) | O(1) | ✅ 已同步官方解答 |
@@ -450,7 +451,6 @@
 | 🔴 生疏 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare) | 🟢 E | Two Pointers Same | [C++](problems/0844.md) | O(N+M) | O(1) |  |
 | 🔴 生疏 | 1089 | [Duplicate Zeros](https://leetcode.com/problems/duplicate-zeros) | 🟢 E | Array, Two Pointers | [C++](problems/1089.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1332 | [Remove Palindromic Subsequences](https://leetcode.com/problems/remove-palindromic-subsequences/) | 🟢 E | Two Pointers Opposite | [C++](problems/1332.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same, Two Pointers | [C++](problems/2109.md) | O(N+M) | O(N+M) |  |
 | 🔴 生疏 | 3794 | [Reverse String Prefix](https://leetcode.com/problems/reverse-string-prefix/) | 🟢 E | Two Pointers Swap, Two Pointers | [C++](problems/3794.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M | Fast Slow Pointers | [C++](problems/0287.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | 🟢 E | Two Pointers Opposite | [C++](problems/0125.md) | O(N) | O(1) |  |
@@ -1014,7 +1014,7 @@
 | [two-pointers-opposite](topics/two-pointers-opposite.md) | 6 | 4 | 0 | 2 | 4 | 0 | 16 |
 | [two-pointers-other](topics/two-pointers-other.md) | 0 | 2 | 0 | 0 | 0 | 0 | 2 |
 | [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 2 | 0 | 0 | 1 | 0 | 3 |
-| [two-pointers-same](topics/two-pointers-same.md) | 8 | 7 | 1 | 1 | 4 | 0 | 21 |
+| [two-pointers-same](topics/two-pointers-same.md) | 7 | 8 | 1 | 1 | 4 | 0 | 21 |
 | [two-pointers-swap](topics/two-pointers-swap.md) | 1 | 3 | 0 | 0 | 10 | 0 | 14 |
 | [union-find](topics/union-find.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [variable-size-sliding-window](topics/variable-size-sliding-window.md) | 11 | 0 | 0 | 0 | 0 | 0 | 11 |
