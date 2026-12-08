@@ -4,9 +4,11 @@
 
 目前沒有標記為生疏的解法。
 
-## 🟠 再練習（0）
+## 🟠 再練習（1）
 
-目前沒有標記為再練習的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare) | 🟢 E | Stack Adjacent Removal | [C++](../problems/0844.md) | O(N+M) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（1）
 
