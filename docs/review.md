@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：495 題　🟠 再練習：91 題　🟣 易忘：59 題　🔵 鞏固中：32 題　🟢 熟練：322 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：494 題　🟠 再練習：91 題　🟣 易忘：59 題　🔵 鞏固中：33 題　🟢 熟練：322 題　⚪ 未標記：0 題
 
 ---
 
@@ -360,7 +360,6 @@
 | 🔴 生疏 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | 🟢 E | Binary Search | [C++](problems/0441.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array) | 🟡 M | Binary Search | [C++](problems/0540.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 611 | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | 🟡 M | Binary Search Find Right Bound | [C++](problems/0611.md) | O(N²logN) | O(1) |  |
-| 🔴 生疏 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target) | 🟢 E | Binary Search Build In | [C++](problems/0744.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 786 | [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) | 🟡 M | Binary Search | [C++](problems/0786.md) | O(N log(1/ε)) | O(1) |  |
 | 🔴 生疏 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | 🟡 M | Binary Search Find Left Bound | [C++](problems/0852.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 1170 | [Compare Strings by Frequency](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character/) | 🟡 M | Sorting, Binary Search | [C++](problems/1170.md) | O(NlogN+MlogN) | O(N) | ❌ 官方沒有解答 |
@@ -377,6 +376,7 @@
 | 🔵 鞏固中 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M | Binary Search Build In | [C++](problems/0034.md) | O(logN) | O(logN) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 E | Binary Search Build In | [C++](problems/0704.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 E | Binary Search | [C++](problems/0704.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target) | 🟢 E | Binary Search Build In | [C++](problems/0744.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-linked-list"></a>
 #### ⛓️ Linked List（21）
@@ -906,7 +906,7 @@
 | [backtracking-grid](topics/backtracking-grid.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [backtracking-permutation](topics/backtracking-permutation.md) | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | [binary-search](topics/binary-search.md) | 7 | 1 | 0 | 1 | 1 | 0 | 10 |
-| [binary-search-build-in](topics/binary-search-build-in.md) | 9 | 0 | 0 | 1 | 1 | 0 | 11 |
+| [binary-search-build-in](topics/binary-search-build-in.md) | 8 | 0 | 0 | 2 | 1 | 0 | 11 |
 | [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 8 | 0 | 0 | 0 | 0 | 0 | 8 |
 | [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 4 | 0 | 0 | 0 | 1 | 0 | 5 |
