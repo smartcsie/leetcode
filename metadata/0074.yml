@@ -6,15 +6,16 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Binary Search
-  - Matrix
   topics:
   - binary-search
   time: O(log(MN))
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-09'
   note: '> **標準Binary Search，二維index mapping到一維，right = m * n -1**<br>
 
     > **注意<matrix[mid /n][mid % n]**<br>'
+  official_solution: synced
   tricks:
   - Coordinate Transformation
   attempts:
@@ -22,5 +23,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-09-29'
+    result: 對
+    reason: null
+  - date: '2026-12-09'
     result: 對
     reason: null
