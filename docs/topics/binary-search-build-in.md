@@ -1,11 +1,10 @@
 # binary-search-build-in
 
-## 🔴 生疏（10）
+## 🔴 生疏（9）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M | Binary Search Build In | [C++](../problems/0034.md) | O(logN) | O(1) |  |
-| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | 🟢 E | Binary Search Build In | [C++](../problems/0035.md) | O(logN) | O(1) |  |
 | 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | 🔴 H | Sliding Window, Ordered Map, Bucket | [C++](../problems/0220.md) | O(Nlog(min(N,K))) | O(min(N,K)) |  |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | 🟡 M | Binary Search Build In, Binary Search | [C++](../problems/0300.md) | O(NlogN) | O(N) |  |
 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target) | 🟢 E | Binary Search Build In | [C++](../problems/0744.md) | O(logN) | O(1) |  |
@@ -27,6 +26,8 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（0）
+## 🟢 熟悉（1）
 
-目前沒有標記為熟悉的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | 🟢 E | Binary Search Build In | [C++](../problems/0035.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
