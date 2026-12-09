@@ -24,5 +24,22 @@ solutions:
   - date: '2026-12-09'
     result: 對
     reason: null
+  - date: '2026-12-09'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Binary Search
+- file: Solution_0704_1.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Binary Search Build In
+  topics:
+  - binary-search-build-in
+  time: O(log N)
+  space: O(1)
+  familiarity: 鞏固中
+  official_solution: synced
+  attempts:
+  - date: '2026-12-09'
+    result: 對
+    reason: null
