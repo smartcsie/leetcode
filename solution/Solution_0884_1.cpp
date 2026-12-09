@@ -19,30 +19,34 @@
  *
  * 注意：回傳時需將 string_view 轉回 string。
  */
+
 class Solution {
 public:
     vector<string> uncommonFromSentences(string s1, string s2) {
-        unordered_map<string_view, int> counts;
         string_view sv1(s1);
         string_view sv2(s2);
-
-        for (int i = 0, start = 0; i <= (int)sv1.size(); i++) {
-            if (sv1[i] == ' ' || i == (int)sv1.size()) {
-                if (i > start) counts[sv1.substr(start, i - start)]++;
-                start = i + 1;
+        vector<string_view> words;
+        words.reserve(201);
+        unordered_map<string_view, int> counts;
+        auto split = [&](string_view sv) {
+            for(int i = 0, start = 0; i <= sv.size(); i++) {
+                if(i == sv.size() || sv[i] == ' ') {
+                    words.push_back(sv.substr(start, i - start));
+                    start = i + 1;
+                }
             }
-        }
-        for (int i = 0, start = 0; i <= (int)sv2.size(); i++) {
-            if (sv2[i] == ' ' || i == (int)sv2.size()) {
-                if (i > start) counts[sv2.substr(start, i - start)]++;
-                start = i + 1;
-            }
-        }
-
+        };
+        split(sv1);
+        split(sv2);
+        ranges::sort(words);
+        int n = words.size();
         vector<string> ans;
-        ans.reserve(counts.size());
-        for (const auto& [s, count] : counts)
-            if (count == 1) ans.push_back(string(s));
+        ans.reserve(n);
+
+        for(int i = 0; i < n; i++) {
+            if( (i == 0 || words[i - 1] != words[i]) && 
+                 (i == n - 1 || words[i] != words[i + 1])) ans.emplace_back(words[i]);
+        }
         return ans;
     }
 };
