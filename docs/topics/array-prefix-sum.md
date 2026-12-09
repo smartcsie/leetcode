@@ -1,6 +1,6 @@
 # array-prefix-sum
 
-## 🔴 生疏（15）
+## 🔴 生疏（14）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8,7 +8,6 @@
 | 304 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable) | 🟡 M | Array Prefix Sum, Matrix, Prefix Sum | [C++](../problems/0304.md) | O(M\*N) | O(M\*N) |  |
 | 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | 🟡 M | Prefix Sum, Hash Map | [C++](../problems/0523.md) | O(N) | O(min(N,K)) |  |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) | 🟡 M | Array Prefix Sum, Hash Table, Prefix Sum | [C++](../problems/0560.md) | O(N) | O(N) |  |
-| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index) | 🟢 E | Array Prefix Sum, Prefix Sum | [C++](../problems/0724.md) | O(N) | O(1) |  |
 | 930 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](../problems/0930.md) | O(N) | O(N) |  |
 | 930 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | 🟡 M | Array Prefix Sum | [C++](../problems/0930.md) | O(N^2) | O(N) |  |
 | 1422 | [Maximum Score After Splitting a String](https://leetcode.com/problems/maximum-score-after-splitting-a-string/) | 🟢 E | Array Prefix Sum | [C++](../problems/1422.md) | O(N) | O(1) |  |
@@ -35,10 +34,11 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟢 熟悉（3）
+## 🟢 熟悉（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index) | 🟢 E | Array Prefix Sum | [C++](../problems/0724.md) | O(N) | O(1) |  |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | 🟢 E | Array Prefix Sum | [C++](../problems/1365.md) | O(N+K) | O(K) | ❌ 官方沒有解答 |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array) | 🟢 E | Array Prefix Sum | [C++](../problems/1480.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E | Array Prefix Sum | [C++](../problems/1588.md) | O(N²) | O(N) | ✅ 已同步官方解答 |
