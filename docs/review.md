@@ -9,9 +9,9 @@
 
 ## 📝 複習清單（依分類）
 
-目前共有 744 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
+目前共有 745 個解法標記為生疏／再練習／易忘／鞏固中，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（84）](#review-math)　[📊 Bit Manipulation（45）](#review-bit-manipulation)　[🔗 String（31）](#review-string)　[🍱 Array（58）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（34）](#review-binary-search)　[⛓️ Linked List（21）](#review-linked-list)　[👥 Pointers（44）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（84）](#review-math)　[📊 Bit Manipulation（45）](#review-bit-manipulation)　[🔗 String（31）](#review-string)　[🍱 Array（58）](#review-array)　[🌳 Tree（60）](#review-tree)　[🔍 Binary Search（35）](#review-binary-search)　[⛓️ Linked List（21）](#review-linked-list)　[👥 Pointers（44）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -338,7 +338,7 @@
 | 🔵 鞏固中 | 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree) | 🟢 E | Tree Dfs Path | [C++](problems/0111.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 
 <a id="review-binary-search"></a>
-#### 🔍 Binary Search（34）
+#### 🔍 Binary Search（35）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -374,6 +374,7 @@
 | 🔴 生疏 | 2476 | [Closest Nodes Queries in a Binary Search Tree](https://leetcode.com/problems/closest-nodes-queries-in-a-binary-search-tree/) | 🟡 M | BST, Binary Search | [C++](problems/2476.md) | O(N+QlogN) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2529 | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer) | 🟢 E | Binary Search Find Left Bound | [C++](problems/2529.md) | O(logN) | O(1) |  |
 | 🟣 易忘 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E | Binary Search | [C++](problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M | Binary Search Build In | [C++](problems/0034.md) | O(logN) | O(logN) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 E | Binary Search Build In | [C++](problems/0704.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 E | Binary Search | [C++](problems/0704.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 

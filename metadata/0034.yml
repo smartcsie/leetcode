@@ -22,6 +22,7 @@ solutions:
     > **nums = [1,2,3,5,5,7], target = 6**<br>
 
     > **nums[left] != target成立，left會是5，nums[left]=7**<br>'
+  official_solution: null
   tricks:
   - lower_bound
   - upper_bound
@@ -30,5 +31,24 @@ solutions:
   - date: '2026-09-15'
     result: 錯
     reason: null
+  - date: '2026-12-09'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: lower_bound,upper_bound
+- file: Solution_0034_1.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Binary Search Build In
+  topics:
+  - binary-search-build-in
+  time: O(logN)
+  space: O(logN)
+  familiarity: 鞏固中
+  official_solution: synced
+  attempts:
+  - date: '2026-12-09'
+    result: 對
+    reason: null
+  is_representative: true
+  representative_tag: equal_range

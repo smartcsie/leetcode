@@ -22,10 +22,11 @@
 
 目前沒有標記為易忘的解法。
 
-## 🔵 鞏固中（1）
+## 🔵 鞏固中（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M | Binary Search Build In | [C++](../problems/0034.md) | O(logN) | O(logN) | ✅ 已同步官方解答 |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 E | Binary Search Build In | [C++](../problems/0704.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟢 熟悉（1）
