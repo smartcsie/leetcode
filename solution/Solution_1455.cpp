@@ -14,19 +14,16 @@
 
 class Solution {
 public:
-    int isPrefixOfWord(std::string sentence, std::string searchWord) {
-        std::istringstream ss(sentence);
-        std::string word;
-        int index = 1;
-        
-        while (ss >> word) {
-            // find 回傳 0 代表字串以 searchWord 開頭
-            if (word.find(searchWord) == 0) {
-                return index;
+    int isPrefixOfWord(string sentence, string searchWord) {
+        int n = sentence.size();
+        for(int i = 0, start = 0, idx = 1; i <= n; i++) {
+            if(i == n || sentence[i] == ' ') {
+                string word = sentence.substr(start, i - start);
+                if(word.compare(0, searchWord.size(), searchWord) == 0) return idx;
+                start = i + 1;
+                idx++;
             }
-            index++;
         }
-        
         return -1;
     }
 };

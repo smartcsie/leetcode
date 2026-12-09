@@ -10,7 +10,9 @@ solutions:
   - string-character-classification
   time: O(N)
   space: O(W)
-  familiarity: 生疏
+  familiarity: 鞏固中
+  note: '> **if(word.compare(0, searchWord.size(), searchWord) == 0) return idx;**<br>'
+  official_solution: synced
   related:
   - 2185
   - 2255
@@ -22,5 +24,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-09-21'
+    result: 對
+    reason: null
+  - date: '2026-12-09'
     result: 對
     reason: null
