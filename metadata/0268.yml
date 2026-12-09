@@ -10,7 +10,7 @@ solutions:
   - bit-manipulation-xor
   time: O(N)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 鞏固中
   official_solution: synced
   attempts:
   - date: '2026-10-14'
@@ -28,6 +28,9 @@ solutions:
   - date: '2026-11-17'
     result: 對
     reason: null
+  - date: '2026-12-09'
+    result: 對
+    reason: null
 - file: Solution_0268.cpp
   difficulty: 🟢 Easy
   tags:
@@ -36,8 +39,7 @@ solutions:
   - math
   time: O(N)
   space: O(1)
-  familiarity: 熟練
-  mastered_date: '2026-11-17'
+  familiarity: 鞏固中
   note: '> **n = nums.size()，accumulate算出sum，回傳 n * (n + 1) / 2 - sum**<br>'
   official_solution: synced
   attempts:
@@ -57,5 +59,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-17'
+    result: 對
+    reason: null
+  - date: '2026-12-09'
     result: 對
     reason: null
