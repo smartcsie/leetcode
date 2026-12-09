@@ -14,13 +14,11 @@
 
 class Solution {
 public:
-    int prefixCount(std::vector<std::string>& words, std::string pref) {
+    int prefixCount(vector<string>& words, string pref) {
         int count = 0;
-        for (const std::string& word : words) {
-            // find 回傳 0 代表字串以 pref 開頭
-            if (word.find(pref) == 0) {
-                count++;
-            }
+        for(const string& word : words) {
+            if(word.size() < pref.size()) continue;
+            if(word.compare(0, pref.size(), pref) == 0) count++;
         }
         return count;
     }
