@@ -22,9 +22,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E | Binary Search | [C++](../problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
 
-## 🔵 鞏固中（0）
+## 🔵 鞏固中（1）
 
-目前沒有標記為鞏固中的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 E | Binary Search | [C++](../problems/0704.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟢 熟悉（2）
 
