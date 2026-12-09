@@ -11,23 +11,19 @@
  * 空間複雜度：O(N)
  */
 
-#include <string>
-
 class Solution {
 public:
-    std::string digitSum(std::string s, int k) {
-        string t = s;
-        while(t.size() > k) {
-            string next;
-            for(int i = 0; i < t.size(); i += k) {
+    string digitSum(string s, int k) {
+        while(s.size() > k) {
+            string t;
+            int n = s.size();
+            for(int i = 0; i < n; i += k) {
                 int sum = 0;
-                for(int j = i; j < i + k && j < t.size(); j++) {
-                    sum += t[j] - '0';
-                }
-                next += to_string(sum);
+                for(int j = i; j < min(n, i + k); j++) sum += s[j] - '0';
+                t.append(to_string(sum));
             }
-            t = next;
+            s = t;
         }
-        return t;
+        return s;
     }
 };
