@@ -15,17 +15,19 @@
 
 class Solution {
 public:
-    std::string removeOuterParentheses(std::string s) {
-        string ans;
-        int count = 0;
+    string removeOuterParentheses(string s) {
+        int level = 0;
+        int idx = 0;
         for(const char& c : s) {
             if(c == '(') {
-                if(count >= 1) ans.push_back(c);
-                count++;
+                level++;
+                if(level > 1) s[idx++] = c;
             } else {
-                count--;
-                if(count >= 1) ans.push_back(c);
+                if(level > 1) s[idx++] = c;
+                level--;
             }
         }
-        return ans;
+        s.resize(idx);
+        return s;
     }
+};
