@@ -6,15 +6,19 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - String
-  - Brute Force
   topics:
   - string
   time: O(N*M)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-09'
   note: '> 用contains比find效能好<br>'
+  official_solution: synced
   attempts:
   - date: '2026-09-21'
+    result: 對
+    reason: null
+  - date: '2026-12-09'
     result: 對
     reason: null
   is_representative: true

@@ -12,10 +12,16 @@
 
 class Solution {
 public:
-    string removeOccurrences(std::string s, std::string part) {
-        while(s.size()>0 && s.find(part)<s.size()){
-            s.erase(s.find(part),part.length());
+    string removeOccurrences(string s, string part) {
+        string t;
+        int psize = part.size();
+        for(const char& c : s) {
+            t.push_back(c);
+            int tsize = t.size();
+            if(tsize >= psize && t.compare(tsize - psize, psize, part) == 0) {
+                t.resize(tsize - psize);
+            }
         }
-        return s;
+        return t;
     }
 };

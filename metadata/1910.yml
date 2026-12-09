@@ -6,13 +6,12 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - String
-  - String
   topics:
   - string
   time: O(N*M)
   space: O(N)
-  familiarity: 生疏
-  note: '> res.compare(res.size() - k, k, part)'
+  familiarity: 再練習
+  official_solution: null
   attempts:
   - date: '2026-09-21'
     result: 對
@@ -20,5 +19,8 @@ solutions:
   - date: '2026-10-04'
     result: 錯
     reason: 批次補紀錄：目前標記為「再練習」，先留一筆紀錄方便之後追蹤複習
+  - date: '2026-12-09'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: String Erase
