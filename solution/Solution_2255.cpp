@@ -14,12 +14,11 @@
 
 class Solution {
 public:
-    int countPrefixes(std::vector<std::string>& words, std::string s) {
+    int countPrefixes(vector<string>& words, string s) {
         int count = 0;
-        for (const std::string& word : words) {
-            if (s.find(word) == 0) {
-                count++;
-            }
+        for(const string& word : words) {
+            if(word.size() > s.size()) continue;
+            if(s.compare(0, word.size(), word) == 0) count++;
         }
         return count;
     }
