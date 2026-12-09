@@ -6,11 +6,14 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - String
-  - Simulation
   topics:
   - string
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 再練習
   note: '> **注意邊界條件if(segs == 1)，return word + string(space, '' '');**<br>'
   official_solution: no-solution
+  attempts:
+  - date: '2026-12-09'
+    result: 對
+    reason: null

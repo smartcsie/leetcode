@@ -19,20 +19,27 @@
 class Solution {
 public:
     string reorderSpaces(string text) {
-        int space = count(text.begin(), text.end(), ' ');
+        int spaces = count(text.begin(), text.end(), ' ');
         istringstream iss(text);
-        vector<string> words;
         string word;
-        while(iss >> word) words.push_back(word);
-        int segs = words.size();
-        if(segs == 1) return word + string(space, ' ');
-        int gap = space / (segs - 1);
-        int remain = space % (segs - 1);
+        int segments = 0;
+        while(iss >> word) segments++;
+
+        iss.clear();          
+        iss.seekg(0);
+
         string ans;
-        for(int i = 0; i < segs; i++) {
-            ans += words[i];
-            ans += string((i == segs - 1) ? remain : gap , ' ');
+        int idx = 0;
+        while(iss >> word) {
+            ans.append(word);
+            if(++idx < segments) {
+                ans += string(spaces / (segments - 1), ' ');
+            } else {
+                if(segments == 1) ans += string(spaces , ' ');
+                else ans += string(spaces % (segments - 1) , ' ');
+            }
         }
         return ans;
+
     }
 };
