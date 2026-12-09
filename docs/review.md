@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：506 題　🟠 再練習：93 題　🟣 易忘：59 題　🔵 鞏固中：25 題　🟢 熟練：316 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：506 題　🟠 再練習：92 題　🟣 易忘：59 題　🔵 鞏固中：26 題　🟢 熟練：316 題　⚪ 未標記：0 題
 
 ---
 
@@ -473,7 +473,6 @@
 | 🟠 再練習 | 1640 | [Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) | 🟢 E | Hash Table Existence | [C++](problems/1640.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2225 | [Find Players With Zero or One Losses](https://leetcode.com/problems/find-players-with-zero-or-one-losses) | 🟡 M | Hash Table Counting | [C++](problems/2225.md) | O(NlogN) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | 🟡 M | Hash Table Intersection | [C++](problems/2352.md) | O(N³logN) | O(N²) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good) | 🟢 E | Hash Table Uniqueness | [C++](problems/2784.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 3442 | [Maximum Difference Between Even and Odd Frequency I](https://leetcode.com/problems/maximum-difference-between-even-and-odd-frequency-i/) | 🟢 E | Hash Table Counting | [C++](problems/3442.md) | O(N) | O(1) |  |
 | 🟠 再練習 | 3663 | [Find The Least Frequent Digit](https://leetcode.com/problems/find-the-least-frequent-digit/) | 🟢 E | Hash Table Counting | [C++](problems/3663.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 3678 | [Smallest Absent Positive Greater Than Average](https://leetcode.com/problems/smallest-absent-positive-greater-than-average/) | 🟢 E | Hash Table Existence | [C++](problems/3678.md) | O(n + V) | O(1) | ❌ 官方沒有解答 |
@@ -503,6 +502,7 @@
 | 🟣 易忘 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M | Hash Table Counting | [C++](problems/0049.md) | O(N\*K) | O(N\*K) | 🌟 優於官方解答 |
 | 🟣 易忘 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M | Hash Table Mapping | [C++](problems/0049.md) | O(N\*logK) | O(N\*K) |  |
 | 🟣 易忘 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | 🟢 E | Hash Table Counting | [C++](problems/1832.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good) | 🟢 E | Hash Table Uniqueness | [C++](problems/2784.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
 <a id="review-stack"></a>
 #### 📚 Stack（22）
@@ -965,7 +965,7 @@
 | [hash-table-existence](topics/hash-table-existence.md) | 8 | 6 | 0 | 0 | 7 | 0 | 21 |
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 11 | 0 | 13 |
 | [hash-table-mapping](topics/hash-table-mapping.md) | 3 | 2 | 1 | 0 | 3 | 0 | 9 |
-| [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 5 | 2 | 0 | 0 | 13 | 0 | 20 |
+| [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 5 | 1 | 0 | 1 | 13 | 0 | 20 |
 | [linked-list](topics/linked-list.md) | 15 | 3 | 0 | 0 | 0 | 0 | 18 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [math](topics/math.md) | 10 | 2 | 11 | 3 | 14 | 0 | 40 |
