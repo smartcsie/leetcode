@@ -10,7 +10,7 @@ solutions:
   - binary-search
   time: O(logN)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 鞏固中
   is_best: true
   official_solution: synced
   attempts:
@@ -23,6 +23,9 @@ solutions:
   - date: '2026-11-12'
     result: 對
     reason: null
+  - date: '2026-12-10'
+    result: 對
+    reason: null
 - file: Solution_0367_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -31,11 +34,14 @@ solutions:
   - math-formula
   time: O(logN)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 易忘
   is_best: true
   official_solution: synced
   attempts:
   - date: '2026-11-12'
+    result: 對
+    reason: null
+  - date: '2026-12-10'
     result: 對
     reason: null
   is_representative: true
