@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：489 題　🟠 再練習：92 題　🟣 易忘：60 題　🔵 鞏固中：35 題　🟢 熟練：323 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：488 題　🟠 再練習：92 題　🟣 易忘：60 題　🔵 鞏固中：36 題　🟢 熟練：323 題　⚪ 未標記：0 題
 
 ---
 
@@ -351,7 +351,6 @@
 | 🔴 生疏 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element) | 🟡 M | Binary Search Find Left Bound | [C++](problems/0162.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | 🔴 H | Sliding Window, Ordered Map, Bucket | [C++](problems/0220.md) | O(Nlog(min(N,K))) | O(min(N,K)) |  |
 | 🔴 生疏 | 275 | [H-Index II](https://leetcode.com/problems/h-index-ii/) | 🟡 M | Binary Search Find Right Bound | [C++](problems/0275.md) | O(log N) | O(1) |  |
-| 🔴 生疏 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 E | Binary Search Find Left Bound | [C++](problems/0278.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | 🟡 M | Binary Search Build In, Binary Search | [C++](problems/0300.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | 🟡 M | Binary Search, Matrix | [C++](problems/0378.md) | O(Nlog(max-min)) | O(1) |  |
 | 🔴 生疏 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | 🟢 E | Binary Search | [C++](problems/0441.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
@@ -371,6 +370,7 @@
 | 🟣 易忘 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E | Binary Search | [C++](problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M | Binary Search Build In | [C++](problems/0034.md) | O(logN) | O(1) |  |
 | 🔵 鞏固中 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M | Binary Search Build In | [C++](problems/0034.md) | O(logN) | O(logN) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 E | Binary Search Find Left Bound | [C++](problems/0278.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | 🟢 E | Binary Search | [C++](problems/0367.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array) | 🟡 M | Binary Search | [C++](problems/0540.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 E | Binary Search Build In | [C++](problems/0704.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
@@ -906,7 +906,7 @@
 | [backtracking-permutation](topics/backtracking-permutation.md) | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | [binary-search](topics/binary-search.md) | 5 | 1 | 1 | 1 | 2 | 0 | 10 |
 | [binary-search-build-in](topics/binary-search-build-in.md) | 7 | 0 | 0 | 3 | 1 | 0 | 11 |
-| [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 7 | 0 | 0 | 1 | 0 | 0 | 8 |
+| [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 6 | 0 | 0 | 2 | 0 | 0 | 8 |
 | [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 3 | 1 | 0 | 0 | 1 | 0 | 5 |
 | [binary-search-tree](topics/binary-search-tree.md) | 4 | 5 | 0 | 1 | 5 | 0 | 15 |
