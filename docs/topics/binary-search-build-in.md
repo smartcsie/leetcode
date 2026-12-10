@@ -1,10 +1,9 @@
 # binary-search-build-in
 
-## 🔴 生疏（8）
+## 🔴 生疏（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M | Binary Search Build In | [C++](../problems/0034.md) | O(logN) | O(1) |  |
 | 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | 🔴 H | Sliding Window, Ordered Map, Bucket | [C++](../problems/0220.md) | O(Nlog(min(N,K))) | O(min(N,K)) |  |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | 🟡 M | Binary Search Build In, Binary Search | [C++](../problems/0300.md) | O(NlogN) | O(N) |  |
 | 1170 | [Compare Strings by Frequency](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character/) | 🟡 M | Sorting, Binary Search | [C++](../problems/1170.md) | O(NlogN+MlogN) | O(N) | ❌ 官方沒有解答 |
@@ -17,15 +16,17 @@
 
 目前沒有標記為再練習的解法。
 
-## 🟣 易忘（0）
+## 🟣 易忘（1）
 
-目前沒有標記為易忘的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M | Binary Search Build In | [C++](../problems/0034.md) | O(logN) | O(logN) | ✅ 已同步官方解答 |
 
 ## 🔵 鞏固中（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M | Binary Search Build In | [C++](../problems/0034.md) | O(logN) | O(logN) | ✅ 已同步官方解答 |
+| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M | Binary Search Build In | [C++](../problems/0034.md) | O(logN) | O(1) |  |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 E | Binary Search Build In | [C++](../problems/0704.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target) | 🟢 E | Binary Search Build In | [C++](../problems/0744.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 
