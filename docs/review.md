@@ -351,7 +351,7 @@
 | 🔴 生疏 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element) | 🟡 M | Binary Search Find Left Bound | [C++](problems/0162.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | 🔴 H | Sliding Window, Ordered Map, Bucket | [C++](problems/0220.md) | O(Nlog(min(N,K))) | O(min(N,K)) |  |
 | 🔴 生疏 | 275 | [H-Index II](https://leetcode.com/problems/h-index-ii/) | 🟡 M | Binary Search Find Right Bound | [C++](problems/0275.md) | O(log N) | O(1) |  |
-| 🔴 生疏 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 E | Binary Search Find Left Bound | [C++](problems/0278.md) | O(logN) | O(1) |  |
+| 🔴 生疏 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 E | Binary Search Find Left Bound | [C++](problems/0278.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | 🟡 M | Binary Search Build In, Binary Search | [C++](problems/0300.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | 🟢 E | Binary Search | [C++](problems/0374.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | 🟡 M | Binary Search, Matrix | [C++](problems/0378.md) | O(Nlog(max-min)) | O(1) |  |
