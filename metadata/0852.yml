@@ -10,14 +10,18 @@ solutions:
   - binary-search-find-left-bound
   time: O(logN)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 鞏固中
   note: '> **標準Binary Search** <br>
 
     > **尋找左側邊界**，用while (left < right)，同 0162 [Find Peak Element](https://leetcode.com/problems/find-peak-element)
     <br>'
+  official_solution: synced
   related:
   - 162
   attempts:
   - date: '2026-09-26'
+    result: 對
+    reason: null
+  - date: '2026-12-10'
     result: 對
     reason: null
