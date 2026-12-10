@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：482 題　🟠 再練習：93 題　🟣 易忘：61 題　🔵 鞏固中：39 題　🟢 熟練：324 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：481 題　🟠 再練習：94 題　🟣 易忘：61 題　🔵 鞏固中：39 題　🟢 熟練：324 題　⚪ 未標記：0 題
 
 ---
 
@@ -291,6 +291,7 @@
 | 🟠 再練習 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree) | 🟡 M | Binary Search Tree | [C++](problems/0701.md) | O(H) | O(H) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst) | 🟢 E | Binary Search Tree | [C++](problems/0938.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst) | 🟢 E | Binary Search Tree | [C++](problems/0938.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| 🟠 再練習 | 951 | [Flip Equivalent Binary Trees](https://leetcode.com/problems/flip-equivalent-binary-trees/) | 🟡 M | Tree | [C++](problems/0951.md) | O(min(N1, N2)) | O(min(N1, N2)) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1026 | [Maximum Difference Between Node and Ancestor](https://leetcode.com/problems/maximum-difference-between-node-and-ancestor/) | 🟡 M | Tree Dfs Path | [C++](problems/1026.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1609 | [Even Odd Tree](https://leetcode.com/problems/even-odd-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/1609.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2415 | [Reverse Odd Levels of Binary Tree](https://leetcode.com/problems/reverse-odd-levels-of-binary-tree/) | 🟡 M | Tree Dfs Path | [C++](problems/2415.md) | O(N) | O(H) | ✅ 已同步官方解答 |
@@ -319,7 +320,6 @@
 | 🔴 生疏 | 863 | [All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/) | 🟡 M | Tree Dfs Path, DFS, Hash Table | [C++](problems/0863.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 889 | [Construct Binary Tree from Preorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/) | 🟡 M | Tree Construction, Recursion | [C++](problems/0889.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 897 | [Increasing Order Search Tree](https://leetcode.com/problems/increasing-order-search-tree/) | 🟢 E | Tree Dfs Path, DFS, In-order | [C++](problems/0897.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 951 | [Flip Equivalent Binary Trees](https://leetcode.com/problems/flip-equivalent-binary-trees/) | 🟡 M | Tree | [C++](problems/0951.md) | O(min(N1, N2)) | O(min(N1, N2)) |  |
 | 🔴 生疏 | 1008 | [Construct Binary Search Tree from Preorder Traversal](https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/) | 🟡 M | Binary Search Tree, BST, DFS | [C++](problems/1008.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 1038 | [Binary Search Tree to Greater Sum Tree](https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/) | 🟡 M | Binary Search Tree, BST | [C++](problems/1038.md) | O(N) | O(H) |  |
 | 🔴 生疏 | 1530 | [Number of Good Leaf Nodes Pairs](https://leetcode.com/problems/number-of-good-leaf-nodes-pairs/) | 🟡 M | Tree Dfs Global, DFS, Post-order | [C++](problems/1530.md) | O(N×D²) | O(H×D) |  |
@@ -998,7 +998,7 @@
 | [string-substring](topics/string-substring.md) | 1 | 0 | 1 | 0 | 0 | 0 | 2 |
 | [string-substring-enumeration](topics/string-substring-enumeration.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [topological-sort](topics/topological-sort.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [tree](topics/tree.md) | 1 | 0 | 0 | 0 | 3 | 0 | 4 |
+| [tree](topics/tree.md) | 0 | 1 | 0 | 0 | 3 | 0 | 4 |
 | [tree-bfs-level-order](topics/tree-bfs-level-order.md) | 3 | 3 | 2 | 0 | 8 | 0 | 16 |
 | [tree-construction](topics/tree-construction.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [tree-dfs-backtracking](topics/tree-dfs-backtracking.md) | 1 | 0 | 0 | 0 | 2 | 0 | 3 |

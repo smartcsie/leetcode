@@ -1,14 +1,14 @@
 # tree
 
-## 🔴 生疏（1）
+## 🔴 生疏（0）
+
+目前沒有標記為生疏的解法。
+
+## 🟠 再練習（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 951 | [Flip Equivalent Binary Trees](https://leetcode.com/problems/flip-equivalent-binary-trees/) | 🟡 M | Tree | [C++](../problems/0951.md) | O(min(N1, N2)) | O(min(N1, N2)) |  |
-
-## 🟠 再練習（0）
-
-目前沒有標記為再練習的解法。
+| 951 | [Flip Equivalent Binary Trees](https://leetcode.com/problems/flip-equivalent-binary-trees/) | 🟡 M | Tree | [C++](../problems/0951.md) | O(min(N1, N2)) | O(min(N1, N2)) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（0）
 
