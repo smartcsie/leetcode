@@ -6,12 +6,12 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Linked List
-  - Recursion
   topics:
   - linked-list
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: synced
   attempts:
   - date: '2026-09-27'
     result: 對
@@ -19,3 +19,21 @@ solutions:
   - date: '2026-10-04'
     result: 錯
     reason: 批次補紀錄：目前標記為「再練習」，先留一筆紀錄方便之後追蹤複習
+  - date: '2026-12-10'
+    result: 對
+    reason: null
+- file: Solution_0024_1.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Linked List
+  topics:
+  - linked-list
+  time: O(N)
+  space: O(1)
+  familiarity: 易忘
+  is_best: true
+  official_solution: synced
+  attempts:
+  - date: '2026-12-10'
+    result: 對
+    reason: null
