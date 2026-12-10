@@ -12,33 +12,24 @@
 
 class Solution {
 private:
-    // 高效質數判定
     bool isPrime(int n) {
-        if (n < 2) return false;
-        if (n == 2 || n == 3) return true;
-        if (n % 2 == 0 || n % 3 == 0) return false;
-        for (int i = 5; i * i <= n; i += 6) {
-            if (n % i == 0 || n % (i + 2) == 0) return false;
+        if(n < 2) return false;
+        if(n == 2 || n == 3) return true;
+        if(n % 2 == 0 || n % 3 == 0) return false;
+        for(int p = 5; p * p <= n ; p += 6) {
+            if(n % p == 0 || n % (p + 2) == 0) return false;
         }
         return true;
     }
-
 public:
     bool completePrime(int num) {
-        std::string s = std::to_string(num);
+        string s = to_string(num);
         int n = s.size();
-        
-        // 遍歷所有可能的長度 1 到 n
-        for (int i = 1; i <= n; i++) {
-            // 檢查前綴 (長度 i)
-            int prefix = std::stoi(s.substr(0, i));
-            if (!isPrime(prefix)) return false;
-            
-            // 檢查後綴 (長度 i)
-            int suffix = std::stoi(s.substr(n - i, i));
-            if (!isPrime(suffix)) return false;
+        for(int i = 1; i <= n; i++) {
+            if(!isPrime(stoi(s.substr(0, i)))) return false;
+            if(i < n &&  !isPrime(stoi(s.substr(i)))) return false;
         }
-        
         return true;
     }
 };
+

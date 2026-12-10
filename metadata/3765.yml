@@ -10,12 +10,7 @@ solutions:
   - math-prime
   time: O(D*sqrt(N))
   space: O(D)
-  familiarity: 生疏
-  note: '> **注意 for(int i = 1; i <= n; i++) 其中的<= n **<br>
-
-    > ** int prefix = stoi(s.substr(0, i)); **<br>
-
-    > ** int suffix = stoi(s.substr(n - i, i));**<br>'
+  familiarity: 再練習
   official_solution: no-solution
   attempts:
   - date: '2026-09-24'
@@ -34,5 +29,11 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-10'
+    result: 對
+    reason: null
+  - date: '2026-12-10'
+    result: 對
+    reason: null
+  - date: '2026-12-10'
     result: 對
     reason: null

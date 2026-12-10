@@ -1,18 +1,19 @@
 # math-prime
 
-## 🔴 生疏（5）
+## 🔴 生疏（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 866 | [Prime Palindrome](https://leetcode.com/problems/prime-palindrome/) | 🟡 M | Math Prime | [C++](../problems/0866.md) | O(sqrt(10^9)) | O(1) | 🌟 優於官方解答 |
 | 2761 | [Prime Pairs With Target Sum](https://leetcode.com/problems/prime-pairs-with-target-sum/) | 🟡 M | Math Prime, Sieve | [C++](../problems/2761.md) | O(NloglogN) | O(N) | ❌ 官方沒有解答 |
 | 3556 | [Sum of Largest Prime Substrings](https://leetcode.com/problems/sum-of-largest-prime-substrings/) | 🟡 M | Math Prime | [C++](../problems/3556.md) | O(N²\*sqrt(M)) | O(1) | ❌ 官方沒有解答 |
-| 3765 | [Complete Prime Number](https://leetcode.com/problems/complete-prime-number/) | 🟢 E | Math Prime | [C++](../problems/3765.md) | O(D\*sqrt(N)) | O(D) | ❌ 官方沒有解答 |
 | 3770 | [Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/) | 🟡 M | Math Prime, Prefix Sum | [C++](../problems/3770.md) | O(RloglogR) | O(R) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（0）
+## 🟠 再練習（1）
 
-目前沒有標記為再練習的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3765 | [Complete Prime Number](https://leetcode.com/problems/complete-prime-number/) | 🟢 E | Math Prime | [C++](../problems/3765.md) | O(D\*sqrt(N)) | O(D) | ❌ 官方沒有解答 |
 
 ## 🟣 易忘（0）
 
