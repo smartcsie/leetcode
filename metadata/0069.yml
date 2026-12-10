@@ -10,10 +10,11 @@ solutions:
   - binary-search-on-answer
   time: O(logN)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 再練習
   note: '> **[overflow handle]mid * mid 可能溢位，改用 mid == x/mid**<br>
 
     > **尋找右側邊界**，最後 **return right**<br>'
+  official_solution: synced
   attempts:
   - date: '2026-10-04'
     result: 錯
@@ -22,6 +23,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-04'
+    result: 對
+    reason: null
+  - date: '2026-12-10'
     result: 對
     reason: null
   is_representative: true

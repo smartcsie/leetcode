@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：490 題　🟠 再練習：91 題　🟣 易忘：60 題　🔵 鞏固中：35 題　🟢 熟練：323 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：489 題　🟠 再練習：92 題　🟣 易忘：60 題　🔵 鞏固中：35 題　🟢 熟練：323 題　⚪ 未標記：0 題
 
 ---
 
@@ -342,9 +342,9 @@
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟠 再練習 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | 🟢 E | Binary Search | [C++](problems/0069.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H | Binary Search | [C++](problems/0004.md) | O(log(min(M,N))) | O(1) |  |
 | 🔴 生疏 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) | 🟡 M | Binary Search, Binary Search | [C++](problems/0033.md) | O(logN) | O(1) |  |
-| 🔴 生疏 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | 🟢 E | Binary Search | [C++](problems/0069.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 81 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii) | 🟡 M | Binary Search | [C++](problems/0081.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | 🟡 M | Binary Search Find Left Bound, Binary&nbsp;Search | [C++](problems/0153.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 154 | [Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii) | 🔴 H | Binary Search | [C++](problems/0154.md) | O(N) | O(1) |  |
@@ -908,7 +908,7 @@
 | [binary-search-build-in](topics/binary-search-build-in.md) | 7 | 0 | 0 | 3 | 1 | 0 | 11 |
 | [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 7 | 0 | 0 | 1 | 0 | 0 | 8 |
 | [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [binary-search-on-answer](topics/binary-search-on-answer.md) | 4 | 0 | 0 | 0 | 1 | 0 | 5 |
+| [binary-search-on-answer](topics/binary-search-on-answer.md) | 3 | 1 | 0 | 0 | 1 | 0 | 5 |
 | [binary-search-tree](topics/binary-search-tree.md) | 4 | 5 | 0 | 1 | 5 | 0 | 15 |
 | [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [bit-manipulation](topics/bit-manipulation.md) | 6 | 5 | 13 | 1 | 11 | 0 | 36 |
