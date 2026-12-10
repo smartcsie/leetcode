@@ -14,20 +14,18 @@
 class Solution {
 public:
     long long sumAndMultiply(int n) {
-        if(n == 0) return 0;
-        int t = n;
-        int x = 0;
-        long long sum = 0;
+        long long ans = 0;
         long long multipler = 1;
-        while(t > 0) {
-            int d = t % 10;
-            if(d > 0) {
-                sum += d;
-                x = x + multipler * d;
+        int sum = 0;
+        while(n > 0) {
+            int digit = n % 10;
+            if(digit > 0) {
+                ans += multipler * digit;
+                sum += digit;
                 multipler *= 10;
             }
-            t /= 10;
+            n /= 10;
         }
-        return x * sum;
+        return ans * 1LL * sum;
     }
 };
