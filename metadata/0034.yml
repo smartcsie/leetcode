@@ -37,6 +37,12 @@ solutions:
   - date: '2026-12-10'
     result: 對
     reason: null
+  - date: '2026-12-10'
+    result: 對
+    reason: null
+  - date: '2026-12-10'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: lower_bound,upper_bound
 - file: Solution_0034_1.cpp
@@ -47,10 +53,16 @@ solutions:
   - binary-search-build-in
   time: O(logN)
   space: O(logN)
-  familiarity: 易忘
+  familiarity: 鞏固中
   official_solution: synced
   attempts:
   - date: '2026-12-09'
+    result: 對
+    reason: null
+  - date: '2026-12-10'
+    result: 對
+    reason: null
+  - date: '2026-12-10'
     result: 對
     reason: null
   - date: '2026-12-10'
