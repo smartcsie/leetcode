@@ -12,25 +12,27 @@
  */
 
 class Solution {
+using ll = long long;
 public:
     long long kthLargestLevelSum(TreeNode* root, int k) {
-        if(!root) return 0;
-        vector<long long> sums;
+        if(!root) return -1;
         queue<TreeNode*> q({root});
+        vector<ll> sums;
         while(!q.empty()) {
-            long long levelSum = 0;
+            ll sum = 0;
             for(int i = q.size() - 1; i >= 0; i--) {
                 TreeNode* node = q.front();
                 q.pop();
-                levelSum += node->val;
+                sum += node->val;
                 if(node->left) q.push(node->left);
                 if(node->right) q.push(node->right);
+
             }
-            sums.push_back(levelSum);
+            sums.push_back(sum);
         }
         if (k > sums.size()) return -1;
         auto it = sums.end() - k;
-        nth_element(sums.begin(), it, sums.end());
-        return static_cast<long long>(*it);
+        nth_element(sums.begin(), it,sums.end());
+        return *it;
     }
 };

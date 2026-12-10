@@ -253,7 +253,7 @@
 | 700 | 👑 **Binary Search Tree**<br>[Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree) | 🟢 E | Tree Dfs Path | [C++](problems/0700.md) | O(H) | O(1) |
 | 701 | 👑 **BST insert**<br>[Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree) | 🟡 M | Binary Search Tree | [C++](problems/0701.md) | O(H) | O(H) |
 | 1305 | 👑 **Two Way Merge**<br>[All Elements in Two Binary Search Trees](https://leetcode.com/problems/all-elements-in-two-binary-search-trees) | 🟡 M | Tree Dfs Path | [C++](problems/1305.md) | O(N+M) | O(N+M) |
-| 2583 | 👑 **nth_element kth largest**<br>[Kth Largest Sum in a Binary Tree](https://leetcode.com/problems/kth-largest-sum-in-a-binary-tree/) | 🟡 M | Tree Bfs Level Order, BFS, Math | [C++](problems/2583.md) | O(N) | O(N) |
+| 2583 | 👑 **Quick Select kth largest**<br>[Kth Largest Sum in a Binary Tree](https://leetcode.com/problems/kth-largest-sum-in-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/2583.md) | O(N) | O(N) |
 
 ---
 

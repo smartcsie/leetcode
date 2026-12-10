@@ -6,24 +6,19 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Tree Bfs Level Order
-  - BFS
-  - Math
   topics:
   - tree-bfs-level-order
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 再練習
   note: '> **BFS + QuickSelect**<br>
 
     > **注意邊界條件，if (k > sums.size()) return -1;**<br>
 
     > **第k個大的，auto it = sums.end() - k;**<br>
 
-    > **第k個小的，auto it = sums.start() + (k - 1);**<br>
-
-    > **nth_element(sums.begin(), it, sums.end());**<br>
-
-    > **return static_cast<long long>(*it);**<br>'
+    > **第k個小的，auto it = sums.start() + (k - 1);**<br>'
+  official_solution: better
   tricks:
   - QuickSelect
   attempts:
@@ -33,5 +28,8 @@ solutions:
   - date: '2026-10-05'
     result: 對
     reason: null
+  - date: '2026-12-10'
+    result: 對
+    reason: null
   is_representative: true
-  representative_tag: nth_element kth largest
+  representative_tag: Quick Select kth largest
