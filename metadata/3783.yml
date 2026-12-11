@@ -6,13 +6,17 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Math Digit Decomposition
-  - Simulation
   topics:
   - math-digit-decomposition
   time: O(log10(N))
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-11'
+  official_solution: synced
   attempts:
   - date: '2026-09-14'
+    result: 對
+    reason: null
+  - date: '2026-12-11'
     result: 對
     reason: null
