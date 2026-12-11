@@ -14,30 +14,21 @@
 class Solution {
 public:
     int largestPrime(int n) {
-        static int MX = 500000;
-        static vector<bool> isPrime;
-        static vector<int> primes;
-        primes.reserve(MX + 1);
-        if(isPrime.empty()) {
-            isPrime.assign(MX + 1, true);
-            isPrime[0] = isPrime[1] = false;
-            for(int p = 2; p * p <= MX; p++) {
-                if(isPrime[p]) {
-                    for(int i = p * p; i <= MX; i += p) {
-                        isPrime[i] = false;
-                    }
+        bitset<500001> isPrime;
+        isPrime.set();
+        isPrime[0] = isPrime[1] = 0;
+        for(int p = 2; p * p <= n; p++) {
+            if(isPrime[p]) {
+                for(int i = p * p; i <= n; i += p) {
+                    isPrime[i] = 0;
                 }
-            }
-
-            for(int x = 2; x <= MX; x++) {
-                if(isPrime[x]) primes.push_back(x);
             }
         }
         int sum = 0;
         int ans = 0;
-        for(const int& p : primes) {
-            if(p > n) break;
-            sum += p;
+        for(int x = 2; x <= n; x++) {
+            if(!isPrime[x]) continue; 
+            sum += x;
             if(sum > n) break;
             if(isPrime[sum]) ans = sum;
         }
