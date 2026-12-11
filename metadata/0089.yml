@@ -10,7 +10,7 @@ solutions:
   - math-formula
   time: O(2ᴺ)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 鞏固中
   note: '> **數字i的Gray code為 **i ⊕ (i >> 1)** <br>'
   official_solution: synced
   attempts:
@@ -24,6 +24,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-03'
+    result: 對
+    reason: null
+  - date: '2026-12-11'
     result: 對
     reason: null
   is_representative: true
