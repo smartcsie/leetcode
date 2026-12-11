@@ -6,15 +6,18 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Math
-  - Brute Force
   topics:
   - math
   time: O(N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-11'
   note: '> [for loop]'
+  official_solution: no-solution
   attempts:
   - date: '2026-09-16'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-11'
+    result: 對
+    reason: null
