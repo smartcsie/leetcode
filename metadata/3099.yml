@@ -10,7 +10,8 @@ solutions:
   - math-digit-decomposition
   time: O(logN)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-11'
   note: '> **用sum把十進制每個digit相加，最後return (x % sum) == 0 ? sum : -1;**<br>'
   official_solution: no-solution
   tricks:
@@ -20,5 +21,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-02'
+    result: 對
+    reason: null
+  - date: '2026-12-11'
     result: 對
     reason: null
