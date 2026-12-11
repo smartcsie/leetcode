@@ -6,13 +6,17 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Math Gcd
-  - GCD
   topics:
   - math-gcd
   time: O(NlogN)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-11'
+  official_solution: synced
   attempts:
   - date: '2026-09-24'
+    result: 對
+    reason: null
+  - date: '2026-12-11'
     result: 對
     reason: null
