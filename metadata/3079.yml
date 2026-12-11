@@ -6,14 +6,17 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Math Digit Decomposition
-  - Digit Manipulation
   topics:
   - math-digit-decomposition
   time: O(N*D)
   space: O(D)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-11'
+  official_solution: no-solution
   attempts:
   - date: '2026-09-23'
     result: 對
     reason: null
-  official_solution: no-solution
+  - date: '2026-12-11'
+    result: 對
+    reason: null

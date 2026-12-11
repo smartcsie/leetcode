@@ -22,30 +22,20 @@
  * 5. 累加所有加密後的結果：
  *    - 將每個元素加密後的值累加進 ans，最終回傳總和。
  */
+
 class Solution {
 public:
     int sumOfEncryptedInt(vector<int>& nums) {
         int sum = 0;
-        for(const int& x : nums) {
-            int encrypted = 0;
-            if(x < 10) {
-                encrypted = x;
-            } else {
-                int y = x;
-                int bits = 0;
-                int mxBit = 0;
-                while(y > 0) {
-                    mxBit = max(mxBit, y % 10);
-                    y /= 10;
-                    bits++;
-                }
-                while(bits > 0) {
-                    encrypted = encrypted * 10 + mxBit;
-                    bits--;
-                }
-
+        for(int x : nums) {
+            int multiplier = 0;
+            int mxDigit = -1;
+            while(x > 0) {
+                multiplier = multiplier * 10 + 1;
+                mxDigit = max(mxDigit, x % 10);
+                x /= 10;
             }
-            sum += encrypted;
+            sum += multiplier * mxDigit;
         }
         return sum;
     }
