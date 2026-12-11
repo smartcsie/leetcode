@@ -6,23 +6,23 @@
  * 空間複雜度：O(N)
 
  */
-class Solution {
 
+class Solution {
 public:
     vector<vector<int>> findPrimePairs(int n) {
-        vector<bool> isPrime(n + 1, true);
-        isPrime[0] = isPrime[1] = false;
+        vector<vector<int>> ans;
+        static bitset<1000001> isPrime;
+        isPrime.set();
+        isPrime[0] = isPrime[1] = 0;
         for(int p = 2; p * p <= n; p++) {
             if(isPrime[p]) {
                 for(int i = p * p; i <= n; i += p) {
-                    isPrime[i] = false;
+                    isPrime[i] = 0; 
                 }
             }
         }
-        vector<vector<int>> ans;
-        for(int x = 1; x <= n / 2; x++) {
-            int y = n - x; 
-            if(isPrime[x] && isPrime[y]) ans.push_back({x, y});
+        for(int x = 2; x <= n / 2; x++) {
+            if(isPrime[x] && isPrime[n - x]) ans.push_back({x, n - x});
         }
         return ans;
     }
