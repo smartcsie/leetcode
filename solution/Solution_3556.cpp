@@ -12,40 +12,33 @@
  * 3. 維護前三大唯一值，確保重複發現的質數不會影響累加結果。
  */
 
+
 class Solution {
-using ll = long long;
-private:
-    void update(ll& mx1, ll& mx2, ll& mx3, ll val) {
-        if(val == mx1 || val == mx2 || val == mx3) return;
-        if(val > mx1) {
-            mx3 = mx2;
-            mx2 = mx1;
-            mx1 = val;
-        } else if(val > mx2) {
-            mx3 = mx2;
-            mx2 = val;
-        } else if(val > mx3) {
-            mx3 = val;
-        }
-    }
+    using ll = long long;
     bool isPrime(ll n) {
         if(n < 2) return false;
         if(n == 2 || n == 3) return true;
         if(n % 2 == 0 || n % 3 == 0) return false;
-        for(ll p = 5 ; p * p <= n; p += 6) {
+        for(ll p = 5; p * p <= n; p += 6) {
             if(n % p == 0 || n % (p + 2) == 0) return false;
         }
         return true;
     }
 public:
     long long sumOfLargestPrimes(string s) {
-        ll mx1 = 0,mx2 = 0, mx3 = 0;
         int n = s.size();
+        ll mx1 = 0, mx2 = 0, mx3 = 0;
         for(int i = 0; i < n; i++) {
-            for(int len = 1; i + len <= n; len++) {
-                ll val = stoll(s.substr(i, len));
-                if(isPrime(val)) update(mx1, mx2, mx3, val);
-            } 
+            ll val = 0;
+            for(int j = i; j < n; j++) {
+                val = val * 10 + (s[j] - '0');
+                if(val > mx3 && isPrime(val)) {             
+                    if(val == mx1 || val == mx2) continue; 
+                    if(val > mx1)      { mx3 = mx2; mx2 = mx1; mx1 = val; }
+                    else if(val > mx2) { mx3 = mx2; mx2 = val; }
+                    else               { mx3 = val; }
+                }
+            }
         }
         return mx1 + mx2 + mx3;
     }
