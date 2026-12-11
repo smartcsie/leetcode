@@ -5,13 +5,18 @@ solutions:
 - file: Solution_2807.cpp
   difficulty: 🟡 Medium
   tags:
-  - Math Geometry
+  - Math Gcd
   topics:
-  - math-geometry
+  - math-gcd
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-11'
+  official_solution: synced
   attempts:
   - date: '2026-09-23'
+    result: 對
+    reason: null
+  - date: '2026-12-11'
     result: 對
     reason: null
