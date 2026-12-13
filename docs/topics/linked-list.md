@@ -21,14 +21,13 @@
 | 2181 | [Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | 🟡 M | Linked List | [C++](../problems/2181.md) | O(N) | O(1) |  |
 | 2487 | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | 🟡 M | Linked List, Monotonic Stack, Recursion | [C++](../problems/2487.md) | O(N) | O(N) |  |
 
-## 🟠 再練習（4）
+## 🟠 再練習（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs) | 🟡 M | Linked List | [C++](../problems/0024.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list) | 🟢 E | Linked List | [C++](../problems/0083.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Linked List | [C++](../problems/0160.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
-| 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Linked List | [C++](../problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（1）
 
@@ -36,9 +35,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs) | 🟡 M | Linked List | [C++](../problems/0024.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
-## 🔵 鞏固中（0）
+## 🔵 鞏固中（1）
 
-目前沒有標記為鞏固中的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Linked List | [C++](../problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟢 熟悉（0）
 

@@ -10,7 +10,7 @@ solutions:
   - fast-slow-pointers
   time: O(N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 鞏固中
   official_solution: synced
   tricks:
   - stack
@@ -21,6 +21,9 @@ solutions:
   - date: '2026-11-26'
     result: 對
     reason: null
+  - date: '2026-12-13'
+    result: 對
+    reason: null
 - file: Solution_2130_1.cpp
   difficulty: 🟡 Medium
   tags:
@@ -29,7 +32,7 @@ solutions:
   - linked-list
   time: O(N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 鞏固中
   is_best: true
   official_solution: synced
   related:
@@ -42,5 +45,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-26'
+    result: 對
+    reason: null
+  - date: '2026-12-13'
     result: 對
     reason: null

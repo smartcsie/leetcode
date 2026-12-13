@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：467 題　🟠 再練習：94 題　🟣 易忘：61 題　🔵 鞏固中：42 題　🟢 熟練：335 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：467 題　🟠 再練習：93 題　🟣 易忘：61 題　🔵 鞏固中：43 題　🟢 熟練：335 題　⚪ 未標記：0 題
 
 ---
 
@@ -376,7 +376,6 @@
 | 🟠 再練習 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs) | 🟡 M | Linked List | [C++](problems/0024.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list) | 🟢 E | Linked List | [C++](problems/0083.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Linked List | [C++](problems/0160.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Linked List | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | 🟡 M | Linked List, Math | [C++](problems/0002.md) | O(max(N,M)) | O(max(N,M)) |  |
 | 🔴 生疏 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 E | Linked List | [C++](problems/0021.md) | O(N+M) | O(1) |  |
 | 🔴 生疏 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | 🔴 H | Linked List | [C++](problems/0025.md) | O(N) | O(1) |  |
@@ -395,6 +394,7 @@
 | 🔴 生疏 | 2181 | [Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | 🟡 M | Linked List | [C++](problems/2181.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2487 | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | 🟡 M | Linked List, Monotonic Stack, Recursion | [C++](problems/2487.md) | O(N) | O(N) |  |
 | 🟣 易忘 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs) | 🟡 M | Linked List | [C++](problems/0024.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Linked List | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-pointers"></a>
 #### 👥 Pointers（42）
@@ -413,7 +413,6 @@
 | 🟠 再練習 | 941 | [Valid Mountain Array](https://leetcode.com/problems/valid-mountain-array) | 🟢 E | Two Pointers Opposite | [C++](problems/0941.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1750 | [Minimum Length of String After Deleting Similar Ends](https://leetcode.com/problems/minimum-length-of-string-after-deleting-similar-ends) | 🟡 M | Two Pointers Opposite | [C++](problems/1750.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1957 | [Delete Characters...](https://leetcode.com/problems/delete-characters-to-make-fancy-string/) | 🟢 E | Two Pointers Same | [C++](problems/1957.md) | O(n) | O(1) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Fast Slow Pointers | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2460 | [Apply Operations to an Array](https://leetcode.com/problems/apply-operations-to-an-array) | 🟢 E | Fast Slow Pointers | [C++](problems/2460.md) | O(N) | O(1) |  |
 | 🟠 再練習 | 2570 | [Merge Two 2D Arrays by Summing Values](https://leetcode.com/problems/merge-two-2d-arrays-by-summing-values/) | 🟢 E | Two Pointers Same | [C++](problems/2570.md) | O(m + n) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2864 | [Maximum Odd Binary Number](https://leetcode.com/problems/maximum-odd-binary-number/) | 🟢 E | Fast Slow Pointers | [C++](problems/2864.md) | O(N) | O(1) | 🌟 優於官方解答 |
@@ -443,6 +442,7 @@
 | 🔵 鞏固中 | 922 | [Sort Array By Parity II](https://leetcode.com/problems/sort-array-by-parity-ii) | 🟢 E | Two Pointers Swap | [C++](problems/0922.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | 🟢 E | Two Pointers Swap | [C++](problems/0977.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same | [C++](problems/2109.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Fast Slow Pointers | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-hash-table"></a>
 #### 🔑 Hash Table（39）
@@ -923,7 +923,7 @@
 | [dp-subsequences](topics/dp-subsequences.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [dp-tree](topics/dp-tree.md) | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [dynamic-programming](topics/dynamic-programming.md) | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| [fast-slow-pointers](topics/fast-slow-pointers.md) | 1 | 5 | 1 | 0 | 6 | 0 | 13 |
+| [fast-slow-pointers](topics/fast-slow-pointers.md) | 1 | 4 | 1 | 1 | 6 | 0 | 13 |
 | [fixed-size-sliding-window](topics/fixed-size-sliding-window.md) | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | [graph-bfs](topics/graph-bfs.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [graph-dfs](topics/graph-dfs.md) | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
@@ -951,7 +951,7 @@
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 11 | 0 | 13 |
 | [hash-table-mapping](topics/hash-table-mapping.md) | 3 | 2 | 1 | 0 | 3 | 0 | 9 |
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 2 | 14 | 0 | 20 |
-| [linked-list](topics/linked-list.md) | 14 | 4 | 0 | 0 | 0 | 0 | 18 |
+| [linked-list](topics/linked-list.md) | 14 | 3 | 0 | 1 | 0 | 0 | 18 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [math](topics/math.md) | 9 | 2 | 10 | 4 | 15 | 0 | 40 |
 | [math-combination](topics/math-combination.md) | 2 | 0 | 3 | 0 | 0 | 0 | 5 |

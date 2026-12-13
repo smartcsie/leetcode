@@ -6,13 +6,12 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | 🟡 M | Linked List, Fast-Slow Pointers | [C++](../problems/0142.md) | O(N) | O(1) |  |
 
-## 🟠 再練習（5）
+## 🟠 再練習（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list) | 🟡 M | Fast Slow Pointers | [C++](../problems/0019.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | 🟢 E | Fast Slow Pointers | [C++](../problems/0026.md) | O(N) | O(1) | 🌟 優於官方解答 |
-| 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Fast Slow Pointers | [C++](../problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2460 | [Apply Operations to an Array](https://leetcode.com/problems/apply-operations-to-an-array) | 🟢 E | Fast Slow Pointers | [C++](../problems/2460.md) | O(N) | O(1) |  |
 | 2864 | [Maximum Odd Binary Number](https://leetcode.com/problems/maximum-odd-binary-number/) | 🟢 E | Fast Slow Pointers | [C++](../problems/2864.md) | O(N) | O(1) | 🌟 優於官方解答 |
 
@@ -22,9 +21,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M | Fast Slow Pointers | [C++](../problems/0287.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
-## 🔵 鞏固中（0）
+## 🔵 鞏固中（1）
 
-目前沒有標記為鞏固中的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Fast Slow Pointers | [C++](../problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟢 熟悉（6）
 
