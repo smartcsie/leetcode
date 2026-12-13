@@ -10,7 +10,8 @@ solutions:
   - two-pointers-swap
   time: O(N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 熟練
+  mastered_date: '2026-12-13'
   is_best: true
   official_solution: synced
   attempts:
@@ -21,5 +22,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-25'
+    result: 對
+    reason: null
+  - date: '2026-12-13'
     result: 對
     reason: null

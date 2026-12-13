@@ -12,15 +12,13 @@
  */
 
 class Solution {
-private:
-    bool isVowel(char c) {
-        if(!isalpha(c)) return false;
-        return (0x104111 >> ((c | 32) - 'a')) & 1;
-    }
 public:
     string reverseVowels(string s) {
+        auto isVowel = [](char c) {
+            return isalpha(c) && (0x104111 >> ((c | 32) - 'a')) & 1;
+        };
         int left = 0;
-        int right = s.size() -1 ;
+        int right = s.size() - 1;
         while(left < right) {
             while(left < right && !isVowel(s[left])) left++;
             while(left < right && !isVowel(s[right])) right--;
