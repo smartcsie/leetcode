@@ -18,10 +18,12 @@ public:
     bool validMountainArray(vector<int>& arr) {
         int n = arr.size();
         if(n < 3) return false;
-        int idx = 0;
-        while(idx + 1 < n && arr[idx] < arr[idx + 1]) idx++;
-        if(idx == 0 || idx == n - 1) return false;
-        while(idx + 1 < n && arr[idx] > arr[idx + 1]) idx++;
-        return idx == n - 1;
+        int peak = 0;
+        for(int i = 1; i < n - 1; i++) {
+            if(arr[i - 1] < arr[i] && arr[i] > arr[i + 1]) peak++;
+            if(peak == 0 && arr[i - 1] >= arr[i]) return false;
+            if(peak == 1 && arr[i] <= arr[i + 1]) return false;
+        }
+        return peak == 1;
     }
 };
