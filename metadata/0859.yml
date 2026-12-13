@@ -6,16 +6,18 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Hash Table Uniqueness
-  - Hash Table
-  - Two Pointers
   topics:
   - hash-table-uniqueness
   time: O(N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 鞏固中
   note: '> ** 此題一定要交換至少一次**  <br>
 
-    > ** s 和 goal 長度不一樣，傳回false**<br>
+    > ** (1)s 和 goal 長度不一樣，傳回false**<br>
+
+    > ** (2)s 和 goal 內容一樣，傳回是否有重覆字元**<br>
+
+    > ** (3)s 和 goal 內容不一樣，交換一次不一樣的字元，看是否相等**<br>
 
     > ** 兩字串相等，s = "aa"，goal = "aa" 可以，aa交換** <br>
 
@@ -24,6 +26,7 @@ solutions:
     > ** 兩字串相等，s = "ab"，goal = "ab" 不可以，ab無法交換** <br>
 
     > ** 兩字串不相等，檢查交換一次相異char，就可以相等**  <br>'
+  official_solution: synced
   related:
   - 1790
   attempts:
@@ -31,5 +34,8 @@ solutions:
     result: 錯
     reason: 批次補紀錄：目前標記為「再練習」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-10-07'
+    result: 對
+    reason: null
+  - date: '2026-12-13'
     result: 對
     reason: null
