@@ -10,8 +10,10 @@ solutions:
   - hash-table-uniqueness
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-13'
   note: '> size_t first_not_zero = strNum.find_first_not_of(''0'');'
+  official_solution: no-solution
   attempts:
   - date: '2026-10-04'
     result: 錯
@@ -22,6 +24,8 @@ solutions:
   - date: '2026-10-11'
     result: 對
     reason: null
+  - date: '2026-12-13'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: string find_first_not_of
-  official_solution: no-solution
