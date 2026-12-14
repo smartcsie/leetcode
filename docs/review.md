@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 999 題　🔴 生疏：466 題　🟠 再練習：88 題　🟣 易忘：62 題　🔵 鞏固中：47 題　🟤 準熟練：1 題　🟢 熟練：335 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 999 題　🔴 生疏：466 題　🟠 再練習：87 題　🟣 易忘：62 題　🔵 鞏固中：48 題　🟤 準熟練：1 題　🟢 熟練：335 題　⚪ 未標記：0 題
 
 ---
 
@@ -407,7 +407,6 @@
 | 🟠 再練習 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | 🟢 E | Fast Slow Pointers | [C++](problems/0026.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors) | 🟡 M | Two Pointers Partition | [C++](problems/0075.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 86 | [Partition List](https://leetcode.com/problems/partition-list/) | 🟡 M | Linked List | [C++](problems/0086.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 M | Two Pointers Same | [C++](problems/0151.md) | O(N) | O(N) | 🌟 優於官方解答 |
 | 🟠 再練習 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Two Pointers Other | [C++](problems/0160.md) | O(N+M) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | 🟡 M | Two Pointers Same | [C++](problems/0328.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1750 | [Minimum Length of String After Deleting Similar Ends](https://leetcode.com/problems/minimum-length-of-string-after-deleting-similar-ends) | 🟡 M | Two Pointers Opposite | [C++](problems/1750.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -436,6 +435,7 @@
 | 🟣 易忘 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M | Fast Slow Pointers | [C++](problems/0287.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array) | 🟢 E | Two Pointers Partition | [C++](problems/0088.md) | O(M+N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | 🟢 E | Two Pointers Opposite | [C++](problems/0125.md) | O(N) | O(1) |  |
+| 🔵 鞏固中 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 M | Two Pointers Same | [C++](problems/0151.md) | O(N) | O(N) | 🌟 優於官方解答 |
 | 🔵 鞏固中 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 E | Two Pointers Same | [C++](problems/0392.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 541 | [Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | 🟢 E | Two Pointers Same | [C++](problems/0541.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 633 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡 M | Two Pointers Opposite | [C++](problems/0633.md) | O(√C) | O(1) | ✅ 已同步官方解答 |
@@ -1001,7 +1001,7 @@
 | [two-pointers-opposite](topics/two-pointers-opposite.md) | 6 | 2 | 0 | 3 | 0 | 5 | 0 | 16 |
 | [two-pointers-other](topics/two-pointers-other.md) | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 2 |
 | [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 3 |
-| [two-pointers-same](topics/two-pointers-same.md) | 6 | 7 | 1 | 2 | 0 | 4 | 0 | 20 |
+| [two-pointers-same](topics/two-pointers-same.md) | 6 | 6 | 1 | 3 | 0 | 4 | 0 | 20 |
 | [two-pointers-swap](topics/two-pointers-swap.md) | 1 | 0 | 0 | 2 | 0 | 11 | 0 | 14 |
 | [union-find](topics/union-find.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [variable-size-sliding-window](topics/variable-size-sliding-window.md) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 11 |

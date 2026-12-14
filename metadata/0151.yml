@@ -10,7 +10,10 @@ solutions:
   - two-pointers-same
   time: O(N)
   space: O(N)
-  familiarity: 再練習
+  familiarity: 鞏固中
+  note: '> **去掉字串頭尾空白，和中間相鄰的空白**<br>
+
+    > **相等於[557. Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/)**<br>'
   is_best: true
   official_solution: better
   attempts:
@@ -24,5 +27,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-08'
+    result: 對
+    reason: null
+  - date: '2026-12-14'
     result: 對
     reason: null
