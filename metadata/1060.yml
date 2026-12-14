@@ -1,0 +1,20 @@
+number: 1060
+title: Missing Element in Sorted Array
+url: https://leetcode.com/problems/missing-element-in-sorted-array/
+solutions:
+- file: Solution_1060.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Binary Search Find Left Bound
+  topics:
+  - binary-search-find-left-bound
+  time: O(log N)
+  space: O(1)
+  familiarity: 再練習
+  official_solution: synced
+  tricks:
+  - 二分搜尋、missing(i) = nums[i] - nums[0] - i
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
