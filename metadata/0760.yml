@@ -1,0 +1,21 @@
+number: 760
+title: Find Anagram Mappings
+url: https://leetcode.com/problems/find-anagram-mappings/
+solutions:
+- file: Solution_0760.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Hash Table Mapping
+  topics:
+  - hash-table-mapping
+  time: O(N + V)
+  space: O(V)
+  familiarity: 熟練
+  mastered_date: '2026-12-14'
+  official_solution: synced
+  tricks:
+  - 值域陣列當雜湊表（direct addressing）
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null

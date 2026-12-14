@@ -29,10 +29,11 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（3）
+## 🟢 熟悉（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings) | 🟢 E | Hash Table Mapping | [C++](../problems/0205.md) | O(N) | O(1) |  |
+| 760 | [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) | 🟢 E | Hash Table Mapping | [C++](../problems/0760.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
 | 804 | [Unique Morse Code Words](https://leetcode.com/problems/unique-morse-code-words/) | 🟢 E | Hash Table Mapping | [C++](../problems/0804.md) | O(S) | O(S) | ✅ 已同步官方解答 |
 | 1436 | [Destination City](https://leetcode.com/problems/destination-city) | 🟢 E | Hash Table Mapping | [C++](../problems/1436.md) | O(N) | O(N) | ✅ 已同步官方解答 |
