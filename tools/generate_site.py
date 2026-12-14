@@ -904,6 +904,7 @@ def main():
     print("  - 👑 主題索引: topic_index.md")
     print("  - 📐 著名定理: algorithms.md")
     print("  - 🧩 演算法模板: pattern.md")
+    print("  - 🔒 Premium 題目: premium.md")
     for group_title in sorted_groups:
         print(f"  - {group_title}:")
         for topic in nav_entries[group_title]:
