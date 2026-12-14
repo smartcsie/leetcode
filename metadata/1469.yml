@@ -1,0 +1,19 @@
+number: 1469
+title: Find All The Lonely Nodes
+url: https://leetcode.com/problems/find-all-the-lonely-nodes/
+solutions:
+- file: Solution_1469.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Tree Dfs Path
+  topics:
+  - tree-dfs-path
+  time: O(N)
+  space: O(H)
+  familiarity: 鞏固中
+  note: '>**DFS、由上往下傳遞「父節點是否只有一個孩子」**<br>'
+  official_solution: pending
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
