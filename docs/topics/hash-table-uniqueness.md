@@ -18,11 +18,12 @@
 
 目前沒有標記為易忘的解法。
 
-## 🔵 鞏固中（2）
+## 🔵 鞏固中（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 859 | [Buddy Strings](https://leetcode.com/problems/buddy-strings/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/0859.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 2229 | [Check if an Array Is Consecutive](https://leetcode.com/problems/check-if-an-array-is-consecutive/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/2229.md) | O(N) | O(V) | ✅ 已同步官方解答 |
 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good) | 🟢 E | Hash Table Uniqueness | [C++](../problems/2784.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）

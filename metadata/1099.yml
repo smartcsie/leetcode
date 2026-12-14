@@ -13,9 +13,13 @@ solutions:
   familiarity: 熟練
   mastered_date: '2026-12-14'
   official_solution: synced
-  tricks:
-  - 暴力枚舉所有數對
   attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
+  - date: '2026-12-14'
+    result: 對
+    reason: null
   - date: '2026-12-14'
     result: 對
     reason: null
@@ -30,6 +34,12 @@ solutions:
   familiarity: 鞏固中
   official_solution: synced
   attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
+  - date: '2026-12-14'
+    result: 對
+    reason: null
   - date: '2026-12-14'
     result: 對
     reason: null
