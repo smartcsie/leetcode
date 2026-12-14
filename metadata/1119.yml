@@ -1,0 +1,37 @@
+number: 1119
+title: Remove Vowels from a String
+url: https://leetcode.com/problems/remove-vowels-from-a-string/
+solutions:
+- file: Solution_1119.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Two Pointers Same
+  topics:
+  - two-pointers-same
+  time: O(N)
+  space: O(1)
+  familiarity: 熟練
+  mastered_date: '2026-12-14'
+  official_solution: synced
+  tricks:
+  - 快慢指標原地壓縮、位元遮罩判斷母音
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
+- file: Solution_1119_1.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Two Pointers Same
+  topics:
+  - two-pointers-same
+  time: O(N)
+  space: O(1)
+  familiarity: 鞏固中
+  official_solution: synced
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
+  is_representative: true
+  representative_tag: remove_if

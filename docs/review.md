@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 1005 題　🔴 生疏：466 題　🟠 再練習：90 題　🟣 易忘：63 題　🔵 鞏固中：47 題　🟤 準熟練：2 題　🟢 熟練：337 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1006 題　🔴 生疏：466 題　🟠 再練習：90 題　🟣 易忘：63 題　🔵 鞏固中：48 題　🟤 準熟練：2 題　🟢 熟練：337 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 738 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 739 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（75）](#review-math)　[📊 Bit Manipulation（45）](#review-bit-manipulation)　[🔗 String（31）](#review-string)　[🍱 Array（58）](#review-array)　[🌳 Tree（62）](#review-tree)　[🔍 Binary Search（36）](#review-binary-search)　[⛓️ Linked List（22）](#review-linked-list)　[👥 Pointers（43）](#review-pointers)　[🔑 Hash Table（39）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（75）](#review-math)　[📊 Bit Manipulation（45）](#review-bit-manipulation)　[🔗 String（31）](#review-string)　[🍱 Array（58）](#review-array)　[🌳 Tree（62）](#review-tree)　[🔍 Binary Search（36）](#review-binary-search)　[⛓️ Linked List（22）](#review-linked-list)　[👥 Pointers（44）](#review-pointers)　[🔑 Hash Table（39）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -401,7 +401,7 @@
 | 🟤 準熟練 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Linked List | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-pointers"></a>
-#### 👥 Pointers（43）
+#### 👥 Pointers（44）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -446,6 +446,7 @@
 | 🔵 鞏固中 | 922 | [Sort Array By Parity II](https://leetcode.com/problems/sort-array-by-parity-ii) | 🟢 E | Two Pointers Swap | [C++](problems/0922.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 941 | [Valid Mountain Array](https://leetcode.com/problems/valid-mountain-array) | 🟢 E | Two Pointers Opposite | [C++](problems/0941.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | 🟢 E | Two Pointers Swap | [C++](problems/0977.md) | O(N) | O(N) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 1119 | [Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | Two Pointers Same | [C++](problems/1119.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same | [C++](problems/2109.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Fast Slow Pointers | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
@@ -1005,7 +1006,7 @@
 | [two-pointers-opposite](topics/two-pointers-opposite.md) | 6 | 2 | 0 | 3 | 0 | 5 | 0 | 16 |
 | [two-pointers-other](topics/two-pointers-other.md) | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 3 |
 | [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 3 |
-| [two-pointers-same](topics/two-pointers-same.md) | 6 | 6 | 1 | 3 | 0 | 4 | 0 | 20 |
+| [two-pointers-same](topics/two-pointers-same.md) | 6 | 6 | 1 | 4 | 0 | 4 | 0 | 21 |
 | [two-pointers-swap](topics/two-pointers-swap.md) | 1 | 0 | 0 | 2 | 0 | 12 | 0 | 15 |
 | [union-find](topics/union-find.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [variable-size-sliding-window](topics/variable-size-sliding-window.md) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 11 |

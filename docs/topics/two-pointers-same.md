@@ -26,23 +26,25 @@
 
 目前沒有標記為易忘的解法。
 
-## 🔵 鞏固中（4）
+## 🔵 鞏固中（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 M | Two Pointers Same | [C++](../problems/0151.md) | O(N) | O(N) | 🌟 優於官方解答 |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 E | Two Pointers Same | [C++](../problems/0392.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 541 | [Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | 🟢 E | Two Pointers Same | [C++](../problems/0541.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1119 | [Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | Two Pointers Same | [C++](../problems/1119.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same | [C++](../problems/2109.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（4）
+## 🟢 熟悉（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1119 | [Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | Two Pointers Same | [C++](../problems/1119.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1417 | [Reformat The String](https://leetcode.com/problems/reformat-the-string/) | 🟢 E | Two Pointers Same | [C++](../problems/1417.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately) | 🟢 E | Two Pointers Same | [C++](../problems/1768.md) | O(N+M) | O(1) | ✅ 已同步官方解答 |
 | 2540 | [Minimum Common Value](https://leetcode.com/problems/minimum-common-value) | 🟢 E | Two Pointers Same | [C++](../problems/2540.md) | O(N+M) | O(1) | ✅ 已同步官方解答 |

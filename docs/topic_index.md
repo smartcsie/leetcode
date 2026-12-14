@@ -180,6 +180,7 @@
 | 876 | 👑 **List Fast Slow Pointer**<br>[Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list) | 🟢 E | Fast Slow Pointers | [C++](problems/0876.md) | O(N) | O(1) |
 | 917 | 👑 **Two Pointers Swap**<br>[Reverse Only Letters](https://leetcode.com/problems/reverse-only-letters/) | 🟢 E | Two Pointers Swap | [C++](problems/0917.md) | O(N) | O(1) |
 | 977 | 👑 **Iterator**<br>[Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | 🟢 E | Two Pointers Swap | [C++](problems/0977.md) | O(N) | O(N) |
+| 1119 | 👑 **remove_if**<br>[Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | Two Pointers Same | [C++](problems/1119.md) | O(N) | O(1) |
 | 3823 | 👑 **char ispunct**<br>[Reverse Letters Then Special Characters](leetcode.com/problems/reverse-letters-then-special-characters-in-a-string) | 🟢 E | Two Pointers Swap | [C++](problems/3823.md) | O(N) | O(1) |
 
 ---
