@@ -24,24 +24,24 @@
 
 目前沒有標記為易忘的解法。
 
-## 🔵 鞏固中（3）
+## 🔵 鞏固中（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 M | Binary Search Tree | [C++](../problems/0098.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](../problems/0108.md) | O(N) | O(logN) | ✅ 已同步官方解答 |
+| 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](../problems/0235.md) | O(H) | O(H) | ✅ 已同步官方解答 |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](../problems/0235.md) | O(H) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（6）
+## 🟢 熟悉（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst) | 🟡 M | Binary Search Tree | [C++](../problems/0230.md) | O(K) | O(H) | ✅ 已同步官方解答 |
-| 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](../problems/0235.md) | O(H) | O(H) | ✅ 已同步官方解答 |
 | 501 | [Find Mode in Binary Search Tree](https://leetcode.com/problems/find-mode-in-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](../problems/0501.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 530 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst) | 🟢 E | Binary Search Tree | [C++](../problems/0530.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 783 | [Minimum Distance Between BST Nodes](https://leetcode.com/problems/minimum-distance-between-bst-nodes) | 🟢 E | Binary Search Tree | [C++](../problems/0783.md) | O(N) | O(H) | ✅ 已同步官方解答 |
