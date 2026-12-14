@@ -1,0 +1,20 @@
+number: 156
+title: Binary Tree Upside Down
+url: https://leetcode.com/problems/binary-tree-upside-down/
+solutions:
+- file: Solution_0156.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree
+  topics:
+  - tree
+  time: O(N)
+  space: O(H)
+  familiarity: 再練習
+  official_solution: no-solution
+  tricks:
+  - 遞迴沿左鏈走到底、回溯時重接指標
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null

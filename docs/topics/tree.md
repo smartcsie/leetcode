@@ -4,10 +4,11 @@
 
 目前沒有標記為生疏的解法。
 
-## 🟠 再練習（1）
+## 🟠 再練習（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 156 | [Binary Tree Upside Down](https://leetcode.com/problems/binary-tree-upside-down/) | 🟡 M | Tree | [C++](../problems/0156.md) | O(N) | O(H) | ❌ 官方沒有解答 |
 | 951 | [Flip Equivalent Binary Trees](https://leetcode.com/problems/flip-equivalent-binary-trees/) | 🟡 M | Tree | [C++](../problems/0951.md) | O(min(N1, N2)) | O(min(N1, N2)) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（0）
