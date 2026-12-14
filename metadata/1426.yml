@@ -1,0 +1,21 @@
+number: 1426
+title: Counting Elements
+url: https://leetcode.com/problems/counting-elements/
+solutions:
+- file: Solution_1426.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Hash Table Counting
+  topics:
+  - hash-table-counting
+  time: O(N + V)
+  space: O(V)
+  familiarity: 熟練
+  mastered_date: '2026-12-14'
+  official_solution: synced
+  tricks:
+  - 計數陣列（direct addressing）
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null

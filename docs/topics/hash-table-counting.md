@@ -37,7 +37,7 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（16）
+## 🟢 熟悉（17）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -45,6 +45,7 @@
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | 🟢 E | Hash Table Counting | [C++](../problems/0771.md) | O(J+S) | O(J) | 🌟 優於官方解答 |
 | 1002 | [Find Common Characters](https://leetcode.com/problems/find-common-characters) | 🟢 E | Hash Table Counting | [C++](../problems/1002.md) | O(N\*K) | O(1) | ✅ 已同步官方解答 |
 | 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array) | 🟢 E | Hash Table Counting | [C++](../problems/1394.md) | O(N) | O(1) | 🌟 優於官方解答 |
+| 1426 | [Counting Elements](https://leetcode.com/problems/counting-elements/) | 🟢 E | Hash Table Counting | [C++](../problems/1426.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs) | 🟢 E | Hash Table Counting | [C++](../problems/1512.md) | O(n + V) | O(1) | 🌟 優於官方解答 |
 | 1897 | [Redistribute Characters to Make All Strings Equal](https://leetcode.com/problems/redistribute-characters-to-make-all-strings-equal/) | 🟢 E | Hash Table Counting | [C++](../problems/1897.md) | O(N\*M) | O(1) | ✅ 已同步官方解答 |
 | 2085 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence/) | 🟢 E | Hash Table Counting | [C++](../problems/2085.md) | O(N+M) | O(N+M) | ❌ 官方沒有解答 |
