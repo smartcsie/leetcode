@@ -1,0 +1,7532 @@
+
+<!doctype html>
+<html lang="zh-TW" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="LeetCode 解題筆記與演算法整理 (C++)">
+      
+      
+      
+      
+        <link rel="prev" href="../pattern/">
+      
+      
+        <link rel="next" href="../topics/math-digit-decomposition/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>🔒 Premium 題目 - LeetCode 演算法精鍊筆記</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#premium" class="md-skip">
+          跳轉到
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="頁首">
+    <a href=".." title="LeetCode 演算法精鍊筆記" class="md-header__button md-logo" aria-label="LeetCode 演算法精鍊筆記" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LeetCode 演算法精鍊筆記
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              🔒 Premium 題目
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切換至深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切換至深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切換至淺色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切換至淺色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜尋" placeholder="搜尋" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="搜尋">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清除" aria-label="清除" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜尋引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/smartcsie/leetcode" title="前往倉庫" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    smartcsie/leetcode
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="導覽列" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="LeetCode 演算法精鍊筆記" class="md-nav__button md-logo" aria-label="LeetCode 演算法精鍊筆記" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    LeetCode 演算法精鍊筆記
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/smartcsie/leetcode" title="前往倉庫" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    smartcsie/leetcode
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首頁
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📝 複習清單
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topic_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    👑 主題索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📐 著名定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pattern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🧩 演算法模板
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔒 Premium 題目
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔒 Premium 題目
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目錄">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目錄
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 已收錄（16）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="✅ 已收錄（16）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#math1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔢 Math（1）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#string1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 String（1）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#array1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🍱 Array（1）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#binary-search2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔍 Binary Search（2）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hash-table4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 Hash Table（4）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pointers3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        👥 Pointers（3）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#greedy2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧩 Greedy（2）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tree2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🌳 Tree（2）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#467" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⬜ 未收錄（467）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="⬜ 未收錄（467）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#e89" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🟢 E（89）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m280" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🟡 M（280）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#h98" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔴 H（98）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔢 Math
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🔢 Math
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-digit-decomposition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-digit-decomposition
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-palindrome/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-palindrome
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-permutation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-permutation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-combination/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-combination
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-formula/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-formula
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-prime/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-prime
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-game-theory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-game-theory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-gcd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-gcd
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-factor-enumeration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-factor-enumeration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-geometry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-geometry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/math-simulation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    math-simulation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔗 String
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🔗 String
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/string/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    string
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/string-kmp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    string-kmp
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/string-state-machine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    string-state-machine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/string-character-classification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    string-character-classification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/string-substring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    string-substring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/string-substring-enumeration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    string-substring-enumeration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📊 Bit Manipulation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📊 Bit Manipulation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/bit-manipulation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    bit-manipulation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/bit-bitmask-subset-enumeration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    bit-bitmask-subset-enumeration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/bit-manipulation-xor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    bit-manipulation-xor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/bit-manipulation-and/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    bit-manipulation-and
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/bit-manipulation-mask/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    bit-manipulation-mask
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/hamming-distance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    hamming-distance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/bit-manipulation-or/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    bit-manipulation-or
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🍱 Array
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🍱 Array
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/array-negative-marking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    array-negative-marking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/2d-array/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2d-array
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/array/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    array
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/array-interval/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    array-interval
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/array-boyer-moore/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    array-boyer-moore
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/array-prefix-sum/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    array-prefix-sum
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/array-min-max/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    array-min-max
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/array-continuous-counting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    array-continuous-counting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/array-linear-scan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    array-linear-scan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/array-suffix-sum/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    array-suffix-sum
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/array-difference-array/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    array-difference-array
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔍 Binary Search
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🔍 Binary Search
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/binary-search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    binary-search
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/binary-search-build-in/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    binary-search-build-in
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/binary-search-on-answer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    binary-search-on-answer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/binary-search-find-left-bound/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    binary-search-find-left-bound
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/binary-search-find-right-bound/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    binary-search-find-right-bound
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔢 Sliding Window
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🔢 Sliding Window
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/fixed-size-sliding-window/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    fixed-size-sliding-window
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/variable-size-sliding-window/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    variable-size-sliding-window
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13" >
+        
+          
+          <label class="md-nav__link" for="__nav_13" id="__nav_13_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔑 Hash Table
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🔑 Hash Table
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/hash-table-existence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    hash-table-existence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/hash-table-mapping/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    hash-table-mapping
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/hash-table-counting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    hash-table-counting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/hash-table-uniqueness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    hash-table-uniqueness
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/hash-table-intersection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    hash-table-intersection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14" >
+        
+          
+          <label class="md-nav__link" for="__nav_14" id="__nav_14_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    👥 Pointers
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    👥 Pointers
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/two-pointers-same/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    two-pointers-same
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/two-pointers-center-expansion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    two-pointers-center-expansion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/two-pointers-opposite/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    two-pointers-opposite
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/fast-slow-pointers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    fast-slow-pointers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/two-pointers-partition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    two-pointers-partition
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/two-pointers-other/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    two-pointers-other
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/two-pointers-swap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    two-pointers-swap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_15" >
+        
+          
+          <label class="md-nav__link" for="__nav_15" id="__nav_15_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ⛓️ Linked List
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ⛓️ Linked List
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/linked-list/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    linked-list
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/linked-list-circular/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    linked-list-circular
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_16" >
+        
+          
+          <label class="md-nav__link" for="__nav_16" id="__nav_16_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📚 Stack
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_16">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📚 Stack
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/stack-parentheses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    stack-parentheses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/stack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    stack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/monotonic-stack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    monotonic-stack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/stack-adjacent-removal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    stack-adjacent-removal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_17" >
+        
+          
+          <label class="md-nav__link" for="__nav_17" id="__nav_17_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📚 Queue
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_17">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📚 Queue
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/monotonic-queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    monotonic-queue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    queue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_18" >
+        
+          
+          <label class="md-nav__link" for="__nav_18" id="__nav_18_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔢 Backtracking
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_18_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_18">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🔢 Backtracking
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/backtracking-combination/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    backtracking-combination
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/backtracking-constraint/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    backtracking-constraint
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/backtracking-permutation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    backtracking-permutation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/backtracking-grid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    backtracking-grid
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    backtracking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_19" >
+        
+          
+          <label class="md-nav__link" for="__nav_19" id="__nav_19_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🧩 Dynamic Programming
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_19_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_19">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🧩 Dynamic Programming
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-string/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-string
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-kadane/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-kadane
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-grid-path/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-grid-path
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-fibonacci/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-fibonacci
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-lcs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-lcs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-interval/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-interval
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dynamic-programming/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dynamic-programming
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-state-machine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-state-machine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-knapsack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-knapsack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-digit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-digit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-greedy-pointer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-greedy-pointer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-lis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-lis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-tree/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-tree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-subsequences/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-subsequences
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-game-theory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-game-theory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-probability/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-probability
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/dp-bitmask/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dp-bitmask
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_20" >
+        
+          
+          <label class="md-nav__link" for="__nav_20" id="__nav_20_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🧩 Greedy
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_20_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_20">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🧩 Greedy
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-prefix-suffix/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-prefix-suffix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-fractional-knapsack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-fractional-knapsack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-digit-construction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-digit-construction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-sorting-decision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-sorting-decision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-frequency-merging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-frequency-merging
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-optimal-partitioning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-optimal-partitioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-interval-scheduling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-interval-scheduling
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-parity-contribution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-parity-contribution
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-job-sequencing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-job-sequencing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-priority-queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-priority-queue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-validity-repair/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-validity-repair
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-graph/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-graph
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-coin-change/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-coin-change
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-string-construction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-string-construction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/greedy-selection-constraints/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    greedy-selection-constraints
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_21" >
+        
+          
+          <label class="md-nav__link" for="__nav_21" id="__nav_21_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🌳 Tree
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_21_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_21">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🌳 Tree
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/tree-traversal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    tree-traversal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/binary-search-tree/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    binary-search-tree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/tree/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    tree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/tree-dfs-path/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    tree-dfs-path
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/tree-bfs-level-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    tree-bfs-level-order
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/tree-construction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    tree-construction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/tree-dfs-backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    tree-dfs-backtracking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/tree-dfs-global/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    tree-dfs-global
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/trie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    trie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_22" >
+        
+          
+          <label class="md-nav__link" for="__nav_22" id="__nav_22_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🕸️ Graph
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_22_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_22">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🕸️ Graph
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/graph-bfs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    graph-bfs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/graph-dfs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    graph-dfs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/graph-mst/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    graph-mst
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/topological-sort/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    topological-sort
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/union-find/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    union-find
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/graph-shortest-path/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    graph-shortest-path
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_23" >
+        
+          
+          <label class="md-nav__link" for="__nav_23" id="__nav_23_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🎨 Design
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_23_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_23">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🎨 Design
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_24" >
+        
+          
+          <label class="md-nav__link" for="__nav_24" id="__nav_24_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📊 Sorting
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_24_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_24">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📊 Sorting
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/sorting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sorting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/sorting-implementation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sorting-implementation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/sorting-radix-sort/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sorting-radix-sort
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/sorting-custom-comparator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sorting-custom-comparator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/sorting-bucket-sort/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sorting-bucket-sort
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/sorting-cycle-decomposition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sorting-cycle-decomposition
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/sorting-counting-sort/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sorting-counting-sort
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_25" >
+        
+          
+          <label class="md-nav__link" for="__nav_25" id="__nav_25_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📚 Priority Queue
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_25_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_25">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📚 Priority Queue
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/priority-queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    priority-queue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_26" >
+        
+          
+          <label class="md-nav__link" for="__nav_26" id="__nav_26_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    🔢 SQL
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_26_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_26">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    🔢 SQL
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/sql/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sql
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_27" >
+        
+          
+          <label class="md-nav__link" for="__nav_27" id="__nav_27_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    📚 Quick Select
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_27_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_27">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    📚 Quick Select
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../topics/quick-select/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    quick-select
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="premium">🔒 Premium 題目清單<a class="headerlink" href="#premium" title="Permanent link">&para;</a></h1>
+<ul>
+<li><strong>Premium 題目總數：</strong> 483 題　✅ 已收錄：16 題　⬜ 未收錄：467 題</li>
+<li>🟢 E：已收錄 10 / 共 99</li>
+<li>🟡 M：已收錄 6 / 共 286</li>
+<li>🔴 H：已收錄 0 / 共 98</li>
+</ul>
+<p>這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。</p>
+<hr />
+<h2 id="16">✅ 已收錄（16）<a class="headerlink" href="#16" title="Permanent link">&para;</a></h2>
+<h3 id="math1">🔢 Math（1）<a class="headerlink" href="#math1" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>題目</th>
+<th>難度</th>
+<th>熟悉度</th>
+<th>解法檔案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1118</td>
+<td><a href="https://leetcode.com/problems/number-of-days-in-a-month/">Number of Days in a Month</a></td>
+<td>🟢 E</td>
+<td>🔵 鞏固中</td>
+<td><a href="../problems/1118/">C++</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="string1">🔗 String（1）<a class="headerlink" href="#string1" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>題目</th>
+<th>難度</th>
+<th>熟悉度</th>
+<th>解法檔案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1427</td>
+<td><a href="https://leetcode.com/problems/perform-string-shifts/">Perform String Shifts</a></td>
+<td>🟢 E</td>
+<td>🟢 熟練</td>
+<td><a href="../problems/1427/">C++</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="array1">🍱 Array（1）<a class="headerlink" href="#array1" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>題目</th>
+<th>難度</th>
+<th>熟悉度</th>
+<th>解法檔案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1099</td>
+<td><a href="https://leetcode.com/problems/two-sum-less-than-k/">Two Sum Less Than K</a></td>
+<td>🟢 E</td>
+<td>🔵 鞏固中</td>
+<td><a href="../problems/1099/">C++</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="binary-search2">🔍 Binary Search（2）<a class="headerlink" href="#binary-search2" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>題目</th>
+<th>難度</th>
+<th>熟悉度</th>
+<th>解法檔案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1060</td>
+<td><a href="https://leetcode.com/problems/missing-element-in-sorted-array/">Missing Element in Sorted Array</a></td>
+<td>🟡 M</td>
+<td>🟠 再練習</td>
+<td><a href="../problems/1060/">C++</a></td>
+</tr>
+<tr>
+<td>1064</td>
+<td><a href="https://leetcode.com/problems/fixed-point/">Fixed Point</a></td>
+<td>🟢 E</td>
+<td>🟠 再練習</td>
+<td><a href="../problems/1064/">C++</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="hash-table4">🔑 Hash Table（4）<a class="headerlink" href="#hash-table4" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>題目</th>
+<th>難度</th>
+<th>熟悉度</th>
+<th>解法檔案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>760</td>
+<td><a href="https://leetcode.com/problems/find-anagram-mappings/">Find Anagram Mappings</a></td>
+<td>🟢 E</td>
+<td>🟢 熟練</td>
+<td><a href="../problems/0760/">C++</a></td>
+</tr>
+<tr>
+<td>1133</td>
+<td><a href="https://leetcode.com/problems/largest-unique-number/">Largest Unique Number</a></td>
+<td>🟢 E</td>
+<td>🟢 熟練</td>
+<td><a href="../problems/1133/">C++</a></td>
+</tr>
+<tr>
+<td>1426</td>
+<td><a href="https://leetcode.com/problems/counting-elements/">Counting Elements</a></td>
+<td>🟢 E</td>
+<td>🟢 熟練</td>
+<td><a href="../problems/1426/">C++</a></td>
+</tr>
+<tr>
+<td>2229</td>
+<td><a href="https://leetcode.com/problems/check-if-an-array-is-consecutive/">Check if an Array Is Consecutive</a></td>
+<td>🟢 E</td>
+<td>🔵 鞏固中</td>
+<td><a href="../problems/2229/">C++</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="pointers3">👥 Pointers（3）<a class="headerlink" href="#pointers3" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>題目</th>
+<th>難度</th>
+<th>熟悉度</th>
+<th>解法檔案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>186</td>
+<td><a href="https://leetcode.com/problems/reverse-words-in-a-string-ii/">Reverse Words in a String II</a></td>
+<td>🟡 M</td>
+<td>🟢 熟練</td>
+<td><a href="../problems/0186/">C++</a></td>
+</tr>
+<tr>
+<td>1119</td>
+<td><a href="https://leetcode.com/problems/remove-vowels-from-a-string/">Remove Vowels from a String</a></td>
+<td>🟢 E</td>
+<td>🔵 鞏固中</td>
+<td><a href="../problems/1119/">C++</a></td>
+</tr>
+<tr>
+<td>1198</td>
+<td><a href="https://leetcode.com/problems/find-smallest-common-element-in-all-rows/">Find Smallest Common Element in All Rows</a></td>
+<td>🟡 M</td>
+<td>🟣 易忘</td>
+<td><a href="../problems/1198/">C++</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="greedy2">🧩 Greedy（2）<a class="headerlink" href="#greedy2" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>題目</th>
+<th>難度</th>
+<th>熟悉度</th>
+<th>解法檔案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>624</td>
+<td><a href="https://leetcode.com/problems/maximum-distance-in-arrays">Maximum Distance in Arrays</a></td>
+<td>🟡 M</td>
+<td>🟠 再練習</td>
+<td><a href="../problems/0624/">C++</a></td>
+</tr>
+<tr>
+<td>1061</td>
+<td><a href="https://leetcode.com/problems/lexicographically-smallest-equivalent-string/">Lexicographically Smallest Equivalent String</a></td>
+<td>🟡 M</td>
+<td>🔴 生疏</td>
+<td><a href="../problems/1061/">C++</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="tree2">🌳 Tree（2）<a class="headerlink" href="#tree2" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>題目</th>
+<th>難度</th>
+<th>熟悉度</th>
+<th>解法檔案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>156</td>
+<td><a href="https://leetcode.com/problems/binary-tree-upside-down/">Binary Tree Upside Down</a></td>
+<td>🟡 M</td>
+<td>🟠 再練習</td>
+<td><a href="../problems/0156/">C++</a></td>
+</tr>
+<tr>
+<td>1469</td>
+<td><a href="https://leetcode.com/problems/find-all-the-lonely-nodes/">Find All The Lonely Nodes</a></td>
+<td>🟢 E</td>
+<td>🔵 鞏固中</td>
+<td><a href="../problems/1469/">C++</a></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="467">⬜ 未收錄（467）<a class="headerlink" href="#467" title="Permanent link">&para;</a></h2>
+<p>清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。</p>
+<h3 id="e89">🟢 E（89）<a class="headerlink" href="#e89" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>題目</th>
+<th>難度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://leetcode.com/problems/read-n-characters-given-read4/">Read N Characters Given Read4</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/missing-ranges/">Missing Ranges</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/two-sum-iii-data-structure-design/">Two Sum III - Data structure design</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/shortest-word-distance/">Shortest Word Distance</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/strobogrammatic-number/">Strobogrammatic Number</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/meeting-rooms/">Meeting Rooms</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/palindrome-permutation/">Palindrome Permutation</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/closest-binary-search-tree-value/">Closest Binary Search Tree Value</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/flip-game/">Flip Game</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/moving-average-from-data-stream/">Moving Average from Data Stream</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/logger-rate-limiter/">Logger Rate Limiter</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/valid-word-abbreviation/">Valid Word Abbreviation</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/valid-word-square/">Valid Word Square</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-compressed-string-iterator/">Design Compressed String Iterator</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/max-stack/">Max Stack</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sentence-similarity/">Sentence Similarity</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/similar-rgb-color/">Similar RGB Color</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/confusing-number/">Confusing Number</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/high-five/">High Five</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/index-pairs-of-a-string/">Index Pairs of a String</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/">Sum of Digits in the Minimum Number</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/armstrong-number/">Armstrong Number</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/">Check If a Number Is Majority Element in a Sorted Array</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/single-row-keyboard/">Single-Row Keyboard</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter/">Count Substrings with Only One Distinct Letter</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket/">How Many Apples Can You Put into the Basket</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/intersection-of-three-sorted-arrays/">Intersection of Three Sorted Arrays</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/missing-number-in-arithmetic-progression/">Missing Number In Arithmetic Progression</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/array-transformation/">Array Transformation</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/hexspeak/">Hexspeak</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/diet-plan-performance/">Diet Plan Performance</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/">Delete N Nodes After M Nodes of a Linked List</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/largest-subarray-length-k/">Largest Subarray Length K</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/faulty-sensor/">Faulty Sensor</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/check-if-string-is-decomposable-into-value-equal-substrings/">Check if String Is Decomposable Into Value-Equal Substrings</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/employee-bonus/">Employee Bonus</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/friend-requests-i-overall-acceptance-rate/">Friend Requests I: Overall Acceptance Rate</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/consecutive-available-seats/">Consecutive Available Seats</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/triangle-judgement/">Triangle Judgement</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/shortest-distance-in-a-line/">Shortest Distance in a Line</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/biggest-single-number/">Biggest Single Number</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/product-sales-analysis-i/">Product Sales Analysis I</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/product-sales-analysis-ii/">Product Sales Analysis II</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/project-employees-i/">Project Employees I</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/project-employees-ii/">Project Employees II</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sales-analysis-i/">Sales Analysis I</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sales-analysis-ii/">Sales Analysis II</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/game-play-analysis-ii/">Game Play Analysis II</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/reported-posts/">Reported Posts</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/user-activity-for-the-past-30-days-ii/">User Activity for the Past 30 Days II</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/immediate-food-delivery-i/">Immediate Food Delivery I</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/queries-quality-and-percentage/">Queries Quality and Percentage</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-comments-per-post/">Number of Comments per Post</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/average-selling-price/">Average Selling Price</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/students-and-examinations/">Students and Examinations</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/weather-type-in-each-country/">Weather Type in Each Country</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-the-team-size/">Find the Team Size</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/ads-performance/">Ads Performance</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/list-the-products-ordered-in-a-period/">List the Products Ordered in a Period</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/students-with-invalid-departments/">Students With Invalid Departments</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/">Replace Employee ID With The Unique Identifier</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/npv-queries/">NPV Queries</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/create-a-session-bar-chart/">Create a Session Bar Chart</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/friendly-movies-streamed-last-month/">Friendly Movies Streamed Last Month</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/customer-order-frequency/">Customer Order Frequency</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-users-with-valid-e-mails/">Find Users With Valid E-Mails</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/fix-product-name-format/">Fix Product Name Format</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/unique-orders-and-customers-per-month/">Unique Orders and Customers Per Month</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/warehouse-manager/">Warehouse Manager</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sellers-with-no-sales/">Sellers With No Sales</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/all-valid-triplets-that-can-represent-a-country/">All Valid Triplets That Can Represent a Country</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/percentage-of-users-attended-a-contest/">Percentage of Users Attended a Contest</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/average-time-of-process-per-machine/">Average Time of Process per Machine</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/products-worth-over-invoices/">Product's Worth Over Invoices</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/invalid-tweets/">Invalid Tweets</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/">The Number of Employees Which Report to Each Employee</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/products-price-for-each-store/">Product's Price for Each Store</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/primary-department-for-each-employee/">Primary Department for Each Employee</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/ad-free-sessions/">Ad-Free Sessions</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-customers-with-positive-revenue-this-year/">Find Customers With Positive Revenue this Year</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/convert-date-format/">Convert Date Format</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/users-that-actively-request-confirmation-messages/">Users That Actively Request Confirmation Messages</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/employees-whose-manager-left-the-company/">Employees Whose Manager Left the Company</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/low-quality-problems/">Low-Quality Problems</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-winner-university/">The Winner University</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-number-of-rich-customers/">The Number of Rich Customers</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-number-of-users-that-are-eligible-for-discount/">The Number of Users That Are Eligible for Discount</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-users-that-are-eligible-for-discount/">The Users That Are Eligible for Discount</a></td>
+<td>🟢 E</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/traffic-light-controlled-intersection/">Traffic Light Controlled Intersection</a></td>
+<td>🟢 E</td>
+</tr>
+</tbody>
+</table>
+<h3 id="m280">🟡 M（280）<a class="headerlink" href="#m280" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>題目</th>
+<th>難度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/">Longest Substring with At Most Two Distinct Characters</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/one-edit-distance/">One Edit Distance</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/shortest-word-distance-ii/">Shortest Word Distance II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/shortest-word-distance-iii/">Shortest Word Distance III</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/strobogrammatic-number-ii/">Strobogrammatic Number II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/group-shifted-strings/">Group Shifted Strings</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-univalue-subtrees/">Count Univalue Subtrees</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/flatten-2d-vector/">Flatten 2D Vector</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/meeting-rooms-ii/">Meeting Rooms II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/factor-combinations/">Factor Combinations</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/">Verify Preorder Sequence in Binary Search Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/paint-house/">Paint House</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/3sum-smaller/">3Sum Smaller</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/graph-valid-tree/">Graph Valid Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/palindrome-permutation-ii/">Palindrome Permutation II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/encode-and-decode-strings/">Encode and Decode Strings</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/paint-fence/">Paint Fence</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-the-celebrity/">Find the Celebrity</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/wiggle-sort/">Wiggle Sort</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/zigzag-iterator/">Zigzag Iterator</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/inorder-successor-in-bst/">Inorder Successor in BST</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/walls-and-gates/">Walls and Gates</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/unique-word-abbreviation/">Unique Word Abbreviation</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/word-pattern-ii/">Word Pattern II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/flip-game-ii/">Flip Game II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/">Binary Tree Longest Consecutive Sequence</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sparse-matrix-multiplication/">Sparse Matrix Multiplication</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/binary-tree-vertical-order-traversal/">Binary Tree Vertical Order Traversal</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/generalized-abbreviation/">Generalized Abbreviation</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/">Number of Connected Components in an Undirected Graph</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/">Maximum Size Subarray Sum Equals k</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/largest-bst-subtree/">Largest BST Subtree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/nested-list-weight-sum/">Nested List Weight Sum</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/">Longest Substring with At Most K Distinct Characters</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-tic-tac-toe/">Design Tic-Tac-Toe</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/android-unlock-patterns/">Android Unlock Patterns</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-snake-game/">Design Snake Game</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/line-reflection/">Line Reflection</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sort-transformed-array/">Sort Transformed Array</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/bomb-enemy/">Bomb Enemy</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-hit-counter/">Design Hit Counter</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/nested-list-weight-sum-ii/">Nested List Weight Sum II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-leaves-of-binary-tree/">Find Leaves of Binary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/plus-one-linked-list/">Plus One Linked List</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/range-addition/">Range Addition</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-phone-directory/">Design Phone Directory</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sentence-screen-fitting/">Sentence Screen Fitting</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/ternary-expression-parser/">Ternary Expression Parser</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sequence-reconstruction/">Sequence Reconstruction</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/convex-polygon/">Convex Polygon</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-permutation/">Find Permutation</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/max-consecutive-ones-ii/">Max Consecutive Ones II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-maze/">The Maze</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-maze-ii/">The Maze II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/inorder-successor-in-bst-ii/">Inorder Successor in BST II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/">Count Subarrays With More Ones Than Zeros</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/all-paths-from-source-lead-to-destination/">All Paths from Source Lead to Destination</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-alternating-subarray-sum/">Maximum Alternating Subarray Sum</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/widest-pair-of-indices-with-equal-range-sum/">Widest Pair of Indices With Equal Range Sum</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/lonely-pixel-i/">Lonely Pixel I</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/lonely-pixel-ii/">Lonely Pixel II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/construct-binary-tree-from-string/">Construct Binary Tree from String</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/output-contest-matches/">Output Contest Matches</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/boundary-of-binary-tree/">Boundary of Binary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/binary-tree-longest-consecutive-sequence-ii/">Binary Tree Longest Consecutive Sequence II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/shortest-path-to-get-food/">Shortest Path to Get Food</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/split-concatenated-strings/">Split Concatenated Strings</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/longest-line-of-consecutive-one-in-matrix/">Longest Line of Consecutive One in Matrix</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/squirrel-simulation/">Squirrel Simulation</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/kill-process/">Kill Process</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/add-bold-tag-in-string/">Add Bold Tag in String</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-factorization/">Minimum Factorization</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-the-derangement-of-an-array/">Find the Derangement of An Array</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-log-storage-system/">Design Log Storage System</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/4-keys-keyboard/">4 Keys Keyboard</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/equal-tree-partition/">Equal Tree Partition</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/path-sum-iv/">Path Sum IV</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/next-closest-time/">Next Closest Time</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-distinct-islands/">Number of Distinct Islands</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/candy-crush/">Candy Crush</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sentence-similarity-ii/">Sentence Similarity II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/closest-leaf-in-a-binary-tree/">Closest Leaf in a Binary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-corner-rectangles/">Number Of Corner Rectangles</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/ip-to-cidr/">IP to CIDR</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/pour-water/">Pour Water</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/">Convert Binary Search Tree to Sorted Doubly Linked List</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/bold-words-in-string/">Bold Words in String</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/search-in-a-sorted-array-of-unknown-size/">Search in a Sorted Array of Unknown Size</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/split-bst/">Split BST</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/">Insert into a Sorted Circular Linked List</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/shortest-way-to-form-string/">Shortest Way to Form String</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/campus-bikes/">Campus Bikes</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimize-rounding-error-to-meet-target/">Minimize Rounding Error to Meet Target</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/longest-repeating-substring/">Longest Repeating Substring</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/campus-bikes-ii/">Campus Bikes II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/brace-expansion/">Brace Expansion</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-k-length-substrings-with-no-repeated-characters/">Find K-Length Substrings With No Repeated Characters</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/">The Earliest Moment When Everyone Become Friends</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-average-subtree/">Maximum Average Subtree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/path-with-maximum-minimum-value/">Path With Maximum Minimum Value</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/connecting-cities-with-minimum-cost/">Connecting Cities With Minimum Cost</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/parallel-courses/">Parallel Courses</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/">Minimum Swaps to Group All 1's Together</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/analyze-user-website-visit-pattern/">Analyze User Website Visit Pattern</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-file-system/">Design File System</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-cost-to-connect-sticks/">Minimum Cost to Connect Sticks</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/before-and-after-puzzle/">Before and After Puzzle</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/shortest-distance-to-target-color/">Shortest Distance to Target Color</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-knight-moves/">Minimum Knight Moves</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/two-sum-bsts/">Two Sum BSTs</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/stepping-numbers/">Stepping Numbers</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/meeting-scheduler/">Meeting Scheduler</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/toss-strange-coins/">Toss Strange Coins</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-a-leaderboard/">Design A Leaderboard</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/tree-diameter/">Tree Diameter</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/encode-number/">Encode Number</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/smallest-common-region/">Smallest Common Region</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/synonymous-sentences/">Synonymous Sentences</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/remove-interval/">Remove Interval</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/delete-tree-nodes/">Delete Tree Nodes</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/web-crawler/">Web Crawler</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/first-unique-number/">First Unique Number</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/leftmost-column-with-at-least-a-one/">Leftmost Column with at Least a One</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-single-divisor-triplets/">Number of Single Divisor Triplets</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-font-to-fit-a-sentence-in-a-screen/">Maximum Font to Fit a Sentence in a Screen</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-ways-to-build-house-of-cards/">Number of Ways to Build House of Cards</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/print-immutable-linked-list-in-reverse/">Print Immutable Linked List in Reverse</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/check-if-a-string-is-a-valid-sequence-from-root-to-leaves-path-in-a-binary-tree/">Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/clone-binary-tree-with-random-pointer/">Clone Binary Tree With Random Pointer</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/clone-n-ary-tree/">Clone N-ary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-a-file-sharing-system/">Design a File Sharing System</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-root-of-n-ary-tree/">Find Root of N-Ary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/diameter-of-n-ary-tree/">Diameter of N-Ary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-the-index-of-the-large-integer/">Find the Index of the Large Integer</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/">Guess the Majority in a Hidden Array</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/strings-differ-by-one-character/">Strings Differ by One Character</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/put-boxes-into-the-warehouse-i/">Put Boxes Into the Warehouse I</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/dot-product-of-two-sparse-vectors/">Dot Product of Two Sparse Vectors</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/put-boxes-into-the-warehouse-ii/">Put Boxes Into the Warehouse II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/binary-search-tree-iterator-ii/">Binary Search Tree Iterator II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-nearest-right-node-in-binary-tree/">Find Nearest Right Node in Binary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/check-if-two-expression-trees-are-equivalent/">Check If Two Expression Trees are Equivalent</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/">Design an Expression Tree With Evaluate Function</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/">Add Two Polynomials Represented as Linked Lists</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-ii/">Lowest Common Ancestor of a Binary Tree II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/">Lowest Common Ancestor of a Binary Tree III</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/correct-a-binary-tree/">Correct a Binary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/change-the-root-of-a-binary-tree/">Change the Root of a Binary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iv/">Lowest Common Ancestor of a Binary Tree IV</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/longest-palindromic-subsequence-ii/">Longest Palindromic Subsequence II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/">Number of Distinct Substrings in a String</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-distance-in-a-binary-tree/">Find Distance in a Binary Tree</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/">Maximum Subarray Sum After One Operation</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-most-recently-used-queue/">Design Most Recently Used Queue</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/buildings-with-an-ocean-view/">Buildings With an Ocean View</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sort-features-by-popularity/">Sort Features by Popularity</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/shortest-path-in-a-hidden-grid/">Shortest Path in a Hidden Grid</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-pairs-of-equal-substrings-with-minimum-difference/">Count Pairs of Equal Substrings With Minimum Difference</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/implement-trie-ii-prefix-tree/">Implement Trie II (Prefix Tree)</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-path-cost-in-a-hidden-grid/">Minimum Path Cost in a Hidden Grid</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-number-of-accepted-invitations/">Maximum Number of Accepted Invitations</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/">Maximum Number of People That Can Be Caught in Tag</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/">Remove Duplicates From an Unsorted Linked List</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/">Sort Linked List Already Sorted Using Absolute Values</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/distinct-numbers-in-each-subarray/">Distinct Numbers in Each Subarray</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/longest-word-with-all-prefixes/">Longest Word With All Prefixes</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/">Product of Two Run-Length Encoded Arrays</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimize-product-sum-of-two-arrays/">Minimize Product Sum of Two Arrays</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-pairs-in-two-arrays/">Count Pairs in Two Arrays</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/cutting-ribbons/">Cutting Ribbons</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/depth-of-bst-given-insertion-order/">Depth of BST Given Insertion Order</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/jump-game-viii/">Jump Game VIII</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/game-of-nim/">Game of Nim</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/kth-smallest-subarray-sum/">Kth Smallest Subarray Sum</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/longest-common-subsequence-between-sorted-arrays/">Longest Common Subsequence Between Sorted Arrays</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-of-minimum-values-in-all-subarrays/">Maximum of Minimum Values in All Subarrays</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/brightest-position-on-street/">Brightest Position on Street</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-cost-to-separate-sentence-into-rows/">Minimum Cost to Separate Sentence Into Rows</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/">Binary Searchable Numbers in an Unsorted Array</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/">Count Nodes Equal to Sum of Descendants</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/">Smallest Greater Multiple Made of Two Digits</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/average-height-of-buildings-in-each-segment/">Average Height of Buildings in Each Segment</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/">Number of Spaces Cleaning Robot Cleaned</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-equal-count-substrings/">Number of Equal Count Substrings</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/paths-in-maze-that-lead-to-same-room/">Paths in Maze That Lead to Same Room</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/substrings-that-begin-and-end-with-the-same-letter/">Substrings That Begin and End With the Same Letter</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/">Minimum Cost to Reach City With Discounts</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/subsequence-of-size-k-with-the-largest-even-sum/">Subsequence of Size K With the Largest Even Sum</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-unique-flavors-after-sharing-k-candies/">Number of Unique Flavors After Sharing K Candies</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/elements-in-array-after-removing-and-replacing-elements/">Elements in Array After Removing and Replacing Elements</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips/">Remove All Ones With Row and Column Flips</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/pour-water-between-buckets-to-make-water-levels-equal/">Pour Water Between Buckets to Make Water Levels Equal</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/">Minimum Number of Lines to Cover Points</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/unique-substrings-with-equal-digit-frequency/">Unique Substrings With Equal Digit Frequency</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/">Remove All Ones With Row and Column Flips II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/">Number of Ways to Build Sturdy Brick Wall</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-health-to-beat-game/">Minimum Health to Beat Game</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-sum-score-of-array/">Maximum Sum Score of Array</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-positions-on-street-with-required-brightness/">Count Positions on Street With Required Brightness</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-number-of-keypresses/">Minimum Number of Keypresses</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-people-that-can-be-seen-in-a-grid/">Number of People That Can Be Seen in a Grid</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-profit-from-trading-stocks/">Maximum Profit From Trading Stocks</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/managers-with-at-least-5-direct-reports/">Managers with at Least 5 Direct Reports</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/winning-candidate/">Winning Candidate</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/get-highest-answer-rate-question/">Get Highest Answer Rate Question</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-student-number-in-departments/">Count Student Number in Departments</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/investments-in-2016/">Investments in 2016</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/">Friend Requests II: Who Has the Most Friends</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/shortest-distance-in-a-plane/">Shortest Distance in a Plane</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/second-degree-follower/">Second Degree Follower</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/customers-who-bought-all-products/">Customers Who Bought All Products</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/product-sales-analysis-iii/">Product Sales Analysis III</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/project-employees-iii/">Project Employees III</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/game-play-analysis-iii/">Game Play Analysis III</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/game-play-analysis-iv/">Game Play Analysis IV</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/unpopular-books/">Unpopular Books</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/new-users-daily-count/">New Users Daily Count</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/highest-grade-for-each-student/">Highest Grade For Each Student</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/active-businesses/">Active Businesses</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/reported-posts-ii/">Reported Posts II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/article-views-ii/">Article Views II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/product-price-at-a-given-date/">Product Price at a Given Date</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/immediate-food-delivery-ii/">Immediate Food Delivery II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/monthly-transactions-i/">Monthly Transactions I</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/last-person-to-fit-in-the-bus/">Last Person to Fit in the Bus</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/monthly-transactions-ii/">Monthly Transactions II</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/team-scores-in-football-tournament/">Team Scores in Football Tournament</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/page-recommendations/">Page Recommendations</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/all-people-report-to-the-given-manager/">All People Report to the Given Manager</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-the-start-and-end-number-of-continuous-ranges/">Find the Start and End Number of Continuous Ranges</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/running-total-for-different-genders/">Running Total for Different Genders</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/restaurant-growth/">Restaurant Growth</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/movie-rating/">Movie Rating</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/activity-participants/">Activity Participants</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-trusted-contacts-of-a-customer/">Number of Trusted Contacts of a Customer</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/customers-who-bought-products-a-and-b-but-not-c/">Customers Who Bought Products A and B but Not C</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/evaluate-boolean-expression/">Evaluate Boolean Expression</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/apples-oranges/">Apples &amp; Oranges</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/active-users/">Active Users</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/rectangles-area/">Rectangles Area</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/calculate-salaries/">Calculate Salaries</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/countries-you-can-safely-invest-in/">Countries You Can Safely Invest In</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-most-recent-three-orders/">The Most Recent Three Orders</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-most-recent-orders-for-each-product/">The Most Recent Orders for Each Product</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/bank-account-summary/">Bank Account Summary</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-most-frequently-ordered-products-for-each-customer/">The Most Frequently Ordered Products for Each Customer</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-the-missing-ids/">Find the Missing IDs</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-calls-between-two-persons/">Number of Calls Between Two Persons</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/biggest-window-between-visits/">Biggest Window Between Visits</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-apples-and-oranges/">Count Apples and Oranges</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/leetflex-banned-accounts/">Leetflex Banned Accounts</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/grand-slam-titles/">Grand Slam Titles</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-interview-candidates/">Find Interview Candidates</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-transaction-each-day/">Maximum Transaction Each Day</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/league-statistics/">League Statistics</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/suspicious-bank-accounts/">Suspicious Bank Accounts</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/orders-with-maximum-quantity-above-average/">Orders With Maximum Quantity Above Average</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/group-employees-of-the-same-salary/">Group Employees of the Same Salary</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-salary-categories/">Count Salary Categories</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/confirmation-rate/">Confirmation Rate</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/strong-friendship/">Strong Friendship</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/all-the-pairs-with-the-maximum-number-of-common-followers/">All the Pairs With the Maximum Number of Common Followers</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-cutoff-score-for-each-school/">Find Cutoff Score for Each School</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-the-number-of-experiments/">Count the Number of Experiments</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-accounts-that-did-not-stream/">Number of Accounts That Did Not Stream</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/accepted-candidates-from-the-interviews/">Accepted Candidates From the Interviews</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-category-of-each-member-in-the-store/">The Category of Each Member in the Store</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/account-balance/">Account Balance</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/drop-type-1-orders-for-customers-with-type-0-orders/">Drop Type 1 Orders for Customers With Type 0 Orders</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-airport-with-the-most-traffic/">The Airport With the Most Traffic</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-number-of-passengers-in-each-bus-i/">The Number of Passengers in Each Bus I</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/order-two-columns-independently/">Order Two Columns Independently</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-change-in-global-rankings/">The Change in Global Rankings</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/users-with-two-purchases-within-seven-days/">Users With Two Purchases Within Seven Days</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-times-a-driver-was-a-passenger/">Number of Times a Driver Was a Passenger</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/products-with-three-or-more-orders-in-two-consecutive-years/">Products With Three or More Orders in Two Consecutive Years</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/tasks-count-in-the-weekend/">Tasks Count in the Weekend</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/arrange-table-by-gender/">Arrange Table by Gender</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-bounded-blocking-queue/">Design Bounded Blocking Queue</a></td>
+<td>🟡 M</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/web-crawler-multithreaded/">Web Crawler Multithreaded</a></td>
+<td>🟡 M</td>
+</tr>
+</tbody>
+</table>
+<h3 id="h98">🔴 H（98）<a class="headerlink" href="#h98" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>題目</th>
+<th>難度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/">Read N Characters Given read4 II - Call Multiple Times</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/strobogrammatic-number-iii/">Strobogrammatic Number III</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/paint-house-ii/">Paint House II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/alien-dictionary/">Alien Dictionary</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/closest-binary-search-tree-value-ii/">Closest Binary Search Tree Value II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/best-meeting-point/">Best Meeting Point</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/">Smallest Rectangle Enclosing Black Pixels</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-islands-ii/">Number of Islands II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/range-sum-query-2d-mutable/">Range Sum Query 2D - Mutable</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/shortest-distance-from-all-buildings/">Shortest Distance from All Buildings</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/rearrange-string-k-distance-apart/">Rearrange String k Distance Apart</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-unique-word-abbreviation/">Minimum Unique Word Abbreviation</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/word-squares/">Word Squares</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/optimal-account-balancing/">Optimal Account Balancing</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/encode-string-with-shortest-length/">Encode String with Shortest Length</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-maze-iii/">The Maze III</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/word-abbreviation/">Word Abbreviation</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/split-array-with-equal-sum/">Split Array with Equal Sum</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-vacation-days/">Maximum Vacation Days</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-in-memory-file-system/">Design In-Memory File System</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-excel-sum-formula/">Design Excel Sum Formula</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-search-autocomplete-system/">Design Search Autocomplete System</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-average-subarray-ii/">Maximum Average Subarray II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/coin-path/">Coin Path</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/remove-9/">Remove 9</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/k-empty-slots/">K Empty Slots</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-distinct-islands-ii/">Number of Distinct Islands II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-window-subsequence/">Minimum Window Subsequence</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/employee-free-time/">Employee Free Time</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/">Serialize and Deserialize N-ary Tree</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/encode-n-ary-tree-to-binary-tree/">Encode N-ary Tree to Binary Tree</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/basic-calculator-iii/">Basic Calculator III</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimize-max-distance-to-gas-station/">Minimize Max Distance to Gas Station</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/robot-room-cleaner/">Robot Room Cleaner</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-valid-subarrays/">Number of Valid Subarrays</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/digit-count-in-range/">Digit Count in Range</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/confusing-number-ii/">Confusing Number II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/divide-array-into-increasing-sequences/">Divide Array Into Increasing Sequences</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/string-transforms-into-another-string/">String Transforms Into Another String</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/optimize-water-distribution-in-a-village/">Optimize Water Distribution in a Village</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-number-of-ones/">Maximum Number of Ones</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-time-to-build-blocks/">Minimum Time to Build Blocks</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/valid-palindrome-iii/">Valid Palindrome III</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/divide-chocolate/">Divide Chocolate</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/palindrome-removal/">Palindrome Removal</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/handshakes-that-dont-cross/">Handshakes That Don't Cross</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-ships-in-a-rectangle/">Number of Ships in a Rectangle</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/">Distance to a Cycle in Undirected Graph</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/">Make Array Non-decreasing or Non-increasing</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/move-sub-tree-of-n-ary-tree/">Move Sub-Tree of N-Ary Tree</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-most-similar-path-in-a-graph/">The Most Similar Path in a Graph</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/build-binary-expression-tree-from-infix-expression/">Build Binary Expression Tree From Infix Expression</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/">Sum Of Special Evenly-Spaced Elements In Array</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/count-ways-to-distribute-candies/">Count Ways to Distribute Candies</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths-ii/">Checking Existence of Edge Length Limited Paths II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximize-the-beauty-of-the-garden/">Maximize the Beauty of the Garden</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/next-palindrome-using-same-digits/">Next Palindrome Using Same Digits</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/">Maximum Cost of Trip With K Highways</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/check-for-contradictions-in-equations/">Check for Contradictions in Equations</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread/">Minimum Time For K Virus Variants to Spread</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/erect-the-fence-ii/">Erect the Fence II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree/">Subtree Removal Game with Fibonacci Tree</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/minimum-operations-to-remove-adjacent-ones-in-matrix/">Minimum Operations to Remove Adjacent Ones in Matrix</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/">Choose Numbers From Two Arrays in Range</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/amount-of-new-area-painted-each-day/">Amount of New Area Painted Each Day</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/design-video-sharing-platform/">Design Video Sharing Platform</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/closest-node-to-path-in-tree/">Closest Node to Path in Tree</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/median-employee-salary/">Median Employee Salary</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-median-given-frequency-of-numbers/">Find Median Given Frequency of Numbers</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-cumulative-salary-of-an-employee/">Find Cumulative Salary of an Employee</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/average-salary-departments-vs-company/">Average Salary: Departments VS Company</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/students-report-by-geography/">Students Report By Geography</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/game-play-analysis-v/">Game Play Analysis V</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/user-purchase-platform/">User Purchase Platform</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/market-analysis-ii/">Market Analysis II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/tournament-winners/">Tournament Winners</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/report-contiguous-dates/">Report Contiguous Dates</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-transactions-per-visit/">Number of Transactions per Visit</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/get-the-second-most-recent-activity/">Get the Second Most Recent Activity</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/total-sales-amount-by-year/">Total Sales Amount by Year</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-the-quiet-students-in-all-exams/">Find the Quiet Students in All Exams</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/sales-by-day-of-the-week/">Sales by Day of the Week</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/hopper-company-queries-i/">Hopper Company Queries I</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/hopper-company-queries-ii/">Hopper Company Queries II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/hopper-company-queries-iii/">Hopper Company Queries III</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/find-the-subtasks-that-did-not-execute/">Find the Subtasks That Did Not Execute</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/page-recommendations-ii/">Page Recommendations II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/leetcodify-friends-recommendations/">Leetcodify Friends Recommendations</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/leetcodify-similar-friends/">Leetcodify Similar Friends</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/first-and-last-call-on-the-same-day/">First and Last Call On the Same Day</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-number-of-seniors-and-juniors-to-join-the-company/">The Number of Seniors and Juniors to Join the Company</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-number-of-seniors-and-juniors-to-join-the-company-ii/">The Number of Seniors and Juniors to Join the Company II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/build-the-equation/">Build the Equation</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/the-number-of-passengers-in-each-bus-ii/">The Number of Passengers in Each Bus II</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/longest-winning-streak/">Longest Winning Streak</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/finding-the-topic-of-each-post/">Finding the Topic of Each Post</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/dynamic-pivoting-of-a-table/">Dynamic Pivoting of a Table</a></td>
+<td>🔴 H</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/dynamic-unpivoting-of-a-table/">Dynamic Unpivoting of a Table</a></td>
+<td>🔴 H</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到頂端
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "navigation.instant", "toc.integrate", "content.code.copy", "search.suggest", "search.highlight"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u8907\u88fd", "clipboard.copy": "\u8907\u88fd", "search.result.more.one": "\u6b64\u9801\u5c1a\u6709 1 \u500b\u7b26\u5408\u7684\u9805\u76ee", "search.result.more.other": "\u6b64\u9801\u5c1a\u6709 # \u500b\u7b26\u5408\u7684\u9805\u76ee", "search.result.none": "\u6c92\u6709\u7b26\u5408\u7684\u9805\u76ee", "search.result.one": "\u627e\u5230 1 \u500b\u7b26\u5408\u7684\u9805\u76ee", "search.result.other": "\u627e\u5230 # \u500b\u7b26\u5408\u7684\u9805\u76ee", "search.result.placeholder": "\u6253\u5b57\u9032\u884c\u641c\u5c0b", "search.result.term.missing": "\u7f3a\u5c11\u5b57\u8a5e", "select.version": "\u9078\u64c7\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
