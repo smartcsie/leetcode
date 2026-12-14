@@ -10,9 +10,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Two Pointers Other | [C++](../problems/0160.md) | O(N+M) | O(1) | ✅ 已同步官方解答 |
 
-## 🟣 易忘（0）
+## 🟣 易忘（1）
 
-目前沒有標記為易忘的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1198 | [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows/) | 🟡 M | Two Pointers Other | [C++](../problems/1198.md) | O(MN); | O(M) | ✅ 已同步官方解答 |
 
 ## 🔵 鞏固中（0）
 

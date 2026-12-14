@@ -1,0 +1,18 @@
+number: 1198
+title: Find Smallest Common Element in All Rows
+url: https://leetcode.com/problems/find-smallest-common-element-in-all-rows/
+solutions:
+- file: Solution_1198.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Two Pointers Other
+  topics:
+  - two-pointers-other
+  time: O(MN);
+  space: O(M)
+  familiarity: 易忘
+  official_solution: synced
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
