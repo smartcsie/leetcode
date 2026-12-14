@@ -1,0 +1,21 @@
+number: 186
+title: Reverse Words in a String II
+url: https://leetcode.com/problems/reverse-words-in-a-string-ii/
+solutions:
+- file: Solution_0186.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Two Pointers Swap
+  topics:
+  - two-pointers-swap
+  time: O(N)
+  space: O(1)
+  familiarity: 熟練
+  mastered_date: '2026-12-14'
+  official_solution: synced
+  tricks:
+  - 整串反轉再逐字反轉、原地雙指標交換
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
