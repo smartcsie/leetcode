@@ -43,7 +43,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii) | 🟢 E | String | [C++](../problems/0557.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
-## 🟢 熟悉（23）
+## 🟢 熟悉（24）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,6 +52,7 @@
 | 500 | [Keyboard Row](https://leetcode.com/problems/keyboard-row/) | 🟢 E | String | [C++](../problems/0500.md) | O(L) | O(1) | ❌ 官方沒有解答 |
 | 806 | [Number of Lines To Write String](https://leetcode.com/problems/number-of-lines-to-write-string/) | 🟢 E | String | [C++](../problems/0806.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | 🟢 E | String | [C++](../problems/1108.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 1427 | [Perform String Shifts](https://leetcode.com/problems/perform-string-shifts/) | 🟢 E | String | [C++](../problems/1427.md) | O(N + M) | O(1) | ✅ 已同步官方解答 |
 | 1528 | [Shuffle String](https://leetcode.com/problems/shuffle-string) | 🟢 E | String | [C++](../problems/1528.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 1662 | [Check If Two String Arrays are Equivalent](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent) | 🟢 E | String | [C++](../problems/1662.md) | O(L) | O(1) |  |
 | 1662 | [Check If Two String Arrays are Equivalent](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent) | 🟢 E | String | [C++](../problems/1662.md) | 時間複雜度：O(N\*L) | 時間複雜度：O(N\*L) |  |

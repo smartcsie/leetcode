@@ -1,0 +1,21 @@
+number: 1427
+title: Perform String Shifts
+url: https://leetcode.com/problems/perform-string-shifts/
+solutions:
+- file: Solution_1427.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - String
+  topics:
+  - string
+  time: O(N + M)
+  space: O(1)
+  familiarity: 熟練
+  mastered_date: '2026-12-14'
+  official_solution: synced
+  tricks:
+  - 合併所有位移成一次淨位移、rotate
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null

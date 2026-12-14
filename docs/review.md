@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 1012 題　🔴 生疏：466 題　🟠 再練習：90 題　🟣 易忘：63 題　🔵 鞏固中：52 題　🟤 準熟練：2 題　🟢 熟練：339 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1013 題　🔴 生疏：466 題　🟠 再練習：90 題　🟣 易忘：63 題　🔵 鞏固中：52 題　🟤 準熟練：2 題　🟢 熟練：340 題　⚪ 未標記：0 題
 
 ---
 
@@ -991,7 +991,7 @@
 | [stack](topics/stack.md) | 3 | 3 | 0 | 3 | 0 | 1 | 0 | 10 |
 | [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 1 | 1 | 4 | 0 | 1 | 0 | 7 |
 | [stack-parentheses](topics/stack-parentheses.md) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [string](topics/string.md) | 8 | 6 | 1 | 1 | 1 | 21 | 0 | 38 |
+| [string](topics/string.md) | 8 | 6 | 1 | 1 | 1 | 22 | 0 | 39 |
 | [string-character-classification](topics/string-character-classification.md) | 1 | 3 | 1 | 1 | 0 | 24 | 0 | 30 |
 | [string-kmp](topics/string-kmp.md) | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 3 |
 | [string-state-machine](topics/string-state-machine.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
