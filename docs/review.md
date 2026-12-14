@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 1004 題　🔴 生疏：466 題　🟠 再練習：90 題　🟣 易忘：63 題　🔵 鞏固中：47 題　🟤 準熟練：2 題　🟢 熟練：336 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1005 題　🔴 生疏：466 題　🟠 再練習：90 題　🟣 易忘：63 題　🔵 鞏固中：47 題　🟤 準熟練：2 題　🟢 熟練：337 題　⚪ 未標記：0 題
 
 ---
 
@@ -955,7 +955,7 @@
 | [hash-table-existence](topics/hash-table-existence.md) | 8 | 6 | 0 | 0 | 0 | 7 | 0 | 21 |
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 0 | 11 | 0 | 13 |
 | [hash-table-mapping](topics/hash-table-mapping.md) | 3 | 2 | 1 | 0 | 0 | 3 | 0 | 9 |
-| [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 2 | 0 | 14 | 0 | 20 |
+| [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 2 | 0 | 15 | 0 | 21 |
 | [linked-list](topics/linked-list.md) | 14 | 3 | 0 | 0 | 1 | 0 | 0 | 18 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [math](topics/math.md) | 9 | 2 | 10 | 4 | 0 | 15 | 0 | 40 |
