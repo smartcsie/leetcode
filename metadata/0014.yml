@@ -10,13 +10,14 @@ solutions:
   - string
   time: O(S)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 再練習
   note: '> **外迴圈為char index cIdx從0到strs[0].size()-1**<br>
 
     > **內層迴圈為string index sIdx從 1 ~ strs.size()**<br>
 
     > **這一題用Trie解，complexity並不會比較好**<br>'
   is_best: true
+  official_solution: synced
   attempts:
   - date: '2026-09-21'
     result: 對
@@ -25,6 +26,9 @@ solutions:
     result: 錯
     reason: 批次補紀錄：目前標記為「再練習」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-10-19'
+    result: 對
+    reason: null
+  - date: '2026-12-14'
     result: 對
     reason: null
   is_representative: true
