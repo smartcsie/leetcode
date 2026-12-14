@@ -49,6 +49,7 @@ nav:
   - 👑 主題索引: topic_index.md
   - 📐 著名定理: algorithms.md
   - 🧩 演算法模板: pattern.md
+  - 🔒 Premium 題目: premium.md
   - 🔢 Math:
       - math-digit-decomposition: topics/math-digit-decomposition.md
       - math-palindrome: topics/math-palindrome.md
