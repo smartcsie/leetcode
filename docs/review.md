@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 1008 題　🔴 生疏：466 題　🟠 再練習：90 題　🟣 易忘：63 題　🔵 鞏固中：49 題　🟤 準熟練：2 題　🟢 熟練：338 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1009 題　🔴 生疏：466 題　🟠 再練習：90 題　🟣 易忘：63 題　🔵 鞏固中：50 題　🟤 準熟練：2 題　🟢 熟練：338 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 740 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 741 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（76）](#review-math)　[📊 Bit Manipulation（45）](#review-bit-manipulation)　[🔗 String（31）](#review-string)　[🍱 Array（58）](#review-array)　[🌳 Tree（62）](#review-tree)　[🔍 Binary Search（36）](#review-binary-search)　[⛓️ Linked List（22）](#review-linked-list)　[👥 Pointers（44）](#review-pointers)　[🔑 Hash Table（39）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（38）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（76）](#review-math)　[📊 Bit Manipulation（45）](#review-bit-manipulation)　[🔗 String（31）](#review-string)　[🍱 Array（58）](#review-array)　[🌳 Tree（62）](#review-tree)　[🔍 Binary Search（36）](#review-binary-search)　[⛓️ Linked List（22）](#review-linked-list)　[👥 Pointers（44）](#review-pointers)　[🔑 Hash Table（39）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（71）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -574,7 +574,7 @@
 | 🔴 生疏 | 1584 | [Minimum Cost to Connect All Points](https://leetcode.com/problems/minimum-cost-to-connect-all-points/) | 🟡 M | Graph Mst | [C++](problems/1584.md) | O(N²) | O(N) |  |
 
 <a id="review-sorting"></a>
-#### 📊 Sorting（38）
+#### 📊 Sorting（39）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -616,6 +616,7 @@
 | 🔴 生疏 | 3684 | [Maximize Sum of At Most K Distinct Elements](https://leetcode.com/problems/maximize-sum-of-at-most-k-distinct-elements/) | 🟢 E | Sorting, Set | [C++](problems/3684.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 3769 | [Sort Integers by Binary Reflection](https://leetcode.com/problems/sort-integers-by-binary-reflection/) | 🟡 M | Sorting Custom Comparator | [C++](problems/3769.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 3913 | [Sort Vowels by Frequency](https://leetcode.com/problems/sort-vowels-by-frequency/) | 🟡 M | Sorting Custom Comparator | [C++](problems/3913.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
+| 🔵 鞏固中 | 1099 | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | Sorting | [C++](problems/1099.md) | O(NlogN) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-dynamic-programming"></a>
 #### 🧩 Dynamic Programming（108）
@@ -886,7 +887,7 @@
 | 分類 | 🔴 生疏 | 🟠 再練習 | 🟣 易忘 | 🔵 鞏固中 | 🟤 準熟練 | 🟢 熟練 | ⚪ 未標記 | 總數 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [2d-array](topics/2d-array.md) | 0 | 3 | 1 | 1 | 0 | 13 | 0 | 18 |
-| [array](topics/array.md) | 8 | 2 | 0 | 1 | 0 | 15 | 0 | 26 |
+| [array](topics/array.md) | 8 | 2 | 0 | 2 | 0 | 15 | 0 | 27 |
 | [array-boyer-moore](topics/array-boyer-moore.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [array-continuous-counting](topics/array-continuous-counting.md) | 6 | 1 | 0 | 0 | 0 | 8 | 0 | 15 |
 | [array-difference-array](topics/array-difference-array.md) | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 3 |
@@ -977,7 +978,7 @@
 | [priority-queue](topics/priority-queue.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
 | [queue](topics/queue.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [quick-select](topics/quick-select.md) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
-| [sorting](topics/sorting.md) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
+| [sorting](topics/sorting.md) | 14 | 0 | 0 | 1 | 0 | 0 | 0 | 15 |
 | [sorting-bucket-sort](topics/sorting-bucket-sort.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [sorting-counting-sort](topics/sorting-counting-sort.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [sorting-custom-comparator](topics/sorting-custom-comparator.md) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 11 |

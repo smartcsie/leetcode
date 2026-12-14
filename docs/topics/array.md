@@ -34,7 +34,7 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（15）
+## 🟢 熟悉（16）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -42,6 +42,7 @@
 | 717 | [1-bit and 2-bit Characters](https://leetcode.com/problems/1-bit-and-2-bit-characters/) | 🟢 E | Array | [C++](../problems/0717.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 821 | [Shortest Distance to a Character](https://leetcode.com/problems/shortest-distance-to-a-character/) | 🟢 E | Array | [C++](../problems/0821.md) | O(N) | O(1) |  |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array) | 🟢 E | Array | [C++](../problems/0896.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1099 | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | Array | [C++](../problems/1099.md) | O(N^2) | O(1) | ✅ 已同步官方解答 |
 | 1304 | [Find N Unique Integers Sum up to Zero](https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero/) | 🟢 E | Array | [C++](../problems/1304.md) | O(N) | O(1) |  |
 | 1389 | [Create Target Array in the Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order/) | 🟢 E | Array | [C++](../problems/1389.md) | O(N²) | O(N) | ❌ 官方沒有解答 |
 | 1491 | [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) | 🟢 E | Array | [C++](../problems/1491.md) | O(N) | O(1) |  |

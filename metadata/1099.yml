@@ -1,0 +1,35 @@
+number: 1099
+title: Two Sum Less Than K
+url: https://leetcode.com/problems/two-sum-less-than-k/
+solutions:
+- file: Solution_1099.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Array
+  topics:
+  - array
+  time: O(N^2)
+  space: O(1)
+  familiarity: 熟練
+  mastered_date: '2026-12-14'
+  official_solution: synced
+  tricks:
+  - 暴力枚舉所有數對
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
+- file: Solution_1099_1.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Sorting
+  topics:
+  - sorting
+  time: O(NlogN)
+  space: O(1)
+  familiarity: 鞏固中
+  official_solution: synced
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
