@@ -41,6 +41,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree) | 🟢 E | Tree Dfs Path | [C++](../problems/0111.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 
+## 🟤 準熟練（0）
+
+目前沒有標記為準熟練的解法。
+
 ## 🟢 熟悉（17）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

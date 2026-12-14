@@ -29,6 +29,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0168.md) | O(log26N) | O(1) | ✅ 已同步官方解答 |
 
+## 🟤 準熟練（0）
+
+目前沒有標記為準熟練的解法。
+
 ## 🟢 熟悉（35）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

@@ -25,6 +25,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2275 | [Largest Combination With Bitwise AND Greater Than Zero](https://leetcode.com/problems/largest-combination-with-bitwise-and-greater-than-zero/) | 🟡 M | Bit Manipulation And | [C++](../problems/2275.md) | O(32\*N) | O(1) |  |
 
+## 🟤 準熟練（0）
+
+目前沒有標記為準熟練的解法。
+
 ## 🟢 熟悉（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

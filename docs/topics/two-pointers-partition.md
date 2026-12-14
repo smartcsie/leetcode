@@ -20,6 +20,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array) | 🟢 E | Two Pointers Partition | [C++](../problems/0088.md) | O(M+N) | O(1) | ✅ 已同步官方解答 |
 
+## 🟤 準熟練（0）
+
+目前沒有標記為準熟練的解法。
+
 ## 🟢 熟悉（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

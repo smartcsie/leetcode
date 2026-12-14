@@ -27,6 +27,10 @@
 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | 🟡 M | Stack | [C++](../problems/0921.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | 🟢 E | Stack | [C++](../problems/1021.md) | O(N) | O(1) |  |
 
+## 🟤 準熟練（0）
+
+目前沒有標記為準熟練的解法。
+
 ## 🟢 熟悉（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

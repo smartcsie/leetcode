@@ -21,6 +21,10 @@
 | 922 | [Sort Array By Parity II](https://leetcode.com/problems/sort-array-by-parity-ii) | 🟢 E | Two Pointers Swap | [C++](../problems/0922.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | 🟢 E | Two Pointers Swap | [C++](../problems/0977.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
+## 🟤 準熟練（0）
+
+目前沒有標記為準熟練的解法。
+
 ## 🟢 熟悉（11）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

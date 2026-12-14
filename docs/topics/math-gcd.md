@@ -24,6 +24,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | 🟢 E | Math Gcd | [C++](../problems/2427.md) | O(min(A,B)) | O(1) | ❌ 官方沒有解答 |
 
+## 🟤 準熟練（0）
+
+目前沒有標記為準熟練的解法。
+
 ## 🟢 熟悉（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

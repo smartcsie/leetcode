@@ -25,6 +25,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2643 | [Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/) | 🟢 E | Array Linear Scan | [C++](../problems/2643.md) | O(M\*N) | O(1) | ❌ 官方沒有解答 |
 
+## 🟤 準熟練（0）
+
+目前沒有標記為準熟練的解法。
+
 ## 🟢 熟悉（21）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

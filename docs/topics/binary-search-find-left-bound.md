@@ -27,6 +27,10 @@
 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | 🟡 M | Binary Search Find Left Bound | [C++](../problems/0852.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 2529 | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer) | 🟢 E | Binary Search Find Left Bound | [C++](../problems/2529.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 
+## 🟤 準熟練（0）
+
+目前沒有標記為準熟練的解法。
+
 ## 🟢 熟悉（0）
 
 目前沒有標記為熟悉的解法。
