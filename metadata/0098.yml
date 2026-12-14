@@ -10,7 +10,7 @@ solutions:
   - binary-search-tree
   time: O(N)
   space: O(H)
-  familiarity: 再練習
+  familiarity: 鞏固中
   official_solution: synced
   attempts:
   - date: '2026-09-25'
@@ -20,5 +20,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-30'
+    result: 對
+    reason: null
+  - date: '2026-12-14'
     result: 對
     reason: null
