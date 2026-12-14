@@ -21,11 +21,12 @@
 | 1551 | [Minimum Operations to Make Array Equal](https://leetcode.com/problems/minimum-operations-to-make-array-equal/) | 🟡 M | Math Formula | [C++](../problems/1551.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Math Formula | [C++](../problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
-## 🔵 鞏固中（1）
+## 🔵 鞏固中（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 89 | [Gray Code](https://leetcode.com/problems/gray-code/) | 🟡 M | Math Formula | [C++](../problems/0089.md) | O(2ᴺ) | O(1) | ✅ 已同步官方解答 |
+| 1118 | [Number of Days in a Month](https://leetcode.com/problems/number-of-days-in-a-month/) | 🟢 E | Math Formula | [C++](../problems/1118.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
 

@@ -1,0 +1,20 @@
+number: 1118
+title: Number of Days in a Month
+url: https://leetcode.com/problems/number-of-days-in-a-month/
+solutions:
+- file: Solution_1118.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Math Formula
+  topics:
+  - math-formula
+  time: O(1)
+  space: O(1)
+  familiarity: 鞏固中
+  official_solution: synced
+  tricks:
+  - leap year
+  attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null

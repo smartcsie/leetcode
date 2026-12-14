@@ -19,6 +19,9 @@ solutions:
   - date: '2026-12-14'
     result: 對
     reason: null
+  - date: '2026-12-14'
+    result: 對
+    reason: null
 - file: Solution_1119_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -30,6 +33,9 @@ solutions:
   familiarity: 鞏固中
   official_solution: synced
   attempts:
+  - date: '2026-12-14'
+    result: 對
+    reason: null
   - date: '2026-12-14'
     result: 對
     reason: null
