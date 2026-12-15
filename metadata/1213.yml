@@ -1,0 +1,21 @@
+number: 1213
+title: Intersection of Three Sorted Arrays
+url: https://leetcode.com/problems/intersection-of-three-sorted-arrays/
+solutions:
+- file: Solution_1213.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Hash Table Intersection
+  topics:
+  - hash-table-intersection
+  time: O(N1 + N2 + N3 + V)
+  space: O(V)
+  familiarity: 熟練
+  mastered_date: '2026-12-15'
+  official_solution: synced
+  tricks:
+  - bitset 記錄存在、位元 AND 取交集
+  attempts:
+  - date: '2026-12-15'
+    result: 對
+    reason: null

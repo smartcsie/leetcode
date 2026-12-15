@@ -23,7 +23,7 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（11）
+## 🟢 熟悉（12）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | 599 | [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) | 🟢 E | Hash Table Intersection | [C++](../problems/0599.md) | O(N+M) | O(N) | ✅ 已同步官方解答 |
 | 1160 | [Find Words That Can Be Formed by Characters](https://leetcode.com/problems/find-words-that-can-be-formed-by-characters/) | 🟢 E | Hash Table Intersection | [C++](../problems/1160.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 1189 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | 🟢 E | Hash Table Intersection | [C++](../problems/1189.md) | O(N) | O(1) | 🌟 優於官方解答 |
+| 1213 | [Intersection of Three Sorted Arrays](https://leetcode.com/problems/intersection-of-three-sorted-arrays/) | 🟢 E | Hash Table Intersection | [C++](../problems/1213.md) | O(N1 + N2 + N3 + V) | O(V) | ✅ 已同步官方解答 |
 | 1460 | [Make Two Arrays Equal by Reversing Subarrays](https://leetcode.com/problems/make-two-arrays-equal-by-reversing-subarrays/) | 🟢 E | Hash Table Intersection | [C++](../problems/1460.md) | O(N) | O(K) | ✅ 已同步官方解答 |
 | 2068 | [Check Whether Two Strings are Almost Equivalent](https://leetcode.com/problems/check-whether-two-strings-are-almost-equivalent/) | 🟢 E | Hash Table Intersection | [C++](../problems/2068.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2215 | [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | 🟢 E | Hash Table Intersection | [C++](../problems/2215.md) | O(N+M) | O(N+M) | 🌟 優於官方解答 |
