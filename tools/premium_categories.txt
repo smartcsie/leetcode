@@ -1,0 +1,487 @@
+# Premium 題目分類對照：分類<Tab>題目標題（標題要跟 premium_list.txt 一致，比對時忽略大小寫與標點）
+# 分類名稱要跟 generate_site.py 的 CATEGORY_ORDER 一樣；沒列在這裡的題目會歸到 📄 Other。
+# 🔢 SQL 的題目預設不會列在 premium.md（暫不收錄），加 --show-sql 才會列出。
+
+🔢 Math	Best Meeting Point
+🔢 Math	Convex Polygon
+🔢 Math	Squirrel Simulation
+🔢 Math	Minimum Factorization
+🔢 Math	Remove 9
+🔢 Math	Similar RGB Color
+🔢 Math	Digit Count in Range
+🔢 Math	Confusing Number
+🔢 Math	Sum of Digits in the Minimum Number
+🔢 Math	Number of Days in a Month
+🔢 Math	Armstrong Number
+🔢 Math	Divide Array Into Increasing Sequences
+🔢 Math	Hexspeak
+🔢 Math	Number of Single Divisor Triplets
+🔢 Math	Guess the Majority in a Hidden Array
+🔢 Math	Next Palindrome Using Same Digits
+🔢 Math	Erect the Fence II
+🔢 Math	Smallest Greater Multiple Made of Two Digits
+🔢 Math	Subtree Removal Game with Fibonacci Tree
+🔗 String	Read N Characters Given Read4
+🔗 String	Read N Characters Given read4 II - Call Multiple Times
+🔗 String	One Edit Distance
+🔗 String	Encode and Decode Strings
+🔗 String	Flip Game
+🔗 String	Sentence Screen Fitting
+🔗 String	Word Abbreviation
+🔗 String	Output Contest Matches
+🔗 String	Split Concatenated Strings
+🔗 String	Add Bold Tag in String
+🔗 String	Next Closest Time
+🔗 String	Bold Words in String
+🔗 String	Index Pairs of a String
+🔗 String	Count Substrings with Only One Distinct Letter
+🔗 String	Perform String Shifts
+🔗 String	Number of Distinct Substrings in a String
+🔗 String	Count Pairs of Equal Substrings With Minimum Difference
+🔗 String	Check if String Is Decomposable Into Value-Equal Substrings
+🔗 String	Substrings That Begin and End With the Same Letter
+📊 Bit Manipulation	IP to CIDR
+📊 Bit Manipulation	Encode Number
+📊 Bit Manipulation	Remove All Ones With Row and Column Flips
+🍱 Array	Missing Ranges
+🍱 Array	Shortest Word Distance
+🍱 Array	Shortest Word Distance III
+🍱 Array	Meeting Rooms
+🍱 Array	Meeting Rooms II
+🍱 Array	Find the Celebrity
+🍱 Array	Sparse Matrix Multiplication
+🍱 Array	Bomb Enemy
+🍱 Array	Range Addition
+🍱 Array	Valid Word Square
+🍱 Array	Count Subarrays With More Ones Than Zeros
+🍱 Array	Lonely Pixel I
+🍱 Array	Lonely Pixel II
+🍱 Array	Split Array with Equal Sum
+🍱 Array	Maximum Distance in Arrays
+🍱 Array	Candy Crush
+🍱 Array	Number Of Corner Rectangles
+🍱 Array	Pour Water
+🍱 Array	Employee Free Time
+🍱 Array	Array Transformation
+🍱 Array	Remove Interval
+🍱 Array	Sum Of Special Evenly-Spaced Elements In Array
+🍱 Array	Largest Subarray Length K
+🍱 Array	Maximize the Beauty of the Garden
+🍱 Array	Faulty Sensor
+🍱 Array	Brightest Position on Street
+🍱 Array	Binary Searchable Numbers in an Unsorted Array
+🍱 Array	Average Height of Buildings in Each Segment
+🍱 Array	Number of Spaces Cleaning Robot Cleaned
+🍱 Array	Elements in Array After Removing and Replacing Elements
+🍱 Array	Amount of New Area Painted Each Day
+🍱 Array	Maximum Sum Score of Array
+🍱 Array	Count Positions on Street With Required Brightness
+🔍 Binary Search	Smallest Rectangle Enclosing Black Pixels
+🔍 Binary Search	Maximum Average Subarray II
+🔍 Binary Search	Search in a Sorted Array of Unknown Size
+🔍 Binary Search	Minimize Max Distance to Gas Station
+🔍 Binary Search	Missing Element in Sorted Array
+🔍 Binary Search	Longest Repeating Substring
+🔍 Binary Search	Fixed Point
+🔍 Binary Search	Check If a Number Is Majority Element in a Sorted Array
+🔍 Binary Search	Shortest Distance to Target Color
+🔍 Binary Search	Missing Number In Arithmetic Progression
+🔍 Binary Search	Divide Chocolate
+🔍 Binary Search	Number of Ships in a Rectangle
+🔍 Binary Search	Leftmost Column with at Least a One
+🔍 Binary Search	Maximum Font to Fit a Sentence in a Screen
+🔍 Binary Search	Find the Index of the Large Integer
+🔍 Binary Search	Cutting Ribbons
+🔍 Binary Search	Kth Smallest Subarray Sum
+🔍 Binary Search	Minimum Time For K Virus Variants to Spread
+🔍 Binary Search	Pour Water Between Buckets to Make Water Levels Equal
+🔢 Sliding Window	Longest Substring with At Most Two Distinct Characters
+🔢 Sliding Window	Longest Substring with At Most K Distinct Characters
+🔢 Sliding Window	Max Consecutive Ones II
+🔢 Sliding Window	K Empty Slots
+🔢 Sliding Window	Find K-Length Substrings With No Repeated Characters
+🔢 Sliding Window	Minimum Swaps to Group All 1's Together
+🔢 Sliding Window	Diet Plan Performance
+🔢 Sliding Window	Distinct Numbers in Each Subarray
+🔢 Sliding Window	Number of Equal Count Substrings
+🔢 Sliding Window	Number of Unique Flavors After Sharing K Candies
+🔑 Hash Table	Shortest Word Distance II
+🔑 Hash Table	Group Shifted Strings
+🔑 Hash Table	Palindrome Permutation
+🔑 Hash Table	Unique Word Abbreviation
+🔑 Hash Table	Maximum Size Subarray Sum Equals k
+🔑 Hash Table	Line Reflection
+🔑 Hash Table	Widest Pair of Indices With Equal Range Sum
+🔑 Hash Table	Sentence Similarity
+🔑 Hash Table	Find Anagram Mappings
+🔑 Hash Table	High Five
+🔑 Hash Table	Largest Unique Number
+🔑 Hash Table	Analyze User Website Visit Pattern
+🔑 Hash Table	Single-Row Keyboard
+🔑 Hash Table	String Transforms Into Another String
+🔑 Hash Table	Before and After Puzzle
+🔑 Hash Table	Intersection of Three Sorted Arrays
+🔑 Hash Table	Counting Elements
+🔑 Hash Table	Check if an Array Is Consecutive
+🔑 Hash Table	Strings Differ by One Character
+🔑 Hash Table	Dot Product of Two Sparse Vectors
+🔑 Hash Table	Unique Substrings With Equal Digit Frequency
+👥 Pointers	Reverse Words in a String II
+👥 Pointers	Strobogrammatic Number
+👥 Pointers	3Sum Smaller
+👥 Pointers	Sort Transformed Array
+👥 Pointers	Valid Word Abbreviation
+👥 Pointers	Two Sum Less Than K
+👥 Pointers	Remove Vowels from a String
+👥 Pointers	Find Smallest Common Element in All Rows
+👥 Pointers	Meeting Scheduler
+👥 Pointers	Product of Two Run-Length Encoded Arrays
+👥 Pointers	Count Pairs in Two Arrays
+👥 Pointers	Longest Common Subsequence Between Sorted Arrays
+⛓️ Linked List	Plus One Linked List
+⛓️ Linked List	Insert into a Sorted Circular Linked List
+⛓️ Linked List	Print Immutable Linked List in Reverse
+⛓️ Linked List	Delete N Nodes After M Nodes of a Linked List
+⛓️ Linked List	Add Two Polynomials Represented as Linked Lists
+⛓️ Linked List	Remove Duplicates From an Unsorted Linked List
+⛓️ Linked List	Sort Linked List Already Sorted Using Absolute Values
+📚 Stack	Verify Preorder Sequence in Binary Search Tree
+📚 Stack	Ternary Expression Parser
+📚 Stack	Basic Calculator III
+📚 Stack	Number of Valid Subarrays
+📚 Stack	Build Binary Expression Tree From Infix Expression
+📚 Stack	Buildings With an Ocean View
+📚 Stack	Maximum of Minimum Values in All Subarrays
+📚 Stack	Number of People That Can Be Seen in a Grid
+🔢 Backtracking	Strobogrammatic Number II
+🔢 Backtracking	Strobogrammatic Number III
+🔢 Backtracking	Factor Combinations
+🔢 Backtracking	Palindrome Permutation II
+🔢 Backtracking	Word Pattern II
+🔢 Backtracking	Flip Game II
+🔢 Backtracking	Generalized Abbreviation
+🔢 Backtracking	Android Unlock Patterns
+🔢 Backtracking	Minimum Unique Word Abbreviation
+🔢 Backtracking	Word Squares
+🔢 Backtracking	Optimal Account Balancing
+🔢 Backtracking	Robot Room Cleaner
+🔢 Backtracking	Brace Expansion
+🔢 Backtracking	Confusing Number II
+🔢 Backtracking	Stepping Numbers
+🔢 Backtracking	Minimum Number of Lines to Cover Points
+🔢 Backtracking	Remove All Ones With Row and Column Flips II
+🧩 Dynamic Programming	Paint House
+🧩 Dynamic Programming	Paint House II
+🧩 Dynamic Programming	Paint Fence
+🧩 Dynamic Programming	Encode String with Shortest Length
+🧩 Dynamic Programming	Maximum Alternating Subarray Sum
+🧩 Dynamic Programming	Longest Line of Consecutive One in Matrix
+🧩 Dynamic Programming	Maximum Vacation Days
+🧩 Dynamic Programming	Find the Derangement of An Array
+🧩 Dynamic Programming	4 Keys Keyboard
+🧩 Dynamic Programming	Coin Path
+🧩 Dynamic Programming	Minimum Window Subsequence
+🧩 Dynamic Programming	Campus Bikes II
+🧩 Dynamic Programming	Toss Strange Coins
+🧩 Dynamic Programming	Valid Palindrome III
+🧩 Dynamic Programming	Palindrome Removal
+🧩 Dynamic Programming	Handshakes That Don't Cross
+🧩 Dynamic Programming	Number of Ways to Build House of Cards
+🧩 Dynamic Programming	Make Array Non-decreasing or Non-increasing
+🧩 Dynamic Programming	The Most Similar Path in a Graph
+🧩 Dynamic Programming	Longest Palindromic Subsequence II
+🧩 Dynamic Programming	Count Ways to Distribute Candies
+🧩 Dynamic Programming	Maximum Subarray Sum After One Operation
+🧩 Dynamic Programming	Maximum Cost of Trip With K Highways
+🧩 Dynamic Programming	Jump Game VIII
+🧩 Dynamic Programming	Game of Nim
+🧩 Dynamic Programming	Minimum Cost to Separate Sentence Into Rows
+🧩 Dynamic Programming	Choose Numbers From Two Arrays in Range
+🧩 Dynamic Programming	Number of Ways to Build Sturdy Brick Wall
+🧩 Dynamic Programming	Maximum Profit From Trading Stocks
+🧩 Greedy	Wiggle Sort
+🧩 Greedy	Find Permutation
+🧩 Greedy	Shortest Way to Form String
+🧩 Greedy	Minimize Rounding Error to Meet Target
+🧩 Greedy	How Many Apples Can You Put into the Basket
+🧩 Greedy	Maximum Number of Ones
+🧩 Greedy	Put Boxes Into the Warehouse I
+🧩 Greedy	Put Boxes Into the Warehouse II
+🧩 Greedy	Maximum Number of People That Can Be Caught in Tag
+🧩 Greedy	Minimize Product Sum of Two Arrays
+🧩 Greedy	Subsequence of Size K With the Largest Even Sum
+🧩 Greedy	Minimum Health to Beat Game
+🧩 Greedy	Minimum Number of Keypresses
+🌳 Tree	Binary Tree Upside Down
+🌳 Tree	Count Univalue Subtrees
+🌳 Tree	Closest Binary Search Tree Value
+🌳 Tree	Closest Binary Search Tree Value II
+🌳 Tree	Inorder Successor in BST
+🌳 Tree	Binary Tree Longest Consecutive Sequence
+🌳 Tree	Binary Tree Vertical Order Traversal
+🌳 Tree	Largest BST Subtree
+🌳 Tree	Nested List Weight Sum
+🌳 Tree	Nested List Weight Sum II
+🌳 Tree	Find Leaves of Binary Tree
+🌳 Tree	Inorder Successor in BST II
+🌳 Tree	Construct Binary Tree from String
+🌳 Tree	Boundary of Binary Tree
+🌳 Tree	Binary Tree Longest Consecutive Sequence II
+🌳 Tree	Equal Tree Partition
+🌳 Tree	Path Sum IV
+🌳 Tree	Closest Leaf in a Binary Tree
+🌳 Tree	Convert Binary Search Tree to Sorted Doubly Linked List
+🌳 Tree	Serialize and Deserialize N-ary Tree
+🌳 Tree	Encode N-ary Tree to Binary Tree
+🌳 Tree	Split BST
+🌳 Tree	Maximum Average Subtree
+🌳 Tree	Two Sum BSTs
+🌳 Tree	Smallest Common Region
+🌳 Tree	Delete Tree Nodes
+🌳 Tree	Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree
+🌳 Tree	Find All The Lonely Nodes
+🌳 Tree	Clone Binary Tree With Random Pointer
+🌳 Tree	Clone N-ary Tree
+🌳 Tree	Find Root of N-Ary Tree
+🌳 Tree	Move Sub-Tree of N-Ary Tree
+🌳 Tree	Diameter of N-Ary Tree
+🌳 Tree	Binary Search Tree Iterator II
+🌳 Tree	Find Nearest Right Node in Binary Tree
+🌳 Tree	Check If Two Expression Trees are Equivalent
+🌳 Tree	Lowest Common Ancestor of a Binary Tree II
+🌳 Tree	Lowest Common Ancestor of a Binary Tree III
+🌳 Tree	Correct a Binary Tree
+🌳 Tree	Change the Root of a Binary Tree
+🌳 Tree	Lowest Common Ancestor of a Binary Tree IV
+🌳 Tree	Find Distance in a Binary Tree
+🌳 Tree	Implement Trie II (Prefix Tree)
+🌳 Tree	Longest Word With All Prefixes
+🌳 Tree	Depth of BST Given Insertion Order
+🌳 Tree	Count Nodes Equal to Sum of Descendants
+🌳 Tree	Closest Node to Path in Tree
+🕸️ Graph	Graph Valid Tree
+🕸️ Graph	Alien Dictionary
+🕸️ Graph	Walls and Gates
+🕸️ Graph	Number of Islands II
+🕸️ Graph	Shortest Distance from All Buildings
+🕸️ Graph	Number of Connected Components in an Undirected Graph
+🕸️ Graph	Sequence Reconstruction
+🕸️ Graph	The Maze
+🕸️ Graph	The Maze III
+🕸️ Graph	The Maze II
+🕸️ Graph	All Paths from Source Lead to Destination
+🕸️ Graph	Shortest Path to Get Food
+🕸️ Graph	Kill Process
+🕸️ Graph	Number of Distinct Islands
+🕸️ Graph	Number of Distinct Islands II
+🕸️ Graph	Sentence Similarity II
+🕸️ Graph	Lexicographically Smallest Equivalent String
+🕸️ Graph	The Earliest Moment When Everyone Become Friends
+🕸️ Graph	Path With Maximum Minimum Value
+🕸️ Graph	Connecting Cities With Minimum Cost
+🕸️ Graph	Parallel Courses
+🕸️ Graph	Minimum Knight Moves
+🕸️ Graph	Optimize Water Distribution in a Village
+🕸️ Graph	Tree Diameter
+🕸️ Graph	Synonymous Sentences
+🕸️ Graph	Web Crawler
+🕸️ Graph	Distance to a Cycle in Undirected Graph
+🕸️ Graph	Checking Existence of Edge Length Limited Paths II
+🕸️ Graph	Shortest Path in a Hidden Grid
+🕸️ Graph	Minimum Path Cost in a Hidden Grid
+🕸️ Graph	Maximum Number of Accepted Invitations
+🕸️ Graph	Check for Contradictions in Equations
+🕸️ Graph	Paths in Maze That Lead to Same Room
+🕸️ Graph	Minimum Cost to Reach City With Discounts
+🕸️ Graph	Minimum Operations to Remove Adjacent Ones in Matrix
+🎨 Design	Two Sum III - Data structure design
+🎨 Design	Flatten 2D Vector
+🎨 Design	Zigzag Iterator
+🎨 Design	Range Sum Query 2D - Mutable
+🎨 Design	Moving Average from Data Stream
+🎨 Design	Design Tic-Tac-Toe
+🎨 Design	Design Snake Game
+🎨 Design	Logger Rate Limiter
+🎨 Design	Design Hit Counter
+🎨 Design	Design Phone Directory
+🎨 Design	Design In-Memory File System
+🎨 Design	Design Compressed String Iterator
+🎨 Design	Design Excel Sum Formula
+🎨 Design	Design Log Storage System
+🎨 Design	Design Search Autocomplete System
+🎨 Design	Max Stack
+🎨 Design	Design File System
+🎨 Design	Design A Leaderboard
+🎨 Design	First Unique Number
+🎨 Design	Design a File Sharing System
+🎨 Design	Design an Expression Tree With Evaluate Function
+🎨 Design	Design Most Recently Used Queue
+🎨 Design	Design Video Sharing Platform
+📊 Sorting	Campus Bikes
+📊 Sorting	Sort Features by Popularity
+📚 Priority Queue	Rearrange String k Distance Apart
+📚 Priority Queue	Minimum Cost to Connect Sticks
+📚 Priority Queue	Minimum Time to Build Blocks
+🔢 SQL	Median Employee Salary
+🔢 SQL	Managers with at Least 5 Direct Reports
+🔢 SQL	Find Median Given Frequency of Numbers
+🔢 SQL	Winning Candidate
+🔢 SQL	Employee Bonus
+🔢 SQL	Get Highest Answer Rate Question
+🔢 SQL	Find Cumulative Salary of an Employee
+🔢 SQL	Count Student Number in Departments
+🔢 SQL	Investments in 2016
+🔢 SQL	Friend Requests I: Overall Acceptance Rate
+🔢 SQL	Friend Requests II: Who Has the Most Friends
+🔢 SQL	Consecutive Available Seats
+🔢 SQL	Triangle Judgement
+🔢 SQL	Shortest Distance in a Plane
+🔢 SQL	Shortest Distance in a Line
+🔢 SQL	Second Degree Follower
+🔢 SQL	Average Salary: Departments VS Company
+🔢 SQL	Students Report By Geography
+🔢 SQL	Biggest Single Number
+🔢 SQL	Customers Who Bought All Products
+🔢 SQL	Product Sales Analysis I
+🔢 SQL	Product Sales Analysis II
+🔢 SQL	Product Sales Analysis III
+🔢 SQL	Project Employees I
+🔢 SQL	Project Employees II
+🔢 SQL	Project Employees III
+🔢 SQL	Sales Analysis I
+🔢 SQL	Sales Analysis II
+🔢 SQL	Game Play Analysis II
+🔢 SQL	Game Play Analysis III
+🔢 SQL	Game Play Analysis IV
+🔢 SQL	Game Play Analysis V
+🔢 SQL	Unpopular Books
+🔢 SQL	New Users Daily Count
+🔢 SQL	Highest Grade For Each Student
+🔢 SQL	Reported Posts
+🔢 SQL	Active Businesses
+🔢 SQL	User Purchase Platform
+🔢 SQL	Reported Posts II
+🔢 SQL	User Activity for the Past 30 Days II
+🔢 SQL	Article Views II
+🔢 SQL	Market Analysis II
+🔢 SQL	Product Price at a Given Date
+🔢 SQL	Immediate Food Delivery I
+🔢 SQL	Immediate Food Delivery II
+🔢 SQL	Monthly Transactions I
+🔢 SQL	Tournament Winners
+🔢 SQL	Last Person to Fit in the Bus
+🔢 SQL	Monthly Transactions II
+🔢 SQL	Queries Quality and Percentage
+🔢 SQL	Team Scores in Football Tournament
+🔢 SQL	Report Contiguous Dates
+🔢 SQL	Number of Comments per Post
+🔢 SQL	Average Selling Price
+🔢 SQL	Page Recommendations
+🔢 SQL	All People Report to the Given Manager
+🔢 SQL	Students and Examinations
+🔢 SQL	Find the Start and End Number of Continuous Ranges
+🔢 SQL	Weather Type in Each Country
+🔢 SQL	Find the Team Size
+🔢 SQL	Running Total for Different Genders
+🔢 SQL	Restaurant Growth
+🔢 SQL	Ads Performance
+🔢 SQL	List the Products Ordered in a Period
+🔢 SQL	Number of Transactions per Visit
+🔢 SQL	Movie Rating
+🔢 SQL	Students With Invalid Departments
+🔢 SQL	Activity Participants
+🔢 SQL	Number of Trusted Contacts of a Customer
+🔢 SQL	Get the Second Most Recent Activity
+🔢 SQL	Replace Employee ID With The Unique Identifier
+🔢 SQL	Total Sales Amount by Year
+🔢 SQL	Customers Who Bought Products A and B but Not C
+🔢 SQL	Find the Quiet Students in All Exams
+🔢 SQL	NPV Queries
+🔢 SQL	Create a Session Bar Chart
+🔢 SQL	Evaluate Boolean Expression
+🔢 SQL	Apples & Oranges
+🔢 SQL	Active Users
+🔢 SQL	Rectangles Area
+🔢 SQL	Calculate Salaries
+🔢 SQL	Sales by Day of the Week
+🔢 SQL	Friendly Movies Streamed Last Month
+🔢 SQL	Countries You Can Safely Invest In
+🔢 SQL	Customer Order Frequency
+🔢 SQL	Find Users With Valid E-Mails
+🔢 SQL	The Most Recent Three Orders
+🔢 SQL	Fix Product Name Format
+🔢 SQL	The Most Recent Orders for Each Product
+🔢 SQL	Bank Account Summary
+🔢 SQL	Unique Orders and Customers Per Month
+🔢 SQL	Warehouse Manager
+🔢 SQL	The Most Frequently Ordered Products for Each Customer
+🔢 SQL	Sellers With No Sales
+🔢 SQL	Find the Missing IDs
+🔢 SQL	All Valid Triplets That Can Represent a Country
+🔢 SQL	Percentage of Users Attended a Contest
+🔢 SQL	Hopper Company Queries I
+🔢 SQL	Hopper Company Queries II
+🔢 SQL	Hopper Company Queries III
+🔢 SQL	Average Time of Process per Machine
+🔢 SQL	Product's Worth Over Invoices
+🔢 SQL	Invalid Tweets
+🔢 SQL	Number of Calls Between Two Persons
+🔢 SQL	Biggest Window Between Visits
+🔢 SQL	Count Apples and Oranges
+🔢 SQL	The Number of Employees Which Report to Each Employee
+🔢 SQL	Leetflex Banned Accounts
+🔢 SQL	Find the Subtasks That Did Not Execute
+🔢 SQL	Product's Price for Each Store
+🔢 SQL	Grand Slam Titles
+🔢 SQL	Primary Department for Each Employee
+🔢 SQL	Ad-Free Sessions
+🔢 SQL	Find Interview Candidates
+🔢 SQL	Find Customers With Positive Revenue this Year
+🔢 SQL	Maximum Transaction Each Day
+🔢 SQL	League Statistics
+🔢 SQL	Suspicious Bank Accounts
+🔢 SQL	Convert Date Format
+🔢 SQL	Orders With Maximum Quantity Above Average
+🔢 SQL	Group Employees of the Same Salary
+🔢 SQL	Page Recommendations II
+🔢 SQL	Count Salary Categories
+🔢 SQL	Leetcodify Friends Recommendations
+🔢 SQL	Leetcodify Similar Friends
+🔢 SQL	Confirmation Rate
+🔢 SQL	Users That Actively Request Confirmation Messages
+🔢 SQL	Strong Friendship
+🔢 SQL	All the Pairs With the Maximum Number of Common Followers
+🔢 SQL	First and Last Call On the Same Day
+🔢 SQL	Employees Whose Manager Left the Company
+🔢 SQL	Find Cutoff Score for Each School
+🔢 SQL	Count the Number of Experiments
+🔢 SQL	The Number of Seniors and Juniors to Join the Company
+🔢 SQL	The Number of Seniors and Juniors to Join the Company II
+🔢 SQL	Number of Accounts That Did Not Stream
+🔢 SQL	Low-Quality Problems
+🔢 SQL	Accepted Candidates From the Interviews
+🔢 SQL	The Category of Each Member in the Store
+🔢 SQL	Account Balance
+🔢 SQL	The Winner University
+🔢 SQL	The Number of Rich Customers
+🔢 SQL	Drop Type 1 Orders for Customers With Type 0 Orders
+🔢 SQL	The Airport With the Most Traffic
+🔢 SQL	Build the Equation
+🔢 SQL	The Number of Passengers in Each Bus I
+🔢 SQL	The Number of Passengers in Each Bus II
+🔢 SQL	Order Two Columns Independently
+🔢 SQL	Longest Winning Streak
+🔢 SQL	The Change in Global Rankings
+🔢 SQL	Finding the Topic of Each Post
+🔢 SQL	The Number of Users That Are Eligible for Discount
+🔢 SQL	Users With Two Purchases Within Seven Days
+🔢 SQL	The Users That Are Eligible for Discount
+🔢 SQL	Number of Times a Driver Was a Passenger
+🔢 SQL	Dynamic Pivoting of a Table
+🔢 SQL	Dynamic Unpivoting of a Table
+🔢 SQL	Products With Three or More Orders in Two Consecutive Years
+🔢 SQL	Tasks Count in the Weekend
+🔢 SQL	Arrange Table by Gender
+📄 Other	Design Bounded Blocking Queue
+📄 Other	Web Crawler Multithreaded
+📄 Other	Traffic Light Controlled Intersection
