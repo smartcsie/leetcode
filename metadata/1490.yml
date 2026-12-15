@@ -1,0 +1,23 @@
+number: 1490
+title: Clone N-ary Tree
+url: https://leetcode.com/problems/clone-n-ary-tree/
+solutions:
+- file: Solution_1490.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Construction
+  topics:
+  - tree-construction
+  time: O(N)
+  space: O(H)
+  familiarity: 鞏固中
+  official_solution: synced
+  tricks:
+  - 遞迴深拷貝、reserve 預先配置 children
+  attempts:
+  - date: '2026-12-15'
+    result: 對
+    reason: null
+  - date: '2026-12-15'
+    result: 對
+    reason: null
