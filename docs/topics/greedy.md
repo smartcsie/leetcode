@@ -15,10 +15,11 @@
 | 2178 | [Maximum Split of Positive Even Integers](https://leetcode.com/problems/maximum-split-of-positive-even-integers/) | 🟡 M | Greedy | [C++](../problems/2178.md) | O(√N) | O(√N) | ❌ 官方沒有解答 |
 | 2571 | [Minimum Operations to Reduce an Integer to 0](https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/) | 🟡 M | Greedy | [C++](../problems/2571.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（2）
+## 🟠 再練習（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 280 | [Wiggle Sort](https://leetcode.com/problems/wiggle-sort/) | 🟡 M | Greedy | [C++](../problems/0280.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 🟢 E | Greedy | [C++](../problems/0605.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays) | 🟡 M | Greedy | [C++](../problems/0624.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 

@@ -1,0 +1,20 @@
+number: 531
+title: Lonely Pixel I
+url: https://leetcode.com/problems/lonely-pixel-i/
+solutions:
+- file: Solution_0531.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - 2d Array
+  topics:
+  - 2d-array
+  time: O(M * N)
+  space: O(M + N)
+  familiarity: 鞏固中
+  official_solution: synced
+  tricks:
+  - 行列計數、孤單像素 = 所在行與所在列都只有一個 B
+  attempts:
+  - date: '2026-12-15'
+    result: 對
+    reason: null

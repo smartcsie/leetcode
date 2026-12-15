@@ -18,11 +18,12 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E | 2d Array | [C++](../problems/1260.md) | O(M\*N) | O(K) | 🌟 優於官方解答 |
 
-## 🔵 鞏固中（1）
+## 🔵 鞏固中（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | 🟡 M | 2d Array | [C++](../problems/0073.md) | O(M\*N) | O(1) | ✅ 已同步官方解答 |
+| 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 2d Array | [C++](../problems/0531.md) | O(M \* N) | O(M + N) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
 

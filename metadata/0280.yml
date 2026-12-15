@@ -1,0 +1,20 @@
+number: 280
+title: Wiggle Sort
+url: https://leetcode.com/problems/wiggle-sort/
+solutions:
+- file: Solution_0280.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Greedy
+  topics:
+  - greedy
+  time: O(N)
+  space: O(1)
+  familiarity: 再練習
+  official_solution: synced
+  tricks:
+  - 貪心、一次掃描、違反就與前一個交換
+  attempts:
+  - date: '2026-12-15'
+    result: 對
+    reason: null
