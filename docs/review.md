@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 1015 題　🔴 生疏：466 題　🟠 再練習：90 題　🟣 易忘：63 題　🔵 鞏固中：54 題　🟤 準熟練：2 題　🟢 熟練：340 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1016 題　🔴 生疏：466 題　🟠 再練習：90 題　🟣 易忘：63 題　🔵 鞏固中：54 題　🟤 準熟練：2 題　🟢 熟練：341 題　⚪ 未標記：0 題
 
 ---
 
@@ -967,7 +967,7 @@
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [math](topics/math.md) | 9 | 2 | 10 | 4 | 0 | 15 | 0 | 40 |
 | [math-combination](topics/math-combination.md) | 2 | 0 | 3 | 0 | 0 | 0 | 0 | 5 |
-| [math-digit-decomposition](topics/math-digit-decomposition.md) | 5 | 0 | 4 | 1 | 0 | 34 | 0 | 44 |
+| [math-digit-decomposition](topics/math-digit-decomposition.md) | 5 | 0 | 4 | 1 | 0 | 35 | 0 | 45 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 0 | 4 |
 | [math-formula](topics/math-formula.md) | 2 | 1 | 4 | 2 | 0 | 1 | 0 | 10 |
 | [math-game-theory](topics/math-game-theory.md) | 3 | 0 | 2 | 0 | 0 | 1 | 0 | 6 |
