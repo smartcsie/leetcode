@@ -33,7 +33,7 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（36）
+## 🟢 熟悉（37）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
 | 728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0728.md) | O(N\*D) | O(1) | ✅ 已同步官方解答 |
 | 868 | [Binary Gap](https://leetcode.com/problems/binary-gap/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0868.md) | O(logN) | O(1) | 🌟 優於官方解答 |
 | 1085 | [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1085.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1134 | [Armstrong Number](https://leetcode.com/problems/armstrong-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1134.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1281.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits) | 🟢 E | Math Digit Decomposition | [C++](../problems/1295.md) | O(n · d) | O(1) | ✅ 已同步官方解答 |
 | 1317 | [Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1317.md) | O(N\*logN) | O(1) | ✅ 已同步官方解答 |
