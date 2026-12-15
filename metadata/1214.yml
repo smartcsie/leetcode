@@ -1,0 +1,36 @@
+number: 1214
+title: Two Sum BSTs
+url: https://leetcode.com/problems/two-sum-bsts/
+solutions:
+- file: Solution_1214.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Binary Search Tree
+  topics:
+  - binary-search-tree
+  time: O(N1 + N2)
+  space: O(H1 + H2)
+  familiarity: 易忘
+  is_best: true
+  official_solution: pending
+  tricks:
+  - BST 中序（正向與反向）迭代器、對撞雙指標
+  attempts:
+  - date: '2026-12-15'
+    result: 對
+    reason: null
+- file: Solution_1214_1.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Hash Table Existence
+  topics:
+  - hash-table-existence
+  time: O(N1 + N2)
+  space: O(N1 + H1 + H2)
+  familiarity: 熟練
+  mastered_date: '2026-12-15'
+  official_solution: synced
+  attempts:
+  - date: '2026-12-15'
+    result: 對
+    reason: null

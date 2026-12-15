@@ -34,13 +34,14 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（9）
+## 🟢 熟悉（10）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 E | Hash Table Existence | [C++](../problems/0001.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Hash Table Existence | [C++](../problems/0160.md) | O(M + N) | O(M) | ✅ 已同步官方解答 |
 | 888 | [Fair Candy Swap](https://leetcode.com/problems/fair-candy-swap/) | 🟢 E | Hash Table Existence | [C++](../problems/0888.md) | O(A+B) | O(B) | ✅ 已同步官方解答 |
+| 1214 | [Two Sum BSTs](https://leetcode.com/problems/two-sum-bsts/) | 🟡 M | Hash Table Existence | [C++](../problems/1214.md) | O(N1 + N2) | O(N1 + H1 + H2) | ✅ 已同步官方解答 |
 | 2150 | [Find All Lonely Numbers in the Array](https://leetcode.com/problems/find-all-lonely-numbers-in-the-array) | 🟡 M | Hash Table Existence | [C++](../problems/2150.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 2154 | [Keep Multiplying Found Values by Two](https://leetcode.com/problems/keep-multiplying-found-values-by-two) | 🟢 E | Hash Table Existence | [C++](../problems/2154.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 2441 | [Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative) | 🟢 E | Hash Table Existence | [C++](../problems/2441.md) | O(N) | O(1) | 🌟 優於官方解答 |

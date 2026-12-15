@@ -20,9 +20,11 @@
 | 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst) | 🟢 E | Binary Search Tree | [C++](../problems/0938.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst) | 🟢 E | Binary Search Tree | [C++](../problems/0938.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 
-## 🟣 易忘（0）
+## 🟣 易忘（1）
 
-目前沒有標記為易忘的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1214 | [Two Sum BSTs](https://leetcode.com/problems/two-sum-bsts/) | 🟡 M | Binary Search Tree | [C++](../problems/1214.md) | O(N1 + N2) | O(H1 + H2) | ⏳ 尚未同步 |
 
 ## 🔵 鞏固中（4）
 
