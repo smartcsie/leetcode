@@ -24,10 +24,11 @@
 
 目前沒有標記為易忘的解法。
 
-## 🔵 鞏固中（1）
+## 🔵 鞏固中（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 243 | [Shortest Word Distance](https://leetcode.com/problems/shortest-word-distance/) | 🟢 E | Array | [C++](../problems/0243.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | 🟢 E | Array | [C++](../problems/0997.md) | O(n + T) | O(n) |  |
 
 ## 🟤 準熟練（0）

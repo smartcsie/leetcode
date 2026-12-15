@@ -1,0 +1,20 @@
+number: 243
+title: Shortest Word Distance
+url: https://leetcode.com/problems/shortest-word-distance/
+solutions:
+- file: Solution_0243.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Array
+  topics:
+  - array
+  time: O(N)
+  space: O(1)
+  familiarity: 鞏固中
+  official_solution: synced
+  tricks:
+  - 一次掃描、記錄兩個單字最近一次出現的位置
+  attempts:
+  - date: '2026-12-15'
+    result: 對
+    reason: null
