@@ -14,9 +14,11 @@
 
 目前沒有標記為再練習的解法。
 
-## 🟣 易忘（0）
+## 🟣 易忘（1）
 
-目前沒有標記為易忘的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | 🟡 M | Array Interval | [C++](../problems/0253.md) | O(N log N) | O(N) | ✅ 已同步官方解答 |
 
 ## 🔵 鞏固中（1）
 
