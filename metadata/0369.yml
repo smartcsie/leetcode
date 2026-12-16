@@ -1,0 +1,20 @@
+number: 369
+title: Plus One Linked List
+url: https://leetcode.com/problems/plus-one-linked-list/
+solutions:
+- file: Solution_0369.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Linked List
+  topics:
+  - linked-list
+  time: O(N)
+  space: O(1)
+  familiarity: 再練習
+  official_solution: synced
+  tricks:
+  - 找最右邊的非 9 節點、dummy 哨兵
+  attempts:
+  - date: '2026-12-16'
+    result: 對
+    reason: null
