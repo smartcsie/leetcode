@@ -36,9 +36,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs) | 🟡 M | Linked List | [C++](../problems/0024.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
-## 🔵 鞏固中（0）
+## 🔵 鞏固中（1）
 
-目前沒有標記為鞏固中的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1265 | [Print Immutable Linked List in Reverse](https://leetcode.com/problems/print-immutable-linked-list-in-reverse/) | 🟡 M | Linked List | [C++](../problems/1265.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（1）
 

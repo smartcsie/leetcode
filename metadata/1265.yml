@@ -1,0 +1,20 @@
+number: 1265
+title: Print Immutable Linked List in Reverse
+url: https://leetcode.com/problems/print-immutable-linked-list-in-reverse/
+solutions:
+- file: Solution_1265.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Linked List
+  topics:
+  - linked-list
+  time: O(N)
+  space: O(N)
+  familiarity: 鞏固中
+  official_solution: synced
+  tricks:
+  - 遞迴（先走到尾再回頭印）
+  attempts:
+  - date: '2026-12-16'
+    result: 對
+    reason: null
