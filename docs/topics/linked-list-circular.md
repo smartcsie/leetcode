@@ -6,9 +6,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list) | 🟡 M | Linked List, Two Pointers | [C++](../problems/0061.md) | O(N) | O(1) |  |
 
-## 🟠 再練習（0）
+## 🟠 再練習（1）
 
-目前沒有標記為再練習的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 708 | [Insert into a Sorted Circular Linked List](https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/) | 🟡 M | Linked List Circular | [C++](../problems/0708.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（0）
 

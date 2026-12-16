@@ -1,0 +1,20 @@
+number: 708
+title: Insert into a Sorted Circular Linked List
+url: https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/
+solutions:
+- file: Solution_0708.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Linked List Circular
+  topics:
+  - linked-list-circular
+  time: O(N)
+  space: O(1)
+  familiarity: 再練習
+  official_solution: synced
+  tricks:
+  - do-while 走一圈、找最大到最小的交界點
+  attempts:
+  - date: '2026-12-16'
+    result: 對
+    reason: null
