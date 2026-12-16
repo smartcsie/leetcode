@@ -190,6 +190,7 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 | 👑 **Linked List Number Addition**<br>[Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | 🟡 M | Linked List, Math | [C++](problems/0002.md) | O(max(N,M)) | O(max(N,M)) |
+| 1634 | 👑<br>[Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M | Linked List | [C++](problems/1634.md) | O(M + N) | O(1) |
 
 ---
 
