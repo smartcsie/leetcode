@@ -1,0 +1,20 @@
+number: 1150
+title: Check If a Number Is Majority Element in a Sorted Array
+url: https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/
+solutions:
+- file: Solution_1150.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Binary Search Build In
+  topics:
+  - binary-search-build-in
+  time: O(log N)
+  space: O(1)
+  familiarity: 易忘
+  official_solution: synced
+  tricks:
+  - lower_bound 找第一個位置，再看往後 n / 2 格是否仍是 target
+  attempts:
+  - date: '2026-12-16'
+    result: 對
+    reason: null
