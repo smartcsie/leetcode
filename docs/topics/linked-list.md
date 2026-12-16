@@ -30,11 +30,12 @@
 | 369 | [Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/) | 🟡 M | Linked List | [C++](../problems/0369.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2181 | [Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | 🟡 M | Linked List | [C++](../problems/2181.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
-## 🟣 易忘（1）
+## 🟣 易忘（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs) | 🟡 M | Linked List | [C++](../problems/0024.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 2046 | [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M | Linked List | [C++](../problems/2046.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
 ## 🔵 鞏固中（1）
 

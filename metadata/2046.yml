@@ -1,0 +1,20 @@
+number: 2046
+title: Sort Linked List Already Sorted Using Absolute Values
+url: https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/
+solutions:
+- file: Solution_2046.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Linked List
+  topics:
+  - linked-list
+  time: O(N)
+  space: O(1)
+  familiarity: 易忘
+  official_solution: no-solution
+  tricks:
+  - 負數節點搬到最前面（頭插法）
+  attempts:
+  - date: '2026-12-16'
+    result: 對
+    reason: null
