@@ -1,0 +1,20 @@
+number: 163
+title: Missing Ranges
+url: https://leetcode.com/problems/missing-ranges/
+solutions:
+- file: Solution_0163.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Array Interval
+  topics:
+  - array-interval
+  time: O(N)
+  space: O(1)
+  familiarity: 易忘
+  official_solution: synced
+  tricks:
+  - 哨兵（lower - 1、upper + 1）、相鄰差距 >= 2 就有缺口
+  attempts:
+  - date: '2026-12-16'
+    result: 對
+    reason: null

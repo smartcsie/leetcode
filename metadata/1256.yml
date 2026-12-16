@@ -1,0 +1,20 @@
+number: 1256
+title: Encode Number
+url: https://leetcode.com/problems/encode-number/
+solutions:
+- file: Solution_1256.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Bit Manipulation
+  topics:
+  - bit-manipulation
+  time: O(log N)
+  space: O(log N)
+  familiarity: 易忘
+  official_solution: no-solution
+  tricks:
+  - num + 1 的二進位去掉最高位、__builtin_clz 找最高位
+  attempts:
+  - date: '2026-12-16'
+    result: 對
+    reason: null
