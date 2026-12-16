@@ -14,6 +14,9 @@ solutions:
   note: '>**如果下一個node存在，而且下一個node值不為0，把值加到cur，cur->next = cur->next->next**<br>
 
     >**尾巴0處理，如果下一個node存在，而且為0，且下一個節點是尾巴節點，cur->next=nullptr**<br>'
+  official_solution: null
+  related:
+  - 1836
   attempts:
   - date: '2026-09-25'
     result: 對
@@ -22,5 +25,8 @@ solutions:
     result: 錯
     reason: 批次補紀錄：目前標記為「再練習」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-10-24'
+    result: 對
+    reason: null
+  - date: '2026-12-16'
     result: 對
     reason: null
