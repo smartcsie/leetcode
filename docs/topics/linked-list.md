@@ -48,6 +48,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Linked List | [C++](../problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
-## 🟢 熟悉（0）
+## 🟢 熟悉（1）
 
-目前沒有標記為熟悉的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1836 | [Remove Duplicates From an Unsorted Linked List](https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/) | 🟡 M | Linked List | [C++](../problems/1836.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |

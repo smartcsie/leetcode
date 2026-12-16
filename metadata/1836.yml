@@ -1,0 +1,21 @@
+number: 1836
+title: Remove Duplicates From an Unsorted Linked List
+url: https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/
+solutions:
+- file: Solution_1836.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Linked List
+  topics:
+  - linked-list
+  time: O(N + V)
+  space: O(V)
+  familiarity: 熟練
+  mastered_date: '2026-12-16'
+  official_solution: synced
+  related:
+  - 2181
+  attempts:
+  - date: '2026-12-16'
+    result: 對
+    reason: null
