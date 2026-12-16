@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 1031 題　🔴 生疏：466 題　🟠 再練習：93 題　🟣 易忘：69 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：344 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1031 題　🔴 生疏：465 題　🟠 再練習：94 題　🟣 易忘：69 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：344 題　⚪ 未標記：0 題
 
 ---
 
@@ -394,6 +394,7 @@
 | 🟠 再練習 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Linked List | [C++](problems/0160.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 369 | [Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/) | 🟡 M | Linked List | [C++](problems/0369.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 708 | [Insert into a Sorted Circular Linked List](https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/) | 🟡 M | Linked List Circular | [C++](problems/0708.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🟠 再練習 | 2181 | [Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | 🟡 M | Linked List | [C++](problems/2181.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | 🟡 M | Linked List, Math | [C++](problems/0002.md) | O(max(N,M)) | O(max(N,M)) |  |
 | 🔴 生疏 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 E | Linked List | [C++](problems/0021.md) | O(N+M) | O(1) |  |
 | 🔴 生疏 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | 🔴 H | Linked List | [C++](problems/0025.md) | O(N) | O(1) |  |
@@ -409,7 +410,6 @@
 | 🔴 生疏 | 1290 | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | 🟢 E | Linked List, Bit Manipulation | [C++](problems/1290.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1721 | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list) | 🟡 M | Linked List | [C++](problems/1721.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1721 | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list) | 🟡 M | Linked List | [C++](problems/1721.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 2181 | [Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | 🟡 M | Linked List | [C++](problems/2181.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2487 | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | 🟡 M | Linked List, Monotonic Stack, Recursion | [C++](problems/2487.md) | O(N) | O(N) |  |
 | 🟣 易忘 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs) | 🟡 M | Linked List | [C++](problems/0024.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 1265 | [Print Immutable Linked List in Reverse](https://leetcode.com/problems/print-immutable-linked-list-in-reverse/) | 🟡 M | Linked List | [C++](problems/1265.md) | O(N) | O(N) | ✅ 已同步官方解答 |
@@ -975,7 +975,7 @@
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 0 | 12 | 0 | 14 |
 | [hash-table-mapping](topics/hash-table-mapping.md) | 3 | 2 | 1 | 0 | 0 | 4 | 0 | 10 |
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 3 | 0 | 15 | 0 | 22 |
-| [linked-list](topics/linked-list.md) | 14 | 4 | 0 | 1 | 1 | 1 | 0 | 21 |
+| [linked-list](topics/linked-list.md) | 13 | 5 | 0 | 1 | 1 | 1 | 0 | 21 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [math](topics/math.md) | 9 | 2 | 10 | 4 | 0 | 15 | 0 | 40 |
 | [math-combination](topics/math-combination.md) | 2 | 0 | 3 | 0 | 0 | 0 | 0 | 5 |
