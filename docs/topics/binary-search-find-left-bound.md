@@ -14,10 +14,11 @@
 | 1060 | [Missing Element in Sorted Array](https://leetcode.com/problems/missing-element-in-sorted-array/) | 🟡 M | Binary Search Find Left Bound | [C++](../problems/1060.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 1064 | [Fixed Point](https://leetcode.com/problems/fixed-point/) | 🟢 E | Binary Search Find Left Bound | [C++](../problems/1064.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 
-## 🟣 易忘（1）
+## 🟣 易忘（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1228 | [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) | 🟢 E | Binary Search Find Left Bound | [C++](../problems/1228.md) | O(log N) | O(1) | ⏳ 尚未同步 |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | 🟢 E | Binary Search Find Left Bound | [C++](../problems/1351.md) | O(R\*logC) | O(1) | ✅ 已同步官方解答 |
 
 ## 🔵 鞏固中（5）

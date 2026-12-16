@@ -1,0 +1,20 @@
+number: 1228
+title: Missing Number In Arithmetic Progression
+url: https://leetcode.com/problems/missing-number-in-arithmetic-progression/
+solutions:
+- file: Solution_1228.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Binary Search Find Left Bound
+  topics:
+  - binary-search-find-left-bound
+  time: O(log N)
+  space: O(1)
+  familiarity: 易忘
+  official_solution: pending
+  tricks:
+  - 由頭尾算公差、二分搜尋第一個偏離 arr[0] + i
+  attempts:
+  - date: '2026-12-16'
+    result: 對
+    reason: null
