@@ -7,9 +7,11 @@
 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | 🟢 E | Math Formula | [C++](../problems/0441.md) | O(logN) | O(1) | ⏳ 尚未同步 |
 | 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E | Math Formula | [C++](../problems/0812.md) | O(N³) | O(1) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（0）
+## 🟠 再練習（1）
 
-目前沒有標記為再練習的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 800 | [Similar RGB Color](https://leetcode.com/problems/similar-rgb-color/) | 🟢 E | Math Formula | [C++](../problems/0800.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（5）
 

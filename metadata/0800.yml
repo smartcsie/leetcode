@@ -1,0 +1,20 @@
+number: 800
+title: Similar RGB Color
+url: https://leetcode.com/problems/similar-rgb-color/
+solutions:
+- file: Solution_0800.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Math Formula
+  topics:
+  - math-formula
+  time: O(1)
+  space: O(1)
+  familiarity: 再練習
+  official_solution: synced
+  tricks:
+  - '相似度是 R、G、B 三個分量各自平方差的總和，三個分量互不影響 → 各自獨立找「最接近的 17 的倍數」（簡寫 #dd 的值 = 17 × d）'
+  attempts:
+  - date: '2026-12-17'
+    result: 對
+    reason: null
