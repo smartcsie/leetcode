@@ -1,20 +1,21 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：43 題　⬜ 未收錄：440 題（其中 🔢 SQL 160 題暫不列出）
+- **Premium 題目總數：** 483 題　✅ 已收錄：44 題　⬜ 未收錄：439 題（其中 🔢 SQL 160 題暫不列出）
 - 🟢 E：已收錄 23 / 共 99
-- 🟡 M：已收錄 20 / 共 286
+- 🟡 M：已收錄 21 / 共 286
 - 🔴 H：已收錄 0 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（43）
+## ✅ 已收錄（44）
 
-### 🔢 Math（4）
+### 🔢 Math（5）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 625 | [Minimum Factorization](https://leetcode.com/problems/minimum-factorization/) | 🟡 M | 🟠 再練習 | [C++](problems/0625.md) | O(log num) | O(1) | ✅ 已同步官方解答 |
 | 800 | [Similar RGB Color](https://leetcode.com/problems/similar-rgb-color/) | 🟢 E | 🟠 再練習 | [C++](problems/0800.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1085 | [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) | 🟢 E | 🟢 熟練 | [C++](problems/1085.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1118 | [Number of Days in a Month](https://leetcode.com/problems/number-of-days-in-a-month/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1118.md) | O(1) | O(1) | ✅ 已同步官方解答 |
@@ -106,16 +107,16 @@
 
 ---
 
-## ⬜ 未收錄（280）
+## ⬜ 未收錄（279）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（15）](#premium-missing-math)　[🔗 String（18）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（27）](#premium-missing-array)　[🔍 Binary Search（15）](#premium-missing-binary-search)　[🔢 Sliding Window（10）](#premium-missing-sliding-window)　[🔑 Hash Table（13）](#premium-missing-hash-table)　[👥 Pointers（5）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（12）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（14）](#premium-missing-math)　[🔗 String（18）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（27）](#premium-missing-array)　[🔍 Binary Search（15）](#premium-missing-binary-search)　[🔢 Sliding Window（10）](#premium-missing-sliding-window)　[🔑 Hash Table（13）](#premium-missing-hash-table)　[👥 Pointers（5）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（12）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
-### 🔢 Math（15）
+### 🔢 Math（14）
 
 | 題目 | 難度 |
 | --- | --- |
@@ -123,7 +124,6 @@
 | [Hexspeak](https://leetcode.com/problems/hexspeak/) | 🟢 E |
 | [Convex Polygon](https://leetcode.com/problems/convex-polygon/) | 🟡 M |
 | [Squirrel Simulation](https://leetcode.com/problems/squirrel-simulation/) | 🟡 M |
-| [Minimum Factorization](https://leetcode.com/problems/minimum-factorization/) | 🟡 M |
 | [Number of Single Divisor Triplets](https://leetcode.com/problems/number-of-single-divisor-triplets/) | 🟡 M |
 | [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) | 🟡 M |
 | [Smallest Greater Multiple Made of Two Digits](https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/) | 🟡 M |

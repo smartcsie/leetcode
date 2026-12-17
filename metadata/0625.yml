@@ -1,0 +1,20 @@
+number: 625
+title: Minimum Factorization
+url: https://leetcode.com/problems/minimum-factorization/
+solutions:
+- file: Solution_0625.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Math Digit Decomposition
+  topics:
+  - math-digit-decomposition
+  time: O(log num)
+  space: O(1)
+  familiarity: 再練習
+  official_solution: synced
+  tricks:
+  - 貪心：從 9 到 2 盡量除；大的因數放在低位、小的放在高位，位數最少且數值最小；除完 num 不是 1 代表有大於 7 的質因數，無解
+  attempts:
+  - date: '2026-12-17'
+    result: 對
+    reason: null
