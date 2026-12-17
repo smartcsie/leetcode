@@ -1,0 +1,21 @@
+number: 1940
+title: Longest Common Subsequence Between Sorted Arrays
+url: https://leetcode.com/problems/longest-common-subsequence-between-sorted-arrays/
+solutions:
+- file: Solution_1940.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Hash Table Intersection
+  topics:
+  - hash-table-intersection
+  time: O(S + 100)
+  space: O(1)
+  familiarity: 熟練
+  mastered_date: '2026-12-17'
+  official_solution: synced
+  tricks:
+  - 多個「嚴格遞增」陣列的交集 = 計數，出現次數 == 陣列個數的值就是共同元素；值域只有 1~100，用陣列當計數表
+  attempts:
+  - date: '2026-12-17'
+    result: 對
+    reason: null
