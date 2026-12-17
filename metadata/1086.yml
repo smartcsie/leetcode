@@ -1,0 +1,20 @@
+number: 1086
+title: High Five
+url: https://leetcode.com/problems/high-five/
+solutions:
+- file: Solution_1086.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Hash Table Mapping
+  topics:
+  - hash-table-mapping
+  time: O(N)
+  space: O(1)
+  familiarity: 再練習
+  official_solution: synced
+  tricks:
+  - 直接定址表（學生 id 當索引）+ 每位學生一個大小 ≤ 5 的 min-heap（Top-K）+ 隨時維護總和
+  attempts:
+  - date: '2026-12-17'
+    result: 對
+    reason: null

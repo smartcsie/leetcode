@@ -32,10 +32,10 @@ import generate_site as gs  # 有 if __name__ == '__main__' 保護，import 不�
 LINE_RE = re.compile(r"""^\s*\d+\s+(['"])(.*)\1\s+(['"])(\w+)\3\s*$""")
 
 # 熟悉度優先序（越前面越需要複習），跟 review.md 判斷題目整體狀態的順序一致
-_STATUS_ORDER = ['生疏', '再練習', '易忘', '鞏固中', '熟練']
+_STATUS_ORDER = ['生疏', '再練習', '易忘', '鞏固中', '準熟練', '熟練']
 _STATUS_BADGE = {
     '生疏': '🔴 生疏', '再練習': '🟠 再練習', '易忘': '🟣 易忘',
-    '鞏固中': '🔵 鞏固中', '熟練': '🟢 熟練',
+    '鞏固中': '🔵 鞏固中', '準熟練': '🟤 準熟練', '熟練': '🟢 熟練',
 }
 _DIFF_ICON = {'Easy': '🟢 E', 'Medium': '🟡 M', 'Hard': '🔴 H'}
 _DIFF_RANK = {'Easy': 0, 'Medium': 1, 'Hard': 2}
@@ -83,6 +83,18 @@ def load_categories(path):
             cat, title = line.rstrip('\n').split('\t', 1)
             cats[norm(title)] = cat.strip()
     return cats
+
+
+def joined(problem, getter):
+    """把一題所有解法的某個欄位合併成一個儲存格：
+    解法順序跟題解頁一致（複雜度由低到高），重複的值只留一個，空值略過，多個值用 <br> 分行。"""
+    sols = sorted(problem['solutions'], key=lambda s: gs.complexity_rank(s.get('time', '')))
+    values = []
+    for sol in sols:
+        v = getter(sol)
+        if v and v not in values:
+            values.append(v)
+    return '<br>'.join(values)
 
 
 def problem_status(problem):
@@ -157,7 +169,7 @@ def main():
         rows = sorted(grouped[group], key=lambda r: r[1]['number'])
         lines.append(f'### {group}（{len(rows)}）')
         lines.append('')
-        header = ['#', '題目', '難度', '熟悉度', '解法檔案']
+        header = ['#', '題目', '難度', '熟悉度', '解法檔案', '時間', '空間', '官方解答']
         lines.append(gs.md_row(header))
         lines.append(gs.md_row(['---'] * len(header)))
         for item, p in rows:
@@ -166,7 +178,10 @@ def main():
             status = problem_status(p)
             cells = [str(p['number']), title_cell, _DIFF_ICON.get(item['difficulty'], item['difficulty']),
                      _STATUS_BADGE.get(status, '⚪ 未標記'),
-                     f"[C++](problems/{p['number']:04d}.md)"]
+                     f"[C++](problems/{p['number']:04d}.md)",
+                     joined(p, lambda sol: gs.escape_cell(sol.get('time', ''))),
+                     joined(p, lambda sol: gs.escape_cell(sol.get('space', ''))),
+                     joined(p, lambda sol: gs.official_solution_badge(sol.get('official_solution')))]
             lines.append(gs.md_row(cells))
         lines.append('')
 

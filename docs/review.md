@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 1033 題　🔴 生疏：465 題　🟠 再練習：94 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：344 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1035 題　🔴 生疏：465 題　🟠 再練習：96 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：344 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 759 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 761 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（76）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（31）](#review-string)　[🍱 Array（63）](#review-array)　[🌳 Tree（65）](#review-tree)　[🔍 Binary Search（38）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（44）](#review-pointers)　[🔑 Hash Table（40）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（72）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（76）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（31）](#review-string)　[🍱 Array（63）](#review-array)　[🌳 Tree（65）](#review-tree)　[🔍 Binary Search（38）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（44）](#review-pointers)　[🔑 Hash Table（42）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（72）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -468,15 +468,17 @@
 | 🟤 準熟練 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Fast Slow Pointers | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-hash-table"></a>
-#### 🔑 Hash Table（40）
+#### 🔑 Hash Table（42）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🟠 再練習 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku) | 🟡 M | Hash Table Existence | [C++](problems/0036.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram) | 🟢 E | Hash Table Intersection | [C++](problems/0242.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern) | 🟢 E | Hash Table Mapping | [C++](problems/0290.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
+| 🟠 再練習 | 734 | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) | 🟢 E | Hash Table Existence | [C++](problems/0734.md) | O(P + N) | O(P + N) | ⏳ 尚未同步 |
 | 🟠 再練習 | 819 | [Most Common Word](https://leetcode.com/problems/most-common-word/) | 🟢 E | Hash Table Counting | [C++](problems/0819.md) | O(M+N) | O(M+N) |  |
 | 🟠 再練習 | 884 | [Uncommon Words from Two Sentences](https://leetcode.com/problems/uncommon-words-from-two-sentences) | 🟢 E | Hash Table Uniqueness | [C++](problems/0884.md) | O(N+M) | O(N+M) | 🌟 優於官方解答 |
+| 🟠 再練習 | 1086 | [High Five](https://leetcode.com/problems/high-five/) | 🟢 E | Hash Table Mapping | [C++](problems/1086.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1346 | [Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist) | 🟢 E | Hash Table Existence | [C++](problems/1346.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1497 | [Check If Array Pairs Are Divisible by k](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) | 🟡 M | Hash Table Counting | [C++](problems/1497.md) | O(N+K) | O(K) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1640 | [Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) | 🟢 E | Hash Table Existence | [C++](problems/1640.md) | O(N) | O(N) | ✅ 已同步官方解答 |
@@ -973,9 +975,9 @@
 | [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [hamming-distance](topics/hamming-distance.md) | 0 | 0 | 1 | 1 | 0 | 2 | 0 | 4 |
 | [hash-table-counting](topics/hash-table-counting.md) | 5 | 6 | 2 | 1 | 0 | 16 | 0 | 30 |
-| [hash-table-existence](topics/hash-table-existence.md) | 8 | 6 | 1 | 0 | 0 | 7 | 0 | 22 |
+| [hash-table-existence](topics/hash-table-existence.md) | 8 | 7 | 1 | 0 | 0 | 7 | 0 | 23 |
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 0 | 12 | 0 | 14 |
-| [hash-table-mapping](topics/hash-table-mapping.md) | 3 | 2 | 1 | 0 | 0 | 4 | 0 | 10 |
+| [hash-table-mapping](topics/hash-table-mapping.md) | 3 | 3 | 1 | 0 | 0 | 4 | 0 | 11 |
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 3 | 0 | 15 | 0 | 22 |
 | [linked-list](topics/linked-list.md) | 13 | 5 | 2 | 1 | 1 | 1 | 0 | 23 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 2 |

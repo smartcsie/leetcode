@@ -31,6 +31,15 @@ step "重新產生網站 (generate_site.py)"
 python3 tools/generate_site.py metadata solution docs
 ok "網站頁面已更新"
 
+# Premium 題目頁（docs/premium.md）：兩個檔案都在才產生，缺一個就跳過，不影響後面的步驟
+if [ -f "tools/generate_premium_page.py" ] && [ -f "tools/premium_list.txt" ]; then
+  step "重新產生 Premium 題目頁 (generate_premium_page.py)"
+  python3 tools/generate_premium_page.py tools/premium_list.txt metadata docs
+  ok "Premium 題目頁已更新"
+else
+  echo "（找不到 tools/generate_premium_page.py 或 tools/premium_list.txt，跳過 Premium 題目頁）"
+fi
+
 step "Git add + commit"
 git add .
 if git diff --cached --quiet; then

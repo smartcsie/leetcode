@@ -8,11 +8,12 @@
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer) | 🟢 E | Hash Table Mapping, Hash Table, String | [C++](../problems/0013.md) | O(N) | O(1) |  |
 | 2451 | [Odd String Difference](https://leetcode.com/problems/odd-string-difference/) | 🟢 E | Hash Table Mapping | [C++](../problems/2451.md) | O(N \* L) | O(N \* L) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（2）
+## 🟠 再練習（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern) | 🟢 E | Hash Table Mapping | [C++](../problems/0290.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
+| 1086 | [High Five](https://leetcode.com/problems/high-five/) | 🟢 E | Hash Table Mapping | [C++](../problems/1086.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | 🟢 E | Hash Table Mapping | [C++](../problems/3838.md) | O(N\*L) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（1）

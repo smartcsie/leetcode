@@ -1,0 +1,20 @@
+number: 734
+title: Sentence Similarity
+url: https://leetcode.com/problems/sentence-similarity/
+solutions:
+- file: Solution_0734.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Hash Table Existence
+  topics:
+  - hash-table-existence
+  time: O(P + N)
+  space: O(P + N)
+  familiarity: 再練習
+  official_solution: pending
+  tricks:
+  - 字串 → 整數編號（string interning）+ 把兩個編號打包成 uint64_t 當 key，用 hash set 判斷「這組 pair 存不存在」
+  attempts:
+  - date: '2026-12-17'
+    result: 對
+    reason: null

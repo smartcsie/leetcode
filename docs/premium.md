@@ -1,7 +1,7 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：36 題　⬜ 未收錄：447 題（其中 🔢 SQL 160 題暫不列出）
-- 🟢 E：已收錄 18 / 共 99
+- **Premium 題目總數：** 483 題　✅ 已收錄：38 題　⬜ 未收錄：445 題（其中 🔢 SQL 160 題暫不列出）
+- 🟢 E：已收錄 20 / 共 99
 - 🟡 M：已收錄 18 / 共 286
 - 🔴 H：已收錄 0 / 共 98
 
@@ -9,103 +9,105 @@
 
 ---
 
-## ✅ 已收錄（36）
+## ✅ 已收錄（38）
 
 ### 🔢 Math（3）
 
-| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
-| --- | --- | --- | --- | --- |
-| 1085 | [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) | 🟢 E | 🟢 熟練 | [C++](problems/1085.md) |
-| 1118 | [Number of Days in a Month](https://leetcode.com/problems/number-of-days-in-a-month/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1118.md) |
-| 1134 | [Armstrong Number](https://leetcode.com/problems/armstrong-number/) | 🟢 E | 🟢 熟練 | [C++](problems/1134.md) |
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1085 | [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) | 🟢 E | 🟢 熟練 | [C++](problems/1085.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1118 | [Number of Days in a Month](https://leetcode.com/problems/number-of-days-in-a-month/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1118.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| 1134 | [Armstrong Number](https://leetcode.com/problems/armstrong-number/) | 🟢 E | 🟢 熟練 | [C++](problems/1134.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 
 ### 🔗 String（1）
 
-| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
-| --- | --- | --- | --- | --- |
-| 1427 | [Perform String Shifts](https://leetcode.com/problems/perform-string-shifts/) | 🟢 E | 🟢 熟練 | [C++](problems/1427.md) |
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1427 | [Perform String Shifts](https://leetcode.com/problems/perform-string-shifts/) | 🟢 E | 🟢 熟練 | [C++](problems/1427.md) | O(N + M) | O(1) | ✅ 已同步官方解答 |
 
 ### 📊 Bit Manipulation（1）
 
-| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
-| --- | --- | --- | --- | --- |
-| 1256 | [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M | 🟣 易忘 | [C++](problems/1256.md) |
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1256 | [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M | 🟣 易忘 | [C++](problems/1256.md) | O(log N) | O(log N) | ❌ 官方沒有解答 |
 
 ### 🍱 Array（6）
 
-| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
-| --- | --- | --- | --- | --- |
-| 163 | [Missing Ranges](https://leetcode.com/problems/missing-ranges/) | 🟢 E | 🟣 易忘 | [C++](problems/0163.md) |
-| 243 | [Shortest Word Distance](https://leetcode.com/problems/shortest-word-distance/) | 🟢 E | 🔵 鞏固中 | [C++](problems/0243.md) |
-| 252 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) | 🟢 E | 🔵 鞏固中 | [C++](problems/0252.md) |
-| 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | 🟡 M | 🟣 易忘 | [C++](problems/0253.md) |
-| 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 🔵 鞏固中 | [C++](problems/0531.md) |
-| 1099 | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1099.md) |
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 163 | [Missing Ranges](https://leetcode.com/problems/missing-ranges/) | 🟢 E | 🟣 易忘 | [C++](problems/0163.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 243 | [Shortest Word Distance](https://leetcode.com/problems/shortest-word-distance/) | 🟢 E | 🔵 鞏固中 | [C++](problems/0243.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 252 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) | 🟢 E | 🔵 鞏固中 | [C++](problems/0252.md) | O(N log N) | O(1) | ✅ 已同步官方解答 |
+| 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | 🟡 M | 🟣 易忘 | [C++](problems/0253.md) | O(N log N) | O(N) | ✅ 已同步官方解答 |
+| 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 🔵 鞏固中 | [C++](problems/0531.md) | O(M \* N) | O(M + N) | ✅ 已同步官方解答 |
+| 1099 | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1099.md) | O(NlogN)<br>O(N^2) | O(1) | ✅ 已同步官方解答 |
 
 ### 🔍 Binary Search（4）
 
-| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
-| --- | --- | --- | --- | --- |
-| 1060 | [Missing Element in Sorted Array](https://leetcode.com/problems/missing-element-in-sorted-array/) | 🟡 M | 🟠 再練習 | [C++](problems/1060.md) |
-| 1064 | [Fixed Point](https://leetcode.com/problems/fixed-point/) | 🟢 E | 🟠 再練習 | [C++](problems/1064.md) |
-| 1150 | [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) | 🟢 E | 🟣 易忘 | [C++](problems/1150.md) |
-| 1228 | [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) | 🟢 E | 🟣 易忘 | [C++](problems/1228.md) |
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1060 | [Missing Element in Sorted Array](https://leetcode.com/problems/missing-element-in-sorted-array/) | 🟡 M | 🟠 再練習 | [C++](problems/1060.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
+| 1064 | [Fixed Point](https://leetcode.com/problems/fixed-point/) | 🟢 E | 🟠 再練習 | [C++](problems/1064.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
+| 1150 | [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) | 🟢 E | 🟣 易忘 | [C++](problems/1150.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
+| 1228 | [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) | 🟢 E | 🟣 易忘 | [C++](problems/1228.md) | O(log N) | O(1) | ⏳ 尚未同步 |
 
-### 🔑 Hash Table（5）
+### 🔑 Hash Table（7）
 
-| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
-| --- | --- | --- | --- | --- |
-| 760 | [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) | 🟢 E | 🟢 熟練 | [C++](problems/0760.md) |
-| 1133 | [Largest Unique Number](https://leetcode.com/problems/largest-unique-number/) | 🟢 E | 🟢 熟練 | [C++](problems/1133.md) |
-| 1213 | [Intersection of Three Sorted Arrays](https://leetcode.com/problems/intersection-of-three-sorted-arrays/) | 🟢 E | 🟢 熟練 | [C++](problems/1213.md) |
-| 1426 | [Counting Elements](https://leetcode.com/problems/counting-elements/) | 🟢 E | 🟢 熟練 | [C++](problems/1426.md) |
-| 2229 | [Check if an Array Is Consecutive](https://leetcode.com/problems/check-if-an-array-is-consecutive/) | 🟢 E | 🔵 鞏固中 | [C++](problems/2229.md) |
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 734 | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) | 🟢 E | 🟠 再練習 | [C++](problems/0734.md) | O(P + N) | O(P + N) | ⏳ 尚未同步 |
+| 760 | [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) | 🟢 E | 🟢 熟練 | [C++](problems/0760.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
+| 1086 | [High Five](https://leetcode.com/problems/high-five/) | 🟢 E | 🟠 再練習 | [C++](problems/1086.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1133 | [Largest Unique Number](https://leetcode.com/problems/largest-unique-number/) | 🟢 E | 🟢 熟練 | [C++](problems/1133.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
+| 1213 | [Intersection of Three Sorted Arrays](https://leetcode.com/problems/intersection-of-three-sorted-arrays/) | 🟢 E | 🟢 熟練 | [C++](problems/1213.md) | O(N1 + N2 + N3 + V) | O(V) | ✅ 已同步官方解答 |
+| 1426 | [Counting Elements](https://leetcode.com/problems/counting-elements/) | 🟢 E | 🟢 熟練 | [C++](problems/1426.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
+| 2229 | [Check if an Array Is Consecutive](https://leetcode.com/problems/check-if-an-array-is-consecutive/) | 🟢 E | 🔵 鞏固中 | [C++](problems/2229.md) | O(N) | O(V) | ✅ 已同步官方解答 |
 
 ### 👥 Pointers（3）
 
-| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
-| --- | --- | --- | --- | --- |
-| 186 | [Reverse Words in a String II](https://leetcode.com/problems/reverse-words-in-a-string-ii/) | 🟡 M | 🟢 熟練 | [C++](problems/0186.md) |
-| 1119 | [Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1119.md) |
-| 1198 | [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows/) | 🟡 M | 🟣 易忘 | [C++](problems/1198.md) |
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 186 | [Reverse Words in a String II](https://leetcode.com/problems/reverse-words-in-a-string-ii/) | 🟡 M | 🟢 熟練 | [C++](problems/0186.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1119 | [Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1119.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1198 | [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows/) | 🟡 M | 🟣 易忘 | [C++](problems/1198.md) | O(MN); | O(M) | ✅ 已同步官方解答 |
 
 ### ⛓️ Linked List（6）
 
-| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
-| --- | --- | --- | --- | --- |
-| 369 | [Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/) | 🟡 M | 🟠 再練習 | [C++](problems/0369.md) |
-| 708 | [Insert into a Sorted Circular Linked List](https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/) | 🟡 M | 🟠 再練習 | [C++](problems/0708.md) |
-| 1265 | [Print Immutable Linked List in Reverse](https://leetcode.com/problems/print-immutable-linked-list-in-reverse/) | 🟡 M | 🔵 鞏固中 | [C++](problems/1265.md) |
-| 1634 | [Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M | 🟣 易忘 | [C++](problems/1634.md) |
-| 1836 | [Remove Duplicates From an Unsorted Linked List](https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/) | 🟡 M | 🟢 熟練 | [C++](problems/1836.md) |
-| 2046 | [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M | 🟣 易忘 | [C++](problems/2046.md) |
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 369 | [Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/) | 🟡 M | 🟠 再練習 | [C++](problems/0369.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 708 | [Insert into a Sorted Circular Linked List](https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/) | 🟡 M | 🟠 再練習 | [C++](problems/0708.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1265 | [Print Immutable Linked List in Reverse](https://leetcode.com/problems/print-immutable-linked-list-in-reverse/) | 🟡 M | 🔵 鞏固中 | [C++](problems/1265.md) | O(N) | O(N) | ✅ 已同步官方解答 |
+| 1634 | [Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M | 🟣 易忘 | [C++](problems/1634.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
+| 1836 | [Remove Duplicates From an Unsorted Linked List](https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/) | 🟡 M | 🟢 熟練 | [C++](problems/1836.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
+| 2046 | [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M | 🟣 易忘 | [C++](problems/2046.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
 ### 🧩 Greedy（3）
 
-| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
-| --- | --- | --- | --- | --- |
-| 280 | [Wiggle Sort](https://leetcode.com/problems/wiggle-sort/) | 🟡 M | 🟠 再練習 | [C++](problems/0280.md) |
-| 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays) | 🟡 M | 🟠 再練習 | [C++](problems/0624.md) |
-| 1061 | [Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | 🟡 M | 🔴 生疏 | [C++](problems/1061.md) |
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 280 | [Wiggle Sort](https://leetcode.com/problems/wiggle-sort/) | 🟡 M | 🟠 再練習 | [C++](problems/0280.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays) | 🟡 M | 🟠 再練習 | [C++](problems/0624.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1061 | [Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | 🟡 M | 🔴 生疏 | [C++](problems/1061.md) | O(N + M \* α(26)) | O(26) |  |
 
 ### 🌳 Tree（4）
 
-| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
-| --- | --- | --- | --- | --- |
-| 156 | [Binary Tree Upside Down](https://leetcode.com/problems/binary-tree-upside-down/) | 🟡 M | 🟠 再練習 | [C++](problems/0156.md) |
-| 1214 | [Two Sum BSTs](https://leetcode.com/problems/two-sum-bsts/) | 🟡 M | 🟣 易忘 | [C++](problems/1214.md) |
-| 1469 | [Find All The Lonely Nodes](https://leetcode.com/problems/find-all-the-lonely-nodes/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1469.md) |
-| 1490 | [Clone N-ary Tree](https://leetcode.com/problems/clone-n-ary-tree/) | 🟡 M | 🔵 鞏固中 | [C++](problems/1490.md) |
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 156 | [Binary Tree Upside Down](https://leetcode.com/problems/binary-tree-upside-down/) | 🟡 M | 🟠 再練習 | [C++](problems/0156.md) | O(N) | O(H) | ❌ 官方沒有解答 |
+| 1214 | [Two Sum BSTs](https://leetcode.com/problems/two-sum-bsts/) | 🟡 M | 🟣 易忘 | [C++](problems/1214.md) | O(N1 + N2) | O(H1 + H2)<br>O(N1 + H1 + H2) | ⏳ 尚未同步<br>✅ 已同步官方解答 |
+| 1469 | [Find All The Lonely Nodes](https://leetcode.com/problems/find-all-the-lonely-nodes/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1469.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 1490 | [Clone N-ary Tree](https://leetcode.com/problems/clone-n-ary-tree/) | 🟡 M | 🔵 鞏固中 | [C++](problems/1490.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 
 ---
 
-## ⬜ 未收錄（287）
+## ⬜ 未收錄（285）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（16）](#premium-missing-math)　[🔗 String（18）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（27）](#premium-missing-array)　[🔍 Binary Search（15）](#premium-missing-binary-search)　[🔢 Sliding Window（10）](#premium-missing-sliding-window)　[🔑 Hash Table（16）](#premium-missing-hash-table)　[👥 Pointers（8）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（12）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（16）](#premium-missing-math)　[🔗 String（18）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（27）](#premium-missing-array)　[🔍 Binary Search（15）](#premium-missing-binary-search)　[🔢 Sliding Window（10）](#premium-missing-sliding-window)　[🔑 Hash Table（14）](#premium-missing-hash-table)　[👥 Pointers（8）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（12）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
 ### 🔢 Math（16）
@@ -232,13 +234,11 @@
 | [K Empty Slots](https://leetcode.com/problems/k-empty-slots/) | 🔴 H |
 
 <a id="premium-missing-hash-table"></a>
-### 🔑 Hash Table（16）
+### 🔑 Hash Table（14）
 
 | 題目 | 難度 |
 | --- | --- |
 | [Palindrome Permutation](https://leetcode.com/problems/palindrome-permutation/) | 🟢 E |
-| [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) | 🟢 E |
-| [High Five](https://leetcode.com/problems/high-five/) | 🟢 E |
 | [Single-Row Keyboard](https://leetcode.com/problems/single-row-keyboard/) | 🟢 E |
 | [Shortest Word Distance II](https://leetcode.com/problems/shortest-word-distance-ii/) | 🟡 M |
 | [Group Shifted Strings](https://leetcode.com/problems/group-shifted-strings/) | 🟡 M |
