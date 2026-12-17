@@ -1,0 +1,20 @@
+number: 246
+title: Strobogrammatic Number
+url: https://leetcode.com/problems/strobogrammatic-number/
+solutions:
+- file: Solution_0246.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - String
+  topics:
+  - string
+  time: O(N)
+  space: O(N)
+  familiarity: 再練習
+  official_solution: synced
+  tricks:
+  - 旋轉 180° = 先反轉字串、再把每個數字換成旋轉後的樣子；用 10 格陣列當查表（' ' 代表旋轉後不是合法數字）
+  attempts:
+  - date: '2026-12-17'
+    result: 對
+    reason: null

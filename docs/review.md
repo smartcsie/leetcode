@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 980 / 4046 題（最後更新：2026-09-08 17:55）
-- **目前收錄總題目數：** 1035 題　🔴 生疏：465 題　🟠 再練習：96 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：344 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1037 題　🔴 生疏：465 題　🟠 再練習：98 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：344 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 761 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 763 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（76）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（31）](#review-string)　[🍱 Array（63）](#review-array)　[🌳 Tree（65）](#review-tree)　[🔍 Binary Search（38）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（44）](#review-pointers)　[🔑 Hash Table（42）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（72）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（76）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（32）](#review-string)　[🍱 Array（63）](#review-array)　[🌳 Tree（65）](#review-tree)　[🔍 Binary Search（38）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（44）](#review-pointers)　[🔑 Hash Table（43）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（72）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -164,11 +164,12 @@
 | 🔵 鞏固中 | 3750 | [Minimum Number of Flips to Reverse Binary String](https://leetcode.com/problems/minimum-number-of-flips-to-reverse-binary-string/) | 🟢 E | Hamming Distance | [C++](problems/3750.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-string"></a>
-#### 🔗 String（31）
+#### 🔗 String（32）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🟠 再練習 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix) | 🟢 E | String | [C++](problems/0014.md) | O(S) | O(1) | ✅ 已同步官方解答 |
+| 🟠 再練習 | 246 | [Strobogrammatic Number](https://leetcode.com/problems/strobogrammatic-number/) | 🟢 E | String | [C++](problems/0246.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 884 | [Uncommon Words from Two Sentences](https://leetcode.com/problems/uncommon-words-from-two-sentences) | 🟢 E | String | [C++](problems/0884.md) | O(N+M) | O(N+M) | 🌟 優於官方解答 |
 | 🟠 再練習 | 944 | [Delete Columns to Make Sorted](https://leetcode.com/problems/delete-columns-to-make-sorted/) | 🟢 E | String | [C++](problems/0944.md) | O(N\*M) | O(M) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1592 | [Rearrange Spaces Between Words](https://leetcode.com/problems/rearrange-spaces-between-words/) | 🟢 E | String | [C++](problems/1592.md) | O(N) | O(N) | ❌ 官方沒有解答 |
@@ -468,7 +469,7 @@
 | 🟤 準熟練 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Fast Slow Pointers | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-hash-table"></a>
-#### 🔑 Hash Table（42）
+#### 🔑 Hash Table（43）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -479,6 +480,7 @@
 | 🟠 再練習 | 819 | [Most Common Word](https://leetcode.com/problems/most-common-word/) | 🟢 E | Hash Table Counting | [C++](problems/0819.md) | O(M+N) | O(M+N) |  |
 | 🟠 再練習 | 884 | [Uncommon Words from Two Sentences](https://leetcode.com/problems/uncommon-words-from-two-sentences) | 🟢 E | Hash Table Uniqueness | [C++](problems/0884.md) | O(N+M) | O(N+M) | 🌟 優於官方解答 |
 | 🟠 再練習 | 1086 | [High Five](https://leetcode.com/problems/high-five/) | 🟢 E | Hash Table Mapping | [C++](problems/1086.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🟠 再練習 | 1165 | [Single-Row Keyboard](https://leetcode.com/problems/single-row-keyboard/) | 🟢 E | Hash Table Mapping | [C++](problems/1165.md) | O(26 + W) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1346 | [Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist) | 🟢 E | Hash Table Existence | [C++](problems/1346.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1497 | [Check If Array Pairs Are Divisible by k](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) | 🟡 M | Hash Table Counting | [C++](problems/1497.md) | O(N+K) | O(K) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1640 | [Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) | 🟢 E | Hash Table Existence | [C++](problems/1640.md) | O(N) | O(N) | ✅ 已同步官方解答 |
@@ -977,7 +979,7 @@
 | [hash-table-counting](topics/hash-table-counting.md) | 5 | 6 | 2 | 1 | 0 | 16 | 0 | 30 |
 | [hash-table-existence](topics/hash-table-existence.md) | 8 | 7 | 1 | 0 | 0 | 7 | 0 | 23 |
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 0 | 12 | 0 | 14 |
-| [hash-table-mapping](topics/hash-table-mapping.md) | 3 | 3 | 1 | 0 | 0 | 4 | 0 | 11 |
+| [hash-table-mapping](topics/hash-table-mapping.md) | 3 | 4 | 1 | 0 | 0 | 4 | 0 | 12 |
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 3 | 0 | 15 | 0 | 22 |
 | [linked-list](topics/linked-list.md) | 13 | 5 | 2 | 1 | 1 | 1 | 0 | 23 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 2 |
@@ -1009,7 +1011,7 @@
 | [stack](topics/stack.md) | 3 | 3 | 0 | 3 | 0 | 1 | 0 | 10 |
 | [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 1 | 1 | 4 | 0 | 1 | 0 | 7 |
 | [stack-parentheses](topics/stack-parentheses.md) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [string](topics/string.md) | 8 | 6 | 1 | 1 | 1 | 22 | 0 | 39 |
+| [string](topics/string.md) | 8 | 7 | 1 | 1 | 1 | 22 | 0 | 40 |
 | [string-character-classification](topics/string-character-classification.md) | 1 | 3 | 1 | 1 | 0 | 24 | 0 | 30 |
 | [string-kmp](topics/string-kmp.md) | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 3 |
 | [string-state-machine](topics/string-state-machine.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |

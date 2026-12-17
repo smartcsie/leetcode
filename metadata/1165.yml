@@ -1,0 +1,23 @@
+number: 1165
+title: Single-Row Keyboard
+url: https://leetcode.com/problems/single-row-keyboard/
+solutions:
+- file: Solution_1165.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Hash Table Mapping
+  topics:
+  - hash-table-mapping
+  time: O(26 + W)
+  space: O(1)
+  familiarity: 再練習
+  official_solution: synced
+  tricks:
+  - 用 26 格陣列當 hash（字母 → 鍵盤位置），手指移動距離 = 相鄰兩個位置的差的絕對值
+  attempts:
+  - date: '2026-12-17'
+    result: 對
+    reason: null
+  - date: '2026-12-17'
+    result: 對
+    reason: null
