@@ -1,15 +1,15 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：26 題　⬜ 未收錄：457 題（其中 🔢 SQL 160 題暫不列出）
-- 🟢 E：已收錄 15 / 共 99
-- 🟡 M：已收錄 11 / 共 286
+- **Premium 題目總數：** 483 題　✅ 已收錄：36 題　⬜ 未收錄：447 題（其中 🔢 SQL 160 題暫不列出）
+- 🟢 E：已收錄 18 / 共 99
+- 🟡 M：已收錄 18 / 共 286
 - 🔴 H：已收錄 0 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（26）
+## ✅ 已收錄（36）
 
 ### 🔢 Math（3）
 
@@ -25,22 +25,31 @@
 | --- | --- | --- | --- | --- |
 | 1427 | [Perform String Shifts](https://leetcode.com/problems/perform-string-shifts/) | 🟢 E | 🟢 熟練 | [C++](problems/1427.md) |
 
-### 🍱 Array（5）
+### 📊 Bit Manipulation（1）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 |
 | --- | --- | --- | --- | --- |
+| 1256 | [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M | 🟣 易忘 | [C++](problems/1256.md) |
+
+### 🍱 Array（6）
+
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
+| --- | --- | --- | --- | --- |
+| 163 | [Missing Ranges](https://leetcode.com/problems/missing-ranges/) | 🟢 E | 🟣 易忘 | [C++](problems/0163.md) |
 | 243 | [Shortest Word Distance](https://leetcode.com/problems/shortest-word-distance/) | 🟢 E | 🔵 鞏固中 | [C++](problems/0243.md) |
 | 252 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) | 🟢 E | 🔵 鞏固中 | [C++](problems/0252.md) |
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | 🟡 M | 🟣 易忘 | [C++](problems/0253.md) |
 | 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 🔵 鞏固中 | [C++](problems/0531.md) |
 | 1099 | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1099.md) |
 
-### 🔍 Binary Search（2）
+### 🔍 Binary Search（4）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 |
 | --- | --- | --- | --- | --- |
 | 1060 | [Missing Element in Sorted Array](https://leetcode.com/problems/missing-element-in-sorted-array/) | 🟡 M | 🟠 再練習 | [C++](problems/1060.md) |
 | 1064 | [Fixed Point](https://leetcode.com/problems/fixed-point/) | 🟢 E | 🟠 再練習 | [C++](problems/1064.md) |
+| 1150 | [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) | 🟢 E | 🟣 易忘 | [C++](problems/1150.md) |
+| 1228 | [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) | 🟢 E | 🟣 易忘 | [C++](problems/1228.md) |
 
 ### 🔑 Hash Table（5）
 
@@ -59,6 +68,17 @@
 | 186 | [Reverse Words in a String II](https://leetcode.com/problems/reverse-words-in-a-string-ii/) | 🟡 M | 🟢 熟練 | [C++](problems/0186.md) |
 | 1119 | [Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1119.md) |
 | 1198 | [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows/) | 🟡 M | 🟣 易忘 | [C++](problems/1198.md) |
+
+### ⛓️ Linked List（6）
+
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 |
+| --- | --- | --- | --- | --- |
+| 369 | [Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/) | 🟡 M | 🟠 再練習 | [C++](problems/0369.md) |
+| 708 | [Insert into a Sorted Circular Linked List](https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/) | 🟡 M | 🟠 再練習 | [C++](problems/0708.md) |
+| 1265 | [Print Immutable Linked List in Reverse](https://leetcode.com/problems/print-immutable-linked-list-in-reverse/) | 🟡 M | 🔵 鞏固中 | [C++](problems/1265.md) |
+| 1634 | [Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M | 🟣 易忘 | [C++](problems/1634.md) |
+| 1836 | [Remove Duplicates From an Unsorted Linked List](https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/) | 🟡 M | 🟢 熟練 | [C++](problems/1836.md) |
+| 2046 | [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M | 🟣 易忘 | [C++](problems/2046.md) |
 
 ### 🧩 Greedy（3）
 
@@ -79,13 +99,13 @@
 
 ---
 
-## ⬜ 未收錄（297）
+## ⬜ 未收錄（287）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（16）](#premium-missing-math)　[🔗 String（18）](#premium-missing-string)　[📊 Bit Manipulation（3）](#premium-missing-bit-manipulation)　[🍱 Array（28）](#premium-missing-array)　[🔍 Binary Search（17）](#premium-missing-binary-search)　[🔢 Sliding Window（10）](#premium-missing-sliding-window)　[🔑 Hash Table（16）](#premium-missing-hash-table)　[👥 Pointers（8）](#premium-missing-pointers)　[⛓️ Linked List（7）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（12）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（16）](#premium-missing-math)　[🔗 String（18）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（27）](#premium-missing-array)　[🔍 Binary Search（15）](#premium-missing-binary-search)　[🔢 Sliding Window（10）](#premium-missing-sliding-window)　[🔑 Hash Table（16）](#premium-missing-hash-table)　[👥 Pointers（8）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（12）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
 ### 🔢 Math（16）
@@ -134,20 +154,18 @@
 | [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | 🔴 H |
 
 <a id="premium-missing-bit-manipulation"></a>
-### 📊 Bit Manipulation（3）
+### 📊 Bit Manipulation（2）
 
 | 題目 | 難度 |
 | --- | --- |
 | [IP to CIDR](https://leetcode.com/problems/ip-to-cidr/) | 🟡 M |
-| [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M |
 | [Remove All Ones With Row and Column Flips](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips/) | 🟡 M |
 
 <a id="premium-missing-array"></a>
-### 🍱 Array（28）
+### 🍱 Array（27）
 
 | 題目 | 難度 |
 | --- | --- |
-| [Missing Ranges](https://leetcode.com/problems/missing-ranges/) | 🟢 E |
 | [Valid Word Square](https://leetcode.com/problems/valid-word-square/) | 🟢 E |
 | [Array Transformation](https://leetcode.com/problems/array-transformation/) | 🟢 E |
 | [Largest Subarray Length K](https://leetcode.com/problems/largest-subarray-length-k/) | 🟢 E |
@@ -177,12 +195,10 @@
 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H |
 
 <a id="premium-missing-binary-search"></a>
-### 🔍 Binary Search（17）
+### 🔍 Binary Search（15）
 
 | 題目 | 難度 |
 | --- | --- |
-| [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) | 🟢 E |
-| [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) | 🟢 E |
 | [Search in a Sorted Array of Unknown Size](https://leetcode.com/problems/search-in-a-sorted-array-of-unknown-size/) | 🟡 M |
 | [Longest Repeating Substring](https://leetcode.com/problems/longest-repeating-substring/) | 🟡 M |
 | [Shortest Distance to Target Color](https://leetcode.com/problems/shortest-distance-to-target-color/) | 🟡 M |
@@ -252,17 +268,11 @@
 | [Longest Common Subsequence Between Sorted Arrays](https://leetcode.com/problems/longest-common-subsequence-between-sorted-arrays/) | 🟡 M |
 
 <a id="premium-missing-linked-list"></a>
-### ⛓️ Linked List（7）
+### ⛓️ Linked List（1）
 
 | 題目 | 難度 |
 | --- | --- |
 | [Delete N Nodes After M Nodes of a Linked List](https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/) | 🟢 E |
-| [Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/) | 🟡 M |
-| [Insert into a Sorted Circular Linked List](https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/) | 🟡 M |
-| [Print Immutable Linked List in Reverse](https://leetcode.com/problems/print-immutable-linked-list-in-reverse/) | 🟡 M |
-| [Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M |
-| [Remove Duplicates From an Unsorted Linked List](https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/) | 🟡 M |
-| [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M |
 
 <a id="premium-missing-stack"></a>
 ### 📚 Stack（8）
