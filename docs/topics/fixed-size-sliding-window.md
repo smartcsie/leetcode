@@ -1,12 +1,15 @@
 # fixed-size-sliding-window
 
-## 🔴 生疏（10）
+## 🔴 生疏（13）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 M | Sliding Window, Hash Table | [C++](../problems/0003.md) | O(N) | O(1) |  |
 | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | 🟡 M | Sliding Window, Frequency Array | [C++](../problems/0567.md) | O(L1+L2) | O(1) |  |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i) | 🟢 E | Array, Sliding Window | [C++](../problems/0643.md) | O(N) | O(1) |  |
+| 1100 | [Find K-Length Substrings With No Repeated Characters](https://leetcode.com/problems/find-k-length-substrings-with-no-repeated-characters/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/1100.md) | O(N) | O(1) |  |
+| 1151 | [Minimum Swaps to Group All 1's Together](https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/1151.md) | O(N) | O(1) |  |
+| 1176 | [Diet Plan Performance](https://leetcode.com/problems/diet-plan-performance/) | 🟢 E | Fixed Size Sliding Window | [C++](../problems/1176.md) | O(N) | O(1) |  |
 | 1287 | [Element Appearing More Than 25% In Sorted Array](https://leetcode.com/problems/element-appearing-more-than-25-in-sorted-array/) | 🟢 E | Array, Sliding Window | [C++](../problems/1287.md) | O(N) | O(1) |  |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length) | 🟡 M | String, Sliding Window | [C++](../problems/1456.md) | O(N) | O(1) |  |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | 🟡 M | Sliding Window, Two Pointers | [C++](../problems/1493.md) | O(N) | O(1) |  |

@@ -1,0 +1,17 @@
+number: 159
+title: Longest Substring with At Most Two Distinct Characters
+url: https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/
+solutions:
+- file: Solution_0159.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Variable Size Sliding Window
+  topics:
+  - variable-size-sliding-window
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 「最多 k 種不同字元」的視窗：右邊擴張，種類數超過 2 就收縮左邊；用計數陣列加 distinct 變數維護種類數，不用查 map 的 size。
+  tricks:
+  - 計數陣列
+  - distinct 變數

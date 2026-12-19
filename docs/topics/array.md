@@ -1,11 +1,12 @@
 # array
 
-## 🔴 生疏（8）
+## 🔴 生疏（9）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 M | Array, Simulation | [C++](../problems/0054.md) | O(M\*N) | O(1) |  |
 | 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | 🟡 M | Array, Simulation | [C++](../problems/0059.md) | O(N²) | O(1) |  |
+| 1243 | [Array Transformation](https://leetcode.com/problems/array-transformation/) | 🟢 E | Array | [C++](../problems/1243.md) | O(N × V) | O(N) |  |
 | 1534 | [Count Good Triplets](https://leetcode.com/problems/count-good-triplets/) | 🟢 E | Array, Brute Force | [C++](../problems/1534.md) | O(N³) | O(1) |  |
 | 1995 | [Count Special Quadruplets](https://leetcode.com/problems/count-special-quadruplets/) | 🟢 E | Array, Brute Force | [C++](../problems/1995.md) | O(N⁴) | O(1) | ❌ 官方沒有解答 |
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | 🟢 E | Array, Two Pointers, Sorting | [C++](../problems/2824.md) | O(N²) | O(1) | ❌ 官方沒有解答 |

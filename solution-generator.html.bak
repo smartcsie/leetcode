@@ -1,0 +1,1395 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>題解產生器</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-panel: #f7f8fa;
+    --bg-inset: #f1f3f5;
+    --border: #dde1e6;
+    --border-soft: #e6e9ed;
+    --text: #1b1e24;
+    --text-muted: #5b6472;
+    --text-dim: #98a0ab;
+    --accent: #2e9c85;
+    --accent-strong: #237e6b;
+    --accent-dim: rgba(46, 156, 133, 0.12);
+    --amber: #b8791f;
+    --red: #c85a4e;
+    --green: #4a9c4e;
+    --mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+  }
+
+  ::selection { background: var(--accent-dim); color: var(--text); }
+
+  a { color: var(--accent); }
+
+  /* ---------- Header / terminal signature ---------- */
+  .topbar {
+    border-bottom: 1px solid var(--border);
+    padding: 18px 28px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .brand {
+    font-family: var(--mono);
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: -0.01em;
+    color: var(--text);
+  }
+  .brand span { color: var(--accent); }
+  .terminal-line {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--text-dim);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .terminal-line .prompt { color: var(--accent); }
+  .terminal-line .path { color: var(--text-muted); }
+  .cursor {
+    display: inline-block;
+    width: 7px;
+    height: 13px;
+    background: var(--accent);
+    margin-left: 2px;
+    vertical-align: -2px;
+    animation: blink 1.1s step-end infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* ---------- Layout ---------- */
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(500px, 2fr) minmax(280px, 1fr);
+    min-height: calc(100vh - 60px);
+  }
+  @media (max-width: 1000px) {
+    .layout { grid-template-columns: 1fr; }
+  }
+
+  .form-pane {
+    padding: 28px;
+    border-right: 1px solid var(--border);
+    overflow-y: auto;
+  }
+  .output-pane {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .section-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--text-dim);
+    margin: 0 0 14px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border-soft);
+  }
+
+  .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .field { margin-bottom: 14px; }
+  .field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+  .field label .hint {
+    font-weight: 400;
+    color: var(--text-dim);
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  input[type="text"], input[type="number"], select, textarea {
+    width: 100%;
+    background: var(--bg-inset);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    padding: 9px 11px;
+    font-family: var(--sans);
+    font-size: 13.5px;
+    transition: border-color 0.15s ease;
+  }
+  textarea { font-family: var(--mono); font-size: 12.5px; line-height: 1.55; resize: vertical; }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-dim);
+  }
+  input::placeholder, textarea::placeholder { color: var(--text-dim); }
+
+  select { appearance: none; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%238b93a1'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 12px center; padding-right: 30px;
+  }
+
+  select.multi-select {
+    appearance: none;
+    background-image: none;
+    padding: 6px;
+  }
+  select.multi-select option {
+    padding: 5px 8px;
+    border-radius: 4px;
+  }
+  select.multi-select option:checked {
+    background: var(--accent-dim);
+    color: var(--accent);
+  }
+
+  .solution-block {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 16px 6px;
+    margin-bottom: 16px;
+    background: linear-gradient(180deg, rgba(125,211,192,0.03), transparent 40%);
+    position: relative;
+  }
+  .solution-block .block-title {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--accent);
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .remove-btn {
+    background: none; border: none; color: var(--text-dim); cursor: pointer;
+    font-family: var(--mono); font-size: 11px; padding: 2px 6px; border-radius: 4px;
+  }
+  .remove-btn:hover { color: var(--red); background: rgba(224,132,122,0.1); }
+
+  .btn-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
+  button {
+    font-family: var(--sans);
+    font-weight: 600;
+    font-size: 13px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    padding: 9px 16px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    background: var(--bg-inset);
+    color: var(--text);
+  }
+  button:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-secondary { background: transparent; color: var(--text-muted); font-size: 12.5px; padding: 6px 12px; }
+  .btn-primary {
+    background: var(--accent);
+    color: #0f1216;
+    border-color: var(--accent);
+    font-weight: 700;
+  }
+  .btn-primary:hover { background: var(--accent-strong); border-color: var(--accent-strong); color: #0f1216; }
+
+  /* ---------- Output pane ---------- */
+  .tabs { display: flex; gap: 4px; margin-bottom: 14px; flex-wrap: wrap; }
+  .tab {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    padding: 7px 14px;
+    border-radius: 6px 6px 0 0;
+    color: var(--text-dim);
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-bottom: none;
+  }
+  .tab.active {
+    color: var(--accent);
+    background: var(--bg-inset);
+    border-color: var(--border);
+  }
+  .output-box {
+    flex: 1 1 0;
+    background: var(--bg-inset);
+    border: 1px solid var(--border);
+    border-radius: 0 8px 8px 8px;
+    padding: 18px;
+    overflow: auto;
+    min-height: 90px;
+  }
+  .output-box pre {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    line-height: 1.65;
+    white-space: pre-wrap;
+    word-break: break-word;
+    color: var(--text);
+  }
+  .yml-key { color: var(--accent); }
+  .yml-str { color: var(--amber); }
+  .yml-dash { color: var(--text-dim); }
+
+  .empty-state {
+    color: var(--text-dim);
+    font-family: var(--mono);
+    font-size: 12.5px;
+    padding: 20px 0;
+  }
+
+  .publish-log {
+    margin-top: 14px;
+    background: var(--bg-inset);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--text-muted);
+    flex: 4 1 0;
+    min-height: 200px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .publish-log.ok { border-color: var(--green); }
+  .publish-log.fail { border-color: var(--red); color: var(--red); }
+
+  .output-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+    flex-wrap: wrap;
+  }
+
+  .file-preview-list {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .file-preview-row {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .file-preview-row .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+
+  .toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--accent);
+    color: #0f1216;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 700;
+    opacity: 0;
+    transition: all 0.25s ease;
+    pointer-events: none;
+    z-index: 100;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 5px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--text-dim); }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">題解<span>產生器</span></div>
+  <div class="terminal-line">
+    <span class="prompt">laurence@repo</span><span class="path">:~/leetcode-docs$</span> <span id="livePath">尚未輸入題號</span><span class="cursor"></span>
+  </div>
+</div>
+
+<div class="layout">
+  <!-- ===================== FORM PANE ===================== -->
+  <div class="form-pane">
+
+    <div class="section-label">🔐 啟用碼</div>
+    <div class="field">
+      <input type="password" id="activationCode" placeholder="輸入啟用碼（存檔/發佈時需要）" oninput="localStorage.setItem('activationCode', this.value)">
+      <div style="font-family: var(--mono); font-size: 11px; color: var(--text-dim); margin-top: 4px;">
+        會自動記住在這個瀏覽器裡，換一台電腦/瀏覽器需要重新輸入
+      </div>
+    </div>
+
+    <div class="section-label">修改既有題目</div>
+    <div class="field-row" style="align-items: flex-end;">
+      <div class="field" style="margin-bottom: 0;">
+        <label>題號</label>
+        <input type="text" id="loadNumber" placeholder="例如 137">
+      </div>
+      <div class="field" style="margin-bottom: 0;">
+        <button class="btn-secondary" style="width: 100%;" onclick="loadExistingProblem()">📂 載入</button>
+      </div>
+    </div>
+    <div id="loadStatus" style="font-family: var(--mono); font-size: 11.5px; color: var(--text-dim); margin: 8px 0 20px;"></div>
+
+    <div class="section-label">貼上 AI 回覆，自動解析</div>
+    <div class="field">
+      <textarea id="rawPaste" rows="22" style="min-height: 420px; font-size: 13px;" placeholder="把整段 AI 回覆（表格 + ```cpp 程式碼區塊）貼在這裡..."></textarea>
+    </div>
+    <div class="btn-row" style="margin-bottom: 10px;">
+      <button class="btn-primary" onclick="parseAndFill()">🪄 自動解析並填入下方欄位</button>
+      <button class="btn-secondary" onclick="clearForm()">🗑 清除欄位</button>
+    </div>
+    <div id="parseStatus" style="font-family: var(--mono); font-size: 11.5px; color: var(--text-dim); margin-bottom: 20px;"></div>
+
+    <div class="section-label">題目資訊</div>
+    <div class="field-row">
+      <div class="field">
+        <label>題號</label>
+        <input type="number" id="number" placeholder="50" autocomplete="off" oninput="onNumberChange()">
+      </div>
+      <div class="field">
+        <label>難度</label>
+        <select id="difficultyGlobal">
+          <option value="🟢 Easy">🟢 Easy</option>
+          <option value="🟡 Medium" selected>🟡 Medium</option>
+          <option value="🔴 Hard">🔴 Hard</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label>英文標題 <span class="hint">(用來組成網址與 yaml title)</span></label>
+      <input type="text" id="title" placeholder="Pow(x, n)" oninput="onTitleChange()">
+    </div>
+    <div class="field">
+      <label>LeetCode 網址 <span class="hint">(可自動猜測，也可手動修改)</span></label>
+      <input type="text" id="url" placeholder="https://leetcode.com/problems/powx-n/">
+    </div>
+
+    <div id="solutionsContainer"></div>
+
+    <button class="btn-secondary" onclick="addSolutionBlock()">+ 新增解法變體</button>
+
+    <div class="field" style="margin-top: 16px;">
+      <label>Commit 訊息 <span class="hint">(按「發佈」時使用)</span></label>
+      <input type="text" id="commitMsg" placeholder="Add solution for problem XXXX">
+    </div>
+    <div class="btn-row">
+      <button class="btn-primary" onclick="generateAndSave()">📥 產生並存檔</button>
+      <button class="btn-primary" onclick="publishOnly()">🚀 發佈</button>
+      <button class="btn-primary" onclick="saveAndPublish()">⚡ 產生存檔並發佈</button>
+    </div>
+    <div style="font-family: var(--mono); font-size: 11px; color: var(--text-dim); margin-top: 8px;">
+      💡 新增多題時：每題都按「產生並存檔」，最後只要按一次「發佈」就好
+    </div>
+  </div>
+
+  <!-- ===================== OUTPUT PANE ===================== -->
+  <div class="output-pane">
+    <div class="tabs">
+      <div class="tab active" data-tab="yaml" onclick="switchTab('yaml')">metadata/*.yml</div>
+      <div class="tab" data-tab="files" onclick="switchTab('files')">將產生的檔案</div>
+    </div>
+
+    <div class="output-box" id="tab-yaml">
+      <div class="empty-state">填好左側表單，按下方「產生並存檔」或「產生存檔並發佈」即可在這裡看到結果 →</div>
+    </div>
+
+    <div class="output-box" id="tab-files" style="display:none;">
+      <div class="empty-state">尚未產生</div>
+    </div>
+
+    <pre id="publishLog" class="publish-log" style="display:none;"></pre>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+let solutionCount = 0;
+let lastYaml = '';
+let lastNumber = '';
+let lastCppFiles = [];
+let lastStructuredData = null;
+
+function renderSolAttemptsHistory(block) {
+  const el = block.querySelector('.sol-attempts-history');
+  const attempts = block.existingAttempts || [];
+  if (!attempts.length) {
+    el.textContent = '（目前沒有任何練習紀錄）';
+    return;
+  }
+  el.innerHTML = attempts.map(a => {
+    const icon = a.result === '對' ? '✅' : (a.result === '錯' ? '❌' : '·');
+    const reason = a.reason ? escapeHtml(a.reason) : '';
+    return `<div>${icon} ${escapeHtml(a.date || '')} ${escapeHtml(a.result || '')}　${reason}</div>`;
+  }).join('');
+}
+
+function getActivationCode() {
+  return document.getElementById('activationCode').value.trim();
+}
+
+async function saveViaServer() {
+  if (!lastStructuredData) { showToast('請先按「產生」'); return false; }
+
+  try {
+    const resp = await fetch('/api/save', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Activation-Code': getActivationCode() },
+      body: JSON.stringify(lastStructuredData),
+    });
+    const result = await resp.json();
+    if (!resp.ok) {
+      showToast(`存檔失敗：${result.error || resp.status}`);
+      return false;
+    }
+    showToast(`已存檔 ✓ ${result.saved.length} 個檔案`);
+    if (result.errors && result.errors.length) {
+      console.warn('部分檔案有問題:', result.errors);
+    }
+    // 這次新填的練習紀錄已經存進去了，併回每個解法區塊各自的
+    // existingAttempts 並清空輸入框，避免下次存檔時同一筆被重複送出
+    if (lastStructuredData.solutions) {
+      document.querySelectorAll('.solution-block').forEach(block => {
+        const fileEl = block.querySelector('.sol-file');
+        const matched = lastStructuredData.solutions.find(s => s.file === fileEl.value.trim());
+        if (matched && matched.attempts) {
+          block.existingAttempts = matched.attempts;
+          renderSolAttemptsHistory(block);
+        }
+        const resultEl = block.querySelector('.sol-attempt-result');
+        const reasonEl = block.querySelector('.sol-attempt-reason');
+        if (resultEl) resultEl.value = '對';
+        if (reasonEl) reasonEl.value = '';
+      });
+    }
+    return true;
+  } catch (e) {
+    console.error(e);
+    showToast('連不上本機伺服器，請確認有用 save_server.py 啟動（而非普通 http.server）');
+    return false;
+  }
+}
+
+let hasSavedThisSession = false;
+
+function showPublishLog(text, ok) {
+  const el = document.getElementById('publishLog');
+  el.style.display = 'block';
+  el.textContent = text;
+  el.className = 'publish-log ' + (ok ? 'ok' : 'fail');
+}
+
+async function publishViaServer() {
+  const msgInput = document.getElementById('commitMsg');
+  const message = msgInput.value.trim() || `Add solution for problem ${lastNumber || 'unknown'}`;
+  msgInput.value = message;
+
+  showToast('發佈中，請稍候（可能需要 10~60 秒）...');
+  showPublishLog('執行 publish.sh 中，請稍候...', true);
+
+  try {
+    const resp = await fetch('/api/publish', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Activation-Code': getActivationCode() },
+      body: JSON.stringify({ message }),
+    });
+    const result = await resp.json();
+    const ok = resp.ok && result.status === 'ok';
+    showPublishLog(result.output || result.error || '（沒有輸出）', ok);
+    showToast(ok ? '🎉 發佈完成 ✓' : `發佈失敗：${result.error || '請看下方 log'}`);
+    return ok;
+  } catch (e) {
+    console.error(e);
+    showPublishLog(String(e), false);
+    showToast('連不上本機伺服器');
+    return false;
+  }
+}
+
+// 按鈕 (1)：只產生並存檔，不發佈
+async function generateAndSave() {
+  const built = generate();
+  if (!built) return false;
+  const saved = await saveViaServer();
+  if (saved) hasSavedThisSession = true;
+  return saved;
+}
+
+// 按鈕 (2)：只發佈（適合連續存了好幾題後，最後按一次）
+async function publishOnly() {
+  if (!hasSavedThisSession) {
+    showToast('⚠️ 這個分頁還沒按過「產生並存檔」，將直接發佈目前 repo 上已有的檔案');
+  }
+  await publishViaServer();
+}
+
+// 按鈕 (3)：產生存檔 + 發佈，一次做完（適合只新增一題的情況）
+async function saveAndPublish() {
+  const saved = await generateAndSave();
+  if (!saved) return;
+  await publishViaServer();
+}
+
+const KNOWN_TOPICS = ["math","math-combination","math-permutation","math-factor-enumeration",
+"math-simulation","math-digit-decomposition","math-prime","math-palindrome","math-game-theory",
+"math-gcd","math-geometry","math-formula","bit-manipulation",
+"bit-manipulation-mask","bit-manipulation-or","bit-manipulation-and","bit-manipulation-xor",
+"hamming-distance","bit-bitmask-subset-enumeration","string","string-state-machine",
+"string-substring-enumeration","string-character-classification","string-substring",
+"string-kmp","array","array-continuous-counting","array-linear-scan","array-difference-array",
+"array-boyer-moore","array-min-max","array-negative-marking","2d-array","binary-search","binary-search-build-in",
+"binary-search-find-left-bound","binary-search-find-right-bound","binary-search-on-answer",
+"binary-search-tree","array-interval","array-prefix-sum","array-suffix-sum","linked-list","linked-list-circular",
+"fast-slow-pointers","two-pointers-opposite","two-pointers-same","two-pointers-partition",
+"two-pointers-swap","two-pointers-center-expansion","two-pointers-other",
+"hash-table-counting","hash-table-mapping",
+"hash-table-uniqueness","hash-table-existence","hash-table-intersection","stack","stack-adjacent-removal","stack-parentheses","monotonic-stack",
+"monotonic-queue","priority-queue","quick-select","queue","tree","tree-traversal","tree-bfs-level-order",
+"tree-dfs-path","tree-dfs-global","tree-dfs-backtracking","tree-construction","trie","graph-bfs","graph-dfs","graph-mst","union-find","topological-sort",
+"graph-shortest-path","design","sorting","sorting-cycle-decomposition",
+"sorting-custom-comparator","sorting-counting-sort","sorting-bucket-sort",
+"sorting-radix-sort","sorting-merge-application","sorting-implementation",
+"dynamic-programming","dp-knapsack",
+"dp-kadane","dp-fibonacci","dp-lcs","dp-string",
+"dp-grid-path","dp-lis","dp-state-machine","dp-tree",
+"dp-interval","dp-digit","dp-game-theory","dp-bitmask","dp-probability","dp-subsequences","dp-greedy-pointer",
+"greedy","greedy-interval-scheduling","greedy-fractional-knapsack",
+"greedy-job-sequencing","greedy-frequency-merging","greedy-coin-change",
+"greedy-sorting-decision","greedy-prefix-suffix","greedy-priority-queue",
+"greedy-graph","greedy-exchange-argument","greedy-digit-construction",
+"greedy-string-construction","greedy-optimal-partitioning",
+"greedy-parity-contribution","greedy-selection-constraints","greedy-validity-repair",
+"backtracking-combination",
+"backtracking-permutation","backtracking-grid","backtracking-constraint","fixed-size-sliding-window",
+"variable-size-sliding-window","sql"];
+
+function pad4(n) {
+  n = String(n || '').replace(/\D/g, '');
+  if (!n) return '';
+  return n.padStart(4, '0');
+}
+
+function labelize(slug) {
+  return slug.split('-').map(w => /^\d/.test(w) ? w : (w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
+}
+const TAG_OPTIONS = KNOWN_TOPICS.map(s => ({ slug: s, label: labelize(s) }))
+  .sort((a, b) => a.label.localeCompare(b.label));
+const TOPIC_SLUG_BY_LABEL = {};
+TAG_OPTIONS.forEach(opt => { TOPIC_SLUG_BY_LABEL[opt.label.toLowerCase()] = opt.slug; });
+
+function slugify(t) {
+  return t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+
+function onNumberChange() {
+  const num = document.getElementById('number').value;
+  const padded = pad4(num);
+  document.getElementById('livePath').textContent = padded
+    ? `→ metadata/${padded}.yml , solution/Solution_${padded}.cpp`
+    : '尚未輸入題號';
+  document.querySelectorAll('.sol-file').forEach(inp => {
+    if (inp.dataset.auto === '1' && padded) {
+      const suffix = inp.dataset.suffix || '';
+      inp.value = `Solution_${padded}${suffix}.cpp`;
+    }
+  });
+}
+
+function onTitleChange() {
+  const title = document.getElementById('title').value.trim();
+  const urlField = document.getElementById('url');
+  if (!urlField.dataset.touched) {
+    urlField.value = title ? `https://leetcode.com/problems/${slugify(title)}/` : '';
+  }
+}
+document.getElementById('url').addEventListener('input', function() { this.dataset.touched = '1'; });
+document.getElementById('commitMsg').addEventListener('input', function() { this.dataset.touched = '1'; });
+
+function addSolutionBlock(prefill) {
+  solutionCount++;
+  const idx = solutionCount;
+  const wrap = document.createElement('div');
+  wrap.className = 'solution-block';
+  wrap.id = `sol-${idx}`;
+  wrap.existingAttempts = [];
+  wrap.innerHTML = `
+    <div class="block-title">
+      <span>解法 #${idx}</span>
+      <button class="remove-btn" onclick="removeSolutionBlock(${idx})">移除 ✕</button>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>.cpp 檔名</label>
+        <input type="text" class="sol-file" data-auto="1" data-suffix="${idx > 1 ? '_' + (idx-1) : ''}" placeholder="Solution_XXXX.cpp">
+      </div>
+      <div class="field">
+        <label>時間 / 空間複雜度 <span class="hint">(單純 O(N) 就好，避免加其他文字，"*" 在表格裡會被吃掉)</span></label>
+        <div style="display:flex; gap:8px;">
+          <input type="text" class="sol-time" placeholder="時間 O(N)" style="flex:1;">
+          <input type="text" class="sol-space" placeholder="空間 O(1)" style="flex:1;">
+        </div>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>標籤 <span class="hint">(單選；跟「分類主題」自動雙向同步，也可以在下面補自訂標籤)</span></label>
+        <select class="sol-tags-select multi-select" size="6"></select>
+        <input type="text" class="sol-tags-custom" placeholder="其他自訂標籤（逗號分隔，選填）" style="margin-top:6px;">
+      </div>
+      <div class="field">
+        <label>分類主題 <span style="color: var(--red);">*必填</span> <span class="hint">(單選；對應 docs/topics/*.md；跟「標籤」自動雙向同步)</span></label>
+        <select class="sol-topics-select multi-select" size="6"></select>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>熟悉度 <span class="hint">(選填)</span></label>
+        <select class="sol-familiarity" style="max-width: 220px;">
+          <option value="">未標記</option>
+          <option value="生疏" selected>🔴 生疏</option>
+          <option value="再練習">🟠 再練習</option>
+          <option value="易忘">🟣 易忘</option>
+          <option value="鞏固中">🔵 鞏固中</option>
+          <option value="準熟練">🟤 準熟練</option>
+          <option value="熟練">🟢 熟練</option>
+        </select>
+        <span class="sol-mastered-date-hint" style="font-size: 12px; color: var(--text-dim); margin-top: 4px; display: block;"></span>
+      </div>
+      <div class="field">
+        <label>&nbsp;</label>
+        <label style="display:flex; align-items:center; gap:8px; font-weight:400; cursor:pointer;">
+          <input type="checkbox" class="sol-is-best" style="width:auto;">
+          🏆 標記為這題的最佳解
+        </label>
+      </div>
+      <div class="field">
+        <label>官方 Premium 解答 <span class="hint">(選填，與官方解答的同步狀態)</span></label>
+        <select class="sol-official-solution" style="max-width: 220px;">
+          <option value="">（未設定）</option>
+          <option value="synced">✅ 已同步官方解答</option>
+          <option value="better">🌟 優於官方解答</option>
+          <option value="no-solution">❌ 官方沒有解答</option>
+          <option value="pending" selected>⏳ 尚未同步</option>
+        </select>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field" style="flex: 0 0 200px;">
+        <label style="display:flex; align-items:center; gap:8px; font-weight:400; cursor:pointer;">
+          <input type="checkbox" class="sol-is-representative" style="width:auto;">
+          👑 代表題
+        </label>
+      </div>
+      <div class="field">
+        <label>代表題標籤 <span class="hint">(選填，這個解法代表哪個概念，例如 unordered_map、Kadane)</span></label>
+        <input type="text" class="sol-representative-tag" placeholder="unordered_map">
+      </div>
+    </div>
+    <div class="section-label">練習歷程 <span class="hint">(選填，記錄每次重新練習這個解法的結果，累加不會覆蓋舊紀錄；日期自動用今天)</span></div>
+    <div class="sol-attempts-history" style="font-family: var(--mono); font-size: 12px; color: var(--text-dim); margin-bottom: 10px;">
+      （載入既有解法後，這裡會顯示過去的練習紀錄）
+    </div>
+    <div class="field" style="max-width: 200px;">
+      <label>這次結果</label>
+      <select class="sol-attempt-result">
+        <option value="">（不記錄）</option>
+        <option value="對" selected>對</option>
+        <option value="錯">錯</option>
+      </select>
+    </div>
+    <div class="field">
+      <label>這次的原因 / 心得 <span class="hint">(貼上這次的程式碼，請 AI 幫你比對生成這句話)</span></label>
+      <textarea class="sol-attempt-reason" rows="14" placeholder="例如：忘記先排序，邊界條件搞錯&#10;&#10;或直接貼上這次自己寫的程式碼，請 AI 幫你比對已收錄的正確版本，生成這次錯在哪的說明"></textarea>
+    </div>
+    <div class="field">
+      <label>相關題目 <span class="hint">(選填，逗號分隔題號，例如 136, 260)</span></label>
+      <input type="text" class="sol-related" placeholder="136, 260">
+    </div>
+    <div class="field">
+      <label>技巧 <span class="hint">(選填，逗號分隔；記錄這題用到的零散實作技巧，例如 snprintf, next_permutation, sieve，跟「標籤」不同——標籤是分類主題，這裡是可以跨分類重複出現的小技巧，方便之後搜尋「哪些題目用過某個技巧」)</span></label>
+      <input type="text" class="sol-tricks" placeholder="snprintf, next_permutation, sieve">
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>完整 .cpp 程式碼 <span class="hint">(含統一格式註解)</span></label>
+        <textarea class="sol-code" rows="14" placeholder="/**\n * 題目：...\n */\nclass Solution { ... };"></textarea>
+      </div>
+      <div class="field">
+        <label>筆記 <span class="hint">(選填，顯示在程式碼下方)</span></label>
+        <textarea class="sol-note" rows="14" placeholder="規律觀察、相關題目、替代寫法..."></textarea>
+      </div>
+    </div>
+  `;
+  document.getElementById('solutionsContainer').appendChild(wrap);
+  const tagSelect = wrap.querySelector('.sol-tags-select');
+  TAG_OPTIONS.forEach(opt => {
+    const o = document.createElement('option');
+    o.value = opt.label;
+    o.textContent = opt.label;
+    tagSelect.appendChild(o);
+  });
+  const topicSelect = wrap.querySelector('.sol-topics-select');
+  TAG_OPTIONS.forEach(opt => {
+    const o = document.createElement('option');
+    o.value = opt.slug;
+    o.textContent = `${opt.label}  (${opt.slug})`;
+    topicSelect.appendChild(o);
+  });
+  syncTagFromTopic(topicSelect, tagSelect);
+  topicSelect.addEventListener('change', () => syncTagFromTopic(topicSelect, tagSelect));
+  tagSelect.addEventListener('change', () => syncTopicFromTag(tagSelect, topicSelect));
+  onNumberChange();
+}
+
+// 「標籤」和「分類主題」現在都是單選、雙向同步：改任何一邊，另一邊會自動
+// 跟著換成對應的選項。因為是用 .selected 屬性直接設定（不是模擬使用者操作），
+// 不會觸發對方的 change 事件，所以不會互相觸發、不會無窮迴圈。
+function syncTagFromTopic(topicSelect, tagSelect) {
+  const selected = topicSelect.selectedOptions[0];
+  Array.from(tagSelect.options).forEach(o => { o.selected = false; });
+  if (!selected) return;
+  const label = labelize(selected.value);
+  const match = Array.from(tagSelect.options).find(o => o.value === label);
+  if (match) match.selected = true;
+}
+
+function syncTopicFromTag(tagSelect, topicSelect) {
+  const selected = tagSelect.selectedOptions[0];
+  Array.from(topicSelect.options).forEach(o => { o.selected = false; });
+  if (!selected) return;
+  const slug = TOPIC_SLUG_BY_LABEL[selected.value.toLowerCase()];
+  if (!slug) return;
+  const match = Array.from(topicSelect.options).find(o => o.value === slug);
+  if (match) match.selected = true;
+}
+
+async function loadExistingProblem() {
+  const rawNumber = document.getElementById('loadNumber').value.trim();
+  const statusEl = document.getElementById('loadStatus');
+  if (!rawNumber) { showToast('請先輸入題號'); return; }
+
+  const number = pad4(rawNumber);
+  statusEl.textContent = `載入中...`;
+  statusEl.style.color = 'var(--text-dim)';
+
+  try {
+    const resp = await fetch(`/api/problem/${parseInt(number, 10)}`, {
+      headers: { 'X-Activation-Code': getActivationCode() },
+    });
+    const data = await resp.json();
+    if (!resp.ok) {
+      statusEl.textContent = `⚠️ ${data.error || resp.status}`;
+      statusEl.style.color = 'var(--red)';
+      return;
+    }
+
+    // 重置表單（不動貼上區內容）
+    document.getElementById('number').value = pad4(String(data.number));
+    document.getElementById('title').value = data.title || '';
+    const urlField = document.getElementById('url');
+    urlField.value = data.url || '';
+    urlField.dataset.touched = '1';
+
+    if (data.solutions && data.solutions[0] && data.solutions[0].difficulty) {
+      const diffSelect = document.getElementById('difficultyGlobal');
+      const match = Array.from(diffSelect.options).find(o => o.value === data.solutions[0].difficulty);
+      if (match) diffSelect.value = match.value;
+    }
+
+    document.getElementById('solutionsContainer').innerHTML = '';
+    solutionCount = 0;
+
+    (data.solutions || []).forEach(sol => {
+      addSolutionBlock();
+      const block = document.querySelector('.solution-block:last-child');
+
+      const fileInput = block.querySelector('.sol-file');
+      fileInput.value = sol.file || '';
+      fileInput.dataset.auto = '0';
+
+      block.querySelector('.sol-time').value = sol.time || '';
+      block.querySelector('.sol-space').value = sol.space || '';
+      block.querySelector('.sol-note').value = sol.note || '';
+      block.querySelector('.sol-code').value = sol.code || '';
+      block.querySelector('.sol-is-best').checked = !!sol.is_best;
+      block.querySelector('.sol-official-solution').value = sol.official_solution || '';
+      block.querySelector('.sol-related').value = (sol.related || []).join(', ');
+      block.querySelector('.sol-tricks').value = (sol.tricks || []).join(', ');
+      block.querySelector('.sol-is-representative').checked = !!sol.is_representative;
+      block.querySelector('.sol-representative-tag').value = sol.representative_tag || '';
+      block.existingAttempts = sol.attempts || [];
+      renderSolAttemptsHistory(block);
+
+      const familiarityEl = block.querySelector('.sol-familiarity');
+      familiarityEl.value = sol.familiarity || '';
+      familiarityEl.dataset.prevFamiliarity = sol.familiarity || '';
+      familiarityEl.dataset.prevMasteredDate = sol.mastered_date || '';
+      const masteredHint = block.querySelector('.sol-mastered-date-hint');
+      if (masteredHint) {
+        masteredHint.textContent = (sol.familiarity === '熟練' && sol.mastered_date)
+          ? `🟢 熟練於 ${sol.mastered_date}`
+          : '';
+      }
+
+      const tagSelect = block.querySelector('.sol-tags-select');
+      const extraTags = [];
+      let tagPicked = false;
+      (sol.tags || []).forEach(tag => {
+        const opt = Array.from(tagSelect.options).find(o => o.value.toLowerCase() === tag.toLowerCase());
+        if (opt && !tagPicked) {
+          opt.selected = true;
+          tagPicked = true;
+        } else {
+          // 標籤欄位現在單選：第一個相符的標準標籤會被選起來，
+          // 舊資料裡若還有其他標籤（不管是否在清單內），都放進「其他自訂標籤」，
+          // 避免舊資料在重新存檔時被默默弄丟。
+          extraTags.push(tag);
+        }
+      });
+      if (extraTags.length) block.querySelector('.sol-tags-custom').value = extraTags.join(', ');
+
+      const topicSelect = block.querySelector('.sol-topics-select');
+      const problemTopics = sol.topics || [];
+      problemTopics.forEach(slug => {
+        const opt = Array.from(topicSelect.options).find(o => o.value === slug);
+        if (opt) opt.selected = true;
+      });
+      if (problemTopics.length > 1) {
+        console.warn(`題目 ${number} 有一筆解法舊資料掛了超過一個 topic（${problemTopics.join(', ')}），已自動只保留最後一個，請確認是否正確。`);
+      }
+    });
+
+    if (!(data.solutions && data.solutions.length)) addSolutionBlock();
+
+    onNumberChange();
+    document.getElementById('tab-yaml').innerHTML =
+      '<div class="empty-state">已載入既有題目，改完後按下方「產生並存檔」或「產生存檔並發佈」即可更新 →</div>';
+    switchTab('yaml');
+
+    statusEl.textContent = `✓ 已載入題目 ${number}，共 ${(data.solutions || []).length} 個解法，可以開始編輯`;
+    statusEl.style.color = 'var(--accent)';
+    showToast('已載入既有題目 ✓');
+  } catch (e) {
+    console.error(e);
+    statusEl.textContent = '⚠️ 連不上本機伺服器';
+    statusEl.style.color = 'var(--red)';
+  }
+}
+
+function removeSolutionBlock(idx) {
+  const el = document.getElementById(`sol-${idx}`);
+  if (el) el.remove();
+}
+
+function escapeYamlScalar(s) {
+  if (s === undefined || s === null) s = '';
+  s = String(s);
+  if (/^[A-Za-z0-9_\-\.\/:🟢🟡🔴 ()²³⁵√²]+$/u.test(s) === false && (s.includes(':') || s.includes('#'))) {
+    return `"${s.replace(/"/g, '\\"')}"`;
+  }
+  return s;
+}
+
+function collectStructuredData() {
+  const number = pad4(document.getElementById('number').value);
+  const title = document.getElementById('title').value.trim();
+  const url = document.getElementById('url').value.trim();
+
+  if (!number) { alert('請填題號'); return null; }
+  if (!title) { alert('請填標題'); return null; }
+
+  const blocks = document.querySelectorAll('.solution-block');
+  if (blocks.length === 0) { alert('請至少新增一個解法'); return null; }
+
+  const solutions = [];
+  const missingTopics = [];
+
+  blocks.forEach((block, idx) => {
+    const file = block.querySelector('.sol-file').value.trim() || `Solution_${number}.cpp`;
+    const difficulty = document.getElementById('difficultyGlobal').value;
+    const selectedTags = Array.from(block.querySelector('.sol-tags-select').selectedOptions).map(o => o.value);
+    const customTags = block.querySelector('.sol-tags-custom').value.split(',').map(s => s.trim()).filter(Boolean);
+    const tags = [...selectedTags, ...customTags];
+    const topics = Array.from(block.querySelector('.sol-topics-select').selectedOptions).map(o => o.value);
+    const time = block.querySelector('.sol-time').value.trim();
+    const space = block.querySelector('.sol-space').value.trim();
+    const code = block.querySelector('.sol-code').value;
+    const familiarityEl = block.querySelector('.sol-familiarity');
+    const familiarity = familiarityEl ? familiarityEl.value : '';
+
+    // 熟練時間戳記：只有「這次剛從別的等級升級成熟練」才蓋上今天的
+    // 日期；如果本來就已經是熟練、這次只是重存程式碼，保留原本的
+    // 日期不要一直被更新；如果不是熟練，就不記錄（也不保留舊的）。
+    let masteredDate = null;
+    if (familiarity === '熟練') {
+      const prevFamiliarity = familiarityEl ? familiarityEl.dataset.prevFamiliarity : '';
+      const prevMasteredDate = familiarityEl ? familiarityEl.dataset.prevMasteredDate : '';
+      masteredDate = (prevFamiliarity === '熟練' && prevMasteredDate)
+        ? prevMasteredDate
+        : new Date().toISOString().slice(0, 10);
+    }
+
+    const noteEl = block.querySelector('.sol-note');
+    const note = noteEl ? noteEl.value.trim() : '';
+    const officialSolutionEl = block.querySelector('.sol-official-solution');
+    const officialSolution = officialSolutionEl ? officialSolutionEl.value : '';
+    const isBestEl = block.querySelector('.sol-is-best');
+    const isBest = isBestEl ? isBestEl.checked : false;
+    const relatedEl = block.querySelector('.sol-related');
+    const related = relatedEl
+      ? relatedEl.value.split(',').map(s => s.trim()).filter(Boolean).map(s => parseInt(s, 10)).filter(n => !isNaN(n))
+      : [];
+    const tricksEl = block.querySelector('.sol-tricks');
+    const tricks = tricksEl
+      ? tricksEl.value.split(',').map(s => s.trim()).filter(Boolean)
+      : [];
+
+    if (topics.length === 0) {
+      missingTopics.push(`解法 #${idx + 1}（${file}）`);
+    }
+
+    // 練習歷程：這個解法既有的紀錄 + 這次新填的一筆（如果有填結果才算新紀錄）
+    const solAttempts = (block.existingAttempts || []).slice();
+    const attemptResultEl = block.querySelector('.sol-attempt-result');
+    const attemptResult = attemptResultEl ? attemptResultEl.value : '';
+    if (attemptResult) {
+      const attemptDate = new Date().toISOString().slice(0, 10);
+      const attemptReasonEl = block.querySelector('.sol-attempt-reason');
+      const attemptReason = attemptReasonEl ? attemptReasonEl.value.trim() : '';
+      solAttempts.push({ date: attemptDate, result: attemptResult, reason: attemptReason || null });
+    }
+
+    const isRepresentativeEl = block.querySelector('.sol-is-representative');
+    const isRepresentative = isRepresentativeEl ? isRepresentativeEl.checked : false;
+    const representativeTagEl = block.querySelector('.sol-representative-tag');
+    const representativeTag = representativeTagEl ? representativeTagEl.value.trim() : '';
+
+    solutions.push({
+      file, difficulty, tags, topics, time, space,
+      familiarity: familiarity || null,
+      mastered_date: masteredDate,
+      note: note || null,
+      is_best: isBest || null,
+      official_solution: officialSolution || null,
+      related: related.length ? related : null,
+      tricks: tricks.length ? tricks : null,
+      attempts: solAttempts.length ? solAttempts : null,
+      is_representative: isRepresentative || null,
+      representative_tag: representativeTag || null,
+      code,
+    });
+  });
+
+  if (missingTopics.length > 0) {
+    alert(`⚠️ 尚未選擇「分類主題」，無法存檔：\n\n${missingTopics.join('\n')}\n\n請至少選一個分類（例如 array、greedy、bit-manipulation...）`);
+    return null;
+  }
+
+  return { number: parseInt(number, 10), title, url, solutions };
+}
+
+function buildYamlPreview(data) {
+  let lines = [];
+  lines.push(`number: ${data.number}`);
+  lines.push(`title: ${data.title}`);
+  lines.push(`url: ${data.url}`);
+  lines.push(`solutions:`);
+  data.solutions.forEach(sol => {
+    lines.push(`- file: ${sol.file}`);
+    lines.push(`  difficulty: ${sol.difficulty}`);
+    lines.push(`  tags:`);
+    sol.tags.forEach(t => lines.push(`  - ${t}`));
+    lines.push(`  topics:`);
+    sol.topics.forEach(t => lines.push(`  - ${t}`));
+    lines.push(`  time: ${sol.time}`);
+    lines.push(`  space: ${sol.space}`);
+    if (sol.familiarity) lines.push(`  familiarity: ${sol.familiarity}`);
+    if (sol.is_best) lines.push(`  is_best: true`);
+    if (sol.official_solution) lines.push(`  official_solution: ${sol.official_solution}`);
+    if (sol.is_representative) {
+      lines.push(`  is_representative: true`);
+      if (sol.representative_tag) lines.push(`  representative_tag: ${sol.representative_tag}`);
+    }
+    if (sol.attempts && sol.attempts.length) {
+      lines.push(`  attempts:`);
+      sol.attempts.forEach(a => {
+        lines.push(`  - date: ${a.date}`);
+        lines.push(`    result: ${a.result}`);
+        if (a.reason) lines.push(`    reason: ${a.reason}`);
+      });
+    }
+    if (sol.related && sol.related.length) {
+      lines.push(`  related:`);
+      sol.related.forEach(r => lines.push(`  - ${r}`));
+    }
+    if (sol.tricks && sol.tricks.length) {
+      lines.push(`  tricks:`);
+      sol.tricks.forEach(t => lines.push(`  - ${t}`));
+    }
+    if (sol.note) lines.push(`  note: ${sol.note}`);
+  });
+  return lines.join('\n') + '\n';
+}
+
+function highlightYaml(text) {
+  return text.split('\n').map(line => {
+    const m = line.match(/^(\s*-?\s*)([A-Za-z_]+)(:\s*)(.*)$/);
+    if (m) {
+      return `${m[1]}<span class="yml-key">${m[2]}</span>${m[3]}<span class="yml-str">${escapeHtml(m[4])}</span>`;
+    }
+    const dashM = line.match(/^(\s*-\s)(.*)$/);
+    if (dashM) {
+      return `<span class="yml-dash">${dashM[1]}</span><span class="yml-str">${escapeHtml(dashM[2])}</span>`;
+    }
+    return escapeHtml(line);
+  }).join('\n');
+}
+
+function escapeHtml(s) {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function clearForm() {
+  document.getElementById('rawPaste').value = '';
+  const numberField = document.getElementById('number');
+  numberField.value = '';
+  numberField.dispatchEvent(new Event('input', { bubbles: true }));
+  document.getElementById('title').value = '';
+
+  const urlField = document.getElementById('url');
+  urlField.value = '';
+  urlField.dataset.touched = '';
+
+  document.getElementById('difficultyGlobal').value = '🟡 Medium';
+  document.getElementById('parseStatus').innerHTML = '';
+  document.getElementById('livePath').textContent = '尚未輸入題號';
+
+  document.getElementById('solutionsContainer').innerHTML = '';
+  solutionCount = 0;
+  addSolutionBlock();
+
+  document.getElementById('tab-yaml').innerHTML =
+    '<div class="empty-state">填好左側表單，按下方「產生並存檔」或「產生存檔並發佈」即可在這裡看到結果 →</div>';
+  document.getElementById('tab-files').innerHTML = '<div class="empty-state">尚未產生</div>';
+  switchTab('yaml');
+
+  const msgInput = document.getElementById('commitMsg');
+  msgInput.value = '';
+  msgInput.dataset.touched = '';
+
+  lastYaml = '';
+  lastNumber = '';
+  lastCppFiles = [];
+  lastStructuredData = null;
+
+  showToast('已清除，可以貼下一題 ✓');
+}
+
+function generate() {
+  const data = collectStructuredData();
+  if (!data) return false;
+  lastStructuredData = data;
+  lastNumber = pad4(String(data.number));
+  lastYaml = buildYamlPreview(data);
+  lastCppFiles = data.solutions.map(s => ({ name: s.file, content: s.code }));
+
+  document.getElementById('tab-yaml').innerHTML = `<pre>${highlightYaml(lastYaml)}</pre>`;
+
+  const filesBox = document.getElementById('tab-files');
+  let html = `<div class="file-preview-list">`;
+  html += `<div class="file-preview-row"><span class="dot"></span> metadata/${lastNumber}.yml</div>`;
+  lastCppFiles.forEach(f => {
+    html += `<div class="file-preview-row"><span class="dot"></span> solution/${f.name}</div>`;
+  });
+  html += `</div>`;
+  filesBox.innerHTML = html;
+
+  const msgInput = document.getElementById('commitMsg');
+  if (!msgInput.dataset.touched) {
+    msgInput.value = `Add solution for problem ${lastNumber}`;
+  }
+
+  showToast('已產生 ✓');
+  return true;
+}
+
+function switchTab(tab) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.tab === tab));
+  document.getElementById('tab-yaml').style.display = tab === 'yaml' ? 'block' : 'none';
+  document.getElementById('tab-files').style.display = tab === 'files' ? 'block' : 'none';
+}
+
+let toastTimer;
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+}
+
+function extractTableRow(text) {
+  const re = /\|\s*\*{0,2}(\d+)\*{0,2}\s*\|\s*\[([^\]]+)\]\(([^)]+)\)\s*\|([^|]*)\|([^|]*)\|\s*\[C\+\+\]\(([^)]+)\)\s*\|([^|]*)\|([^|]*)\|/i;
+  const m = text.match(re);
+  if (!m) return null;
+  return {
+    number: m[1],
+    title: m[2].trim(),
+    url: m[3].trim(),
+    difficulty: m[4].trim(),
+    tags: m[5].trim(),
+    codeFile: m[6].trim(),
+    time: m[7].trim(),
+    space: m[8].trim(),
+  };
+}
+
+function extractCodeBlock(text) {
+  const m = text.match(/```(?:cpp|c\+\+)?\s*([\s\S]*?)```/i);
+  if (m) return m[1].trim() + '\n';
+  // 沒有用 ```cpp ``` 包住的情況：從第一個看起來像「程式碼開頭」的地方
+  // （/** 註解開頭，或 class/struct 定義）開始算，避免把上面的連結行、
+  // 表格列這類非程式碼內容也一起存進 .cpp。
+  const codeStart = text.search(/\/\*\*|^\s*(class|struct)\s+\w/m);
+  if (codeStart === -1) return null;
+  return text.slice(codeStart).trim() + '\n';
+}
+
+function extractHeaderField(text, label) {
+  const re = new RegExp('\\*\\s*' + label + '[:：]\\s*([^*]+)');
+  const m = text.match(re);
+  return m ? m[1].trim() : '';
+}
+
+function simplifyComplexity(text) {
+  // 只保留開頭的 O(...) 表達式，把後面附加的說明文字砍掉。
+  // 這是為了避免「O(N * 2^N) - 因為...」這種寫法貼進 markdown 表格時，
+  // 裡面的 * 被誤判成斜體標記，把後面整段文字吃掉、把表格弄壞。
+  // 用「計算括號深度」而不是簡單 regex，是因為複雜度本身常常有巢狀
+  // 括號，例如 O(2^(N-1))、O(N*2^(N/2))，不能只抓到第一個 ')' 就停。
+  if (!text) return '';
+  const idx = text.indexOf('O(');
+  if (idx === -1) return text.trim(); // 抓不到標準 O(...) 型態就照原樣，不硬砍
+  let i = idx + 2;
+  let depth = 1;
+  while (i < text.length && depth > 0) {
+    if (text[i] === '(') depth++;
+    else if (text[i] === ')') depth--;
+    i++;
+  }
+  return text.slice(idx, i).trim();
+}
+
+function extractLinkLine(text) {
+  // 抓像 [547. Number of Provinces](https://leetcode.com/problems/xxx/) 這種
+  // 單純的 markdown 連結行（不是表格列），常見於直接貼題目連結 + 程式碼的情況。
+  const re = /\[\s*(\d+)\s*\.\s*([^\]]+?)\s*\]\(\s*(https?:\/\/[^\s)]+)\s*\)/;
+  const m = text.match(re);
+  if (!m) return null;
+  return { number: m[1], title: m[2].trim(), url: m[3].trim() };
+}
+
+function parseAndFill() {
+  const raw = document.getElementById('rawPaste').value;
+  if (!raw.trim()) { showToast('請先貼上內容'); return; }
+
+  const status = [];
+  let number = '', title = '', url = '', difficulty = '', tagsRaw = [], fileName = '', time = '', space = '';
+
+  const row = extractTableRow(raw);
+  if (row) {
+    number = row.number;
+    title = row.title;
+    url = row.url;
+    difficulty = row.difficulty;
+    tagsRaw = row.tags.split(/\s*(?:\/|<br\s*\/?>)\s*/).map(s => s.trim()).filter(Boolean);
+    const codeLinkMatch = row.codeFile.match(/Solution_([A-Za-z0-9_]+)\.(cpp|md)/);
+    if (codeLinkMatch) fileName = `Solution_${codeLinkMatch[1]}.cpp`;
+    time = row.time;
+    space = row.space;
+    status.push('✓ 從表格解析出題號/標題/難度/標籤/時間空間複雜度');
+  } else {
+    status.push('⚠ 找不到表格列，改用連結行 / 註解區塊解析基本資訊');
+  }
+
+  if (!number || !title) {
+    const link = extractLinkLine(raw);
+    if (link) {
+      if (!number) number = link.number;
+      if (!title) title = link.title;
+      if (!url) url = link.url;
+      status.push('✓ 從 [題號. 標題](url) 連結行解析出題號/標題/URL');
+    }
+  }
+
+  const code = extractCodeBlock(raw);
+  if (code) status.push('✓ 找到程式碼區塊'); else status.push('⚠ 找不到 ```cpp 程式碼區塊');
+
+  if (code) {
+    if (!title) {
+      const rawTitle = extractHeaderField(code, '題目');
+      if (rawTitle) {
+        let t = rawTitle;
+        const numFromComment = t.match(/^(\d+)\./);
+        if (numFromComment && !number) number = numFromComment[1];
+        t = t.replace(/^\d+\.\s*/, '');
+        title = t.split(/\s*[（(]/)[0].trim();
+      }
+    }
+    if (!difficulty) {
+      const d = extractHeaderField(code, '難度');
+      if (/easy/i.test(d)) difficulty = '🟢 Easy';
+      else if (/medium/i.test(d)) difficulty = '🟡 Medium';
+      else if (/hard/i.test(d)) difficulty = '🔴 Hard';
+    }
+    if (!time) time = extractHeaderField(code, '時間複雜度');
+    if (!space) space = extractHeaderField(code, '空間複雜度');
+  }
+
+  // 額外支援在 header 註解裡直接寫「技巧：snprintf, next_permutation」，
+  // 貼上 AI 回覆時就能自動帶出這題用到的零散技巧，不用手動打字。
+  let tricksFromComment = '';
+  if (code) {
+    tricksFromComment = extractHeaderField(code, '技巧').trim();
+  }
+
+  // 額外支援在 header 註解裡直接寫「分類主題：xxx-slug」，這樣貼上 AI 回覆
+  // 時就能連分類主題、標籤都一起自動選好，不用每次都手動點選下拉選單。
+  // 只有在表格列沒有偵測到標籤時才用這個（表格列的優先權還是比較高）。
+  let topicSlugFromComment = '';
+  if (code && tagsRaw.length === 0) {
+    topicSlugFromComment = extractHeaderField(code, '分類主題').trim();
+  }
+
+  if (!number) showToast('無法解析出題號，請手動填寫');
+
+  document.getElementById('number').value = number;
+  document.getElementById('title').value = title;
+  document.getElementById('url').dataset.touched = url ? '1' : '';
+  document.getElementById('url').value = url || (title ? `https://leetcode.com/problems/${slugify(title)}/` : '');
+  if (difficulty) document.getElementById('difficultyGlobal').value = difficulty;
+  onNumberChange();
+
+  document.getElementById('solutionsContainer').innerHTML = '';
+  solutionCount = 0;
+  addSolutionBlock();
+  const block = document.querySelector('.solution-block');
+
+  if (fileName) {
+    const fileInput = block.querySelector('.sol-file');
+    fileInput.value = fileName;
+    fileInput.dataset.auto = '0';
+  }
+  block.querySelector('.sol-time').value = simplifyComplexity(time);
+  block.querySelector('.sol-space').value = simplifyComplexity(space);
+  if (code) block.querySelector('.sol-code').value = code;
+  if (tricksFromComment) block.querySelector('.sol-tricks').value = tricksFromComment;
+
+  const select = block.querySelector('.sol-tags-select');
+  const topicSelect = block.querySelector('.sol-topics-select');
+  const extraTags = [];
+  let tagPicked = false;
+  tagsRaw.forEach(tag => {
+    const opt = Array.from(select.options).find(o => o.value.toLowerCase() === tag.toLowerCase());
+    if (opt && !tagPicked) {
+      opt.selected = true;
+      tagPicked = true;
+    } else {
+      // 標籤欄位現在單選：只選第一個相符的標準標籤，
+      // 其餘偵測到的標籤（不管相不相符）都放進「其他自訂標籤」，避免弄丟。
+      extraTags.push(tag);
+    }
+  });
+  if (extraTags.length) block.querySelector('.sol-tags-custom').value = extraTags.join(', ');
+
+  let topicNote;
+  let topicPickedFromComment = false;
+  if (topicSlugFromComment) {
+    const topicOpt = Array.from(topicSelect.options).find(o => o.value === topicSlugFromComment);
+    if (topicOpt) {
+      Array.from(topicSelect.options).forEach(o => { o.selected = false; });
+      topicOpt.selected = true;
+      syncTagFromTopic(topicSelect, select); // 直接沿用既有的雙向同步函式，標籤會自動跟著選好
+      topicPickedFromComment = true;
+      topicNote = `👉 已從註解裡的「分類主題」自動選好：${topicSlugFromComment}（標籤也一併同步了，不對可自行改選）`;
+    }
+  }
+
+  if (!topicPickedFromComment) {
+    if (tagPicked) {
+      syncTopicFromTag(select, topicSelect);   // 分類主題直接從選到的標籤同步過去，保證兩邊一致
+      const pickedSlug = topicSelect.selectedOptions[0] ? topicSelect.selectedOptions[0].value : null;
+      if (pickedSlug) {
+        topicNote = `👉 已自動猜測分類主題：${pickedSlug}（分類主題現在是單選，請確認是否正確，不對可自行從下拉選單改選）`;
+      } else {
+        topicNote = '👉 標籤有偵測到，但找不到對應的分類主題，請手動選擇。';
+      }
+    } else {
+      topicNote = '👉 無法自動猜測分類主題，請從下拉選單手動選擇。';
+    }
+  }
+
+  document.getElementById('parseStatus').innerHTML = status.map(s => `• ${s}`).join('<br>') +
+    `<br><br>${topicNote}`;
+
+  showToast('已自動填入 ✓ 請檢查分類主題是否正確');
+}
+
+// init with one solution block
+addSolutionBlock();
+
+// 還原之前存過的啟用碼（同一個瀏覽器才會記得）
+const savedCode = localStorage.getItem('activationCode');
+if (savedCode) document.getElementById('activationCode').value = savedCode;
+</script>
+
+</body>
+</html>
+
+
+
+
+
+選舉文宣投信箱這件事
+剛才了解一下 
+來龍去脈是

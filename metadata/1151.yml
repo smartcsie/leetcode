@@ -1,0 +1,17 @@
+number: 1151
+title: Minimum Swaps to Group All 1's Together
+url: https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/
+solutions:
+- file: Solution_1151.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Fixed Size Sliding Window
+  topics:
+  - fixed-size-sliding-window
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 所有 1 要聚在一起，等於找長度為 ones（1 的總數）的視窗中含 1 最多的那一個；答案是 ones 減去視窗內最多的 1，也就是還要換進來的
+    0 的數量。
+  tricks:
+  - 視窗內 1 的個數

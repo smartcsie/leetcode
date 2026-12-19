@@ -1289,8 +1289,11 @@ function parseAndFill() {
   // 額外支援在 header 註解裡直接寫「技巧：snprintf, next_permutation」，
   // 貼上 AI 回覆時就能自動帶出這題用到的零散技巧，不用手動打字。
   let tricksFromComment = '';
+  let noteFromComment = '';
   if (code) {
     tricksFromComment = extractHeaderField(code, '技巧').trim();
+    // 標頭「筆記：」是一整句說明，放進「筆記」欄位（技巧欄位只放短關鍵字）
+    noteFromComment = extractHeaderField(code, '筆記').trim().replace(/\s+/g, ' ');
   }
 
   // 額外支援在 header 註解裡直接寫「分類主題：xxx-slug」，這樣貼上 AI 回覆
@@ -1324,6 +1327,7 @@ function parseAndFill() {
   block.querySelector('.sol-space').value = simplifyComplexity(space);
   if (code) block.querySelector('.sol-code').value = code;
   if (tricksFromComment) block.querySelector('.sol-tricks').value = tricksFromComment;
+  if (noteFromComment) block.querySelector('.sol-note').value = noteFromComment;
 
   const select = block.querySelector('.sol-tags-select');
   const topicSelect = block.querySelector('.sol-topics-select');

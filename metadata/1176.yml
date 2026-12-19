@@ -1,0 +1,16 @@
+number: 1176
+title: Diet Plan Performance
+url: https://leetcode.com/problems/diet-plan-performance/
+solutions:
+- file: Solution_1176.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Fixed Size Sliding Window
+  topics:
+  - fixed-size-sliding-window
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 固定長度 k 的滑動視窗，每次進一個出一個維護總和，視窗滿 k 天之後才開始計分：總和低於 lower 扣 1 分，高於 upper 加 1 分。
+  tricks:
+  - 視窗總和

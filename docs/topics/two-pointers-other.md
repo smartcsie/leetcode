@@ -1,8 +1,10 @@
 # two-pointers-other
 
-## 🔴 生疏（0）
+## 🔴 生疏（1）
 
-目前沒有標記為生疏的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 408 | [Valid Word Abbreviation](https://leetcode.com/problems/valid-word-abbreviation/) | 🟢 E | Two Pointers Other | [C++](../problems/0408.md) | O(N + M) | O(1) |  |
 
 ## 🟠 再練習（1）
 

@@ -1,10 +1,11 @@
 # array-min-max
 
-## 🔴 生疏（1）
+## 🔴 生疏（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1629 | [Slowest Key](https://leetcode.com/problems/slowest-key/) | 🟢 E | Array Min Max | [C++](../problems/1629.md) | O(N) | O(1) |  |
+| 1708 | [Largest Subarray Length K](https://leetcode.com/problems/largest-subarray-length-k/) | 🟢 E | Array Min Max | [C++](../problems/1708.md) | O(N) | O(K) |  |
 
 ## 🟠 再練習（1）
 
