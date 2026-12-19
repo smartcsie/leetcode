@@ -1,0 +1,20 @@
+number: 469
+title: Convex Polygon
+url: https://leetcode.com/problems/convex-polygon/
+solutions:
+- file: Solution_0469.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Math Geometry
+  topics:
+  - math-geometry
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  official_solution: no-solution
+  tricks:
+  - 沿著多邊形走，每三個連續頂點算一次外積（cross product）判斷轉向；凸多邊形每個轉角都往同一個方向轉（全左轉或全右轉），只要出現相反方向就不是凸的
+  attempts:
+  - date: '2026-12-19'
+    result: 對
+    reason: null
