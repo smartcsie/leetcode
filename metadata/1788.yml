@@ -1,0 +1,17 @@
+number: 1788
+title: Maximize the Beauty of the Garden
+url: https://leetcode.com/problems/maximize-the-beauty-of-the-garden/
+solutions:
+- file: Solution_1788.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Array Prefix Sum
+  topics:
+  - array-prefix-sum
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 花園合法要求至少兩朵、頭尾美麗值相同；固定頭尾是同一個值時，頭尾之間所有「正數」都可以保留、負數全部刪掉；所以對每個值用「第一次出現的位置」配「目前位置」，中間用正數前綴和一次算出，不需要枚舉所有配對。
+  tricks:
+  - 正數前綴和
+  - 記錄每個值第一次出現位置

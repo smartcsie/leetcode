@@ -1,0 +1,18 @@
+number: 422
+title: Valid Word Square
+url: https://leetcode.com/problems/valid-word-square/
+solutions:
+- file: Solution_0422.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - 2d Array
+  topics:
+  - 2d-array
+  time: O(L)
+  space: O(1)
+  familiarity: 生疏
+  note: 第 k 列和第 k 欄要一樣，等於每個 words[i][j] 都要等於 words[j][i]；單字長度不一定相同，所以要先確認 words[j]
+    存在而且夠長，L 是所有字元總數。
+  tricks:
+  - 轉置比對
+  - 邊界檢查

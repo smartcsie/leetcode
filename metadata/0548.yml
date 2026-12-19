@@ -1,0 +1,19 @@
+number: 548
+title: Split Array with Equal Sum
+url: https://leetcode.com/problems/split-array-with-equal-sum/
+solutions:
+- file: Solution_0548.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Array Prefix Sum
+  topics:
+  - array-prefix-sum
+  time: O(N^2)
+  space: O(N)
+  familiarity: 生疏
+  note: 固定中間那一刀 j，左半部枚舉 i 找出「第一段 = 第二段」的和存進集合；右半部枚舉 k，若「第三段 = 第四段」且這個和在集合裡就成功；每個 j
+    枚舉左右各 O(N)，總共 O(N^2)。
+  tricks:
+  - 固定中間切點
+  - 雜湊集合
+  - 前綴和

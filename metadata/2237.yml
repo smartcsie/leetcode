@@ -1,0 +1,17 @@
+number: 2237
+title: Count Positions on Street With Required Brightness
+url: https://leetcode.com/problems/count-positions-on-street-with-required-brightness/
+solutions:
+- file: Solution_2237.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Array Difference Array
+  topics:
+  - array-difference-array
+  time: O(N + M)
+  space: O(N)
+  familiarity: 生疏
+  note: 每盞燈照亮 [pos - range, pos + range]，先把範圍夾在街道 [0, n-1] 之內，再用差分陣列加 1；最後前綴和還原每個位置的亮度，跟需求比較。
+  tricks:
+  - 差分陣列
+  - 範圍夾在 0 到 n-1

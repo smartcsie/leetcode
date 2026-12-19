@@ -1,10 +1,17 @@
 # 2d-array
 
-## 🔴 生疏（1）
+## 🔴 生疏（8）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 311 | [Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/) | 🟡 M | 2d Array | [C++](../problems/0311.md) | O(M × K × N) | O(1) |  |
+| 361 | [Bomb Enemy](https://leetcode.com/problems/bomb-enemy/) | 🟡 M | 2d Array | [C++](../problems/0361.md) | O(M × N) | O(N) |  |
+| 422 | [Valid Word Square](https://leetcode.com/problems/valid-word-square/) | 🟢 E | 2d Array | [C++](../problems/0422.md) | O(L) | O(1) |  |
+| 533 | [Lonely Pixel II](https://leetcode.com/problems/lonely-pixel-ii/) | 🟡 M | 2d Array | [C++](../problems/0533.md) | O(M × N) | O(M × N) |  |
+| 723 | [Candy Crush](https://leetcode.com/problems/candy-crush/) | 🟡 M | 2d Array | [C++](../problems/0723.md) | O((M × N)^2) | O(1) |  |
+| 750 | [Number Of Corner Rectangles](https://leetcode.com/problems/number-of-corner-rectangles/) | 🟡 M | 2d Array | [C++](../problems/0750.md) | O(R^2 × C / 64) | O(R × C / 64) |  |
 | 1428 | [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) | 🟡 M | 2d Array | [C++](../problems/1428.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
+| 2061 | [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) | 🟡 M | 2d Array | [C++](../problems/2061.md) | O(M × N) | O(M × N) |  |
 
 ## 🟠 再練習（3）
 

@@ -1,0 +1,18 @@
+number: 750
+title: Number Of Corner Rectangles
+url: https://leetcode.com/problems/number-of-corner-rectangles/
+solutions:
+- file: Solution_0750.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - 2d Array
+  topics:
+  - 2d-array
+  time: O(R^2 × C / 64)
+  space: O(R × C / 64)
+  familiarity: 生疏
+  note: 任選兩列，兩列都是 1 的欄有 c 個，就能選出 C(c, 2) 個角矩形；用 bitset 的 AND 加 count 一次算出 c，不用逐欄比對（bitset
+    長度依題目限制 200）。
+  tricks:
+  - bitset
+  - 列兩兩配對

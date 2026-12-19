@@ -1,0 +1,17 @@
+number: 370
+title: Range Addition
+url: https://leetcode.com/problems/range-addition/
+solutions:
+- file: Solution_0370.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Array Difference Array
+  topics:
+  - array-difference-array
+  time: O(N + K)
+  space: O(1)
+  familiarity: 生疏
+  note: 區間加值只在差分陣列的頭尾各改一格（頭加、尾端後一格減），全部更新完再做一次前綴和還原；空間只有差分陣列本身（輸出也可以直接當差分陣列用）。
+  tricks:
+  - 差分陣列
+  - 前綴和還原

@@ -1,0 +1,17 @@
+number: 759
+title: Employee Free Time
+url: https://leetcode.com/problems/employee-free-time/
+solutions:
+- file: Solution_0759.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Array Interval
+  topics:
+  - array-interval
+  time: O(N log N)
+  space: O(N)
+  familiarity: 生疏
+  note: 所有員工的工作時段攤平後依開始時間排序，一邊掃描一邊維護目前「最遠的結束時間」；下一個開始時間比它還晚，中間就是所有人的共同空閒時段（有限區間，不含最前面與最後面的無限空閒）。
+  tricks:
+  - 攤平排序
+  - 合併區間找空隙

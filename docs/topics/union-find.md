@@ -1,10 +1,11 @@
 # union-find
 
-## 🔴 生疏（1）
+## 🔴 生疏（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | 🟡 M | Union Find | [C++](../problems/0547.md) | O(N²·α(N)) | O(N) |  |
+| 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H | Union Find | [C++](../problems/2158.md) | O((U + N) × α) | O(U) |  |
 
 ## 🟠 再練習（0）
 

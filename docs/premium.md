@@ -1,15 +1,15 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：78 題　⬜ 未收錄：405 題（其中 🔢 SQL 160 題暫不列出）
-- 🟢 E：已收錄 33 / 共 99
-- 🟡 M：已收錄 44 / 共 286
-- 🔴 H：已收錄 1 / 共 98
+- **Premium 題目總數：** 483 題　✅ 已收錄：103 題　⬜ 未收錄：380 題（其中 🔢 SQL 160 題暫不列出）
+- 🟢 E：已收錄 35 / 共 99
+- 🟡 M：已收錄 62 / 共 286
+- 🔴 H：已收錄 6 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（78）
+## ✅ 已收錄（103）
 
 ### 🔢 Math（8）
 
@@ -38,19 +38,43 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1256 | [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M | 🟣 易忘 | [C++](problems/1256.md) | O(log N) | O(log N) | ❌ 官方沒有解答 |
 
-### 🍱 Array（9）
+### 🍱 Array（33）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 163 | [Missing Ranges](https://leetcode.com/problems/missing-ranges/) | 🟢 E | 🟣 易忘 | [C++](problems/0163.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 243 | [Shortest Word Distance](https://leetcode.com/problems/shortest-word-distance/) | 🟢 E | 🔵 鞏固中 | [C++](problems/0243.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 245 | [Shortest Word Distance III](https://leetcode.com/problems/shortest-word-distance-iii/) | 🟡 M | 🔴 生疏 | [C++](problems/0245.md) | O(N × L) | O(1) |  |
 | 252 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) | 🟢 E | 🔵 鞏固中 | [C++](problems/0252.md) | O(N log N) | O(1) | ✅ 已同步官方解答 |
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | 🟡 M | 🟣 易忘 | [C++](problems/0253.md) | O(N log N) | O(N) | ✅ 已同步官方解答 |
+| 277 | [Find the Celebrity](https://leetcode.com/problems/find-the-celebrity/) | 🟡 M | 🔴 生疏 | [C++](problems/0277.md) | O(N) | O(1) |  |
+| 311 | [Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/) | 🟡 M | 🔴 生疏 | [C++](problems/0311.md) | O(M × K × N) | O(1) |  |
+| 361 | [Bomb Enemy](https://leetcode.com/problems/bomb-enemy/) | 🟡 M | 🔴 生疏 | [C++](problems/0361.md) | O(M × N) | O(N) |  |
+| 370 | [Range Addition](https://leetcode.com/problems/range-addition/) | 🟡 M | 🔴 生疏 | [C++](problems/0370.md) | O(N + K) | O(1) |  |
+| 422 | [Valid Word Square](https://leetcode.com/problems/valid-word-square/) | 🟢 E | 🔴 生疏 | [C++](problems/0422.md) | O(L) | O(1) |  |
 | 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 🔵 鞏固中 | [C++](problems/0531.md) | O(M \* N) | O(M + N) | ✅ 已同步官方解答 |
+| 533 | [Lonely Pixel II](https://leetcode.com/problems/lonely-pixel-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0533.md) | O(M × N) | O(M × N) |  |
+| 548 | [Split Array with Equal Sum](https://leetcode.com/problems/split-array-with-equal-sum/) | 🔴 H | 🔴 生疏 | [C++](problems/0548.md) | O(N^2) | O(N) |  |
+| 723 | [Candy Crush](https://leetcode.com/problems/candy-crush/) | 🟡 M | 🔴 生疏 | [C++](problems/0723.md) | O((M × N)^2) | O(1) |  |
+| 750 | [Number Of Corner Rectangles](https://leetcode.com/problems/number-of-corner-rectangles/) | 🟡 M | 🔴 生疏 | [C++](problems/0750.md) | O(R^2 × C / 64) | O(R × C / 64) |  |
+| 755 | [Pour Water](https://leetcode.com/problems/pour-water/) | 🟡 M | 🔴 生疏 | [C++](problems/0755.md) | O(V × N) | O(1) |  |
+| 759 | [Employee Free Time](https://leetcode.com/problems/employee-free-time/) | 🔴 H | 🔴 生疏 | [C++](problems/0759.md) | O(N log N) | O(N) |  |
 | 1099 | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1099.md) | O(NlogN)<br>O(N^2) | O(1) | ✅ 已同步官方解答 |
 | 1243 | [Array Transformation](https://leetcode.com/problems/array-transformation/) | 🟢 E | 🔴 生疏 | [C++](problems/1243.md) | O(N × V) | O(N) |  |
+| 1272 | [Remove Interval](https://leetcode.com/problems/remove-interval/) | 🟡 M | 🔴 生疏 | [C++](problems/1272.md) | O(N) | O(1) |  |
 | 1428 | [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) | 🟡 M | 🔴 生疏 | [C++](problems/1428.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
 | 1708 | [Largest Subarray Length K](https://leetcode.com/problems/largest-subarray-length-k/) | 🟢 E | 🔴 生疏 | [C++](problems/1708.md) | O(N) | O(K) |  |
+| 1714 | [Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/) | 🔴 H | 🔴 生疏 | [C++](problems/1714.md) | O((N + Q) × √N) | O(N + Q) |  |
+| 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | 🔴 H | 🔴 生疏 | [C++](problems/1788.md) | O(N) | O(N) |  |
+| 1826 | [Faulty Sensor](https://leetcode.com/problems/faulty-sensor/) | 🟢 E | 🔴 生疏 | [C++](problems/1826.md) | O(N) | O(1) |  |
+| 1966 | [Binary Searchable Numbers in an Unsorted Array](https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/) | 🟡 M | 🔴 生疏 | [C++](problems/1966.md) | O(N) | O(N) |  |
+| 2015 | [Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/) | 🟡 M | 🔴 生疏 | [C++](problems/2015.md) | O(N log N) | O(N) |  |
+| 2021 | [Brightest Position on Street](https://leetcode.com/problems/brightest-position-on-street/) | 🟡 M | 🔴 生疏 | [C++](problems/2021.md) | O(N log N) | O(N) |  |
+| 2031 | [Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/) | 🟡 M | 🔴 生疏 | [C++](problems/2031.md) | O(N) | O(N) |  |
+| 2061 | [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) | 🟡 M | 🔴 生疏 | [C++](problems/2061.md) | O(M × N) | O(M × N) |  |
+| 2113 | [Elements in Array After Removing and Replacing Elements](https://leetcode.com/problems/elements-in-array-after-removing-and-replacing-elements/) | 🟡 M | 🔴 生疏 | [C++](problems/2113.md) | O(Q) | O(1) |  |
+| 2219 | [Maximum Sum Score of Array](https://leetcode.com/problems/maximum-sum-score-of-array/) | 🟡 M | 🔴 生疏 | [C++](problems/2219.md) | O(N) | O(1) |  |
+| 2237 | [Count Positions on Street With Required Brightness](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/) | 🟡 M | 🔴 生疏 | [C++](problems/2237.md) | O(N + M) | O(N) |  |
 
 ### 🔍 Binary Search（6）
 
@@ -144,15 +168,21 @@
 | 1644 | [Lowest Common Ancestor of a Binary Tree II](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/1644.md) | O(N) | O(H) |  |
 | 1973 | [Count Nodes Equal to Sum of Descendants](https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/) | 🟡 M | 🔴 生疏 | [C++](problems/1973.md) | O(N) | O(H) |  |
 
+### 🕸️ Graph（1）
+
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H | 🔴 生疏 | [C++](problems/2158.md) | O((U + N) × α) | O(U) |  |
+
 ---
 
-## ⬜ 未收錄（245）
+## ⬜ 未收錄（220）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（25）](#premium-missing-array)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（11）](#premium-missing-greedy)　[🌳 Tree（28）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（11）](#premium-missing-greedy)　[🌳 Tree（28）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
 ### 🔢 Math（10）
@@ -200,37 +230,6 @@
 | --- | --- |
 | [IP to CIDR](https://leetcode.com/problems/ip-to-cidr/) | 🟡 M |
 | [Remove All Ones With Row and Column Flips](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips/) | 🟡 M |
-
-<a id="premium-missing-array"></a>
-### 🍱 Array（25）
-
-| 題目 | 難度 |
-| --- | --- |
-| [Valid Word Square](https://leetcode.com/problems/valid-word-square/) | 🟢 E |
-| [Faulty Sensor](https://leetcode.com/problems/faulty-sensor/) | 🟢 E |
-| [Shortest Word Distance III](https://leetcode.com/problems/shortest-word-distance-iii/) | 🟡 M |
-| [Find the Celebrity](https://leetcode.com/problems/find-the-celebrity/) | 🟡 M |
-| [Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/) | 🟡 M |
-| [Bomb Enemy](https://leetcode.com/problems/bomb-enemy/) | 🟡 M |
-| [Range Addition](https://leetcode.com/problems/range-addition/) | 🟡 M |
-| [Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/) | 🟡 M |
-| [Lonely Pixel II](https://leetcode.com/problems/lonely-pixel-ii/) | 🟡 M |
-| [Candy Crush](https://leetcode.com/problems/candy-crush/) | 🟡 M |
-| [Number Of Corner Rectangles](https://leetcode.com/problems/number-of-corner-rectangles/) | 🟡 M |
-| [Pour Water](https://leetcode.com/problems/pour-water/) | 🟡 M |
-| [Remove Interval](https://leetcode.com/problems/remove-interval/) | 🟡 M |
-| [Brightest Position on Street](https://leetcode.com/problems/brightest-position-on-street/) | 🟡 M |
-| [Binary Searchable Numbers in an Unsorted Array](https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/) | 🟡 M |
-| [Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/) | 🟡 M |
-| [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) | 🟡 M |
-| [Elements in Array After Removing and Replacing Elements](https://leetcode.com/problems/elements-in-array-after-removing-and-replacing-elements/) | 🟡 M |
-| [Maximum Sum Score of Array](https://leetcode.com/problems/maximum-sum-score-of-array/) | 🟡 M |
-| [Count Positions on Street With Required Brightness](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/) | 🟡 M |
-| [Split Array with Equal Sum](https://leetcode.com/problems/split-array-with-equal-sum/) | 🔴 H |
-| [Employee Free Time](https://leetcode.com/problems/employee-free-time/) | 🔴 H |
-| [Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/) | 🔴 H |
-| [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | 🔴 H |
-| [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H |
 
 <a id="premium-missing-binary-search"></a>
 ### 🔍 Binary Search（12）

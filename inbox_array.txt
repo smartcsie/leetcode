@@ -1,0 +1,878 @@
+########## Array（25 題；1243、1708 已在第 1 批匯入）##########
+用法：python3 tools/import_inbox.py inbox_array.txt --dry-run   （先檢查）
+      python3 tools/import_inbox.py inbox_array.txt             （真的匯入）
+
+
+### 422
+```cpp
+/**
+ * 題目：422. Valid Word Square
+ * 連結：[422. Valid Word Square](https://leetcode.com/problems/valid-word-square/)
+ * 難度：Easy
+ * 時間複雜度：O(L)
+ * 空間複雜度：O(1)
+ * 分類主題：2d-array
+ * 技巧：轉置比對, 邊界檢查
+ * 筆記：第 k 列和第 k 欄要一樣，等於每個 words[i][j] 都要等於 words[j][i]；單字長度不一定相同，所以要先確認 words[j] 存在而且夠長，L 是所有字元總數。
+ */
+class Solution {
+public:
+    bool validWordSquare(vector<string>& words) {
+        int n = words.size();
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < (int)words[i].size(); j++) {
+                // words[i][j] 的對稱位置是 words[j][i]：第 j 個字串要存在，而且長度要夠到 i
+                if (j >= n || i >= (int)words[j].size() || words[i][j] != words[j][i]) return false;
+            }
+        }
+        return true;
+    }
+};
+```
+
+### 1826
+```cpp
+/**
+ * 題目：1826. Faulty Sensor
+ * 連結：[1826. Faulty Sensor](https://leetcode.com/problems/faulty-sensor/)
+ * 難度：Easy
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：array-linear-scan
+ * 技巧：找第一個不同, 位移比對
+ * 筆記：壞掉的感測器會少一筆、後面整串往左位移；找到第一個不同的位置 i 之後，檢查「sensor1 從 i 起是否等於 sensor2 往左位移一格」以及相反方向；只有一個成立就是它壞了，兩個都成立（無法判斷）回傳 -1。
+ */
+class Solution {
+public:
+    int badSensor(vector<int>& sensor1, vector<int>& sensor2) {
+        int n = sensor1.size();
+        int i = 0;
+        while (i < n && sensor1[i] == sensor2[i]) i++;       // 第一個不同的位置，之前兩個感測器一致
+        bool firstBad = true, secondBad = true;               // 各自「有可能是壞掉的那個」
+        for (int j = i; j + 1 < n; j++) {
+            if (sensor1[j] != sensor2[j + 1]) firstBad = false;    // sensor1 掉了一筆：它會等於 sensor2 往左一格
+            if (sensor2[j] != sensor1[j + 1]) secondBad = false;   // sensor2 掉了一筆：反過來
+        }
+        if (firstBad == secondBad) return -1;                 // 都可能（無法判斷），或完全一樣（沒有壞的）
+        return firstBad ? 1 : 2;
+    }
+};
+```
+
+### 245
+```cpp
+/**
+ * 題目：245. Shortest Word Distance III
+ * 連結：[245. Shortest Word Distance III](https://leetcode.com/problems/shortest-word-distance-iii/)
+ * 難度：Medium
+ * 時間複雜度：O(N × L)
+ * 空間複雜度：O(1)
+ * 分類主題：array-linear-scan
+ * 技巧：記錄最近出現位置
+ * 筆記：一次掃描記錄兩個單字最近出現的位置；word1 與 word2 相同時，改成計算「相鄰兩次出現」的距離，所以要先更新距離、再更新位置；L 是單字比對的長度。
+ */
+class Solution {
+public:
+    int shortestWordDistance(vector<string>& wordsDict, string word1, string word2) {
+        int ans = INT_MAX;
+        int idx1 = -1, idx2 = -1;                      // word1、word2 最近一次出現的位置
+        bool same = (word1 == word2);
+        for (int i = 0; i < (int)wordsDict.size(); i++) {
+            if (wordsDict[i] == word1) {
+                if (same) {
+                    if (idx1 != -1) ans = min(ans, i - idx1);   // 同一個單字：跟上一次出現的位置比
+                } else if (idx2 != -1) {
+                    ans = min(ans, i - idx2);
+                }
+                idx1 = i;
+            } else if (wordsDict[i] == word2) {        // 只有 word1 != word2 才會走到這裡
+                if (idx1 != -1) ans = min(ans, i - idx1);
+                idx2 = i;
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 277
+```cpp
+/**
+ * 題目：277. Find the Celebrity
+ * 連結：[277. Find the Celebrity](https://leetcode.com/problems/find-the-celebrity/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：array-linear-scan
+ * 技巧：候選人淘汰, 兩輪驗證
+ * 筆記：先用一輪淘汰出唯一的候選人：cand 認識 i，cand 就不可能是名人，換成 i；再用一輪驗證候選人不認識任何人、而且所有人都認識他；呼叫 knows 最多 3N 次。
+ */
+class Solution : public Relation {
+public:
+    int findCelebrity(int n) {
+        int cand = 0;
+        for (int i = 1; i < n; i++) {
+            if (knows(cand, i)) cand = i;              // cand 認識 i：cand 不是名人；而 i 可能是（cand 不認識的人才可能被排除）
+        }
+        for (int i = 0; i < n; i++) {
+            if (i == cand) continue;
+            // 名人不能認識任何人，而且所有人都要認識名人
+            if (knows(cand, i) || !knows(i, cand)) return -1;
+        }
+        return cand;
+    }
+};
+```
+
+### 311
+```cpp
+/**
+ * 題目：311. Sparse Matrix Multiplication
+ * 連結：[311. Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/)
+ * 難度：Medium
+ * 時間複雜度：O(M × K × N)
+ * 空間複雜度：O(1)
+ * 分類主題：2d-array
+ * 技巧：跳過零元素
+ * 筆記：改成 i-k-j 的順序，遇到 mat1[i][k] 是 0 就整行跳過，稀疏矩陣時會省下大量乘法；最壞情況仍是 O(M × K × N)，空間只有輸出矩陣。
+ */
+class Solution {
+public:
+    vector<vector<int>> multiply(vector<vector<int>>& mat1, vector<vector<int>>& mat2) {
+        int m = mat1.size(), k = mat1[0].size(), n = mat2[0].size();
+        vector<vector<int>> ans(m, vector<int>(n, 0));
+        for (int i = 0; i < m; i++) {
+            for (int t = 0; t < k; t++) {
+                if (mat1[i][t] == 0) continue;         // 0 乘任何數都是 0，整個 j 迴圈可以跳過
+                for (int j = 0; j < n; j++) {
+                    ans[i][j] += mat1[i][t] * mat2[t][j];
+                }
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 361
+```cpp
+/**
+ * 題目：361. Bomb Enemy
+ * 連結：[361. Bomb Enemy](https://leetcode.com/problems/bomb-enemy/)
+ * 難度：Medium
+ * 時間複雜度：O(M × N)
+ * 空間複雜度：O(N)
+ * 分類主題：2d-array
+ * 技巧：遇牆才重算, 列與欄的敵人數快取
+ * 筆記：每一段「牆與牆之間」的敵人數只要算一次：列的敵人數在列首或左邊是牆時重算，欄的敵人數在欄首或上方是牆時重算；每格只是把兩個快取值相加，所以整體是 O(M × N)。
+ */
+class Solution {
+public:
+    int maxKilledEnemies(vector<vector<char>>& grid) {
+        int m = grid.size(), n = grid[0].size();
+        int ans = 0;
+        int rowHits = 0;                               // 目前這一段（兩面牆之間）的列上有幾個敵人
+        vector<int> colHits(n, 0);                     // 每一欄目前這一段的欄上有幾個敵人
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                if (j == 0 || grid[i][j - 1] == 'W') { // 新的一段列：從這裡往右數到牆為止
+                    rowHits = 0;
+                    for (int k = j; k < n && grid[i][k] != 'W'; k++) rowHits += (grid[i][k] == 'E');
+                }
+                if (i == 0 || grid[i - 1][j] == 'W') { // 新的一段欄：從這裡往下數到牆為止
+                    colHits[j] = 0;
+                    for (int k = i; k < m && grid[k][j] != 'W'; k++) colHits[j] += (grid[k][j] == 'E');
+                }
+                if (grid[i][j] == '0') ans = max(ans, rowHits + colHits[j]);   // 炸彈只能放在空地
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 370
+```cpp
+/**
+ * 題目：370. Range Addition
+ * 連結：[370. Range Addition](https://leetcode.com/problems/range-addition/)
+ * 難度：Medium
+ * 時間複雜度：O(N + K)
+ * 空間複雜度：O(1)
+ * 分類主題：array-difference-array
+ * 技巧：差分陣列, 前綴和還原
+ * 筆記：區間加值只在差分陣列的頭尾各改一格（頭加、尾端後一格減），全部更新完再做一次前綴和還原；空間只有差分陣列本身（輸出也可以直接當差分陣列用）。
+ */
+class Solution {
+public:
+    vector<int> getModifiedArray(int length, vector<vector<int>>& updates) {
+        vector<int> diff(length + 1, 0);               // 多一格，讓 endIdx + 1 不會越界
+        for (const vector<int>& u : updates) {
+            diff[u[0]] += u[2];                        // 從 startIdx 開始全部加 inc
+            diff[u[1] + 1] -= u[2];                    // 從 endIdx 的下一格開始取消
+        }
+        vector<int> ans(length);
+        int running = 0;
+        for (int i = 0; i < length; i++) {
+            running += diff[i];                        // 前綴和還原出真正的值
+            ans[i] = running;
+        }
+        return ans;
+    }
+};
+```
+
+### 2031
+```cpp
+/**
+ * 題目：2031. Count Subarrays With More Ones Than Zeros
+ * 連結：[2031. Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：array-prefix-sum
+ * 技巧：前綴和 +1/-1, 維護比目前小的個數
+ * 筆記：1 當 +1、0 當 -1，子陣列 1 比 0 多等於前綴和變大；前綴和每次只會 +1 或 -1，所以「比目前前綴和小的歷史前綴和個數」可以 O(1) 增減維護，不需要巢狀迴圈或樹狀陣列。
+ */
+class Solution {
+public:
+    int subarraysWithMoreZerosThanOnes(vector<int>& nums) {
+        const int MOD = 1000000007;
+        int n = nums.size();
+        vector<int> cnt(2 * n + 2, 0);                 // cnt[p] = 前綴和等於 p（平移 n 避免負數）出現過幾次
+        int p = n;                                     // 目前前綴和（平移後），空前綴的值是 0
+        cnt[p] = 1;
+        long long less = 0;                            // 歷史前綴和裡，嚴格小於目前前綴和的個數
+        long long ans = 0;
+        for (int x : nums) {
+            if (x == 1) {
+                less += cnt[p];                        // 前綴和 +1：原本「等於 p」的那些現在也變成「小於」
+                p++;
+            } else {
+                p--;                                   // 前綴和 -1：原本「等於新 p」的那些不再是「小於」
+                less -= cnt[p];
+            }
+            ans = (ans + less) % MOD;                  // 以目前位置結尾、1 比 0 多的子陣列個數
+            cnt[p]++;
+        }
+        return ans;
+    }
+};
+```
+
+### 533
+```cpp
+/**
+ * 題目：533. Lonely Pixel II
+ * 連結：[533. Lonely Pixel II](https://leetcode.com/problems/lonely-pixel-ii/)
+ * 難度：Medium
+ * 時間複雜度：O(M × N)
+ * 空間複雜度：O(M × N)
+ * 分類主題：2d-array
+ * 技巧：列樣式計數, 欄黑點計數
+ * 筆記：某個黑點成立的條件是「所在列與欄的黑點數都是 target，而且該欄所有黑點所在的列內容完全相同」；等價於：這一列黑點數是 target，且完全相同的列剛好有 target 個，再數這一列中黑點數為 target 的欄。
+ */
+class Solution {
+public:
+    int findBlackPixel(vector<vector<char>>& picture, int target) {
+        int m = picture.size(), n = picture[0].size();
+        vector<int> rowCount(m, 0), colCount(n, 0);
+        unordered_map<string, int> pattern;            // 黑點數剛好是 target 的列，每種內容出現幾次
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                if (picture[i][j] == 'B') {
+                    rowCount[i]++;
+                    colCount[j]++;
+                }
+            }
+            if (rowCount[i] == target) pattern[string(picture[i].begin(), picture[i].end())]++;
+        }
+        int ans = 0;
+        for (int i = 0; i < m; i++) {
+            if (rowCount[i] != target) continue;
+            // 完全相同的列剛好有 target 個：欄上的 target 個黑點就一定都落在這些相同的列
+            if (pattern[string(picture[i].begin(), picture[i].end())] != target) continue;
+            for (int j = 0; j < n; j++) {
+                if (picture[i][j] == 'B' && colCount[j] == target) ans++;
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 723
+```cpp
+/**
+ * 題目：723. Candy Crush
+ * 連結：[723. Candy Crush](https://leetcode.com/problems/candy-crush/)
+ * 難度：Medium
+ * 時間複雜度：O((M × N)^2)
+ * 空間複雜度：O(1)
+ * 分類主題：2d-array
+ * 技巧：負數標記, 重力下落, 重複到穩定
+ * 筆記：每一輪先把橫向、直向連續三個以上的糖果標成負數（用 abs 判斷，避免標記互相干擾），再依欄由下往上把正數擠到底部、剩下補 0；直到某一輪沒有任何標記為止，原地完成不需要額外矩陣。
+ */
+class Solution {
+public:
+    vector<vector<int>> candyCrush(vector<vector<int>>& board) {
+        int m = board.size(), n = board[0].size();
+        bool changed = true;
+        while (changed) {
+            changed = false;
+            // 標記橫向連續三個（用 abs：前面已經被標成負數的格子仍然可以參與別的連線）
+            for (int i = 0; i < m; i++) {
+                for (int j = 0; j + 2 < n; j++) {
+                    int v = abs(board[i][j]);
+                    if (v != 0 && v == abs(board[i][j + 1]) && v == abs(board[i][j + 2])) {
+                        board[i][j] = board[i][j + 1] = board[i][j + 2] = -v;
+                        changed = true;
+                    }
+                }
+            }
+            // 標記直向連續三個
+            for (int j = 0; j < n; j++) {
+                for (int i = 0; i + 2 < m; i++) {
+                    int v = abs(board[i][j]);
+                    if (v != 0 && v == abs(board[i + 1][j]) && v == abs(board[i + 2][j])) {
+                        board[i][j] = board[i + 1][j] = board[i + 2][j] = -v;
+                        changed = true;
+                    }
+                }
+            }
+            if (!changed) break;                       // 這一輪沒有任何可消除的：盤面已穩定，不再下落
+            // 重力：每一欄由下往上，把還沒被消除的（正數）依序擠到最底下，剩下的位置補 0
+            for (int j = 0; j < n; j++) {
+                int write = m - 1;
+                for (int i = m - 1; i >= 0; i--) {
+                    if (board[i][j] > 0) board[write--][j] = board[i][j];
+                }
+                while (write >= 0) board[write--][j] = 0;
+            }
+        }
+        return board;
+    }
+};
+```
+
+### 750
+```cpp
+/**
+ * 題目：750. Number Of Corner Rectangles
+ * 連結：[750. Number Of Corner Rectangles](https://leetcode.com/problems/number-of-corner-rectangles/)
+ * 難度：Medium
+ * 時間複雜度：O(R^2 × C / 64)
+ * 空間複雜度：O(R × C / 64)
+ * 分類主題：2d-array
+ * 技巧：bitset, 列兩兩配對
+ * 筆記：任選兩列，兩列都是 1 的欄有 c 個，就能選出 C(c, 2) 個角矩形；用 bitset 的 AND 加 count 一次算出 c，不用逐欄比對（bitset 長度依題目限制 200）。
+ */
+class Solution {
+public:
+    int countCornerRectangles(vector<vector<int>>& grid) {
+        int m = grid.size(), n = grid[0].size();
+        vector<bitset<200>> rows(m);                   // 每一列壓成一個 bitset（題目限制欄數 <= 200）
+        for (int i = 0; i < m; i++)
+            for (int j = 0; j < n; j++)
+                if (grid[i][j]) rows[i].set(j);
+        int ans = 0;
+        for (int i = 0; i < m; i++) {
+            for (int k = i + 1; k < m; k++) {
+                int c = (rows[i] & rows[k]).count();   // 兩列同時是 1 的欄數
+                ans += c * (c - 1) / 2;                // 任選其中兩欄，就是一個角矩形
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 755
+```cpp
+/**
+ * 題目：755. Pour Water
+ * 連結：[755. Pour Water](https://leetcode.com/problems/pour-water/)
+ * 難度：Medium
+ * 時間複雜度：O(V × N)
+ * 空間複雜度：O(1)
+ * 分類主題：array-linear-scan
+ * 技巧：模擬每滴水, 先左後右
+ * 筆記：每一滴水先往左找：只要旁邊不比目前高就能繼續流，記錄「最低且最靠近 k」的位置（嚴格更低才更新，所以同高度保留較近的）；左邊沒有比 k 更低的才往右找，兩邊都沒有就停在 k。
+ */
+class Solution {
+public:
+    vector<int> pourWater(vector<int>& heights, int volume, int k) {
+        int n = heights.size();
+        while (volume--) {
+            int best = k;                              // 這滴水最後停的位置
+            // 往左：只能流向「不比目前這格高」的位置
+            for (int i = k - 1; i >= 0 && heights[i] <= heights[i + 1]; i--) {
+                if (heights[i] < heights[best]) best = i;   // 嚴格更低才換，同高度保持較靠近 k 的
+            }
+            if (best != k) {                           // 左邊找得到更低的位置，優先往左
+                heights[best]++;
+                continue;
+            }
+            // 往右：同樣的規則
+            for (int i = k + 1; i < n && heights[i] <= heights[i - 1]; i++) {
+                if (heights[i] < heights[best]) best = i;
+            }
+            heights[best]++;                           // 右邊也沒有更低的位置時，best 還是 k：水停在原地
+        }
+        return heights;
+    }
+};
+```
+
+### 1272
+```cpp
+/**
+ * 題目：1272. Remove Interval
+ * 連結：[1272. Remove Interval](https://leetcode.com/problems/remove-interval/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：array-interval
+ * 技巧：區間切割, 一次掃描
+ * 筆記：每個區間跟要移除的 [a, b) 比較：完全不重疊就整個保留；有重疊時，區間左邊超出 a 的部分 [l, a) 要留、右邊超出 b 的部分 [b, r) 要留；因為輸入已排序且不重疊，輸出也會自然保持排序。
+ */
+class Solution {
+public:
+    vector<vector<int>> removeInterval(vector<vector<int>>& intervals, vector<int>& toBeRemoved) {
+        int a = toBeRemoved[0], b = toBeRemoved[1];
+        vector<vector<int>> ans;
+        for (const vector<int>& it : intervals) {
+            int l = it[0], r = it[1];
+            if (r <= a || l >= b) {                    // 完全在要移除區間的左邊或右邊（半開區間，相接不算重疊）
+                ans.push_back({l, r});
+            } else {
+                if (l < a) ans.push_back({l, a});      // 左邊被留下來的部分
+                if (r > b) ans.push_back({b, r});      // 右邊被留下來的部分
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 2021
+```cpp
+/**
+ * 題目：2021. Brightest Position on Street
+ * 連結：[2021. Brightest Position on Street](https://leetcode.com/problems/brightest-position-on-street/)
+ * 難度：Medium
+ * 時間複雜度：O(N log N)
+ * 空間複雜度：O(N)
+ * 分類主題：array-difference-array
+ * 技巧：掃描線, 事件排序
+ * 筆記：每盞燈照亮 [pos - range, pos + range]，用事件表示「從左端點開始 +1、右端點之後 -1」，按位置由小到大掃描；只在亮度嚴格變大時更新答案，所以平手時自然留下最小的位置。
+ */
+class Solution {
+public:
+    int brightestPosition(vector<vector<int>>& lights) {
+        map<int, int> events;                          // 位置 -> 亮度變化量，map 自動由小到大排序
+        for (const vector<int>& l : lights) {
+            events[l[0] - l[1]]++;                     // 照亮範圍的左端
+            events[l[0] + l[1] + 1]--;                 // 右端的下一個位置開始不亮
+        }
+        int cur = 0, bestBrightness = INT_MIN, bestPos = 0;
+        for (const auto& [pos, delta] : events) {
+            cur += delta;
+            if (cur > bestBrightness) {                // 嚴格大於：平手時保留位置較小的
+                bestBrightness = cur;
+                bestPos = pos;
+            }
+        }
+        return bestPos;
+    }
+};
+```
+
+### 1966
+```cpp
+/**
+ * 題目：1966. Binary Searchable Numbers in an Unsorted Array
+ * 連結：[1966. Binary Searchable Numbers in an Unsorted Array](https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：array-min-max
+ * 技巧：左邊最大值, 右邊最小值
+ * 筆記：不管 pivot 怎麼選都一定找得到某個數 x，必須「左邊全部比 x 小、右邊全部比 x 大」；用左邊的最大值和右邊的最小值夾住 x 即可判斷（數值互不相同）。
+ */
+class Solution {
+public:
+    int binarySearchableNumbers(vector<int>& nums) {
+        int n = nums.size();
+        vector<int> rightMin(n + 1, INT_MAX);          // rightMin[i] = nums[i..n-1] 的最小值
+        for (int i = n - 1; i >= 0; i--) rightMin[i] = min(rightMin[i + 1], nums[i]);
+        int leftMax = INT_MIN;                         // nums[0..i-1] 的最大值
+        int ans = 0;
+        for (int i = 0; i < n; i++) {
+            if (leftMax < nums[i] && nums[i] < rightMin[i + 1]) ans++;   // 左邊都比它小、右邊都比它大
+            leftMax = max(leftMax, nums[i]);
+        }
+        return ans;
+    }
+};
+```
+
+### 2015
+```cpp
+/**
+ * 題目：2015. Average Height of Buildings in Each Segment
+ * 連結：[2015. Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/)
+ * 難度：Medium
+ * 時間複雜度：O(N log N)
+ * 空間複雜度：O(N)
+ * 分類主題：array-difference-array
+ * 技巧：掃描線, 合併相鄰相同平均值
+ * 筆記：用事件記錄每個位置「高度總和與棟數」的變化，依序掃描；兩個事件之間若有建築，平均高度是 總和 除以 棟數（整數除法）；和前一段相接而且平均值相同就合併，中間有空隙（沒有建築）則不合併。
+ */
+class Solution {
+public:
+    vector<vector<int>> averageHeightOfBuildings(vector<vector<int>>& buildings) {
+        map<int, pair<long long, int>> events;         // 位置 -> {高度總和變化, 棟數變化}
+        for (const vector<int>& b : buildings) {
+            events[b[0]].first += b[2];                // 建築開始：加入高度與棟數
+            events[b[0]].second += 1;
+            events[b[1]].first -= b[2];                // 建築結束：移除
+            events[b[1]].second -= 1;
+        }
+        vector<vector<int>> ans;
+        long long sum = 0;                             // 目前涵蓋這段路的建築高度總和
+        int cnt = 0, prev = 0;                         // 目前棟數、上一個事件位置
+        for (const auto& [pos, delta] : events) {
+            if (cnt > 0) {                             // prev 到 pos 之間有建築
+                int avg = (int)(sum / cnt);
+                if (!ans.empty() && ans.back()[1] == prev && ans.back()[2] == avg) {
+                    ans.back()[1] = pos;               // 與前一段相接且平均相同：延長前一段
+                } else {
+                    ans.push_back({prev, pos, avg});
+                }
+            }
+            sum += delta.first;                        // 處理這個位置的事件，影響的是「下一段」
+            cnt += delta.second;
+            prev = pos;
+        }
+        return ans;
+    }
+};
+```
+
+### 2061
+```cpp
+/**
+ * 題目：2061. Number of Spaces Cleaning Robot Cleaned
+ * 連結：[2061. Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/)
+ * 難度：Medium
+ * 時間複雜度：O(M × N)
+ * 空間複雜度：O(M × N)
+ * 分類主題：2d-array
+ * 技巧：模擬, 狀態（格子加方向）去重
+ * 筆記：機器人一直往前走，撞到牆或障礙就順時針轉 90 度；當「同一格、同一方向」第二次出現時，之後的路徑會完全重複，就可以停止；狀態總數最多 4 × M × N，所以一定會停。
+ */
+class Solution {
+public:
+    int numberOfCleanSpaces(vector<vector<int>>& room) {
+        int m = room.size(), n = room[0].size();
+        vector<vector<array<bool, 4>>> seen(m, vector<array<bool, 4>>(n));   // seen[r][c][d]：站在 (r, c) 面向 d 是否出現過
+        vector<vector<bool>> cleaned(m, vector<bool>(n, false));
+        const int dr[4] = {0, 1, 0, -1};               // 方向順序是順時針：右、下、左、上
+        const int dc[4] = {1, 0, -1, 0};
+        int r = 0, c = 0, d = 0, ans = 0;              // 一開始在左上角、面向右（題目保證起點是空格）
+        while (!seen[r][c][d]) {
+            seen[r][c][d] = true;
+            if (!cleaned[r][c]) {                      // 第一次經過這格才算清掃
+                cleaned[r][c] = true;
+                ans++;
+            }
+            int nr = r + dr[d], nc = c + dc[d];
+            if (nr >= 0 && nr < m && nc >= 0 && nc < n && room[nr][nc] == 0) {
+                r = nr;                                // 前面是空格：前進一步
+                c = nc;
+            } else {
+                d = (d + 1) % 4;                       // 撞牆或障礙：順時針轉 90 度，位置不變
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 2113
+```cpp
+/**
+ * 題目：2113. Elements in Array After Removing and Replacing Elements
+ * 連結：[2113. Elements in Array After Removing and Replacing Elements](https://leetcode.com/problems/elements-in-array-after-removing-and-replacing-elements/)
+ * 難度：Medium
+ * 時間複雜度：O(Q)
+ * 空間複雜度：O(1)
+ * 分類主題：array
+ * 技巧：週期取模, 分段判斷
+ * 筆記：整個過程每 2n 分鐘一個週期；t 小於 n 時是移除階段，剩下 nums[t..n-1]，長度是 n - t；t 大於等於 n 時是補回階段，目前陣列是 nums[0..t-n-1]，長度是 t - n；索引超出長度就是 -1。
+ */
+class Solution {
+public:
+    vector<int> elementInNums(vector<int>& nums, vector<vector<int>>& queries) {
+        int n = nums.size();
+        vector<int> ans;
+        ans.reserve(queries.size());
+        for (const vector<int>& q : queries) {
+            int t = q[0] % (2 * n), idx = q[1];        // 週期是 2n：n 分鐘清空 + n 分鐘補回
+            if (t < n) {
+                // 移除階段：最左邊已經被移除 t 個，剩下 nums[t..n-1]
+                ans.push_back(idx < n - t ? nums[t + idx] : -1);
+            } else {
+                // 補回階段：已經補回 t - n 個，陣列是 nums[0..t-n-1]
+                ans.push_back(idx < t - n ? nums[idx] : -1);
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 2219
+```cpp
+/**
+ * 題目：2219. Maximum Sum Score of Array
+ * 連結：[2219. Maximum Sum Score of Array](https://leetcode.com/problems/maximum-sum-score-of-array/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：array-prefix-sum
+ * 技巧：前綴和, 後綴和用總和相減
+ * 筆記：第 i 個位置的分數是 max(前 i+1 個的和, 後 n-i 個的和)；後綴和不用另外開陣列，用 總和 - 前綴和 + nums[i] 即可；數值會超過 int，全部用 long long。
+ */
+class Solution {
+public:
+    long long maximumSumScore(vector<int>& nums) {
+        long long total = accumulate(nums.begin(), nums.end(), 0LL);
+        long long prefix = 0;                          // nums[0..i] 的和
+        long long ans = LLONG_MIN;                     // 分數可能是負的，不能從 0 開始
+        for (int x : nums) {
+            prefix += x;
+            long long suffix = total - prefix + x;     // nums[i..n-1] 的和（含 nums[i]）
+            ans = max(ans, max(prefix, suffix));
+        }
+        return ans;
+    }
+};
+```
+
+### 2237
+```cpp
+/**
+ * 題目：2237. Count Positions on Street With Required Brightness
+ * 連結：[2237. Count Positions on Street With Required Brightness](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/)
+ * 難度：Medium
+ * 時間複雜度：O(N + M)
+ * 空間複雜度：O(N)
+ * 分類主題：array-difference-array
+ * 技巧：差分陣列, 範圍夾在 0 到 n-1
+ * 筆記：每盞燈照亮 [pos - range, pos + range]，先把範圍夾在街道 [0, n-1] 之內，再用差分陣列加 1；最後前綴和還原每個位置的亮度，跟需求比較。
+ */
+class Solution {
+public:
+    int meetRequirement(int n, vector<vector<int>>& lights, vector<int>& requirement) {
+        vector<int> diff(n + 1, 0);                    // 多一格避免 hi + 1 越界
+        for (const vector<int>& l : lights) {
+            int lo = max(0, l[0] - l[1]);              // 照亮範圍不能超出街道
+            int hi = min(n - 1, l[0] + l[1]);
+            diff[lo]++;
+            diff[hi + 1]--;
+        }
+        int ans = 0, brightness = 0;
+        for (int i = 0; i < n; i++) {
+            brightness += diff[i];                     // 前綴和 = 這個位置被幾盞燈照亮
+            if (brightness >= requirement[i]) ans++;
+        }
+        return ans;
+    }
+};
+```
+
+### 548
+```cpp
+/**
+ * 題目：548. Split Array with Equal Sum
+ * 連結：[548. Split Array with Equal Sum](https://leetcode.com/problems/split-array-with-equal-sum/)
+ * 難度：Hard
+ * 時間複雜度：O(N^2)
+ * 空間複雜度：O(N)
+ * 分類主題：array-prefix-sum
+ * 技巧：固定中間切點, 雜湊集合, 前綴和
+ * 筆記：固定中間那一刀 j，左半部枚舉 i 找出「第一段 = 第二段」的和存進集合；右半部枚舉 k，若「第三段 = 第四段」且這個和在集合裡就成功；每個 j 枚舉左右各 O(N)，總共 O(N^2)。
+ */
+class Solution {
+public:
+    bool splitArray(vector<int>& nums) {
+        int n = nums.size();
+        if (n < 7) return false;                       // 三個切點加上四段（每段至少一個元素）至少要 7 個元素
+        vector<long long> pre(n + 1, 0);               // pre[i] = nums[0..i-1] 的和
+        for (int i = 0; i < n; i++) pre[i + 1] = pre[i] + nums[i];
+        auto rangeSum = [&](int l, int r) { return pre[r + 1] - pre[l]; };   // nums[l..r] 的和（含兩端）
+        for (int j = 3; j <= n - 4; j++) {             // 中間的切點，左右都至少要留得出兩個切點
+            unordered_set<long long> seen;             // 左半部（i）能湊出的「相等的和」
+            for (int i = 1; i <= j - 2; i++) {
+                if (rangeSum(0, i - 1) == rangeSum(i + 1, j - 1)) seen.insert(rangeSum(0, i - 1));
+            }
+            for (int k = j + 2; k <= n - 2; k++) {
+                // 右半部「第三段 = 第四段」，而且這個和左半部也湊得出來
+                if (rangeSum(j + 1, k - 1) == rangeSum(k + 1, n - 1) && seen.count(rangeSum(j + 1, k - 1))) return true;
+            }
+        }
+        return false;
+    }
+};
+```
+
+### 759
+```cpp
+/**
+ * 題目：759. Employee Free Time
+ * 連結：[759. Employee Free Time](https://leetcode.com/problems/employee-free-time/)
+ * 難度：Hard
+ * 時間複雜度：O(N log N)
+ * 空間複雜度：O(N)
+ * 分類主題：array-interval
+ * 技巧：攤平排序, 合併區間找空隙
+ * 筆記：所有員工的工作時段攤平後依開始時間排序，一邊掃描一邊維護目前「最遠的結束時間」；下一個開始時間比它還晚，中間就是所有人的共同空閒時段（有限區間，不含最前面與最後面的無限空閒）。
+ */
+class Solution {
+public:
+    vector<Interval> employeeFreeTime(vector<vector<Interval>> schedule) {
+        vector<Interval> all;
+        for (const auto& employee : schedule)
+            for (const Interval& iv : employee) all.push_back(iv);   // 不管是誰的時段，攤平成一個清單
+        sort(all.begin(), all.end(), [](const Interval& a, const Interval& b) { return a.start < b.start; });
+        vector<Interval> ans;
+        int reach = all[0].end;                        // 目前已經被「有人在工作」覆蓋到的最遠時間
+        for (size_t i = 1; i < all.size(); i++) {
+            if (all[i].start > reach) ans.push_back(Interval(reach, all[i].start));   // 出現空隙：所有人都有空
+            reach = max(reach, all[i].end);
+        }
+        return ans;
+    }
+};
+```
+
+### 1714
+```cpp
+/**
+ * 題目：1714. Sum Of Special Evenly-Spaced Elements In Array
+ * 連結：[1714. Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/)
+ * 難度：Hard
+ * 時間複雜度：O((N + Q) × √N)
+ * 空間複雜度：O(N + Q)
+ * 分類主題：array
+ * 技巧：根號分塊, 離線查詢, 隔 y 格的後綴和
+ * 筆記：y 大於 √N 時，每次查詢最多只走 N / y 步，直接硬算；y 小時把同一個 y 的查詢集中，一次 O(N) 預先算出 dp[i] = nums[i] + dp[i+y]，每個查詢直接查表；兩種情況加起來都是 O(√N) 攤平。
+ */
+class Solution {
+public:
+    vector<int> solve(vector<int>& nums, vector<vector<int>>& queries) {
+        const int MOD = 1000000007;
+        int n = nums.size(), q = queries.size();
+        int B = max(1, (int)sqrt((double)n));          // 門檻：y 大於 B 直接暴力，y 小於等於 B 用預處理
+        vector<int> ans(q);
+        vector<vector<pair<int, int>>> small(B + 1);   // small[y] = {x, 查詢編號}
+        for (int idx = 0; idx < q; idx++) {
+            int x = queries[idx][0], y = queries[idx][1];
+            if (y > B) {
+                long long s = 0;                       // 最多 n / y < √n 項，每項 <= 1e9，不會溢位 long long
+                for (int j = x; j < n; j += y) s += nums[j];
+                ans[idx] = (int)(s % MOD);
+            } else {
+                small[y].push_back({x, idx});          // 之後依 y 一次處理
+            }
+        }
+        for (int y = 1; y <= B; y++) {
+            if (small[y].empty()) continue;
+            vector<int> dp(n);                         // dp[i] = nums[i] + nums[i+y] + nums[i+2y] + ...
+            for (int i = n - 1; i >= 0; i--) {
+                dp[i] = (int)((nums[i] + (i + y < n ? (long long)dp[i + y] : 0LL)) % MOD);
+            }
+            for (const auto& [x, idx] : small[y]) ans[idx] = dp[x];
+        }
+        return ans;
+    }
+};
+```
+
+### 1788
+```cpp
+/**
+ * 題目：1788. Maximize the Beauty of the Garden
+ * 連結：[1788. Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/)
+ * 難度：Hard
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：array-prefix-sum
+ * 技巧：正數前綴和, 記錄每個值第一次出現位置
+ * 筆記：花園合法要求至少兩朵、頭尾美麗值相同；固定頭尾是同一個值時，頭尾之間所有「正數」都可以保留、負數全部刪掉；所以對每個值用「第一次出現的位置」配「目前位置」，中間用正數前綴和一次算出，不需要枚舉所有配對。
+ */
+class Solution {
+public:
+    int maximumBeauty(vector<int>& flowers) {
+        int n = flowers.size();
+        vector<long long> positive(n + 1, 0);          // positive[i] = flowers[0..i-1] 裡所有正數的和
+        for (int i = 0; i < n; i++) positive[i + 1] = positive[i] + max(flowers[i], 0);
+        unordered_map<int, int> first;                 // 每個美麗值第一次出現的位置
+        long long ans = LLONG_MIN;
+        for (int i = 0; i < n; i++) {
+            auto it = first.find(flowers[i]);
+            if (it == first.end()) {
+                first[flowers[i]] = i;
+            } else {
+                int l = it->second;                    // 同一個值的最左邊位置，包含的正數範圍最大（正數只會讓總和更好）
+                long long candidate = 2LL * flowers[i] + positive[i] - positive[l + 1];   // 頭尾加上中間 l+1..i-1 的正數
+                ans = max(ans, candidate);
+            }
+        }
+        return (int)ans;                               // 題目保證至少有一組合法的花園
+    }
+};
+```
+
+### 2158
+```cpp
+/**
+ * 題目：2158. Amount of New Area Painted Each Day
+ * 連結：[2158. Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/)
+ * 難度：Hard
+ * 時間複雜度：O((U + N) × α)
+ * 空間複雜度：O(U)
+ * 分類主題：union-find
+ * 技巧：並查集跳過已塗區間, 路徑壓縮
+ * 筆記：nxt[x] 代表從 x 起往右第一個還沒塗的單位格；塗完一格就把它連到 x + 1，之後再碰到這一段會直接跳過；每個單位格最多被塗一次，U 是座標範圍，所以總成本接近 O(U + N)。
+ */
+class Solution {
+public:
+    vector<int> amountPainted(vector<vector<int>>& paint) {
+        int hi = 0;
+        for (const vector<int>& p : paint) hi = max(hi, p[1]);
+        vector<int> nxt(hi + 2);                       // nxt[x]：x 起往右第一個還沒塗的位置；多留一格當哨兵
+        iota(nxt.begin(), nxt.end(), 0);
+        auto find = [&](int x) {
+            while (nxt[x] != x) {
+                nxt[x] = nxt[nxt[x]];                  // 路徑減半：邊找邊把指標往前拉
+                x = nxt[x];
+            }
+            return x;
+        };
+        vector<int> ans;
+        ans.reserve(paint.size());
+        for (const vector<int>& p : paint) {
+            int painted = 0;
+            for (int x = find(p[0]); x < p[1]; x = find(x)) {   // 一路跳到還沒塗的位置
+                nxt[x] = x + 1;                        // 塗掉這格，之後會自動跳到 x + 1
+                painted++;
+            }
+            ans.push_back(painted);
+        }
+        return ans;
+    }
+};
+```

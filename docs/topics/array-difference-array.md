@@ -1,8 +1,13 @@
 # array-difference-array
 
-## 🔴 生疏（0）
+## 🔴 生疏（4）
 
-目前沒有標記為生疏的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 370 | [Range Addition](https://leetcode.com/problems/range-addition/) | 🟡 M | Array Difference Array | [C++](../problems/0370.md) | O(N + K) | O(1) |  |
+| 2015 | [Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/) | 🟡 M | Array Difference Array | [C++](../problems/2015.md) | O(N log N) | O(N) |  |
+| 2021 | [Brightest Position on Street](https://leetcode.com/problems/brightest-position-on-street/) | 🟡 M | Array Difference Array | [C++](../problems/2021.md) | O(N log N) | O(N) |  |
+| 2237 | [Count Positions on Street With Required Brightness](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/) | 🟡 M | Array Difference Array | [C++](../problems/2237.md) | O(N + M) | O(N) |  |
 
 ## 🟠 再練習（0）
 

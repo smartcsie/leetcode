@@ -1,11 +1,12 @@
 # array-min-max
 
-## 🔴 生疏（2）
+## 🔴 生疏（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1629 | [Slowest Key](https://leetcode.com/problems/slowest-key/) | 🟢 E | Array Min Max | [C++](../problems/1629.md) | O(N) | O(1) |  |
 | 1708 | [Largest Subarray Length K](https://leetcode.com/problems/largest-subarray-length-k/) | 🟢 E | Array Min Max | [C++](../problems/1708.md) | O(N) | O(K) |  |
+| 1966 | [Binary Searchable Numbers in an Unsorted Array](https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/) | 🟡 M | Array Min Max | [C++](../problems/1966.md) | O(N) | O(N) |  |
 
 ## 🟠 再練習（1）
 
