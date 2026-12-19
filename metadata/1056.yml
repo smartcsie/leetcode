@@ -1,0 +1,21 @@
+number: 1056
+title: Confusing Number
+url: https://leetcode.com/problems/confusing-number/
+solutions:
+- file: Solution_1056.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Math Digit Decomposition
+  topics:
+  - math-digit-decomposition
+  time: O(log N)
+  space: O(1)
+  familiarity: 生疏
+  official_solution: synced
+  tricks:
+  - 逐位拆數字，同時用查表把每一位旋轉 180°（6↔9，0、1、8 不變），低位先處理、組出的數字就是整個反過來的結果；含 2 3 4 5 7 就直接不合法；旋轉後的值要跟原值不同才算
+    confusing
+  attempts:
+  - date: '2026-12-19'
+    result: 對
+    reason: null

@@ -1,0 +1,21 @@
+number: 1271
+title: Hexspeak
+url: https://leetcode.com/problems/hexspeak/
+solutions:
+- file: Solution_1271.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Math Digit Decomposition
+  topics:
+  - math-digit-decomposition
+  time: O(log num)
+  space: O(log num)
+  familiarity: 生疏
+  official_solution: synced
+  tricks:
+  - 用位元運算拆 16 進位的每一位（x & 15 取最低 4 bit，x >>= 4 相當於 / 16），只允許 0、1、A~F 三類數字，0 → 'O'、1
+    → 'I'；因為是從低位往高位產生，最後要反轉
+  attempts:
+  - date: '2026-12-19'
+    result: 對
+    reason: null
