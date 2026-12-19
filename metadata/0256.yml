@@ -1,0 +1,17 @@
+number: 256
+title: Paint House
+url: https://leetcode.com/problems/paint-house/
+solutions:
+- file: Solution_0256.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Dp State Machine
+  topics:
+  - dp-state-machine
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 第 i 間房子塗某個顏色的最小總花費，等於這個顏色的價格加上前一間「另外兩種顏色」的最小花費；只需要前一間三個值，所以用三個變數滾動即可。
+  tricks:
+  - 三色狀態
+  - 滾動變數

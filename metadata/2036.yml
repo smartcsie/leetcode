@@ -1,0 +1,17 @@
+number: 2036
+title: Maximum Alternating Subarray Sum
+url: https://leetcode.com/problems/maximum-alternating-subarray-sum/
+solutions:
+- file: Solution_2036.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Dp Kadane
+  topics:
+  - dp-kadane
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 子陣列第一個元素帶正號、之後正負交替；用兩個狀態記錄「以目前元素結尾且目前元素帶正號 / 帶負號」的最大和，正號可以重新開始或接在負號之後，負號只能接在正號之後。
+  tricks:
+  - Kadane 變形
+  - 正負號兩種狀態

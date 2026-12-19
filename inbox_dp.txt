@@ -1,0 +1,987 @@
+########## Dynamic Programming（29 題）##########
+用法：python3 tools/import_inbox.py inbox_dp.txt --dry-run   （先檢查）
+      python3 tools/import_inbox.py inbox_dp.txt             （真的匯入）
+
+
+### 256
+```cpp
+/**
+ * 題目：256. Paint House
+ * 連結：[256. Paint House](https://leetcode.com/problems/paint-house/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：dp-state-machine
+ * 技巧：三色狀態, 滾動變數
+ * 筆記：第 i 間房子塗某個顏色的最小總花費，等於這個顏色的價格加上前一間「另外兩種顏色」的最小花費；只需要前一間三個值，所以用三個變數滾動即可。
+ */
+class Solution {
+public:
+    int minCost(vector<vector<int>>& costs) {
+        int r = 0, g = 0, b = 0;                       // 前一間房子塗紅、綠、藍的最小總花費
+        for (const vector<int>& c : costs) {
+            int nr = c[0] + min(g, b);                 // 這間塗紅：前一間只能是綠或藍
+            int ng = c[1] + min(r, b);
+            int nb = c[2] + min(r, g);
+            r = nr; g = ng; b = nb;
+        }
+        return min({r, g, b});
+    }
+};
+```
+
+### 276
+```cpp
+/**
+ * 題目：276. Paint Fence
+ * 連結：[276. Paint Fence](https://leetcode.com/problems/paint-fence/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：dp-fibonacci
+ * 技巧：同色或異色兩種狀態, 滾動變數
+ * 筆記：最後兩根柱子同色的方法數只能由「前兩根不同色」接過來（不能連三根同色），最後兩根不同色的方法數則是前面所有方法各乘上 k-1 種不同顏色；兩個狀態滾動更新即可。
+ */
+class Solution {
+public:
+    int numWays(int n, int k) {
+        if (n == 1) return k;
+        long long same = k;                            // 最後兩根同色的方法數（n = 2 時）
+        long long diff = (long long)k * (k - 1);       // 最後兩根不同色的方法數
+        for (int i = 3; i <= n; i++) {
+            long long nextSame = diff;                 // 要同色，前兩根必須不同色（避免連續三根同色）
+            long long nextDiff = (same + diff) * (k - 1);   // 要異色，前面怎麼塗都可以，接 k-1 種顏色
+            same = nextSame;
+            diff = nextDiff;
+        }
+        return (int)(same + diff);
+    }
+};
+```
+
+### 2036
+```cpp
+/**
+ * 題目：2036. Maximum Alternating Subarray Sum
+ * 連結：[2036. Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：dp-kadane
+ * 技巧：Kadane 變形, 正負號兩種狀態
+ * 筆記：子陣列第一個元素帶正號、之後正負交替；用兩個狀態記錄「以目前元素結尾且目前元素帶正號 / 帶負號」的最大和，正號可以重新開始或接在負號之後，負號只能接在正號之後。
+ */
+class Solution {
+public:
+    long long maximumAlternatingSubarraySum(vector<int>& nums) {
+        const long long NEG = LLONG_MIN / 4;           // 代表「還不存在這種狀態」
+        long long plus = NEG;                          // 以目前元素結尾，目前元素帶 + 號的最大和
+        long long minus = NEG;                         // 以目前元素結尾，目前元素帶 - 號的最大和
+        long long ans = LLONG_MIN;
+        for (int x : nums) {
+            long long nextPlus = max((long long)x, minus + x);   // 重新開始（第一項一定是正號），或接在負號後面
+            long long nextMinus = plus - x;                      // 只能接在「前一項是正號」的子陣列後面
+            plus = nextPlus;
+            minus = nextMinus;
+            ans = max(ans, max(plus, minus));
+        }
+        return ans;
+    }
+};
+```
+
+### 562
+```cpp
+/**
+ * 題目：562. Longest Line of Consecutive One in Matrix
+ * 連結：[562. Longest Line of Consecutive One in Matrix](https://leetcode.com/problems/longest-line-of-consecutive-one-in-matrix/)
+ * 難度：Medium
+ * 時間複雜度：O(M × N)
+ * 空間複雜度：O(M × N)
+ * 分類主題：dp-grid-path
+ * 技巧：四個方向各一個 DP, 由左上往右下掃描
+ * 筆記：每一格記錄四個方向（橫、直、對角線、反對角線）以這格結尾的連續 1 的長度，遇到 1 就從左、上、左上、右上的對應方向加 1，遇到 0 全部歸零，答案取全部格子的最大值。
+ */
+class Solution {
+public:
+    int longestLine(vector<vector<int>>& mat) {
+        int m = mat.size(), n = mat[0].size();
+        // dp[i][j] 的四個值：0 = 橫向, 1 = 直向, 2 = 對角線（左上到右下）, 3 = 反對角線（右上到左下）
+        vector<vector<array<int, 4>>> dp(m, vector<array<int, 4>>(n));   // 預設全部是 0
+        int ans = 0;
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                if (mat[i][j] == 0) continue;
+                dp[i][j] = {1, 1, 1, 1};
+                if (j > 0) dp[i][j][0] += dp[i][j - 1][0];
+                if (i > 0) dp[i][j][1] += dp[i - 1][j][1];
+                if (i > 0 && j > 0) dp[i][j][2] += dp[i - 1][j - 1][2];
+                if (i > 0 && j + 1 < n) dp[i][j][3] += dp[i - 1][j + 1][3];
+                for (int d = 0; d < 4; d++) ans = max(ans, dp[i][j][d]);
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 634
+```cpp
+/**
+ * 題目：634. Find the Derangement of An Array
+ * 連結：[634. Find the Derangement of An Array](https://leetcode.com/problems/find-the-derangement-of-an-array/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：dp-fibonacci
+ * 技巧：錯排公式, 兩個變數滾動
+ * 筆記：錯排數 D(n) = (n-1) × (D(n-1) + D(n-2))：第 n 個數放到前 n-1 個位置中的任何一個（n-1 種選法），被換走的那個數要嘛放回第 n 個位置（剩 D(n-2)），要嘛不能放回（剩 D(n-1)）。
+ */
+class Solution {
+public:
+    int findDerangement(int n) {
+        const int MOD = 1000000007;
+        if (n == 1) return 0;
+        long long prev2 = 0;                           // D(1)
+        long long prev1 = 1;                           // D(2)
+        for (int i = 3; i <= n; i++) {
+            long long cur = (long long)(i - 1) * ((prev1 + prev2) % MOD) % MOD;
+            prev2 = prev1;
+            prev1 = cur;
+        }
+        return (int)prev1;
+    }
+};
+```
+
+### 651
+```cpp
+/**
+ * 題目：651. 4 Keys Keyboard
+ * 連結：[651. 4 Keys Keyboard](https://leetcode.com/problems/4-keys-keyboard/)
+ * 難度：Medium
+ * 時間複雜度：O(N^2)
+ * 空間複雜度：O(N)
+ * 分類主題：dynamic-programming
+ * 技巧：最後一段全選複製貼上, 枚舉分界點
+ * 筆記：dp[i] 是按 i 次鍵後螢幕上最多的 A；要嘛直接再按一個 A，要嘛先用 j 次得到 dp[j]，接著 Ctrl-A、Ctrl-C 用掉 2 次，剩下 i-j-2 次全部貼上，總共變成 dp[j] × (i-j-1)。
+ */
+class Solution {
+public:
+    int maxA(int n) {
+        vector<int> dp(n + 1, 0);
+        for (int i = 1; i <= n; i++) {
+            dp[i] = i;                                 // 全部都按 A
+            for (int j = 1; j <= i - 3; j++) {         // 前 j 次得到 dp[j]，之後 全選 + 複製 + 貼上 (i - j - 2) 次
+                dp[i] = max(dp[i], dp[j] * (i - j - 1));
+            }
+        }
+        return dp[n];
+    }
+};
+```
+
+### 1066
+```cpp
+/**
+ * 題目：1066. Campus Bikes II
+ * 連結：[1066. Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii/)
+ * 難度：Medium
+ * 時間複雜度：O(2^M × M)
+ * 空間複雜度：O(2^M)
+ * 分類主題：dp-bitmask
+ * 技巧：狀態壓縮, 依序指派工人
+ * 筆記：用 mask 表示哪些腳踏車已經被用掉，已經指派的工人數等於 mask 中 1 的個數，所以只需要一維 dp[mask] 就能依序決定下一個工人要騎哪一台；答案是所有恰好用掉 N 台的 mask 中最小的總距離。
+ */
+class Solution {
+public:
+    int assignBikes(vector<vector<int>>& workers, vector<vector<int>>& bikes) {
+        int n = workers.size(), m = bikes.size();
+        vector<int> dp(1 << m, INT_MAX);               // dp[mask]：前 popcount(mask) 個工人用掉 mask 這些腳踏車的最小距離
+        dp[0] = 0;
+        int ans = INT_MAX;
+        for (int mask = 0; mask < (1 << m); mask++) {
+            if (dp[mask] == INT_MAX) continue;
+            int w = __builtin_popcount(mask);          // 下一個要指派的工人編號
+            if (w == n) {
+                ans = min(ans, dp[mask]);
+                continue;
+            }
+            for (int b = 0; b < m; b++) {
+                if (mask >> b & 1) continue;           // 這台已經被用掉
+                int dist = abs(workers[w][0] - bikes[b][0]) + abs(workers[w][1] - bikes[b][1]);
+                int next = mask | (1 << b);
+                dp[next] = min(dp[next], dp[mask] + dist);
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 1230
+```cpp
+/**
+ * 題目：1230. Toss Strange Coins
+ * 連結：[1230. Toss Strange Coins](https://leetcode.com/problems/toss-strange-coins/)
+ * 難度：Medium
+ * 時間複雜度：O(N × target)
+ * 空間複雜度：O(target)
+ * 分類主題：dp-probability
+ * 技巧：一維滾動 DP, 由大到小更新
+ * 筆記：dp[j] 是目前丟過的硬幣中恰好 j 個正面的機率，每多丟一枚正面機率 p 的硬幣：dp[j] = dp[j] × (1-p) + dp[j-1] × p；j 由大往小更新，才不會用到已經被覆蓋的 dp[j-1]。
+ */
+class Solution {
+public:
+    double probabilityOfHeads(vector<double>& prob, int target) {
+        vector<double> dp(target + 1, 0.0);
+        dp[0] = 1.0;                                   // 一枚都還沒丟，0 個正面的機率是 1
+        for (double p : prob) {
+            for (int j = target; j >= 0; j--) {
+                dp[j] = dp[j] * (1 - p) + (j > 0 ? dp[j - 1] * p : 0.0);
+            }
+        }
+        return dp[target];
+    }
+};
+```
+
+### 2189
+```cpp
+/**
+ * 題目：2189. Number of Ways to Build House of Cards
+ * 連結：[2189. Number of Ways to Build House of Cards](https://leetcode.com/problems/number-of-ways-to-build-house-of-cards/)
+ * 難度：Medium
+ * 時間複雜度：O(N^2)
+ * 空間複雜度：O(N)
+ * 分類主題：dp-knapsack
+ * 技巧：0/1 背包, 每列張數 3k-1
+ * 筆記：一列有 k 個三角形需要 3k-1 張牌（2k 張組成三角形、k-1 張水平牌），而且每往上一列三角形數必須嚴格變少，所以問題等於「用不同的 3k-1 湊出剛好 n 張」的 0/1 背包方法數。
+ */
+class Solution {
+public:
+    int houseOfCards(int n) {
+        vector<int> dp(n + 1, 0);                      // dp[i]：剛好用 i 張牌的蓋法數
+        dp[0] = 1;
+        for (int k = 1; 3 * k - 1 <= n; k++) {         // 每種列（k 個三角形）最多只能出現一次
+            int cost = 3 * k - 1;
+            for (int i = n; i >= cost; i--) dp[i] += dp[i - cost];   // 由大到小，避免同一種列被重複使用
+        }
+        return dp[n];
+    }
+};
+```
+
+### 1682
+```cpp
+/**
+ * 題目：1682. Longest Palindromic Subsequence II
+ * 連結：[1682. Longest Palindromic Subsequence II](https://leetcode.com/problems/longest-palindromic-subsequence-ii/)
+ * 難度：Medium
+ * 時間複雜度：O(26 × N^2)
+ * 空間複雜度：O(26 × N^2)
+ * 分類主題：dp-subsequences
+ * 技巧：區間 DP 多記錄前一對字元
+ * 筆記：f(i, j, prev) 是 s[i..j] 中最長的合法回文長度，其中最外層那一對字元不能等於 prev；兩端相同且不等於 prev 就可以配成一對、再往內並把 prev 換成這對字元，否則收縮左端或右端；最內層的那一對可以相同，因為只要求相鄰「對」之間字元不同。
+ */
+class Solution {
+public:
+    int longestPalindromeSubseq(string s) {
+        int n = s.size();
+        vector<int> memo((size_t)n * n * 27, -1);      // 最後一維 26 代表「還沒有前一對」
+        function<int(int, int, int)> f = [&](int i, int j, int prev) -> int {
+            if (i >= j) return 0;
+            int& res = memo[((size_t)i * n + j) * 27 + prev];
+            if (res >= 0) return res;
+            res = max(f(i + 1, j, prev), f(i, j - 1, prev));          // 不用 s[i] 或不用 s[j]
+            if (s[i] == s[j] && s[i] - 'a' != prev) {
+                res = max(res, 2 + f(i + 1, j - 1, s[i] - 'a'));      // 配成一對，往內縮
+            }
+            return res;
+        };
+        return f(0, n - 1, 26);
+    }
+};
+```
+
+### 1746
+```cpp
+/**
+ * 題目：1746. Maximum Subarray Sum After One Operation
+ * 連結：[1746. Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：dp-kadane
+ * 技巧：Kadane 加上是否已平方的狀態
+ * 筆記：整數的平方一定不小於原值，所以最佳做法是把子陣列內某一個元素換成平方；用 Kadane 同時維護「還沒用平方」與「已經用過平方」兩種以目前元素結尾的最大和，答案取已用過平方的最大值。
+ */
+class Solution {
+public:
+    int maxSumAfterOperation(vector<int>& nums) {
+        const long long NEG = LLONG_MIN / 4;
+        long long noOp = 0;                            // 以前一個元素結尾、還沒用平方的最大和（0 代表可以重新開始）
+        long long withOp = NEG;                        // 以前一個元素結尾、已經用過平方的最大和
+        long long ans = NEG;
+        for (int x : nums) {
+            long long sq = (long long)x * x;
+            long long nextWith = max(max(noOp, 0LL) + sq, withOp + x);   // 這個元素就是被平方的那個，或平方發生在更早的元素
+            long long nextNo = max(noOp, 0LL) + x;                        // 這個元素保持原值
+            withOp = nextWith;
+            noOp = nextNo;
+            ans = max(ans, withOp);
+        }
+        return (int)ans;
+    }
+};
+```
+
+### 2297
+```cpp
+/**
+ * 題目：2297. Jump Game VIII
+ * 連結：[2297. Jump Game VIII](https://leetcode.com/problems/jump-game-viii/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：dynamic-programming
+ * 技巧：單調堆疊找下一個大於等於與下一個更小, 最短路 DP
+ * 筆記：從 i 能跳的位置其實只有兩個：右邊第一個不小於 nums[i] 的位置（中間都比較小），以及右邊第一個小於 nums[i] 的位置（中間都不小於它）；用單調堆疊各找一次，再由左往右做最短路 DP 即可。
+ */
+class Solution {
+public:
+    long long minCost(vector<int>& nums, vector<int>& costs) {
+        int n = nums.size();
+        vector<int> nextGE(n, -1), nextLess(n, -1);    // 右邊第一個 >= nums[i] 的位置、第一個 < nums[i] 的位置
+        vector<int> st;
+        for (int j = 0; j < n; j++) {
+            while (!st.empty() && nums[st.back()] <= nums[j]) { nextGE[st.back()] = j; st.pop_back(); }
+            st.push_back(j);
+        }
+        st.clear();
+        for (int j = 0; j < n; j++) {
+            while (!st.empty() && nums[st.back()] > nums[j]) { nextLess[st.back()] = j; st.pop_back(); }
+            st.push_back(j);
+        }
+        const long long INF = LLONG_MAX / 4;
+        vector<long long> dp(n, INF);
+        dp[0] = 0;                                     // 起點不用付費
+        for (int i = 0; i < n; i++) {
+            if (dp[i] == INF) continue;
+            for (int t : {nextGE[i], nextLess[i]}) {
+                if (t != -1) dp[t] = min(dp[t], dp[i] + costs[t]);   // 跳到 t 要付 costs[t]
+            }
+        }
+        return dp[n - 1];
+    }
+};
+```
+
+### 1908
+```cpp
+/**
+ * 題目：1908. Game of Nim
+ * 連結：[1908. Game of Nim](https://leetcode.com/problems/game-of-nim/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：dp-game-theory
+ * 技巧：Nim 和（全部 XOR）
+ * 筆記：標準 Nim 遊戲（拿走最後一顆的人贏）的必勝條件是所有堆石頭數的 XOR 不等於 0，先手只要每次把 XOR 變成 0 就能一路贏下去；若 XOR 本來就是 0，先手無論怎麼拿都會把局面交給對方必勝。
+ */
+class Solution {
+public:
+    bool nimGame(vector<int>& piles) {
+        int x = 0;
+        for (int p : piles) x ^= p;
+        return x != 0;                                 // 不為 0 先手必勝，為 0 後手必勝
+    }
+};
+```
+
+### 2052
+```cpp
+/**
+ * 題目：2052. Minimum Cost to Separate Sentence Into Rows
+ * 連結：[2052. Minimum Cost to Separate Sentence Into Rows](https://leetcode.com/problems/minimum-cost-to-separate-sentence-into-rows/)
+ * 難度：Medium
+ * 時間複雜度：O(W^2)
+ * 空間複雜度：O(W)
+ * 分類主題：dynamic-programming
+ * 技巧：由後往前, 最後一列免費
+ * 筆記：f[i] 是從第 i 個單字到結尾的最小成本；如果剩下的單字一列放得下，成本就是 0（最後一列不算）；否則枚舉這一列放到第 j 個單字（長度不超過 k），成本加上 (k - 列長)^2 與 f[j+1]；W 是單字個數。
+ */
+class Solution {
+public:
+    int minimumCost(string sentence, int k) {
+        vector<int> len;
+        {
+            stringstream ss(sentence);
+            string w;
+            while (ss >> w) len.push_back(w.size());
+        }
+        int n = len.size();
+        const long long INF = LLONG_MAX / 4;
+        vector<long long> f(n + 1, INF);
+        int tail = -1;                                 // 第 i 個到結尾放成一列的長度（含單字間的空格）
+        for (int i = n - 1; i >= 0; i--) {
+            tail += len[i] + 1;
+            if (tail <= k) { f[i] = 0; continue; }     // 剩下的可以一列放完，這一列是最後一列，成本 0
+            int cur = -1;
+            for (int j = i; j < n; j++) {
+                cur += len[j] + 1;                     // 這一列放第 i..j 個單字的長度
+                if (cur > k) break;
+                if (f[j + 1] == INF) continue;
+                f[i] = min(f[i], (long long)(k - cur) * (k - cur) + f[j + 1]);
+            }
+        }
+        return (int)f[0];
+    }
+};
+```
+
+### 2184
+```cpp
+/**
+ * 題目：2184. Number of Ways to Build Sturdy Brick Wall
+ * 連結：[2184. Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/)
+ * 難度：Medium
+ * 時間複雜度：O(R^2 × H)
+ * 空間複雜度：O(R^2)
+ * 分類主題：dp-bitmask
+ * 技巧：每列用接縫位置的 mask 表示, 相鄰列接縫不可重疊
+ * 筆記：先用 DFS 列出一列所有可能的鋪法，並用 mask 記下磚塊之間的接縫位置（不含兩端）；相鄰兩列的 mask 互相 AND 必須為 0 才算牢固，再一層一層做 DP 累加方法數；R 是一列的鋪法數，寬度最多 10 所以最多 512 種。
+ */
+class Solution {
+public:
+    int buildWall(int height, int width, vector<int>& bricks) {
+        const int MOD = 1000000007;
+        vector<int> rows;                              // 每一種鋪法的接縫 mask（第 p 個 bit 代表在位置 p 有接縫）
+        function<void(int, int)> gen = [&](int pos, int mask) {
+            if (pos == width) { rows.push_back(mask); return; }
+            for (int b : bricks) {
+                if (pos + b > width) continue;
+                gen(pos + b, pos + b < width ? (mask | (1 << (pos + b))) : mask);   // 最右邊的端點不算接縫
+            }
+        };
+        gen(0, 0);
+        int R = rows.size();
+        if (R == 0) return 0;
+        vector<vector<int>> compatible(R);             // 哪些鋪法可以疊在這個鋪法上面
+        for (int a = 0; a < R; a++)
+            for (int b = 0; b < R; b++)
+                if ((rows[a] & rows[b]) == 0) compatible[a].push_back(b);
+        vector<long long> dp(R, 1);                    // dp[a]：最上面一列是 a 的方法數（目前只有一列）
+        for (int h = 2; h <= height; h++) {
+            vector<long long> next(R, 0);
+            for (int a = 0; a < R; a++)
+                for (int b : compatible[a]) next[b] = (next[b] + dp[a]) % MOD;
+            dp = next;
+        }
+        long long ans = 0;
+        for (long long v : dp) ans = (ans + v) % MOD;
+        return (int)ans;
+    }
+};
+```
+
+### 2291
+```cpp
+/**
+ * 題目：2291. Maximum Profit From Trading Stocks
+ * 連結：[2291. Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/)
+ * 難度：Medium
+ * 時間複雜度：O(N × budget)
+ * 空間複雜度：O(budget)
+ * 分類主題：dp-knapsack
+ * 技巧：0/1 背包, 只選有賺的股票
+ * 筆記：每支股票最多買一次，成本是 present[i]、價值是 future[i] - present[i]；利潤不是正的就不用考慮，其餘做標準 0/1 背包，dp[b] 表示花費不超過 b 的最大利潤。
+ */
+class Solution {
+public:
+    int maximumProfit(vector<int>& present, vector<int>& future, int budget) {
+        vector<int> dp(budget + 1, 0);                 // dp[b]：預算 b 以內能賺的最大利潤
+        for (size_t i = 0; i < present.size(); i++) {
+            int cost = present[i], profit = future[i] - present[i];
+            if (profit <= 0) continue;                 // 賠錢或持平就不買
+            for (int b = budget; b >= cost; b--) {     // 由大到小，每支股票只能選一次
+                dp[b] = max(dp[b], dp[b - cost] + profit);
+            }
+        }
+        return dp[budget];
+    }
+};
+```
+
+### 265
+```cpp
+/**
+ * 題目：265. Paint House II
+ * 連結：[265. Paint House II](https://leetcode.com/problems/paint-house-ii/)
+ * 難度：Hard
+ * 時間複雜度：O(N × K)
+ * 空間複雜度：O(1)
+ * 分類主題：dp-state-machine
+ * 技巧：只記錄最小與次小值
+ * 筆記：這一間塗顏色 j 的最小花費是它的價格加上前一間「不是 j」的最小總花費，所以前一間只要記住最小與次小的總花費（以及最小值是哪個顏色），就能 O(1) 取得，整體從 O(N × K^2) 降到 O(N × K)。
+ */
+class Solution {
+public:
+    int minCostII(vector<vector<int>>& costs) {
+        int k = costs[0].size();
+        if (k == 1) return costs[0][0];                // 題目保證 k == 1 時只有一間房子
+        int min1 = 0, min2 = 0, minIdx = -1;           // 前一間的最小、次小總花費，以及最小值對應的顏色
+        for (const vector<int>& row : costs) {
+            int n1 = INT_MAX, n2 = INT_MAX, nIdx = -1;
+            for (int j = 0; j < k; j++) {
+                int c = row[j] + (j == minIdx ? min2 : min1);   // 前一間不能是同一個顏色
+                if (c < n1) { n2 = n1; n1 = c; nIdx = j; }
+                else if (c < n2) n2 = c;
+            }
+            min1 = n1; min2 = n2; minIdx = nIdx;
+        }
+        return min1;
+    }
+};
+```
+
+### 471
+```cpp
+/**
+ * 題目：471. Encode String with Shortest Length
+ * 連結：[471. Encode String with Shortest Length](https://leetcode.com/problems/encode-string-with-shortest-length/)
+ * 難度：Hard
+ * 時間複雜度：O(N^3)
+ * 空間複雜度：O(N^2)
+ * 分類主題：dp-interval
+ * 技巧：區間 DP, 最小週期判斷重複
+ * 筆記：dp[i][j] 是 s[i..j] 的最短編碼；可以切成兩段分別編碼再相接，也可以在整段由某個週期重複時編成「次數[週期的最短編碼]」；用 (sub + sub).find(sub, 1) 找出最小週期，長度小於 5 的字串編碼後一定不會更短，直接保留原樣。
+ */
+class Solution {
+public:
+    string encode(string s) {
+        int n = s.size();
+        vector<vector<string>> dp(n, vector<string>(n));
+        for (int len = 1; len <= n; len++) {
+            for (int i = 0; i + len - 1 < n; i++) {
+                int j = i + len - 1;
+                string sub = s.substr(i, len);
+                dp[i][j] = sub;                        // 先假設不編碼
+                if (len < 5) continue;                 // 長度小於 5 時編碼一定不會比較短
+                for (int k = i; k < j; k++) {          // 切成 [i..k] 與 [k+1..j] 兩段
+                    if (dp[i][k].size() + dp[k + 1][j].size() < dp[i][j].size()) {
+                        dp[i][j] = dp[i][k] + dp[k + 1][j];
+                    }
+                }
+                size_t pos = (sub + sub).find(sub, 1); // 最小週期長度，等於 len 代表沒有重複
+                if (pos < (size_t)len && len % pos == 0) {
+                    string cand = to_string(len / pos) + "[" + dp[i][i + pos - 1] + "]";
+                    if (cand.size() < dp[i][j].size()) dp[i][j] = cand;
+                }
+            }
+        }
+        return dp[0][n - 1];
+    }
+};
+```
+
+### 568
+```cpp
+/**
+ * 題目：568. Maximum Vacation Days
+ * 連結：[568. Maximum Vacation Days](https://leetcode.com/problems/maximum-vacation-days/)
+ * 難度：Hard
+ * 時間複雜度：O(K × N^2)
+ * 空間複雜度：O(N)
+ * 分類主題：dynamic-programming
+ * 技巧：以週為階段, 滾動陣列
+ * 筆記：dp[c] 是目前這一週待在城市 c 時累積的最多假期天數；每週一早上可以從上一週所在城市 i 飛到 j（有航班或留在原地），新的 dp[j] 取所有可行 i 的最大值再加上 days[j][這一週]；起點是第 0 週開始前的城市 0。
+ */
+class Solution {
+public:
+    int maxVacationDays(vector<vector<int>>& flights, vector<vector<int>>& days) {
+        int n = flights.size(), weeks = days[0].size();
+        const int NEG = INT_MIN / 2;
+        vector<int> dp(n, NEG);                        // dp[c]：目前這一週在城市 c 的最多假期天數
+        dp[0] = 0;                                     // 第 0 週開始前人在城市 0（週一早上可以先搭飛機）
+        for (int w = 0; w < weeks; w++) {
+            vector<int> next(n, NEG);
+            for (int i = 0; i < n; i++) {
+                if (dp[i] == NEG) continue;
+                for (int j = 0; j < n; j++) {
+                    if (i == j || flights[i][j]) next[j] = max(next[j], dp[i] + days[j][w]);
+                }
+            }
+            dp = next;
+        }
+        return *max_element(dp.begin(), dp.end());
+    }
+};
+```
+
+### 656
+```cpp
+/**
+ * 題目：656. Coin Path
+ * 連結：[656. Coin Path](https://leetcode.com/problems/coin-path/)
+ * 難度：Hard
+ * 時間複雜度：O(N × maxJump)
+ * 空間複雜度：O(N)
+ * 分類主題：dynamic-programming
+ * 技巧：由後往前 DP, 由前往後挑最小索引還原路徑
+ * 筆記：dp[i] 是從位置 i 走到 N 的最小花費（含 i 本身的金幣）；還原路徑時從起點開始，每一步在所有能讓花費剛好吻合的下一個位置中挑編號最小的，就能得到字典序最小的路徑，因為所有路徑長度不同但都以 N 結尾，不會有前綴問題。
+ */
+class Solution {
+public:
+    vector<int> cheapestJump(vector<int>& coins, int maxJump) {
+        int n = coins.size();
+        const int INF = INT_MAX / 2;
+        vector<int> dp(n, INF);
+        if (coins[n - 1] != -1) dp[n - 1] = coins[n - 1];
+        for (int i = n - 2; i >= 0; i--) {
+            if (coins[i] == -1) continue;              // 這格不能站
+            int best = INF;
+            for (int j = i + 1; j <= min(n - 1, i + maxJump); j++) best = min(best, dp[j]);
+            if (best < INF) dp[i] = best + coins[i];
+        }
+        if (dp[0] >= INF) return {};                   // 無法到達終點
+        vector<int> path = {1};                        // 題目的位置從 1 開始編號
+        int i = 0;
+        while (i < n - 1) {
+            int need = dp[i] - coins[i];               // 下一步的 dp 必須剛好等於這個值
+            for (int j = i + 1; j <= min(n - 1, i + maxJump); j++) {
+                if (dp[j] == need) {                   // 由小到大找，第一個符合的就是字典序最小
+                    path.push_back(j + 1);
+                    i = j;
+                    break;
+                }
+            }
+        }
+        return path;
+    }
+};
+```
+
+### 727
+```cpp
+/**
+ * 題目：727. Minimum Window Subsequence
+ * 連結：[727. Minimum Window Subsequence](https://leetcode.com/problems/minimum-window-subsequence/)
+ * 難度：Hard
+ * 時間複雜度：O(N × M)
+ * 空間複雜度：O(M)
+ * 分類主題：dp-subsequences
+ * 技巧：記錄每個前綴對應的最晚起點
+ * 筆記：dp[j] 是「讓 s2 的前 j+1 個字元成為子序列」的視窗中，起點最晚的那一個；s1[i] 剛好等於 s2[j] 時 dp[j] 繼承 dp[j-1]（j = 0 時起點就是 i），j 要由大到小更新才不會用到同一輪新值，每當 dp[m-1] 有效就得到一個以 i 結尾的視窗。
+ */
+class Solution {
+public:
+    string minWindow(string s1, string s2) {
+        int n = s1.size(), m = s2.size();
+        vector<int> dp(m, -1);                         // dp[j]：s2[0..j] 在目前位置之前能匹配的最晚起點
+        int bestLen = INT_MAX, bestStart = -1;
+        for (int i = 0; i < n; i++) {
+            for (int j = m - 1; j >= 0; j--) {
+                if (s1[i] != s2[j]) continue;
+                if (j == 0) dp[0] = i;
+                else if (dp[j - 1] != -1) dp[j] = dp[j - 1];
+            }
+            if (dp[m - 1] != -1) {
+                int len = i - dp[m - 1] + 1;
+                if (len < bestLen) {                   // 嚴格小於：長度相同時保留較左邊的視窗
+                    bestLen = len;
+                    bestStart = dp[m - 1];
+                }
+            }
+        }
+        return bestStart == -1 ? "" : s1.substr(bestStart, bestLen);
+    }
+};
+```
+
+### 1216
+```cpp
+/**
+ * 題目：1216. Valid Palindrome III
+ * 連結：[1216. Valid Palindrome III](https://leetcode.com/problems/valid-palindrome-iii/)
+ * 難度：Hard
+ * 時間複雜度：O(N^2)
+ * 空間複雜度：O(N^2)
+ * 分類主題：dp-interval
+ * 技巧：最長回文子序列
+ * 筆記：最多刪除 k 個字元變成回文，等於 N 減去最長回文子序列的長度要不超過 k；最長回文子序列用區間 DP：兩端相同就是內部加 2，不同就取去掉其中一端的較大值。
+ */
+class Solution {
+public:
+    bool isValidPalindrome(string s, int k) {
+        int n = s.size();
+        vector<vector<int>> dp(n, vector<int>(n, 0));  // dp[i][j]：s[i..j] 的最長回文子序列長度
+        for (int i = n - 1; i >= 0; i--) {
+            dp[i][i] = 1;
+            for (int j = i + 1; j < n; j++) {
+                if (s[i] == s[j]) dp[i][j] = dp[i + 1][j - 1] + 2;   // i + 1 > j - 1 時是 0（預設值）
+                else dp[i][j] = max(dp[i + 1][j], dp[i][j - 1]);
+            }
+        }
+        return n - dp[0][n - 1] <= k;
+    }
+};
+```
+
+### 1246
+```cpp
+/**
+ * 題目：1246. Palindrome Removal
+ * 連結：[1246. Palindrome Removal](https://leetcode.com/problems/palindrome-removal/)
+ * 難度：Hard
+ * 時間複雜度：O(N^3)
+ * 空間複雜度：O(N^2)
+ * 分類主題：dp-interval
+ * 技巧：區間 DP, 第一個元素的三種處理方式
+ * 筆記：dp[i][j] 是清空 arr[i..j] 的最少次數；arr[i] 可以自己單獨刪（1 + dp[i+1][j]）、與緊鄰的相同元素一起刪，或和某個相同的 arr[k] 當回文的兩端——先把中間 i+1..k-1 清空，arr[i] 與 arr[k] 就會變成相鄰而一起被刪掉，所以成本是 dp[i+1][k-1] + dp[k+1][j]。
+ */
+class Solution {
+public:
+    int minimumMoves(vector<int>& arr) {
+        int n = arr.size();
+        vector<vector<int>> dp(n + 2, vector<int>(n + 2, 0));
+        auto get = [&](int i, int j) { return i > j ? 0 : dp[i][j]; };   // 空區間成本是 0
+        for (int len = 1; len <= n; len++) {
+            for (int i = 0; i + len - 1 < n; i++) {
+                int j = i + len - 1;
+                int best = 1 + get(i + 1, j);                            // arr[i] 自己刪一次
+                if (i + 1 <= j && arr[i] == arr[i + 1]) best = min(best, 1 + get(i + 2, j));   // 兩個相同的相鄰元素一起刪
+                for (int k = i + 2; k <= j; k++) {
+                    if (arr[i] == arr[k]) best = min(best, get(i + 1, k - 1) + get(k + 1, j));
+                }
+                dp[i][j] = best;
+            }
+        }
+        return dp[0][n - 1];
+    }
+};
+```
+
+### 1259
+```cpp
+/**
+ * 題目：1259. Handshakes That Don't Cross
+ * 連結：[1259. Handshakes That Don't Cross](https://leetcode.com/problems/handshakes-that-dont-cross/)
+ * 難度：Hard
+ * 時間複雜度：O(N^2)
+ * 空間複雜度：O(N)
+ * 分類主題：dynamic-programming
+ * 技巧：卡特蘭數, 固定第一個人的握手對象
+ * 筆記：固定第 1 個人和第 2j+2 個人握手，圓圈會被切成內側 2j 個人與外側剩下的人兩個互不干擾的子問題，所以 dp[i] = Σ dp[j] × dp[i-1-j]（i 是握手對數），這就是卡特蘭數的遞迴式。
+ */
+class Solution {
+public:
+    int numberOfWays(int numPeople) {
+        const long long MOD = 1000000007;
+        int pairs = numPeople / 2;
+        vector<long long> dp(pairs + 1, 0);            // dp[i]：i 對握手的不交叉方法數
+        dp[0] = 1;
+        for (int i = 1; i <= pairs; i++) {
+            for (int j = 0; j < i; j++) {              // 第一個人把圈子切成 j 對（內側）與 i-1-j 對（外側）
+                dp[i] = (dp[i] + dp[j] * dp[i - 1 - j]) % MOD;
+            }
+        }
+        return (int)dp[pairs];
+    }
+};
+```
+
+### 2263
+```cpp
+/**
+ * 題目：2263. Make Array Non-decreasing or Non-increasing
+ * 連結：[2263. Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/)
+ * 難度：Hard
+ * 時間複雜度：O(N log N)
+ * 空間複雜度：O(N)
+ * 分類主題：dynamic-programming
+ * 技巧：斜率優化（最大堆）, 正反各做一次
+ * 筆記：變成非遞減的最少加減 1 次數，可用最大堆貪心：每個數先放進堆，若堆頂比目前數大就必須把堆頂降到目前數，成本是差值，並把堆頂換成目前數；非遞增只要把陣列反過來做同一件事，最後取兩者較小的。
+ */
+class Solution {
+public:
+    int convertArray(vector<int>& nums) {
+        auto cost = [](const vector<int>& a) {
+            priority_queue<int> pq;                    // 最大堆
+            long long res = 0;
+            for (int x : a) {
+                pq.push(x);
+                if (pq.top() > x) {                    // 前面出現比 x 大的值：要把它降到 x
+                    res += pq.top() - x;
+                    pq.pop();
+                    pq.push(x);
+                }
+            }
+            return res;
+        };
+        vector<int> rev(nums.rbegin(), nums.rend());   // 非遞增 = 反過來之後變成非遞減
+        return (int)min(cost(nums), cost(rev));
+    }
+};
+```
+
+### 1548
+```cpp
+/**
+ * 題目：1548. The Most Similar Path in a Graph
+ * 連結：[1548. The Most Similar Path in a Graph](https://leetcode.com/problems/the-most-similar-path-in-a-graph/)
+ * 難度：Hard
+ * 時間複雜度：O(M × E)
+ * 空間複雜度：O(M × N)
+ * 分類主題：dynamic-programming
+ * 技巧：逐步 DP, 記錄前驅還原路徑
+ * 筆記：dp[i][v] 是目標路徑前 i+1 個名字對應到「第 i 步走到城市 v」的最小編輯距離，從相鄰城市轉移並在名字不同時加 1；最後挑最小的終點並用前驅陣列倒推整條路徑，M 是目標路徑長度，E 是道路數。
+ */
+class Solution {
+public:
+    vector<int> mostSimilar(int n, vector<vector<int>>& roads, vector<string>& names, vector<string>& targetPath) {
+        int m = targetPath.size();
+        vector<vector<int>> adj(n);
+        for (const vector<int>& r : roads) {
+            adj[r[0]].push_back(r[1]);
+            adj[r[1]].push_back(r[0]);
+        }
+        const int INF = INT_MAX / 2;
+        vector<vector<int>> dp(m, vector<int>(n, INF));
+        vector<vector<int>> from(m, vector<int>(n, -1));
+        for (int v = 0; v < n; v++) dp[0][v] = (names[v] != targetPath[0]);
+        for (int i = 1; i < m; i++) {
+            for (int v = 0; v < n; v++) {
+                int diff = (names[v] != targetPath[i]);
+                for (int u : adj[v]) {                 // 上一步一定在 v 的鄰居
+                    if (dp[i - 1][u] + diff < dp[i][v]) {
+                        dp[i][v] = dp[i - 1][u] + diff;
+                        from[i][v] = u;
+                    }
+                }
+            }
+        }
+        int cur = min_element(dp[m - 1].begin(), dp[m - 1].end()) - dp[m - 1].begin();
+        vector<int> path(m);
+        for (int i = m - 1; i >= 0; i--) {             // 由終點往回走
+            path[i] = cur;
+            cur = from[i][cur];
+        }
+        return path;
+    }
+};
+```
+
+### 1692
+```cpp
+/**
+ * 題目：1692. Count Ways to Distribute Candies
+ * 連結：[1692. Count Ways to Distribute Candies](https://leetcode.com/problems/count-ways-to-distribute-candies/)
+ * 難度：Hard
+ * 時間複雜度：O(N × K)
+ * 空間複雜度：O(K)
+ * 分類主題：dynamic-programming
+ * 技巧：第二類斯特林數, 一維滾動
+ * 筆記：把 n 顆不同的糖果分進 k 個不空的袋子，袋子沒有編號，就是第二類斯特林數 S(n, k) = k × S(n-1, k) + S(n-1, k-1)：新的糖果放進現有 k 個袋子之一，或自己開一個新袋子；用一維陣列由大到小更新。
+ */
+class Solution {
+public:
+    int waysToDistribute(int n, int k) {
+        const long long MOD = 1000000007;
+        vector<long long> dp(k + 1, 0);                // dp[j]：目前糖果數分成 j 個袋子的方法數
+        dp[0] = 1;                                     // 0 顆糖果分成 0 個袋子有一種方法
+        for (int i = 1; i <= n; i++) {
+            for (int j = min(i, k); j >= 1; j--) {
+                dp[j] = (dp[j] * j + dp[j - 1]) % MOD; // 放進現有 j 個袋子之一，或獨自開新袋子
+            }
+            dp[0] = 0;                                 // 有糖果時不可能分成 0 個袋子
+        }
+        return (int)dp[k];
+    }
+};
+```
+
+### 2247
+```cpp
+/**
+ * 題目：2247. Maximum Cost of Trip With K Highways
+ * 連結：[2247. Maximum Cost of Trip With K Highways](https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/)
+ * 難度：Hard
+ * 時間複雜度：O(2^N × N^2)
+ * 空間複雜度：O(2^N × N)
+ * 分類主題：dp-bitmask
+ * 技巧：狀態壓縮, 起點任選
+ * 筆記：每個城市最多去一次，所以用 mask 記錄走過哪些城市、最後停在哪個城市，dp[mask][v] 是最大過路費；mask 中 1 的個數達到 k+1 就是走了 k 條公路，取最大值，若沒有任何合法行程就回傳 -1。
+ */
+class Solution {
+public:
+    int maximumCost(int n, vector<vector<int>>& highways, int k) {
+        if (k + 1 > n) return -1;                      // 城市不夠，不可能不重複走 k 條路
+        vector<vector<pair<int, int>>> adj(n);
+        for (const vector<int>& h : highways) {
+            adj[h[0]].push_back({h[1], h[2]});
+            adj[h[1]].push_back({h[0], h[2]});
+        }
+        vector<vector<int>> dp(1 << n, vector<int>(n, -1));   // -1 代表這個狀態不可能（過路費都是正數）
+        for (int v = 0; v < n; v++) dp[1 << v][v] = 0; // 從任何一個城市出發
+        int ans = -1;
+        for (int mask = 1; mask < (1 << n); mask++) {
+            int cities = __builtin_popcount(mask);
+            for (int v = 0; v < n; v++) {
+                if (dp[mask][v] < 0) continue;
+                if (cities == k + 1) { ans = max(ans, dp[mask][v]); continue; }   // 剛好走了 k 條公路
+                for (const auto& [u, w] : adj[v]) {
+                    if (mask >> u & 1) continue;       // 每個城市最多去一次
+                    int& target = dp[mask | (1 << u)][u];
+                    target = max(target, dp[mask][v] + w);
+                }
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 2143
+```cpp
+/**
+ * 題目：2143. Choose Numbers From Two Arrays in Range
+ * 連結：[2143. Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/)
+ * 難度：Hard
+ * 時間複雜度：O(N × S)
+ * 空間複雜度：O(S)
+ * 分類主題：dp-knapsack
+ * 技巧：差值當狀態, 以每個位置結尾統計
+ * 筆記：區間內每個位置從 nums1 取 +a、從 nums2 取 -b，總和為 0 就是平衡；dp[d] 是「以目前位置結尾、差值為 d」的選法數（起點可以是任何位置），每個位置更新後把 dp[0] 累加進答案；S 是所有位置兩者較大值的總和，也是差值的範圍。
+ */
+class Solution {
+public:
+    int countSubranges(vector<int>& nums1, vector<int>& nums2) {
+        const int MOD = 1000000007;
+        int n = nums1.size();
+        int total = 0;
+        for (int i = 0; i < n; i++) total += max(nums1[i], nums2[i]);
+        int off = total;                               // 差值 d 存在 dp[d + off]
+        vector<int> dp(2 * total + 1, 0), next(2 * total + 1, 0);
+        int reach = 0;                                 // 目前差值可能出現的範圍 [-reach, reach]
+        long long ans = 0;
+        for (int i = 0; i < n; i++) {
+            int a = nums1[i], b = nums2[i];
+            int nr = reach + max(a, b);
+            for (int d = -nr; d <= nr; d++) next[d + off] = 0;
+            for (int d = -reach; d <= reach; d++) {
+                int v = dp[d + off];
+                if (!v) continue;
+                next[d + a + off] = (next[d + a + off] + v) % MOD;   // 這個位置取 nums1
+                next[d - b + off] = (next[d - b + off] + v) % MOD;   // 這個位置取 nums2
+            }
+            next[a + off] = (next[a + off] + 1) % MOD;               // 從這個位置重新開始：取 nums1
+            next[-b + off] = (next[-b + off] + 1) % MOD;             // 從這個位置重新開始：取 nums2
+            ans = (ans + next[off]) % MOD;                           // 差值為 0 的平衡區間
+            swap(dp, next);
+            reach = nr;
+        }
+        return (int)ans;
+    }
+};
+```

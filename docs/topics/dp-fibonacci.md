@@ -1,6 +1,6 @@
 # dp-fibonacci
 
-## 🔴 生疏（14）
+## 🔴 生疏（16）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11,8 +11,10 @@
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | 🟡 M | Dp Fibonacci | [C++](../problems/0198.md) | O(N) | O(N) |  |
 | 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | 🟡 M | Dp Fibonacci | [C++](../problems/0213.md) | O(N) | O(1) |  |
 | 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | 🟡 M | Dp Fibonacci | [C++](../problems/0213.md) | O(N) | O(N) |  |
+| 276 | [Paint Fence](https://leetcode.com/problems/paint-fence/) | 🟡 M | Dp Fibonacci | [C++](../problems/0276.md) | O(N) | O(1) |  |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | 🟢 E | Dynamic Programming, Dynamic Programming Fibonacci | [C++](../problems/0509.md) | O(N) | O(1) |  |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | 🟢 E | Dynamic Programming Fibonacci | [C++](../problems/0509.md) | O(N) | O(N) |  |
+| 634 | [Find the Derangement of An Array](https://leetcode.com/problems/find-the-derangement-of-an-array/) | 🟡 M | Dp Fibonacci | [C++](../problems/0634.md) | O(N) | O(1) |  |
 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 🟢 E | Dp Fibonacci | [C++](../problems/0746.md) | O(N) | O(N) |  |
 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 🟢 E | Dp Fibonacci | [C++](../problems/0746.md) | O(N) | O(1) |  |
 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | 🟢 E | Dp Fibonacci, Dynamic Programming Fibonacci, DP | [C++](../problems/1137.md) | O(N) | O(1) |  |

@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1044 / 4143 題（最後更新：2026-12-17 22:14）
-- **目前收錄總題目數：** 1100 題　🔴 生疏：524 題　🟠 再練習：101 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：345 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1129 題　🔴 生疏：553 題　🟠 再練習：101 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：345 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 825 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 854 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（81）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（80）](#review-tree)　[🔍 Binary Search（40）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（45）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（9）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（73）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（27）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（81）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（80）](#review-tree)　[🔍 Binary Search（40）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（45）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（9）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（73）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（27）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -695,7 +695,7 @@
 | 🔵 鞏固中 | 1099 | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | Sorting | [C++](problems/1099.md) | O(NlogN) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-dynamic-programming"></a>
-#### 🧩 Dynamic Programming（108）
+#### 🧩 Dynamic Programming（137）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -726,7 +726,10 @@
 | 🔴 生疏 | 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | 🟡 M | Dp Fibonacci | [C++](problems/0213.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 221 | [Maximal Square](https://leetcode.com/problems/maximal-square/) | 🟡 M | Dp Grid Path | [C++](problems/0221.md) | O(M\*N) | O(M\*N) |  |
 | 🔴 生疏 | 233 | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one/) | 🔴 H | Dp Digit | [C++](problems/0233.md) | O(log N) | O(1) |  |
+| 🔴 生疏 | 256 | [Paint House](https://leetcode.com/problems/paint-house/) | 🟡 M | Dp State Machine | [C++](problems/0256.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | 🟡 M | Dp Greedy Pointer | [C++](problems/0264.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 265 | [Paint House II](https://leetcode.com/problems/paint-house-ii/) | 🔴 H | Dp State Machine | [C++](problems/0265.md) | O(N × K) | O(1) |  |
+| 🔴 生疏 | 276 | [Paint Fence](https://leetcode.com/problems/paint-fence/) | 🟡 M | Dp Fibonacci | [C++](problems/0276.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 279 | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](problems/0279.md) | O(N\*√N) | O(N) |  |
 | 🔴 生疏 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | 🟡 M | Dp Lis | [C++](problems/0300.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 🟡 M | Dp State Machine | [C++](problems/0309.md) | O(N) | O(1) |  |
@@ -741,6 +744,7 @@
 | 🔴 生疏 | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | 🟡 M | Dp Knapsack, 0-1 Knapsack | [C++](problems/0416.md) | O(N\*S) | O(NS) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 446 | [Arithmetic Slices II - Subsequence](https://leetcode.com/problems/arithmetic-slices-ii-subsequence/) | 🔴 H | Dp Subsequences | [C++](problems/0446.md) | O(N²) | O(N²) |  |
 | 🔴 生疏 | 464 | [Can I Win](https://leetcode.com/problems/can-i-win/) | 🟡 M | Dp Game Theory | [C++](problems/0464.md) | O(2^N \* N) | O(2^N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 471 | [Encode String with Shortest Length](https://leetcode.com/problems/encode-string-with-shortest-length/) | 🔴 H | Dp Interval | [C++](problems/0471.md) | O(N^3) | O(N^2) |  |
 | 🔴 生疏 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeros/) | 🟡 M | Dp Knapsack, 0-1 Knapsack | [C++](problems/0474.md) | O(LM\*N) | O(M\*N) |  |
 | 🔴 生疏 | 486 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner/) | 🟡 M | Dp Game Theory | [C++](problems/0486.md) | O(N²) | O(N²) |  |
 | 🔴 生疏 | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | 🟡 M | Dp Knapsack, 0-1 Knapsack | [C++](problems/0494.md) | O(N\*S) | O(S) |  |
@@ -748,8 +752,13 @@
 | 🔴 生疏 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | 🟢 E | Dynamic Programming Fibonacci | [C++](problems/0509.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 516 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | 🟡 M | Dp Lis, Dynamic Programming Lcs, DP | [C++](problems/0516.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](problems/0518.md) | O(N\*A) | O(A) |  |
+| 🔴 生疏 | 562 | [Longest Line of Consecutive One in Matrix](https://leetcode.com/problems/longest-line-of-consecutive-one-in-matrix/) | 🟡 M | Dp Grid Path | [C++](problems/0562.md) | O(M × N) | O(M × N) |  |
+| 🔴 生疏 | 568 | [Maximum Vacation Days](https://leetcode.com/problems/maximum-vacation-days/) | 🔴 H | Dynamic Programming | [C++](problems/0568.md) | O(K × N^2) | O(N) |  |
 | 🔴 生疏 | 583 | [Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings) | 🟡 M | Dp Lcs | [C++](problems/0583.md) | O(M\*N) | O(M\*N) |  |
+| 🔴 生疏 | 634 | [Find the Derangement of An Array](https://leetcode.com/problems/find-the-derangement-of-an-array/) | 🟡 M | Dp Fibonacci | [C++](problems/0634.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 646 | [Maximum Length of Pair Chain](https://leetcode.com/problems/maximum-length-of-pair-chain/) | 🟡 M | Dp Lis | [C++](problems/0646.md) | O(N²) | O(N) |  |
+| 🔴 生疏 | 651 | [4 Keys Keyboard](https://leetcode.com/problems/4-keys-keyboard/) | 🟡 M | Dynamic Programming | [C++](problems/0651.md) | O(N^2) | O(N) |  |
+| 🔴 生疏 | 656 | [Coin Path](https://leetcode.com/problems/coin-path/) | 🔴 H | Dynamic Programming | [C++](problems/0656.md) | O(N × maxJump) | O(N) |  |
 | 🔴 生疏 | 673 | [Number of Longest Increasing Subsequence](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) | 🟡 M | Dp Lis | [C++](problems/0673.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 674 | [Longest Continuous Increasing Subsequence](https://leetcode.com/problems/longest-continuous-increasing-subsequence/) | 🟢 E | Dp Kadane | [C++](problems/0674.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 688 | [Knight Probability in Chessboard](https://leetcode.com/problems/knight-probability-in-chessboard/) | 🟡 M | Dp Probability | [C++](problems/0688.md) | O(K | O(N²) |  |
@@ -757,6 +766,7 @@
 | 🔴 生疏 | 712 | [Minimum ASCII Delete Sum for Two Strings](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/) | 🟡 M | Dp Lcs | [C++](problems/0712.md) | O(M×N) | O(M×N) |  |
 | 🔴 生疏 | 714 | [Best Time to Buy and Sell Stock with Transaction Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | 🟡 M | Dp State Machine | [C++](problems/0714.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 718 | [Maximum Length of Repeated Subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/) | 🟡 M | Dp Lcs | [C++](problems/0718.md) | O(N\*M) | O(M) |  |
+| 🔴 生疏 | 727 | [Minimum Window Subsequence](https://leetcode.com/problems/minimum-window-subsequence/) | 🔴 H | Dp Subsequences | [C++](problems/0727.md) | O(N × M) | O(M) |  |
 | 🔴 生疏 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 🟢 E | Dp Fibonacci | [C++](problems/0746.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 🟢 E | Dp Fibonacci | [C++](problems/0746.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 808 | [Soup Servings](https://leetcode.com/problems/soup-servings/) | 🟡 M | Dp Probability | [C++](problems/0808.md) | O((N/25)²) | O((N/25)²) |  |
@@ -777,6 +787,7 @@
 | 🔴 生疏 | 1035 | [Uncrossed Lines](https://leetcode.com/problems/uncrossed-lines/) | 🟡 M | Dp Lcs | [C++](problems/1035.md) | O(N\*M) | O(M) |  |
 | 🔴 生疏 | 1039 | [Minimum Score Triangulation of Polygon](https://leetcode.com/problems/minimum-score-triangulation-of-polygon/) | 🟡 M | Dp Interval | [C++](problems/1039.md) | O(N³) | O(N²) |  |
 | 🔴 生疏 | 1049 | [Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/) | 🟡 M | 0-1 Knapsack | [C++](problems/1049.md) | O(N\*S) | O(S) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1066 | [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii/) | 🟡 M | Dp Bitmask | [C++](problems/1066.md) | O(2^M × M) | O(2^M) |  |
 | 🔴 生疏 | 1092 | [Shortest Common Supersequence](https://leetcode.com/problems/shortest-common-supersequence/) | 🔴 H | Dynamic Programming Lcs | [C++](problems/1092.md) | O(N\*M) | O(N\*M) |  |
 | 🔴 生疏 | 1125 | [Smallest Sufficient Team](https://leetcode.com/problems/smallest-sufficient-team/) | 🔴 H | Dp Digit | [C++](problems/1125.md) | O(2^M \* N) | O(2^M) |  |
 | 🔴 生疏 | 1130 | [Minimum Cost Tree From Leaf Values](https://leetcode.com/problems/minimum-cost-tree-from-leaf-values/) | 🟡 M | Dp Interval | [C++](problems/1130.md) | O(N³) | O(N²) | ❌ 官方沒有解答 |
@@ -784,6 +795,10 @@
 | 🔴 生疏 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | 🟢 E | Dp Fibonacci, Dynamic Programming Fibonacci | [C++](problems/1137.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 1140 | [Stone Game II](https://leetcode.com/problems/stone-game-ii/) | 🟡 M | Dp Game Theory | [C++](problems/1140.md) | O(N³) | O(N²) |  |
 | 🔴 生疏 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence) | 🟡 M | Dp Lcs | [C++](problems/1143.md) | O(M\*N) | O(M\*N) |  |
+| 🔴 生疏 | 1216 | [Valid Palindrome III](https://leetcode.com/problems/valid-palindrome-iii/) | 🔴 H | Dp Interval | [C++](problems/1216.md) | O(N^2) | O(N^2) |  |
+| 🔴 生疏 | 1230 | [Toss Strange Coins](https://leetcode.com/problems/toss-strange-coins/) | 🟡 M | Dp Probability | [C++](problems/1230.md) | O(N × target) | O(target) |  |
+| 🔴 生疏 | 1246 | [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) | 🔴 H | Dp Interval | [C++](problems/1246.md) | O(N^3) | O(N^2) |  |
+| 🔴 生疏 | 1259 | [Handshakes That Don't Cross](https://leetcode.com/problems/handshakes-that-dont-cross/) | 🔴 H | Dynamic Programming | [C++](problems/1259.md) | O(N^2) | O(N) |  |
 | 🔴 生疏 | 1277 | [Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones/) | 🟡 M | Dynamic Programming Grid Path, Matrix | [C++](problems/1277.md) | O(M\*N) | O(1) |  |
 | 🔴 生疏 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/) | 🔴 H | Dynamic Programming Lcs | [C++](problems/1312.md) | O(N²) | O(N²) |  |
 | 🔴 生疏 | 1373 | [Maximum Sum BST in Binary Tree](https://leetcode.com/problems/maximum-sum-bst-in-binary-tree/) | 🔴 H | Dp Tree | [C++](problems/1373.md) | O(N) | O(H) | ❌ 官方沒有解答 |
@@ -792,16 +807,30 @@
 | 🔴 生疏 | 1434 | [Number of Ways to Wear Different Hats to Each Other](https://leetcode.com/problems/number-of-ways-to-wear-different-hats-to-each-other/) | 🔴 H | Dp Digit | [C++](problems/1434.md) | O(40 \* 2^N \* 平均每頂帽子對應的人數) | O(40 \* 2^N) |  |
 | 🔴 生疏 | 1467 | [Probability of a Two Boxes Having The Same Number of Distinct Balls](https://leetcode.com/problems/probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/) | 🔴 H | Dp Probability | [C++](problems/1467.md) | O(∏(balls[i]+1)) | O(K) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1510 | [Stone Game IV](https://leetcode.com/problems/stone-game-iv/) | 🔴 H | Dp Game Theory | [C++](problems/1510.md) | O(N \* √N) | O(N) |  |
+| 🔴 生疏 | 1548 | [The Most Similar Path in a Graph](https://leetcode.com/problems/the-most-similar-path-in-a-graph/) | 🔴 H | Dynamic Programming | [C++](problems/1548.md) | O(M × E) | O(M × N) |  |
 | 🔴 生疏 | 1567 | [Maximum Length of Subarray With Positive Product](https://leetcode.com/problems/maximum-length-of-subarray-with-positive-product/) | 🟡 M | Dp Kadane | [C++](problems/1567.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1641 | [Count Sorted Vowel Strings](https://leetcode.com/problems/count-sorted-vowel-strings/) | 🟡 M | Math, Dynamic Programming | [C++](problems/1641.md) | O(1) | O(1) |  |
 | 🔴 生疏 | 1653 | [Minimum Deletions to Make String Balanced](https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/) | 🟡 M | Dp State Machine | [C++](problems/1653.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1668 | [Maximum Repeating Substring](https://leetcode.com/problems/maximum-repeating-substring/) | 🟢 E | String | [C++](problems/1668.md) | O(N\*M²) | O(M) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1682 | [Longest Palindromic Subsequence II](https://leetcode.com/problems/longest-palindromic-subsequence-ii/) | 🟡 M | Dp Subsequences | [C++](problems/1682.md) | O(26 × N^2) | O(26 × N^2) |  |
+| 🔴 生疏 | 1692 | [Count Ways to Distribute Candies](https://leetcode.com/problems/count-ways-to-distribute-candies/) | 🔴 H | Dynamic Programming | [C++](problems/1692.md) | O(N × K) | O(K) |  |
+| 🔴 生疏 | 1746 | [Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/) | 🟡 M | Dp Kadane | [C++](problems/1746.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 1908 | [Game of Nim](https://leetcode.com/problems/game-of-nim/) | 🟡 M | Dp Game Theory | [C++](problems/1908.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1964 | [Find the Longest Valid Obstacle Course at Each Position](https://leetcode.com/problems/find-the-longest-valid-obstacle-course-at-each-position/) | 🔴 H | Dp Lis | [C++](problems/1964.md) | O(N log N) | O(N) |  |
 | 🔴 生疏 | 1986 | [Minimum Number of Work Sessions to Finish the Tasks](https://leetcode.com/problems/minimum-number-of-work-sessions-to-finish-the-tasks/) | 🟡 M | Dp Bitmask | [C++](problems/1986.md) | O(3^N) | O(2^N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1987 | [Number of Unique Good Subsequences](https://leetcode.com/problems/number-of-unique-good-subsequences/) | 🔴 H | Dp Subsequences | [C++](problems/1987.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2035 | [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) | 🔴 H | Dp Knapsack, 0-1 Knapsack | [C++](problems/2035.md) | O(N \* 2^(N/2)) | O(2^(N/2)) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2036 | [Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/) | 🟡 M | Dp Kadane | [C++](problems/2036.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 2052 | [Minimum Cost to Separate Sentence Into Rows](https://leetcode.com/problems/minimum-cost-to-separate-sentence-into-rows/) | 🟡 M | Dynamic Programming | [C++](problems/2052.md) | O(W^2) | O(W) |  |
+| 🔴 生疏 | 2143 | [Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/) | 🔴 H | Dp Knapsack | [C++](problems/2143.md) | O(N × S) | O(S) |  |
+| 🔴 生疏 | 2184 | [Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/) | 🟡 M | Dp Bitmask | [C++](problems/2184.md) | O(R^2 × H) | O(R^2) |  |
+| 🔴 生疏 | 2189 | [Number of Ways to Build House of Cards](https://leetcode.com/problems/number-of-ways-to-build-house-of-cards/) | 🟡 M | Dp Knapsack | [C++](problems/2189.md) | O(N^2) | O(N) |  |
 | 🔴 生疏 | 2246 | [Difference Between Maximum and Minimum Price Sum](https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum/) | 🔴 H | Dp Tree | [C++](problems/2246.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 2247 | [Maximum Cost of Trip With K Highways](https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/) | 🔴 H | Dp Bitmask | [C++](problems/2247.md) | O(2^N × N^2) | O(2^N × N) |  |
+| 🔴 生疏 | 2263 | [Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) | 🔴 H | Dynamic Programming | [C++](problems/2263.md) | O(N log N) | O(N) |  |
 | 🔴 生疏 | 2266 | [Count Number of Texts](https://leetcode.com/problems/count-number-of-texts/) | 🟡 M | Dp Fibonacci | [C++](problems/2266.md) | O(N) | O(最長連續按鍵長度) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2291 | [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) | 🟡 M | Dp Knapsack | [C++](problems/2291.md) | O(N × budget) | O(budget) |  |
+| 🔴 生疏 | 2297 | [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) | 🟡 M | Dynamic Programming | [C++](problems/2297.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 2376 | [Count Special Integers](https://leetcode.com/problems/count-special-integers/) | 🔴 H | Dp Digit | [C++](problems/2376.md) | O(D²) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2707 | [Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](problems/2707.md) | O(N³) | O(N+D) |  |
 | 🔴 生疏 | 2826 | [Sorting Three Groups](https://leetcode.com/problems/sorting-three-groups/) | 🟡 M | Dp Lis, Dynamic Programming Lis, Longest Non-Decreasing Subsequence | [C++](problems/2826.md) | O(N) | O(1) | ❌ 官方沒有解答 |
@@ -998,23 +1027,23 @@
 | [bit-manipulation-or](topics/bit-manipulation-or.md) | 2 | 0 | 3 | 0 | 0 | 4 | 0 | 9 |
 | [bit-manipulation-xor](topics/bit-manipulation-xor.md) | 4 | 0 | 1 | 1 | 0 | 11 | 0 | 17 |
 | [design](topics/design.md) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
-| [dp-bitmask](topics/dp-bitmask.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
+| [dp-bitmask](topics/dp-bitmask.md) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
 | [dp-digit](topics/dp-digit.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [dp-fibonacci](topics/dp-fibonacci.md) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
-| [dp-game-theory](topics/dp-game-theory.md) | 6 | 0 | 1 | 0 | 0 | 0 | 0 | 7 |
+| [dp-fibonacci](topics/dp-fibonacci.md) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
+| [dp-game-theory](topics/dp-game-theory.md) | 7 | 0 | 1 | 0 | 0 | 0 | 0 | 8 |
 | [dp-greedy-pointer](topics/dp-greedy-pointer.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [dp-grid-path](topics/dp-grid-path.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| [dp-interval](topics/dp-interval.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| [dp-kadane](topics/dp-kadane.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
-| [dp-knapsack](topics/dp-knapsack.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
+| [dp-grid-path](topics/dp-grid-path.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
+| [dp-interval](topics/dp-interval.md) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
+| [dp-kadane](topics/dp-kadane.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
+| [dp-knapsack](topics/dp-knapsack.md) | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
 | [dp-lcs](topics/dp-lcs.md) | 10 | 0 | 1 | 0 | 0 | 0 | 0 | 11 |
 | [dp-lis](topics/dp-lis.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
-| [dp-probability](topics/dp-probability.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [dp-state-machine](topics/dp-state-machine.md) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
+| [dp-probability](topics/dp-probability.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
+| [dp-state-machine](topics/dp-state-machine.md) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
 | [dp-string](topics/dp-string.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [dp-subsequences](topics/dp-subsequences.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| [dp-subsequences](topics/dp-subsequences.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | [dp-tree](topics/dp-tree.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [dynamic-programming](topics/dynamic-programming.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
+| [dynamic-programming](topics/dynamic-programming.md) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
 | [fast-slow-pointers](topics/fast-slow-pointers.md) | 1 | 4 | 1 | 0 | 1 | 6 | 0 | 13 |
 | [fixed-size-sliding-window](topics/fixed-size-sliding-window.md) | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 13 |
 | [graph-bfs](topics/graph-bfs.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |

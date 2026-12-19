@@ -1,0 +1,18 @@
+number: 1230
+title: Toss Strange Coins
+url: https://leetcode.com/problems/toss-strange-coins/
+solutions:
+- file: Solution_1230.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Dp Probability
+  topics:
+  - dp-probability
+  time: O(N × target)
+  space: O(target)
+  familiarity: 生疏
+  note: dp[j] 是目前丟過的硬幣中恰好 j 個正面的機率，每多丟一枚正面機率 p 的硬幣：dp[j] = dp[j] × (1-p) + dp[j-1]
+    × p；j 由大往小更新，才不會用到已經被覆蓋的 dp[j-1]。
+  tricks:
+  - 一維滾動 DP
+  - 由大到小更新

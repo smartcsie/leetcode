@@ -1,0 +1,18 @@
+number: 1066
+title: Campus Bikes II
+url: https://leetcode.com/problems/campus-bikes-ii/
+solutions:
+- file: Solution_1066.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Dp Bitmask
+  topics:
+  - dp-bitmask
+  time: O(2^M × M)
+  space: O(2^M)
+  familiarity: 生疏
+  note: 用 mask 表示哪些腳踏車已經被用掉，已經指派的工人數等於 mask 中 1 的個數，所以只需要一維 dp[mask] 就能依序決定下一個工人要騎哪一台；答案是所有恰好用掉
+    N 台的 mask 中最小的總距離。
+  tricks:
+  - 狀態壓縮
+  - 依序指派工人

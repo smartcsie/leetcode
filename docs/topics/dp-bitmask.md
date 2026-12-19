@@ -1,6 +1,6 @@
 # dp-bitmask
 
-## 🔴 生疏（7）
+## 🔴 生疏（10）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8,9 +8,12 @@
 | 698 | [Partition to K Equal Sum Subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) | 🟡 M | Dp Bitmask | [C++](../problems/0698.md) | O(2^N \* N) | O(2^N) |  |
 | 847 | [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/) | 🔴 H | Dp Bitmask | [C++](../problems/0847.md) | O(N² \* 2^N) | O(N \* 2^N) |  |
 | 943 | [Find the Shortest Superstring](https://leetcode.com/problems/find-the-shortest-superstring/) | 🔴 H | Dp Bitmask | [C++](../problems/0943.md) | O(N² \* 2^N) | O(N \* 2^N) |  |
+| 1066 | [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii/) | 🟡 M | Dp Bitmask | [C++](../problems/1066.md) | O(2^M × M) | O(2^M) |  |
 | 1125 | [Smallest Sufficient Team](https://leetcode.com/problems/smallest-sufficient-team/) | 🔴 H | Dp Digit | [C++](../problems/1125.md) | O(2^M \* N) | O(2^M) |  |
 | 1434 | [Number of Ways to Wear Different Hats to Each Other](https://leetcode.com/problems/number-of-ways-to-wear-different-hats-to-each-other/) | 🔴 H | Dp Digit | [C++](../problems/1434.md) | O(40 \* 2^N \* 平均每頂帽子對應的人數) | O(40 \* 2^N) |  |
 | 1986 | [Minimum Number of Work Sessions to Finish the Tasks](https://leetcode.com/problems/minimum-number-of-work-sessions-to-finish-the-tasks/) | 🟡 M | Dp Bitmask | [C++](../problems/1986.md) | O(3^N) | O(2^N) | ❌ 官方沒有解答 |
+| 2184 | [Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/) | 🟡 M | Dp Bitmask | [C++](../problems/2184.md) | O(R^2 × H) | O(R^2) |  |
+| 2247 | [Maximum Cost of Trip With K Highways](https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/) | 🔴 H | Dp Bitmask | [C++](../problems/2247.md) | O(2^N × N^2) | O(2^N × N) |  |
 
 ## 🟠 再練習（0）
 

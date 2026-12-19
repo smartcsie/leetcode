@@ -1,0 +1,18 @@
+number: 568
+title: Maximum Vacation Days
+url: https://leetcode.com/problems/maximum-vacation-days/
+solutions:
+- file: Solution_0568.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Dynamic Programming
+  topics:
+  - dynamic-programming
+  time: O(K × N^2)
+  space: O(N)
+  familiarity: 生疏
+  note: dp[c] 是目前這一週待在城市 c 時累積的最多假期天數；每週一早上可以從上一週所在城市 i 飛到 j（有航班或留在原地），新的 dp[j] 取所有可行
+    i 的最大值再加上 days[j][這一週]；起點是第 0 週開始前的城市 0。
+  tricks:
+  - 以週為階段
+  - 滾動陣列

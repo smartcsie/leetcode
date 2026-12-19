@@ -1,0 +1,18 @@
+number: 2291
+title: Maximum Profit From Trading Stocks
+url: https://leetcode.com/problems/maximum-profit-from-trading-stocks/
+solutions:
+- file: Solution_2291.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Dp Knapsack
+  topics:
+  - dp-knapsack
+  time: O(N × budget)
+  space: O(budget)
+  familiarity: 生疏
+  note: 每支股票最多買一次，成本是 present[i]、價值是 future[i] - present[i]；利潤不是正的就不用考慮，其餘做標準 0/1
+    背包，dp[b] 表示花費不超過 b 的最大利潤。
+  tricks:
+  - 0/1 背包
+  - 只選有賺的股票

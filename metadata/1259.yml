@@ -1,0 +1,18 @@
+number: 1259
+title: Handshakes That Don't Cross
+url: https://leetcode.com/problems/handshakes-that-dont-cross/
+solutions:
+- file: Solution_1259.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Dynamic Programming
+  topics:
+  - dynamic-programming
+  time: O(N^2)
+  space: O(N)
+  familiarity: 生疏
+  note: 固定第 1 個人和第 2j+2 個人握手，圓圈會被切成內側 2j 個人與外側剩下的人兩個互不干擾的子問題，所以 dp[i] = Σ dp[j] ×
+    dp[i-1-j]（i 是握手對數），這就是卡特蘭數的遞迴式。
+  tricks:
+  - 卡特蘭數
+  - 固定第一個人的握手對象

@@ -1,6 +1,6 @@
 # dp-kadane
 
-## 🔴 生疏（5）
+## 🔴 生疏（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9,6 +9,8 @@
 | 674 | [Longest Continuous Increasing Subsequence](https://leetcode.com/problems/longest-continuous-increasing-subsequence/) | 🟢 E | Dp Kadane | [C++](../problems/0674.md) | O(N) | O(N) |  |
 | 918 | [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-subarray-sum-circular/) | 🟡 M | Array, Kadane's Algorithm | [C++](../problems/0918.md) | O(N) | O(1) |  |
 | 1567 | [Maximum Length of Subarray With Positive Product](https://leetcode.com/problems/maximum-length-of-subarray-with-positive-product/) | 🟡 M | Dp Kadane | [C++](../problems/1567.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 1746 | [Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/) | 🟡 M | Dp Kadane | [C++](../problems/1746.md) | O(N) | O(1) |  |
+| 2036 | [Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/) | 🟡 M | Dp Kadane | [C++](../problems/2036.md) | O(N) | O(1) |  |
 
 ## 🟠 再練習（0）
 

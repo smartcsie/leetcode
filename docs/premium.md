@@ -1,15 +1,15 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：103 題　⬜ 未收錄：380 題（其中 🔢 SQL 160 題暫不列出）
+- **Premium 題目總數：** 483 題　✅ 已收錄：132 題　⬜ 未收錄：351 題（其中 🔢 SQL 160 題暫不列出）
 - 🟢 E：已收錄 35 / 共 99
-- 🟡 M：已收錄 62 / 共 286
-- 🔴 H：已收錄 6 / 共 98
+- 🟡 M：已收錄 78 / 共 286
+- 🔴 H：已收錄 19 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（103）
+## ✅ 已收錄（132）
 
 ### 🔢 Math（8）
 
@@ -135,6 +135,40 @@
 | 1836 | [Remove Duplicates From an Unsorted Linked List](https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/) | 🟡 M | 🟢 熟練 | [C++](problems/1836.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
 | 2046 | [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M | 🟣 易忘 | [C++](problems/2046.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
+### 🧩 Dynamic Programming（29）
+
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 256 | [Paint House](https://leetcode.com/problems/paint-house/) | 🟡 M | 🔴 生疏 | [C++](problems/0256.md) | O(N) | O(1) |  |
+| 265 | [Paint House II](https://leetcode.com/problems/paint-house-ii/) | 🔴 H | 🔴 生疏 | [C++](problems/0265.md) | O(N × K) | O(1) |  |
+| 276 | [Paint Fence](https://leetcode.com/problems/paint-fence/) | 🟡 M | 🔴 生疏 | [C++](problems/0276.md) | O(N) | O(1) |  |
+| 471 | [Encode String with Shortest Length](https://leetcode.com/problems/encode-string-with-shortest-length/) | 🔴 H | 🔴 生疏 | [C++](problems/0471.md) | O(N^3) | O(N^2) |  |
+| 562 | [Longest Line of Consecutive One in Matrix](https://leetcode.com/problems/longest-line-of-consecutive-one-in-matrix/) | 🟡 M | 🔴 生疏 | [C++](problems/0562.md) | O(M × N) | O(M × N) |  |
+| 568 | [Maximum Vacation Days](https://leetcode.com/problems/maximum-vacation-days/) | 🔴 H | 🔴 生疏 | [C++](problems/0568.md) | O(K × N^2) | O(N) |  |
+| 634 | [Find the Derangement of An Array](https://leetcode.com/problems/find-the-derangement-of-an-array/) | 🟡 M | 🔴 生疏 | [C++](problems/0634.md) | O(N) | O(1) |  |
+| 651 | [4 Keys Keyboard](https://leetcode.com/problems/4-keys-keyboard/) | 🟡 M | 🔴 生疏 | [C++](problems/0651.md) | O(N^2) | O(N) |  |
+| 656 | [Coin Path](https://leetcode.com/problems/coin-path/) | 🔴 H | 🔴 生疏 | [C++](problems/0656.md) | O(N × maxJump) | O(N) |  |
+| 727 | [Minimum Window Subsequence](https://leetcode.com/problems/minimum-window-subsequence/) | 🔴 H | 🔴 生疏 | [C++](problems/0727.md) | O(N × M) | O(M) |  |
+| 1066 | [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/1066.md) | O(2^M × M) | O(2^M) |  |
+| 1216 | [Valid Palindrome III](https://leetcode.com/problems/valid-palindrome-iii/) | 🔴 H | 🔴 生疏 | [C++](problems/1216.md) | O(N^2) | O(N^2) |  |
+| 1230 | [Toss Strange Coins](https://leetcode.com/problems/toss-strange-coins/) | 🟡 M | 🔴 生疏 | [C++](problems/1230.md) | O(N × target) | O(target) |  |
+| 1246 | [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) | 🔴 H | 🔴 生疏 | [C++](problems/1246.md) | O(N^3) | O(N^2) |  |
+| 1259 | [Handshakes That Don't Cross](https://leetcode.com/problems/handshakes-that-dont-cross/) | 🔴 H | 🔴 生疏 | [C++](problems/1259.md) | O(N^2) | O(N) |  |
+| 1548 | [The Most Similar Path in a Graph](https://leetcode.com/problems/the-most-similar-path-in-a-graph/) | 🔴 H | 🔴 生疏 | [C++](problems/1548.md) | O(M × E) | O(M × N) |  |
+| 1682 | [Longest Palindromic Subsequence II](https://leetcode.com/problems/longest-palindromic-subsequence-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/1682.md) | O(26 × N^2) | O(26 × N^2) |  |
+| 1692 | [Count Ways to Distribute Candies](https://leetcode.com/problems/count-ways-to-distribute-candies/) | 🔴 H | 🔴 生疏 | [C++](problems/1692.md) | O(N × K) | O(K) |  |
+| 1746 | [Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/) | 🟡 M | 🔴 生疏 | [C++](problems/1746.md) | O(N) | O(1) |  |
+| 1908 | [Game of Nim](https://leetcode.com/problems/game-of-nim/) | 🟡 M | 🔴 生疏 | [C++](problems/1908.md) | O(N) | O(1) |  |
+| 2036 | [Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/) | 🟡 M | 🔴 生疏 | [C++](problems/2036.md) | O(N) | O(1) |  |
+| 2052 | [Minimum Cost to Separate Sentence Into Rows](https://leetcode.com/problems/minimum-cost-to-separate-sentence-into-rows/) | 🟡 M | 🔴 生疏 | [C++](problems/2052.md) | O(W^2) | O(W) |  |
+| 2143 | [Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/) | 🔴 H | 🔴 生疏 | [C++](problems/2143.md) | O(N × S) | O(S) |  |
+| 2184 | [Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/) | 🟡 M | 🔴 生疏 | [C++](problems/2184.md) | O(R^2 × H) | O(R^2) |  |
+| 2189 | [Number of Ways to Build House of Cards](https://leetcode.com/problems/number-of-ways-to-build-house-of-cards/) | 🟡 M | 🔴 生疏 | [C++](problems/2189.md) | O(N^2) | O(N) |  |
+| 2247 | [Maximum Cost of Trip With K Highways](https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/) | 🔴 H | 🔴 生疏 | [C++](problems/2247.md) | O(2^N × N^2) | O(2^N × N) |  |
+| 2263 | [Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) | 🔴 H | 🔴 生疏 | [C++](problems/2263.md) | O(N log N) | O(N) |  |
+| 2291 | [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) | 🟡 M | 🔴 生疏 | [C++](problems/2291.md) | O(N × budget) | O(budget) |  |
+| 2297 | [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) | 🟡 M | 🔴 生疏 | [C++](problems/2297.md) | O(N) | O(N) |  |
+
 ### 🧩 Greedy（4）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
@@ -176,13 +210,13 @@
 
 ---
 
-## ⬜ 未收錄（220）
+## ⬜ 未收錄（191）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（11）](#premium-missing-greedy)　[🌳 Tree（28）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Greedy（11）](#premium-missing-greedy)　[🌳 Tree（28）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
 ### 🔢 Math（10）
@@ -330,41 +364,6 @@
 | [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/) | 🔴 H |
 | [Robot Room Cleaner](https://leetcode.com/problems/robot-room-cleaner/) | 🔴 H |
 | [Confusing Number II](https://leetcode.com/problems/confusing-number-ii/) | 🔴 H |
-
-<a id="premium-missing-dynamic-programming"></a>
-### 🧩 Dynamic Programming（29）
-
-| 題目 | 難度 |
-| --- | --- |
-| [Paint House](https://leetcode.com/problems/paint-house/) | 🟡 M |
-| [Paint Fence](https://leetcode.com/problems/paint-fence/) | 🟡 M |
-| [Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/) | 🟡 M |
-| [Longest Line of Consecutive One in Matrix](https://leetcode.com/problems/longest-line-of-consecutive-one-in-matrix/) | 🟡 M |
-| [Find the Derangement of An Array](https://leetcode.com/problems/find-the-derangement-of-an-array/) | 🟡 M |
-| [4 Keys Keyboard](https://leetcode.com/problems/4-keys-keyboard/) | 🟡 M |
-| [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii/) | 🟡 M |
-| [Toss Strange Coins](https://leetcode.com/problems/toss-strange-coins/) | 🟡 M |
-| [Number of Ways to Build House of Cards](https://leetcode.com/problems/number-of-ways-to-build-house-of-cards/) | 🟡 M |
-| [Longest Palindromic Subsequence II](https://leetcode.com/problems/longest-palindromic-subsequence-ii/) | 🟡 M |
-| [Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/) | 🟡 M |
-| [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) | 🟡 M |
-| [Game of Nim](https://leetcode.com/problems/game-of-nim/) | 🟡 M |
-| [Minimum Cost to Separate Sentence Into Rows](https://leetcode.com/problems/minimum-cost-to-separate-sentence-into-rows/) | 🟡 M |
-| [Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/) | 🟡 M |
-| [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) | 🟡 M |
-| [Paint House II](https://leetcode.com/problems/paint-house-ii/) | 🔴 H |
-| [Encode String with Shortest Length](https://leetcode.com/problems/encode-string-with-shortest-length/) | 🔴 H |
-| [Maximum Vacation Days](https://leetcode.com/problems/maximum-vacation-days/) | 🔴 H |
-| [Coin Path](https://leetcode.com/problems/coin-path/) | 🔴 H |
-| [Minimum Window Subsequence](https://leetcode.com/problems/minimum-window-subsequence/) | 🔴 H |
-| [Valid Palindrome III](https://leetcode.com/problems/valid-palindrome-iii/) | 🔴 H |
-| [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) | 🔴 H |
-| [Handshakes That Don't Cross](https://leetcode.com/problems/handshakes-that-dont-cross/) | 🔴 H |
-| [Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) | 🔴 H |
-| [The Most Similar Path in a Graph](https://leetcode.com/problems/the-most-similar-path-in-a-graph/) | 🔴 H |
-| [Count Ways to Distribute Candies](https://leetcode.com/problems/count-ways-to-distribute-candies/) | 🔴 H |
-| [Maximum Cost of Trip With K Highways](https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/) | 🔴 H |
-| [Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/) | 🔴 H |
 
 <a id="premium-missing-greedy"></a>
 ### 🧩 Greedy（11）

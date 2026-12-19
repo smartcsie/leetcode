@@ -1,6 +1,6 @@
 # dp-game-theory
 
-## 🔴 生疏（6）
+## 🔴 生疏（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | 1140 | [Stone Game II](https://leetcode.com/problems/stone-game-ii/) | 🟡 M | Dp Game Theory | [C++](../problems/1140.md) | O(N³) | O(N²) |  |
 | 1406 | [Stone Game III](https://leetcode.com/problems/stone-game-iii/) | 🔴 H | Dp Game Theory | [C++](../problems/1406.md) | O(N) | O(N) |  |
 | 1510 | [Stone Game IV](https://leetcode.com/problems/stone-game-iv/) | 🔴 H | Dp Game Theory | [C++](../problems/1510.md) | O(N \* √N) | O(N) |  |
+| 1908 | [Game of Nim](https://leetcode.com/problems/game-of-nim/) | 🟡 M | Dp Game Theory | [C++](../problems/1908.md) | O(N) | O(1) |  |
 
 ## 🟠 再練習（0）
 
