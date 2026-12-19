@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1044 / 4143 題（最後更新：2026-12-17 22:14）
-- **目前收錄總題目數：** 1043 題　🔴 生疏：467 題　🟠 再練習：101 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：345 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1044 題　🔴 生疏：468 題　🟠 再練習：101 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：345 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 768 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 769 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（78）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（32）](#review-string)　[🍱 Array（63）](#review-array)　[🌳 Tree（65）](#review-tree)　[🔍 Binary Search（39）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（45）](#review-pointers)　[🔑 Hash Table（44）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（72）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（78）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（32）](#review-string)　[🍱 Array（63）](#review-array)　[🌳 Tree（65）](#review-tree)　[🔍 Binary Search（40）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（45）](#review-pointers)　[🔑 Hash Table（44）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（8）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（108）](#review-dynamic-programming)　[🧩 Greedy（72）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（21）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -344,7 +344,7 @@
 | 🟤 準熟練 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Bfs Level Order | [C++](problems/0404.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 
 <a id="review-binary-search"></a>
-#### 🔍 Binary Search（39）
+#### 🔍 Binary Search（40）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -364,6 +364,7 @@
 | 🔴 生疏 | 611 | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | 🟡 M | Binary Search Find Right Bound | [C++](problems/0611.md) | O(N²logN) | O(1) |  |
 | 🔴 生疏 | 702 | [Search in a Sorted Array of Unknown Size](https://leetcode.com/problems/search-in-a-sorted-array-of-unknown-size/) | 🟡 M | Binary Search Find Left Bound | [C++](problems/0702.md) | O(log T) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 786 | [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) | 🟡 M | Binary Search | [C++](problems/0786.md) | O(N log(1/ε)) | O(1) |  |
+| 🔴 生疏 | 1062 | [Longest Repeating Substring](https://leetcode.com/problems/longest-repeating-substring/) | 🟡 M | Binary Search Find Left Bound | [C++](problems/1062.md) | O(N² log N) | O(N) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 1170 | [Compare Strings by Frequency](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character/) | 🟡 M | Sorting, Binary Search | [C++](problems/1170.md) | O(NlogN+MlogN) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | 🟡 M | Binary Search | [C++](problems/1201.md) | O(log(2E9)) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1539 | [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number) | 🟢 E | Binary Search Find Right Bound | [C++](problems/1539.md) | O(logN) | O(1) |  |
@@ -930,7 +931,7 @@
 | [backtracking-permutation](topics/backtracking-permutation.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
 | [binary-search](topics/binary-search.md) | 5 | 1 | 1 | 1 | 0 | 2 | 0 | 10 |
 | [binary-search-build-in](topics/binary-search-build-in.md) | 6 | 0 | 2 | 3 | 0 | 1 | 0 | 12 |
-| [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 3 | 2 | 2 | 5 | 0 | 0 | 0 | 12 |
+| [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 4 | 2 | 2 | 5 | 0 | 0 | 0 | 13 |
 | [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 3 | 1 | 0 | 0 | 0 | 1 | 0 | 5 |
 | [binary-search-tree](topics/binary-search-tree.md) | 4 | 3 | 1 | 3 | 0 | 5 | 0 | 16 |

@@ -1,0 +1,21 @@
+number: 1062
+title: Longest Repeating Substring
+url: https://leetcode.com/problems/longest-repeating-substring/
+solutions:
+- file: Solution_1062.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Binary Search Find Left Bound
+  topics:
+  - binary-search-find-left-bound
+  time: O(N² log N)
+  space: O(N)
+  familiarity: 生疏
+  official_solution: synced
+  tricks:
+  - 對「答案的長度」做二分搜尋（可行性單調：長度 L 能重複出現 → L-1 也能）；用 unordered_set<string_view> 判斷有沒有長度為
+    len 的子字串出現兩次
+  attempts:
+  - date: '2026-12-19'
+    result: 對
+    reason: null

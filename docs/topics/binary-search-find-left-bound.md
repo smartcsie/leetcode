@@ -1,12 +1,13 @@
 # binary-search-find-left-bound
 
-## 🔴 生疏（3）
+## 🔴 生疏（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 154 | [Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii) | 🔴 H | Binary Search | [C++](../problems/0154.md) | O(N) | O(1) |  |
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element) | 🟡 M | Binary Search Find Left Bound | [C++](../problems/0162.md) | O(logN) | O(1) |  |
 | 702 | [Search in a Sorted Array of Unknown Size](https://leetcode.com/problems/search-in-a-sorted-array-of-unknown-size/) | 🟡 M | Binary Search Find Left Bound | [C++](../problems/0702.md) | O(log T) | O(1) | ✅ 已同步官方解答 |
+| 1062 | [Longest Repeating Substring](https://leetcode.com/problems/longest-repeating-substring/) | 🟡 M | Binary Search Find Left Bound | [C++](../problems/1062.md) | O(N² log N) | O(N) | ✅ 已同步官方解答 |
 
 ## 🟠 再練習（2）
 
