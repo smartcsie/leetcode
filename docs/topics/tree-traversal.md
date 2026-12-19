@@ -1,12 +1,13 @@
 # tree-traversal
 
-## 🔴 生疏（3）
+## 🔴 生疏（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 538 | [Convert BST to Greater Tree](https://leetcode.com/problems/convert-bst-to-greater-tree/) | 🟡 M | Tree Traversal, BST, Reverse In-order Traversal | [C++](../problems/0538.md) | O(N) | O(H) |  |
+| 545 | [Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/) | 🟡 M | Tree Traversal | [C++](../problems/0545.md) | O(N) | O(H) |  |
 
 ## 🟠 再練習（0）
 

@@ -1,0 +1,17 @@
+number: 298
+title: Binary Tree Longest Consecutive Sequence
+url: https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/
+solutions:
+- file: Solution_0298.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Dfs Path
+  topics:
+  - tree-dfs-path
+  time: O(N)
+  space: O(H)
+  familiarity: 生疏
+  note: 前序往下走並傳入目前的連續長度：子節點值剛好是父節點加 1 就延續，否則從 1 重新計；因為只能由上往下，不需要回傳值。
+  tricks:
+  - 由上往下傳遞長度
+  - parent 指標

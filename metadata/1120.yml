@@ -1,0 +1,17 @@
+number: 1120
+title: Maximum Average Subtree
+url: https://leetcode.com/problems/maximum-average-subtree/
+solutions:
+- file: Solution_1120.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Dfs Global
+  topics:
+  - tree-dfs-global
+  time: O(N)
+  space: O(H)
+  familiarity: 生疏
+  note: 後序回傳子樹的「總和」與「節點數」，在每個節點更新最大平均值；總和用 long long，除法時才轉 double。
+  tricks:
+  - 後序遍歷
+  - 回傳和與個數

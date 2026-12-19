@@ -1,0 +1,17 @@
+number: 250
+title: Count Univalue Subtrees
+url: https://leetcode.com/problems/count-univalue-subtrees/
+solutions:
+- file: Solution_0250.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Dfs Global
+  topics:
+  - tree-dfs-global
+  time: O(N)
+  space: O(H)
+  familiarity: 生疏
+  note: 子樹是 univalue 的條件是左右子樹都是 univalue，而且存在的子節點值都等於自己；一定要先遞迴完兩邊再判斷，不能用 && 短路，否則右子樹會漏算。
+  tricks:
+  - 後序遍歷
+  - 回傳 bool

@@ -1,15 +1,15 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：63 題　⬜ 未收錄：420 題（其中 🔢 SQL 160 題暫不列出）
-- 🟢 E：已收錄 32 / 共 99
-- 🟡 M：已收錄 30 / 共 286
+- **Premium 題目總數：** 483 題　✅ 已收錄：78 題　⬜ 未收錄：405 題（其中 🔢 SQL 160 題暫不列出）
+- 🟢 E：已收錄 33 / 共 99
+- 🟡 M：已收錄 44 / 共 286
 - 🔴 H：已收錄 1 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（63）
+## ✅ 已收錄（78）
 
 ### 🔢 Math（8）
 
@@ -120,24 +120,39 @@
 | 1061 | [Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | 🟡 M | 🔴 生疏 | [C++](problems/1061.md) | O(N + M \* α(26)) | O(26) |  |
 | 1196 | [How Many Apples Can You Put into the Basket](https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket/) | 🟢 E | 🔴 生疏 | [C++](problems/1196.md) | O(N log N) | O(1) |  |
 
-### 🌳 Tree（4）
+### 🌳 Tree（19）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 156 | [Binary Tree Upside Down](https://leetcode.com/problems/binary-tree-upside-down/) | 🟡 M | 🟠 再練習 | [C++](problems/0156.md) | O(N) | O(H) | ❌ 官方沒有解答 |
+| 250 | [Count Univalue Subtrees](https://leetcode.com/problems/count-univalue-subtrees/) | 🟡 M | 🔴 生疏 | [C++](problems/0250.md) | O(N) | O(H) |  |
+| 270 | [Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/) | 🟢 E | 🔴 生疏 | [C++](problems/0270.md) | O(H) | O(1) |  |
+| 285 | [Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/) | 🟡 M | 🔴 生疏 | [C++](problems/0285.md) | O(H) | O(1) |  |
+| 298 | [Binary Tree Longest Consecutive Sequence](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/) | 🟡 M | 🔴 生疏 | [C++](problems/0298.md) | O(N) | O(H) |  |
+| 314 | [Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/) | 🟡 M | 🔴 生疏 | [C++](problems/0314.md) | O(N log N) | O(N) |  |
+| 333 | [Largest BST Subtree](https://leetcode.com/problems/largest-bst-subtree/) | 🟡 M | 🔴 生疏 | [C++](problems/0333.md) | O(N) | O(H) |  |
+| 366 | [Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/0366.md) | O(N) | O(N) |  |
+| 545 | [Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/0545.md) | O(N) | O(H) |  |
+| 549 | [Binary Tree Longest Consecutive Sequence II](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0549.md) | O(N) | O(H) |  |
+| 663 | [Equal Tree Partition](https://leetcode.com/problems/equal-tree-partition/) | 🟡 M | 🔴 生疏 | [C++](problems/0663.md) | O(N) | O(N) |  |
+| 776 | [Split BST](https://leetcode.com/problems/split-bst/) | 🟡 M | 🔴 生疏 | [C++](problems/0776.md) | O(H) | O(H) |  |
+| 1120 | [Maximum Average Subtree](https://leetcode.com/problems/maximum-average-subtree/) | 🟡 M | 🔴 生疏 | [C++](problems/1120.md) | O(N) | O(H) |  |
 | 1214 | [Two Sum BSTs](https://leetcode.com/problems/two-sum-bsts/) | 🟡 M | 🟣 易忘 | [C++](problems/1214.md) | O(N1 + N2) | O(H1 + H2)<br>O(N1 + H1 + H2) | ⏳ 尚未同步<br>✅ 已同步官方解答 |
+| 1430 | [Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree](https://leetcode.com/problems/check-if-a-string-is-a-valid-sequence-from-root-to-leaves-path-in-a-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/1430.md) | O(N) | O(H) |  |
 | 1469 | [Find All The Lonely Nodes](https://leetcode.com/problems/find-all-the-lonely-nodes/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1469.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 1490 | [Clone N-ary Tree](https://leetcode.com/problems/clone-n-ary-tree/) | 🟡 M | 🔵 鞏固中 | [C++](problems/1490.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| 1644 | [Lowest Common Ancestor of a Binary Tree II](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/1644.md) | O(N) | O(H) |  |
+| 1973 | [Count Nodes Equal to Sum of Descendants](https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/) | 🟡 M | 🔴 生疏 | [C++](problems/1973.md) | O(N) | O(H) |  |
 
 ---
 
-## ⬜ 未收錄（260）
+## ⬜ 未收錄（245）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（25）](#premium-missing-array)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（11）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（25）](#premium-missing-array)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（11）](#premium-missing-greedy)　[🌳 Tree（28）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
 ### 🔢 Math（10）
@@ -370,39 +385,25 @@
 | [Maximum Number of Ones](https://leetcode.com/problems/maximum-number-of-ones/) | 🔴 H |
 
 <a id="premium-missing-tree"></a>
-### 🌳 Tree（43）
+### 🌳 Tree（28）
 
 | 題目 | 難度 |
 | --- | --- |
-| [Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/) | 🟢 E |
-| [Count Univalue Subtrees](https://leetcode.com/problems/count-univalue-subtrees/) | 🟡 M |
-| [Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/) | 🟡 M |
-| [Binary Tree Longest Consecutive Sequence](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/) | 🟡 M |
-| [Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/) | 🟡 M |
-| [Largest BST Subtree](https://leetcode.com/problems/largest-bst-subtree/) | 🟡 M |
 | [Nested List Weight Sum](https://leetcode.com/problems/nested-list-weight-sum/) | 🟡 M |
 | [Nested List Weight Sum II](https://leetcode.com/problems/nested-list-weight-sum-ii/) | 🟡 M |
-| [Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/) | 🟡 M |
 | [Inorder Successor in BST II](https://leetcode.com/problems/inorder-successor-in-bst-ii/) | 🟡 M |
 | [Construct Binary Tree from String](https://leetcode.com/problems/construct-binary-tree-from-string/) | 🟡 M |
-| [Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/) | 🟡 M |
-| [Binary Tree Longest Consecutive Sequence II](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence-ii/) | 🟡 M |
-| [Equal Tree Partition](https://leetcode.com/problems/equal-tree-partition/) | 🟡 M |
 | [Path Sum IV](https://leetcode.com/problems/path-sum-iv/) | 🟡 M |
 | [Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/) | 🟡 M |
 | [Convert Binary Search Tree to Sorted Doubly Linked List](https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/) | 🟡 M |
-| [Split BST](https://leetcode.com/problems/split-bst/) | 🟡 M |
-| [Maximum Average Subtree](https://leetcode.com/problems/maximum-average-subtree/) | 🟡 M |
 | [Smallest Common Region](https://leetcode.com/problems/smallest-common-region/) | 🟡 M |
 | [Delete Tree Nodes](https://leetcode.com/problems/delete-tree-nodes/) | 🟡 M |
-| [Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree](https://leetcode.com/problems/check-if-a-string-is-a-valid-sequence-from-root-to-leaves-path-in-a-binary-tree/) | 🟡 M |
 | [Clone Binary Tree With Random Pointer](https://leetcode.com/problems/clone-binary-tree-with-random-pointer/) | 🟡 M |
 | [Find Root of N-Ary Tree](https://leetcode.com/problems/find-root-of-n-ary-tree/) | 🟡 M |
 | [Diameter of N-Ary Tree](https://leetcode.com/problems/diameter-of-n-ary-tree/) | 🟡 M |
 | [Binary Search Tree Iterator II](https://leetcode.com/problems/binary-search-tree-iterator-ii/) | 🟡 M |
 | [Find Nearest Right Node in Binary Tree](https://leetcode.com/problems/find-nearest-right-node-in-binary-tree/) | 🟡 M |
 | [Check If Two Expression Trees are Equivalent](https://leetcode.com/problems/check-if-two-expression-trees-are-equivalent/) | 🟡 M |
-| [Lowest Common Ancestor of a Binary Tree II](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-ii/) | 🟡 M |
 | [Lowest Common Ancestor of a Binary Tree III](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/) | 🟡 M |
 | [Correct a Binary Tree](https://leetcode.com/problems/correct-a-binary-tree/) | 🟡 M |
 | [Change the Root of a Binary Tree](https://leetcode.com/problems/change-the-root-of-a-binary-tree/) | 🟡 M |
@@ -411,7 +412,6 @@
 | [Implement Trie II (Prefix Tree)](https://leetcode.com/problems/implement-trie-ii-prefix-tree/) | 🟡 M |
 | [Longest Word With All Prefixes](https://leetcode.com/problems/longest-word-with-all-prefixes/) | 🟡 M |
 | [Depth of BST Given Insertion Order](https://leetcode.com/problems/depth-of-bst-given-insertion-order/) | 🟡 M |
-| [Count Nodes Equal to Sum of Descendants](https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/) | 🟡 M |
 | [Closest Binary Search Tree Value II](https://leetcode.com/problems/closest-binary-search-tree-value-ii/) | 🔴 H |
 | [Serialize and Deserialize N-ary Tree](https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/) | 🔴 H |
 | [Encode N-ary Tree to Binary Tree](https://leetcode.com/problems/encode-n-ary-tree-to-binary-tree/) | 🔴 H |

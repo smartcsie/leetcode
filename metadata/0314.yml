@@ -1,0 +1,18 @@
+number: 314
+title: Binary Tree Vertical Order Traversal
+url: https://leetcode.com/problems/binary-tree-vertical-order-traversal/
+solutions:
+- file: Solution_0314.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Bfs Level Order
+  topics:
+  - tree-bfs-level-order
+  time: O(N log N)
+  space: O(N)
+  familiarity: 生疏
+  note: BFS 本來就是由上到下、同一層由左到右，所以每個欄位依 BFS 的順序放進去就符合題目要求；欄位編號用 map 自動由小到大排序（左走 -1、右走
+    +1）。
+  tricks:
+  - BFS 記錄欄位
+  - map 依欄位排序

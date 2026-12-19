@@ -1,0 +1,17 @@
+number: 1430
+title: Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary
+  Tree
+url: https://leetcode.com/problems/check-if-a-string-is-a-valid-sequence-from-root-to-leaves-path-in-a-binary-tree/
+solutions:
+- file: Solution_1430.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Dfs Path
+  topics:
+  - tree-dfs-path
+  time: O(N)
+  space: O(H)
+  familiarity: 生疏
+  note: 沿著路徑逐個比對 arr[i]；必須在「葉子」剛好用完 arr 才算成功，中途用完或走到葉子時還沒用完都不行；非葉子節點就往左右兩邊試。
+  tricks:
+  - 索引遞增的 DFS

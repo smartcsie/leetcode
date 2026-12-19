@@ -1,0 +1,18 @@
+number: 1973
+title: Count Nodes Equal to Sum of Descendants
+url: https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/
+solutions:
+- file: Solution_1973.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Dfs Global
+  topics:
+  - tree-dfs-global
+  time: O(N)
+  space: O(H)
+  familiarity: 生疏
+  note: 後序回傳整棵子樹的和，左右和相加就是「所有後代的和」，等於自己的值就計數；葉子沒有後代，後代和是 0，所以值為 0 的葉子也要算；和可能超過 int，用
+    long long。
+  tricks:
+  - 後序遍歷
+  - 回傳子樹和

@@ -1,0 +1,16 @@
+number: 285
+title: Inorder Successor in BST
+url: https://leetcode.com/problems/inorder-successor-in-bst/
+solutions:
+- file: Solution_0285.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Binary Search Tree
+  topics:
+  - binary-search-tree
+  time: O(H)
+  space: O(1)
+  familiarity: 生疏
+  note: 從 root 往下找 p：p 比目前節點小就往左，並把目前節點記成候選後繼；否則往右；不需要真的走到 p，也不需要 parent 指標。
+  tricks:
+  - 記錄最後一次往左走的節點
