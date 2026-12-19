@@ -1,0 +1,24 @@
+number: 702
+title: Search in a Sorted Array of Unknown Size
+url: https://leetcode.com/problems/search-in-a-sorted-array-of-unknown-size/
+solutions:
+- file: Solution_0702.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Binary Search Find Left Bound
+  topics:
+  - binary-search-find-left-bound
+  time: O(log T)
+  space: O(1)
+  familiarity: 生疏
+  official_solution: synced
+  tricks:
+  - 長度未知 → 先用倍增（1
+  - '2'
+  - '4'
+  - 8...）找出一個「值 >= target」的右邊界，再在 [right/2
+  - right] 做標準二分搜尋；越界時 reader.get 回傳 INT_MAX，剛好當作「很大的值」
+  attempts:
+  - date: '2026-12-19'
+    result: 對
+    reason: null
