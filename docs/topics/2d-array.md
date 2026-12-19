@@ -1,8 +1,10 @@
 # 2d-array
 
-## 🔴 生疏（0）
+## 🔴 生疏（1）
 
-目前沒有標記為生疏的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1428 | [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) | 🟡 M | 2d Array | [C++](../problems/1428.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟠 再練習（3）
 

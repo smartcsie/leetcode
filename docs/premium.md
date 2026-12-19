@@ -1,15 +1,15 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：47 題　⬜ 未收錄：436 題（其中 🔢 SQL 160 題暫不列出）
+- **Premium 題目總數：** 483 題　✅ 已收錄：48 題　⬜ 未收錄：435 題（其中 🔢 SQL 160 題暫不列出）
 - 🟢 E：已收錄 23 / 共 99
-- 🟡 M：已收錄 23 / 共 286
+- 🟡 M：已收錄 24 / 共 286
 - 🔴 H：已收錄 1 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（47）
+## ✅ 已收錄（48）
 
 ### 🔢 Math（5）
 
@@ -34,7 +34,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1256 | [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M | 🟣 易忘 | [C++](problems/1256.md) | O(log N) | O(log N) | ❌ 官方沒有解答 |
 
-### 🍱 Array（6）
+### 🍱 Array（7）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | 🟡 M | 🟣 易忘 | [C++](problems/0253.md) | O(N log N) | O(N) | ✅ 已同步官方解答 |
 | 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 🔵 鞏固中 | [C++](problems/0531.md) | O(M \* N) | O(M + N) | ✅ 已同步官方解答 |
 | 1099 | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1099.md) | O(NlogN)<br>O(N^2) | O(1) | ✅ 已同步官方解答 |
+| 1428 | [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) | 🟡 M | 🔴 生疏 | [C++](problems/1428.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
 
 ### 🔍 Binary Search（6）
 
@@ -110,13 +111,13 @@
 
 ---
 
-## ⬜ 未收錄（276）
+## ⬜ 未收錄（275）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（13）](#premium-missing-math)　[🔗 String（18）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（27）](#premium-missing-array)　[🔍 Binary Search（13）](#premium-missing-binary-search)　[🔢 Sliding Window（10）](#premium-missing-sliding-window)　[🔑 Hash Table（13）](#premium-missing-hash-table)　[👥 Pointers（5）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（12）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（13）](#premium-missing-math)　[🔗 String（18）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（27）](#premium-missing-array)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（10）](#premium-missing-sliding-window)　[🔑 Hash Table（13）](#premium-missing-hash-table)　[👥 Pointers（5）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（12）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
 ### 🔢 Math（13）
@@ -203,12 +204,11 @@
 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H |
 
 <a id="premium-missing-binary-search"></a>
-### 🔍 Binary Search（13）
+### 🔍 Binary Search（12）
 
 | 題目 | 難度 |
 | --- | --- |
 | [Shortest Distance to Target Color](https://leetcode.com/problems/shortest-distance-to-target-color/) | 🟡 M |
-| [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) | 🟡 M |
 | [Maximum Font to Fit a Sentence in a Screen](https://leetcode.com/problems/maximum-font-to-fit-a-sentence-in-a-screen/) | 🟡 M |
 | [Find the Index of the Large Integer](https://leetcode.com/problems/find-the-index-of-the-large-integer/) | 🟡 M |
 | [Cutting Ribbons](https://leetcode.com/problems/cutting-ribbons/) | 🟡 M |

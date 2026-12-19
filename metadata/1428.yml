@@ -1,0 +1,20 @@
+number: 1428
+title: Leftmost Column with at Least a One
+url: https://leetcode.com/problems/leftmost-column-with-at-least-a-one/
+solutions:
+- file: Solution_1428.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - 2d Array
+  topics:
+  - 2d-array
+  time: O(M + N)
+  space: O(1)
+  familiarity: 生疏
+  official_solution: synced
+  tricks:
+  - 從右上角出發的階梯走法：遇到 0 往下（這列右邊的 0 之後都不重要），遇到 1 往左（找更左邊的 1），每一步都排除一整列或一整欄
+  attempts:
+  - date: '2026-12-19'
+    result: 對
+    reason: null
