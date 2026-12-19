@@ -1,0 +1,21 @@
+number: 1121
+title: Divide Array Into Increasing Sequences
+url: https://leetcode.com/problems/divide-array-into-increasing-sequences/
+solutions:
+- file: Solution_1121.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Hash Table Counting
+  topics:
+  - hash-table-counting
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  official_solution: synced
+  tricks:
+  - nums 已排序（非遞減），相同的值一定相鄰，用「連續相同值的長度」代替 hash 計數；某個值出現 count 次需要 count × k 個元素，超過
+    n 就不可能
+  attempts:
+  - date: '2026-12-19'
+    result: 對
+    reason: null

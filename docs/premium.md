@@ -1,15 +1,15 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：44 題　⬜ 未收錄：439 題（其中 🔢 SQL 160 題暫不列出）
+- **Premium 題目總數：** 483 題　✅ 已收錄：45 題　⬜ 未收錄：438 題（其中 🔢 SQL 160 題暫不列出）
 - 🟢 E：已收錄 23 / 共 99
 - 🟡 M：已收錄 21 / 共 286
-- 🔴 H：已收錄 0 / 共 98
+- 🔴 H：已收錄 1 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（44）
+## ✅ 已收錄（45）
 
 ### 🔢 Math（5）
 
@@ -54,13 +54,14 @@
 | 1150 | [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) | 🟢 E | 🟣 易忘 | [C++](problems/1150.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 1228 | [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) | 🟢 E | 🟣 易忘 | [C++](problems/1228.md) | O(log N) | O(1) | ⏳ 尚未同步 |
 
-### 🔑 Hash Table（9）
+### 🔑 Hash Table（10）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 734 | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) | 🟢 E | 🟠 再練習 | [C++](problems/0734.md) | O(P + N) | O(P + N) | ⏳ 尚未同步 |
 | 760 | [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) | 🟢 E | 🟢 熟練 | [C++](problems/0760.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
 | 1086 | [High Five](https://leetcode.com/problems/high-five/) | 🟢 E | 🟠 再練習 | [C++](problems/1086.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1121 | [Divide Array Into Increasing Sequences](https://leetcode.com/problems/divide-array-into-increasing-sequences/) | 🔴 H | 🔴 生疏 | [C++](problems/1121.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1133 | [Largest Unique Number](https://leetcode.com/problems/largest-unique-number/) | 🟢 E | 🟢 熟練 | [C++](problems/1133.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
 | 1165 | [Single-Row Keyboard](https://leetcode.com/problems/single-row-keyboard/) | 🟢 E | 🟠 再練習 | [C++](problems/1165.md) | O(26 + W) | O(1) | ✅ 已同步官方解答 |
 | 1213 | [Intersection of Three Sorted Arrays](https://leetcode.com/problems/intersection-of-three-sorted-arrays/) | 🟢 E | 🟢 熟練 | [C++](problems/1213.md) | O(N1 + N2 + N3 + V) | O(V) | ✅ 已同步官方解答 |
@@ -107,16 +108,16 @@
 
 ---
 
-## ⬜ 未收錄（279）
+## ⬜ 未收錄（278）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（14）](#premium-missing-math)　[🔗 String（18）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（27）](#premium-missing-array)　[🔍 Binary Search（15）](#premium-missing-binary-search)　[🔢 Sliding Window（10）](#premium-missing-sliding-window)　[🔑 Hash Table（13）](#premium-missing-hash-table)　[👥 Pointers（5）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（12）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（13）](#premium-missing-math)　[🔗 String（18）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🍱 Array（27）](#premium-missing-array)　[🔍 Binary Search（15）](#premium-missing-binary-search)　[🔢 Sliding Window（10）](#premium-missing-sliding-window)　[🔑 Hash Table（13）](#premium-missing-hash-table)　[👥 Pointers（5）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Dynamic Programming（29）](#premium-missing-dynamic-programming)　[🧩 Greedy（12）](#premium-missing-greedy)　[🌳 Tree（43）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
-### 🔢 Math（14）
+### 🔢 Math（13）
 
 | 題目 | 難度 |
 | --- | --- |
@@ -130,7 +131,6 @@
 | [Best Meeting Point](https://leetcode.com/problems/best-meeting-point/) | 🔴 H |
 | [Remove 9](https://leetcode.com/problems/remove-9/) | 🔴 H |
 | [Digit Count in Range](https://leetcode.com/problems/digit-count-in-range/) | 🔴 H |
-| [Divide Array Into Increasing Sequences](https://leetcode.com/problems/divide-array-into-increasing-sequences/) | 🔴 H |
 | [Next Palindrome Using Same Digits](https://leetcode.com/problems/next-palindrome-using-same-digits/) | 🔴 H |
 | [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | 🔴 H |
 | [Subtree Removal Game with Fibonacci Tree](https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree/) | 🔴 H |
