@@ -1,13 +1,19 @@
 # tree-traversal
 
-## 🔴 生疏（4）
+## 🔴 生疏（10）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| 428 | [Serialize and Deserialize N-ary Tree](https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/) | 🔴 H | Tree Traversal | [C++](../problems/0428.md) | O(N) | O(N) |  |
+| 431 | [Encode N-ary Tree to Binary Tree](https://leetcode.com/problems/encode-n-ary-tree-to-binary-tree/) | 🔴 H | Tree Traversal | [C++](../problems/0431.md) | O(N) | O(H) |  |
+| 536 | [Construct Binary Tree from String](https://leetcode.com/problems/construct-binary-tree-from-string/) | 🟡 M | Tree Traversal | [C++](../problems/0536.md) | O(N) | O(H) |  |
 | 538 | [Convert BST to Greater Tree](https://leetcode.com/problems/convert-bst-to-greater-tree/) | 🟡 M | Tree Traversal, BST, Reverse In-order Traversal | [C++](../problems/0538.md) | O(N) | O(H) |  |
 | 545 | [Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/) | 🟡 M | Tree Traversal | [C++](../problems/0545.md) | O(N) | O(H) |  |
+| 1506 | [Find Root of N-Ary Tree](https://leetcode.com/problems/find-root-of-n-ary-tree/) | 🟡 M | Tree Traversal | [C++](../problems/1506.md) | O(N) | O(1) |  |
+| 1516 | [Move Sub-Tree of N-Ary Tree](https://leetcode.com/problems/move-sub-tree-of-n-ary-tree/) | 🔴 H | Tree Traversal | [C++](../problems/1516.md) | O(N) | O(N) |  |
+| 1666 | [Change the Root of a Binary Tree](https://leetcode.com/problems/change-the-root-of-a-binary-tree/) | 🟡 M | Tree Traversal | [C++](../problems/1666.md) | O(H) | O(1) |  |
 
 ## 🟠 再練習（0）
 

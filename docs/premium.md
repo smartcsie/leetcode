@@ -1,15 +1,15 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：132 題　⬜ 未收錄：351 題（其中 🔢 SQL 160 題暫不列出）
+- **Premium 題目總數：** 483 題　✅ 已收錄：171 題　⬜ 未收錄：312 題（其中 🔢 SQL 160 題暫不列出）
 - 🟢 E：已收錄 35 / 共 99
-- 🟡 M：已收錄 78 / 共 286
-- 🔴 H：已收錄 19 / 共 98
+- 🟡 M：已收錄 111 / 共 286
+- 🔴 H：已收錄 25 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（132）
+## ✅ 已收錄（171）
 
 ### 🔢 Math（8）
 
@@ -169,38 +169,77 @@
 | 2291 | [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) | 🟡 M | 🔴 生疏 | [C++](problems/2291.md) | O(N × budget) | O(budget) |  |
 | 2297 | [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) | 🟡 M | 🔴 生疏 | [C++](problems/2297.md) | O(N) | O(N) |  |
 
-### 🧩 Greedy（4）
+### 🧩 Greedy（15）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 280 | [Wiggle Sort](https://leetcode.com/problems/wiggle-sort/) | 🟡 M | 🟠 再練習 | [C++](problems/0280.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 484 | [Find Permutation](https://leetcode.com/problems/find-permutation/) | 🟡 M | 🔴 生疏 | [C++](problems/0484.md) | O(N) | O(1) |  |
 | 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays) | 🟡 M | 🟠 再練習 | [C++](problems/0624.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1055 | [Shortest Way to Form String](https://leetcode.com/problems/shortest-way-to-form-string/) | 🟡 M | 🔴 生疏 | [C++](problems/1055.md) | O(S × T) | O(1) |  |
+| 1058 | [Minimize Rounding Error to Meet Target](https://leetcode.com/problems/minimize-rounding-error-to-meet-target/) | 🟡 M | 🔴 生疏 | [C++](problems/1058.md) | O(N log N) | O(N) |  |
 | 1061 | [Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | 🟡 M | 🔴 生疏 | [C++](problems/1061.md) | O(N + M \* α(26)) | O(26) |  |
+| 1183 | [Maximum Number of Ones](https://leetcode.com/problems/maximum-number-of-ones/) | 🔴 H | 🔴 生疏 | [C++](problems/1183.md) | O(L^2 log L) | O(L^2) |  |
 | 1196 | [How Many Apples Can You Put into the Basket](https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket/) | 🟢 E | 🔴 生疏 | [C++](problems/1196.md) | O(N log N) | O(1) |  |
+| 1564 | [Put Boxes Into the Warehouse I](https://leetcode.com/problems/put-boxes-into-the-warehouse-i/) | 🟡 M | 🔴 生疏 | [C++](problems/1564.md) | O(N log N + M log M) | O(N) |  |
+| 1580 | [Put Boxes Into the Warehouse II](https://leetcode.com/problems/put-boxes-into-the-warehouse-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/1580.md) | O(N log N + M log M) | O(N) |  |
+| 1874 | [Minimize Product Sum of Two Arrays](https://leetcode.com/problems/minimize-product-sum-of-two-arrays/) | 🟡 M | 🔴 生疏 | [C++](problems/1874.md) | O(N log N) | O(1) |  |
+| 1989 | [Maximum Number of People That Can Be Caught in Tag](https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/) | 🟡 M | 🔴 生疏 | [C++](problems/1989.md) | O(N) | O(N) |  |
+| 2098 | [Subsequence of Size K With the Largest Even Sum](https://leetcode.com/problems/subsequence-of-size-k-with-the-largest-even-sum/) | 🟡 M | 🔴 生疏 | [C++](problems/2098.md) | O(N log N) | O(1) |  |
+| 2214 | [Minimum Health to Beat Game](https://leetcode.com/problems/minimum-health-to-beat-game/) | 🟡 M | 🔴 生疏 | [C++](problems/2214.md) | O(N) | O(1) |  |
+| 2268 | [Minimum Number of Keypresses](https://leetcode.com/problems/minimum-number-of-keypresses/) | 🟡 M | 🔴 生疏 | [C++](problems/2268.md) | O(N + 26 log 26) | O(1) |  |
 
-### 🌳 Tree（19）
+### 🌳 Tree（47）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 156 | [Binary Tree Upside Down](https://leetcode.com/problems/binary-tree-upside-down/) | 🟡 M | 🟠 再練習 | [C++](problems/0156.md) | O(N) | O(H) | ❌ 官方沒有解答 |
 | 250 | [Count Univalue Subtrees](https://leetcode.com/problems/count-univalue-subtrees/) | 🟡 M | 🔴 生疏 | [C++](problems/0250.md) | O(N) | O(H) |  |
 | 270 | [Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/) | 🟢 E | 🔴 生疏 | [C++](problems/0270.md) | O(H) | O(1) |  |
+| 272 | [Closest Binary Search Tree Value II](https://leetcode.com/problems/closest-binary-search-tree-value-ii/) | 🔴 H | 🔴 生疏 | [C++](problems/0272.md) | O(N) | O(H + K) |  |
 | 285 | [Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/) | 🟡 M | 🔴 生疏 | [C++](problems/0285.md) | O(H) | O(1) |  |
 | 298 | [Binary Tree Longest Consecutive Sequence](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/) | 🟡 M | 🔴 生疏 | [C++](problems/0298.md) | O(N) | O(H) |  |
 | 314 | [Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/) | 🟡 M | 🔴 生疏 | [C++](problems/0314.md) | O(N log N) | O(N) |  |
 | 333 | [Largest BST Subtree](https://leetcode.com/problems/largest-bst-subtree/) | 🟡 M | 🔴 生疏 | [C++](problems/0333.md) | O(N) | O(H) |  |
+| 339 | [Nested List Weight Sum](https://leetcode.com/problems/nested-list-weight-sum/) | 🟡 M | 🔴 生疏 | [C++](problems/0339.md) | O(N) | O(D) |  |
+| 364 | [Nested List Weight Sum II](https://leetcode.com/problems/nested-list-weight-sum-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0364.md) | O(N) | O(D) |  |
 | 366 | [Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/0366.md) | O(N) | O(N) |  |
+| 426 | [Convert Binary Search Tree to Sorted Doubly Linked List](https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/) | 🟡 M | 🔴 生疏 | [C++](problems/0426.md) | O(N) | O(H) |  |
+| 428 | [Serialize and Deserialize N-ary Tree](https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/) | 🔴 H | 🔴 生疏 | [C++](problems/0428.md) | O(N) | O(N) |  |
+| 431 | [Encode N-ary Tree to Binary Tree](https://leetcode.com/problems/encode-n-ary-tree-to-binary-tree/) | 🔴 H | 🔴 生疏 | [C++](problems/0431.md) | O(N) | O(H) |  |
+| 510 | [Inorder Successor in BST II](https://leetcode.com/problems/inorder-successor-in-bst-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0510.md) | O(H) | O(1) |  |
+| 536 | [Construct Binary Tree from String](https://leetcode.com/problems/construct-binary-tree-from-string/) | 🟡 M | 🔴 生疏 | [C++](problems/0536.md) | O(N) | O(H) |  |
 | 545 | [Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/0545.md) | O(N) | O(H) |  |
 | 549 | [Binary Tree Longest Consecutive Sequence II](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0549.md) | O(N) | O(H) |  |
 | 663 | [Equal Tree Partition](https://leetcode.com/problems/equal-tree-partition/) | 🟡 M | 🔴 生疏 | [C++](problems/0663.md) | O(N) | O(N) |  |
+| 666 | [Path Sum IV](https://leetcode.com/problems/path-sum-iv/) | 🟡 M | 🔴 生疏 | [C++](problems/0666.md) | O(N) | O(N) |  |
+| 742 | [Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/0742.md) | O(N) | O(N) |  |
 | 776 | [Split BST](https://leetcode.com/problems/split-bst/) | 🟡 M | 🔴 生疏 | [C++](problems/0776.md) | O(H) | O(H) |  |
 | 1120 | [Maximum Average Subtree](https://leetcode.com/problems/maximum-average-subtree/) | 🟡 M | 🔴 生疏 | [C++](problems/1120.md) | O(N) | O(H) |  |
 | 1214 | [Two Sum BSTs](https://leetcode.com/problems/two-sum-bsts/) | 🟡 M | 🟣 易忘 | [C++](problems/1214.md) | O(N1 + N2) | O(H1 + H2)<br>O(N1 + H1 + H2) | ⏳ 尚未同步<br>✅ 已同步官方解答 |
+| 1257 | [Smallest Common Region](https://leetcode.com/problems/smallest-common-region/) | 🟡 M | 🔴 生疏 | [C++](problems/1257.md) | O(N) | O(N) |  |
+| 1273 | [Delete Tree Nodes](https://leetcode.com/problems/delete-tree-nodes/) | 🟡 M | 🔴 生疏 | [C++](problems/1273.md) | O(N) | O(N) |  |
 | 1430 | [Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree](https://leetcode.com/problems/check-if-a-string-is-a-valid-sequence-from-root-to-leaves-path-in-a-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/1430.md) | O(N) | O(H) |  |
 | 1469 | [Find All The Lonely Nodes](https://leetcode.com/problems/find-all-the-lonely-nodes/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1469.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 1485 | [Clone Binary Tree With Random Pointer](https://leetcode.com/problems/clone-binary-tree-with-random-pointer/) | 🟡 M | 🔴 生疏 | [C++](problems/1485.md) | O(N) | O(N) |  |
 | 1490 | [Clone N-ary Tree](https://leetcode.com/problems/clone-n-ary-tree/) | 🟡 M | 🔵 鞏固中 | [C++](problems/1490.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| 1506 | [Find Root of N-Ary Tree](https://leetcode.com/problems/find-root-of-n-ary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/1506.md) | O(N) | O(1) |  |
+| 1516 | [Move Sub-Tree of N-Ary Tree](https://leetcode.com/problems/move-sub-tree-of-n-ary-tree/) | 🔴 H | 🔴 生疏 | [C++](problems/1516.md) | O(N) | O(N) |  |
+| 1522 | [Diameter of N-Ary Tree](https://leetcode.com/problems/diameter-of-n-ary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/1522.md) | O(N) | O(H) |  |
+| 1586 | [Binary Search Tree Iterator II](https://leetcode.com/problems/binary-search-tree-iterator-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/1586.md) | O(1) | O(H + 已走訪個數) |  |
+| 1602 | [Find Nearest Right Node in Binary Tree](https://leetcode.com/problems/find-nearest-right-node-in-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/1602.md) | O(N) | O(W) |  |
+| 1612 | [Check If Two Expression Trees are Equivalent](https://leetcode.com/problems/check-if-two-expression-trees-are-equivalent/) | 🟡 M | 🔴 生疏 | [C++](problems/1612.md) | O(N) | O(H) |  |
 | 1644 | [Lowest Common Ancestor of a Binary Tree II](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/1644.md) | O(N) | O(H) |  |
+| 1650 | [Lowest Common Ancestor of a Binary Tree III](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/) | 🟡 M | 🔴 生疏 | [C++](problems/1650.md) | O(H) | O(1) |  |
+| 1660 | [Correct a Binary Tree](https://leetcode.com/problems/correct-a-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/1660.md) | O(N) | O(W) |  |
+| 1666 | [Change the Root of a Binary Tree](https://leetcode.com/problems/change-the-root-of-a-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/1666.md) | O(H) | O(1) |  |
+| 1676 | [Lowest Common Ancestor of a Binary Tree IV](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iv/) | 🟡 M | 🔴 生疏 | [C++](problems/1676.md) | O(N) | O(H) |  |
+| 1740 | [Find Distance in a Binary Tree](https://leetcode.com/problems/find-distance-in-a-binary-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/1740.md) | O(N) | O(H) |  |
+| 1804 | [Implement Trie II (Prefix Tree)](https://leetcode.com/problems/implement-trie-ii-prefix-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/1804.md) | O(L) | O(總字元數) |  |
+| 1858 | [Longest Word With All Prefixes](https://leetcode.com/problems/longest-word-with-all-prefixes/) | 🟡 M | 🔴 生疏 | [C++](problems/1858.md) | O(L) | O(L) |  |
+| 1902 | [Depth of BST Given Insertion Order](https://leetcode.com/problems/depth-of-bst-given-insertion-order/) | 🟡 M | 🔴 生疏 | [C++](problems/1902.md) | O(N log N) | O(N) |  |
 | 1973 | [Count Nodes Equal to Sum of Descendants](https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/) | 🟡 M | 🔴 生疏 | [C++](problems/1973.md) | O(N) | O(H) |  |
+| 2277 | [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) | 🔴 H | 🔴 生疏 | [C++](problems/2277.md) | O(Q × N) | O(N) |  |
 
 ### 🕸️ Graph（1）
 
@@ -210,13 +249,13 @@
 
 ---
 
-## ⬜ 未收錄（191）
+## ⬜ 未收錄（152）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🧩 Greedy（11）](#premium-missing-greedy)　[🌳 Tree（28）](#premium-missing-tree)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
 ### 🔢 Math（10）
@@ -364,57 +403,6 @@
 | [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/) | 🔴 H |
 | [Robot Room Cleaner](https://leetcode.com/problems/robot-room-cleaner/) | 🔴 H |
 | [Confusing Number II](https://leetcode.com/problems/confusing-number-ii/) | 🔴 H |
-
-<a id="premium-missing-greedy"></a>
-### 🧩 Greedy（11）
-
-| 題目 | 難度 |
-| --- | --- |
-| [Find Permutation](https://leetcode.com/problems/find-permutation/) | 🟡 M |
-| [Shortest Way to Form String](https://leetcode.com/problems/shortest-way-to-form-string/) | 🟡 M |
-| [Minimize Rounding Error to Meet Target](https://leetcode.com/problems/minimize-rounding-error-to-meet-target/) | 🟡 M |
-| [Put Boxes Into the Warehouse I](https://leetcode.com/problems/put-boxes-into-the-warehouse-i/) | 🟡 M |
-| [Put Boxes Into the Warehouse II](https://leetcode.com/problems/put-boxes-into-the-warehouse-ii/) | 🟡 M |
-| [Maximum Number of People That Can Be Caught in Tag](https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/) | 🟡 M |
-| [Minimize Product Sum of Two Arrays](https://leetcode.com/problems/minimize-product-sum-of-two-arrays/) | 🟡 M |
-| [Subsequence of Size K With the Largest Even Sum](https://leetcode.com/problems/subsequence-of-size-k-with-the-largest-even-sum/) | 🟡 M |
-| [Minimum Health to Beat Game](https://leetcode.com/problems/minimum-health-to-beat-game/) | 🟡 M |
-| [Minimum Number of Keypresses](https://leetcode.com/problems/minimum-number-of-keypresses/) | 🟡 M |
-| [Maximum Number of Ones](https://leetcode.com/problems/maximum-number-of-ones/) | 🔴 H |
-
-<a id="premium-missing-tree"></a>
-### 🌳 Tree（28）
-
-| 題目 | 難度 |
-| --- | --- |
-| [Nested List Weight Sum](https://leetcode.com/problems/nested-list-weight-sum/) | 🟡 M |
-| [Nested List Weight Sum II](https://leetcode.com/problems/nested-list-weight-sum-ii/) | 🟡 M |
-| [Inorder Successor in BST II](https://leetcode.com/problems/inorder-successor-in-bst-ii/) | 🟡 M |
-| [Construct Binary Tree from String](https://leetcode.com/problems/construct-binary-tree-from-string/) | 🟡 M |
-| [Path Sum IV](https://leetcode.com/problems/path-sum-iv/) | 🟡 M |
-| [Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/) | 🟡 M |
-| [Convert Binary Search Tree to Sorted Doubly Linked List](https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/) | 🟡 M |
-| [Smallest Common Region](https://leetcode.com/problems/smallest-common-region/) | 🟡 M |
-| [Delete Tree Nodes](https://leetcode.com/problems/delete-tree-nodes/) | 🟡 M |
-| [Clone Binary Tree With Random Pointer](https://leetcode.com/problems/clone-binary-tree-with-random-pointer/) | 🟡 M |
-| [Find Root of N-Ary Tree](https://leetcode.com/problems/find-root-of-n-ary-tree/) | 🟡 M |
-| [Diameter of N-Ary Tree](https://leetcode.com/problems/diameter-of-n-ary-tree/) | 🟡 M |
-| [Binary Search Tree Iterator II](https://leetcode.com/problems/binary-search-tree-iterator-ii/) | 🟡 M |
-| [Find Nearest Right Node in Binary Tree](https://leetcode.com/problems/find-nearest-right-node-in-binary-tree/) | 🟡 M |
-| [Check If Two Expression Trees are Equivalent](https://leetcode.com/problems/check-if-two-expression-trees-are-equivalent/) | 🟡 M |
-| [Lowest Common Ancestor of a Binary Tree III](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/) | 🟡 M |
-| [Correct a Binary Tree](https://leetcode.com/problems/correct-a-binary-tree/) | 🟡 M |
-| [Change the Root of a Binary Tree](https://leetcode.com/problems/change-the-root-of-a-binary-tree/) | 🟡 M |
-| [Lowest Common Ancestor of a Binary Tree IV](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iv/) | 🟡 M |
-| [Find Distance in a Binary Tree](https://leetcode.com/problems/find-distance-in-a-binary-tree/) | 🟡 M |
-| [Implement Trie II (Prefix Tree)](https://leetcode.com/problems/implement-trie-ii-prefix-tree/) | 🟡 M |
-| [Longest Word With All Prefixes](https://leetcode.com/problems/longest-word-with-all-prefixes/) | 🟡 M |
-| [Depth of BST Given Insertion Order](https://leetcode.com/problems/depth-of-bst-given-insertion-order/) | 🟡 M |
-| [Closest Binary Search Tree Value II](https://leetcode.com/problems/closest-binary-search-tree-value-ii/) | 🔴 H |
-| [Serialize and Deserialize N-ary Tree](https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/) | 🔴 H |
-| [Encode N-ary Tree to Binary Tree](https://leetcode.com/problems/encode-n-ary-tree-to-binary-tree/) | 🔴 H |
-| [Move Sub-Tree of N-Ary Tree](https://leetcode.com/problems/move-sub-tree-of-n-ary-tree/) | 🔴 H |
-| [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) | 🔴 H |
 
 <a id="premium-missing-graph"></a>
 ### 🕸️ Graph（34）

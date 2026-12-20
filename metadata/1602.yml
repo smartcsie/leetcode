@@ -1,0 +1,18 @@
+number: 1602
+title: Find Nearest Right Node in Binary Tree
+url: https://leetcode.com/problems/find-nearest-right-node-in-binary-tree/
+solutions:
+- file: Solution_1602.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Bfs Level Order
+  topics:
+  - tree-bfs-level-order
+  time: O(N)
+  space: O(W)
+  familiarity: 生疏
+  note: 用一般的層序 BFS，一層一層處理；遇到目標節點 u 時，如果它不是這一層的最後一個，佇列最前面就是同一層緊接在它右邊的節點（下一層的節點都排在後面），否則就沒有右邊的節點，W
+    是樹的最大寬度。
+  tricks:
+  - 層序走訪
+  - 找到目標後取同一層的下一個

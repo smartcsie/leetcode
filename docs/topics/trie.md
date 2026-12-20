@@ -1,11 +1,13 @@
 # trie
 
-## 🔴 生疏（2）
+## 🔴 生疏（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 421 | [Maximum XOR of Two Numbers in an Array](https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/) | 🟡 M | Trie | [C++](../problems/0421.md) | O(N\*L) | O(N\*L) | ✅ 已同步官方解答 |
 | 648 | [Replace Words](https://leetcode.com/problems/replace-words/) | 🟡 M | Trie | [C++](../problems/0648.md) | O(N\*L+M\*K) | O(D\*L) |  |
+| 1804 | [Implement Trie II (Prefix Tree)](https://leetcode.com/problems/implement-trie-ii-prefix-tree/) | 🟡 M | Trie | [C++](../problems/1804.md) | O(L) | O(總字元數) |  |
+| 1858 | [Longest Word With All Prefixes](https://leetcode.com/problems/longest-word-with-all-prefixes/) | 🟡 M | Trie | [C++](../problems/1858.md) | O(L) | O(L) |  |
 
 ## 🟠 再練習（0）
 

@@ -1,18 +1,20 @@
 # greedy
 
-## 🔴 生疏（10）
+## 🔴 生疏（12）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | 🟡 M | Greedy | [C++](../problems/0045.md) | O(N) | O(1) |  |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 M | Greedy | [C++](../problems/0055.md) | O(N) | O(1) |  |
 | 397 | [Integer Replacement](https://leetcode.com/problems/integer-replacement/) | 🟡 M | Greedy, Bit Manipulation | [C++](../problems/0397.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
+| 1055 | [Shortest Way to Form String](https://leetcode.com/problems/shortest-way-to-form-string/) | 🟡 M | Greedy | [C++](../problems/1055.md) | O(S × T) | O(1) |  |
 | 1210 | [Minimum Moves to Reach Target With Rotations](https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations/) | 🔴 H | Greedy Coin Change | [C++](../problems/1210.md) | O(N²) | O(N²) | ❌ 官方沒有解答 |
 | 1624 | [Largest Substring Between Two Equal Characters](https://leetcode.com/problems/largest-substring-between-two-equal-characters/) | 🟢 E | Greedy | [C++](../problems/1624.md) | O(N) | O(1) |  |
 | 1785 | [Minimum Elements to Add to Form a Given Sum](https://leetcode.com/problems/minimum-elements-to-add-to-form-a-given-sum/) | 🟡 M | Greedy | [C++](../problems/1785.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 1936 | [Add Minimum Number of Rungs](https://leetcode.com/problems/add-minimum-number-of-rungs/) | 🟡 M | Greedy | [C++](../problems/1936.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2027 | [Minimum Moves to Convert String](https://leetcode.com/problems/minimum-moves-to-convert-string/) | 🟢 E | Greedy | [C++](../problems/2027.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2178 | [Maximum Split of Positive Even Integers](https://leetcode.com/problems/maximum-split-of-positive-even-integers/) | 🟡 M | Greedy | [C++](../problems/2178.md) | O(√N) | O(√N) | ❌ 官方沒有解答 |
+| 2214 | [Minimum Health to Beat Game](https://leetcode.com/problems/minimum-health-to-beat-game/) | 🟡 M | Greedy | [C++](../problems/2214.md) | O(N) | O(1) |  |
 | 2571 | [Minimum Operations to Reduce an Integer to 0](https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/) | 🟡 M | Greedy | [C++](../problems/2571.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（3）

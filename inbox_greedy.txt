@@ -1,0 +1,373 @@
+########## Greedy（12 題；1196 已在第 1 批匯入）##########
+用法：python3 tools/import_inbox.py inbox_greedy.txt --dry-run   （先檢查）
+      python3 tools/import_inbox.py inbox_greedy.txt             （真的匯入）
+
+
+### 280
+```cpp
+/**
+ * 題目：280. Wiggle Sort
+ * 連結：[280. Wiggle Sort](https://leetcode.com/problems/wiggle-sort/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：greedy
+ * 技巧：一次掃描, 違反就跟前一個交換
+ * 筆記：目標是 nums[0] <= nums[1] >= nums[2] <= nums[3] ...；從左到右只看相鄰一對，該小於等於卻比前一個大、或該大於等於卻比前一個小時就交換，交換不會破壞前面已經排好的那一對（交換後前面的位置只會變得更「符合」）。
+ */
+class Solution {
+public:
+    void wiggleSort(vector<int>& nums) {
+        for (int i = 1; i < (int)nums.size(); i++) {
+            // 奇數位置要 >= 前一個，偶數位置要 <= 前一個；不符合就交換
+            if ((i % 2 == 1 && nums[i] < nums[i - 1]) || (i % 2 == 0 && nums[i] > nums[i - 1])) {
+                swap(nums[i], nums[i - 1]);
+            }
+        }
+    }
+};
+```
+
+### 484
+```cpp
+/**
+ * 題目：484. Find Permutation
+ * 連結：[484. Find Permutation](https://leetcode.com/problems/find-permutation/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：greedy-string-construction
+ * 技巧：從 1 開始遞增排列, 連續的 D 段整段反轉
+ * 筆記：要字典序最小，就從 1, 2, 3 ... n 的遞增排列開始，遇到一段連續的 D（遞減）就把對應的那一段（多包含一個元素）整段反轉，I 的地方保持遞增不動；這樣每個遞減段都用到最小的可能數字。
+ */
+class Solution {
+public:
+    vector<int> findPermutation(string s) {
+        int n = s.size() + 1;
+        vector<int> ans(n);
+        iota(ans.begin(), ans.end(), 1);               // 先放 1 到 n 的遞增排列
+        for (int i = 0; i < n - 1;) {
+            if (s[i] != 'D') { i++; continue; }
+            int j = i;
+            while (j < n - 1 && s[j] == 'D') j++;      // s[i..j-1] 是連續的 D
+            reverse(ans.begin() + i, ans.begin() + j + 1);   // 對應的 j - i + 1 個數字反轉
+            i = j;
+        }
+        return ans;
+    }
+};
+```
+
+### 1055
+```cpp
+/**
+ * 題目：1055. Shortest Way to Form String
+ * 連結：[1055. Shortest Way to Form String](https://leetcode.com/problems/shortest-way-to-form-string/)
+ * 難度：Medium
+ * 時間複雜度：O(S × T)
+ * 空間複雜度：O(1)
+ * 分類主題：greedy
+ * 技巧：雙指標貪心, 每一輪盡量匹配
+ * 筆記：每一輪從 source 開頭往右掃，盡可能多匹配 target 接下來的字元（貪心：能配就配一定不會比較差）；掃到 source 結尾還沒配完就開下一輪；如果某個字元在 source 裡根本不存在就不可能，回傳 -1。
+ */
+class Solution {
+public:
+    int shortestWay(string source, string target) {
+        bool inSource[26] = {};
+        for (char c : source) inSource[c - 'a'] = true;
+        for (char c : target) {
+            if (!inSource[c - 'a']) return -1;         // 有字元 source 沒有，永遠湊不出來
+        }
+        int count = 1;                                 // 目前使用的 subsequence 個數
+        int i = 0;                                     // 目前在 source 的位置
+        for (char c : target) {
+            while (i < (int)source.size() && source[i] != c) i++;   // 往右找 target 目前要的字元
+            if (i == (int)source.size()) {             // 這一輪找不到了：開新的一輪，從 source 開頭再找
+                count++;
+                i = 0;
+                while (source[i] != c) i++;
+            }
+            i++;                                       // 這個字元已經被使用
+        }
+        return count;
+    }
+};
+```
+
+### 1058
+```cpp
+/**
+ * 題目：1058. Minimize Rounding Error to Meet Target
+ * 連結：[1058. Minimize Rounding Error to Meet Target](https://leetcode.com/problems/minimize-rounding-error-to-meet-target/)
+ * 難度：Medium
+ * 時間複雜度：O(N log N)
+ * 空間複雜度：O(N)
+ * 分類主題：greedy-sorting-decision
+ * 技巧：全部先無條件捨去, 小數部分大的優先進位
+ * 筆記：每個價格只能無條件捨去或進位，所以總和一定落在「全部捨去」到「全部（非整數）進位」之間，超出就無解；需要進位的個數是 target 減去捨去總和，而進位一個價格的誤差從 f 變成 1 - f，所以小數部分最大的那些最划算；全程用「千分之一」的整數運算避免浮點誤差。
+ */
+class Solution {
+public:
+    string minimizeError(vector<string>& prices, int target) {
+        int floorSum = 0;
+        vector<int> fracs;                             // 非整數價格的小數部分（單位：0.001）
+        for (const string& p : prices) {
+            size_t dot = p.find('.');
+            floorSum += stoi(p.substr(0, dot));
+            string frac = p.substr(dot + 1);
+            while (frac.size() < 3) frac += '0';       // 補滿三位小數
+            int f = stoi(frac);
+            if (f > 0) fracs.push_back(f);
+        }
+        int nonInt = fracs.size();
+        if (target < floorSum || target > floorSum + nonInt) return "-1";   // 捨去全部或進位全部都到不了
+        int needCeil = target - floorSum;              // 需要進位的價格個數
+        sort(fracs.rbegin(), fracs.rend());            // 小數部分大的優先進位
+        long long error = 0;                           // 總誤差（單位：0.001）
+        for (int i = 0; i < nonInt; i++) {
+            error += (i < needCeil) ? 1000 - fracs[i] : fracs[i];
+        }
+        char buf[32];
+        snprintf(buf, sizeof(buf), "%lld.%03lld", error / 1000, error % 1000);
+        return string(buf);
+    }
+};
+```
+
+### 1183
+```cpp
+/**
+ * 題目：1183. Maximum Number of Ones
+ * 連結：[1183. Maximum Number of Ones](https://leetcode.com/problems/maximum-number-of-ones/)
+ * 難度：Hard
+ * 時間複雜度：O(L^2 log L)
+ * 空間複雜度：O(L^2)
+ * 分類主題：greedy-sorting-decision
+ * 技巧：週期性限制, 統計每個格子類別的出現次數
+ * 筆記：每個 L × L 子矩陣最多 maxOnes 個 1，等於整個矩陣可以用 L × L 的樣式重複鋪滿；樣式中的每一格 (i, j) 在整個矩陣裡會出現 ⌈(高 - i) / L⌉ × ⌈(寬 - j) / L⌉ 次，所以選出現次數最多的 maxOnes 格放 1 就是最佳。
+ */
+class Solution {
+public:
+    int maximumNumberOfOnes(int width, int height, int sideLength, int maxOnes) {
+        vector<int> counts;
+        for (int i = 0; i < sideLength; i++) {
+            for (int j = 0; j < sideLength; j++) {
+                int rows = (height - i + sideLength - 1) / sideLength;   // 列號與 i 同餘的列數
+                int cols = (width - j + sideLength - 1) / sideLength;    // 欄號與 j 同餘的欄數
+                counts.push_back(rows * cols);         // 樣式中 (i, j) 這格在整個矩陣出現的次數
+            }
+        }
+        sort(counts.rbegin(), counts.rend());          // 出現次數多的優先放 1
+        int ans = 0;
+        for (int i = 0; i < maxOnes; i++) ans += counts[i];
+        return ans;
+    }
+};
+```
+
+### 1564
+```cpp
+/**
+ * 題目：1564. Put Boxes Into the Warehouse I
+ * 連結：[1564. Put Boxes Into the Warehouse I](https://leetcode.com/problems/put-boxes-into-the-warehouse-i/)
+ * 難度：Medium
+ * 時間複雜度：O(N log N + M log M)
+ * 空間複雜度：O(N)
+ * 分類主題：greedy-sorting-decision
+ * 技巧：前綴最小值當有效高度, 大箱子配前面的房間
+ * 筆記：箱子只能從左邊推進去，要到達第 i 間房，前面所有房間都要夠高，所以第 i 間的有效高度是前綴最小值（會變成非遞增）；把箱子由大到小排序，從左往右每間房間找「放得下的最大箱子」，放不下的箱子直接丟掉。
+ */
+class Solution {
+public:
+    int maxBoxesInWarehouse(vector<int>& boxes, vector<int>& warehouse) {
+        int n = warehouse.size();
+        vector<int> height = warehouse;
+        for (int i = 1; i < n; i++) height[i] = min(height[i], height[i - 1]);   // 能到達第 i 間房的最大箱高
+        vector<int> sorted = boxes;
+        sort(sorted.rbegin(), sorted.rend());          // 大箱子優先
+        int j = 0, count = 0;
+        for (int i = 0; i < n; i++) {
+            while (j < (int)sorted.size() && sorted[j] > height[i]) j++;   // 放不下的箱子跳過
+            if (j == (int)sorted.size()) break;
+            j++;                                       // 這個箱子放進第 i 間房
+            count++;
+        }
+        return count;
+    }
+};
+```
+
+### 1580
+```cpp
+/**
+ * 題目：1580. Put Boxes Into the Warehouse II
+ * 連結：[1580. Put Boxes Into the Warehouse II](https://leetcode.com/problems/put-boxes-into-the-warehouse-ii/)
+ * 難度：Medium
+ * 時間複雜度：O(N log N + M log M)
+ * 空間複雜度：O(N)
+ * 分類主題：greedy-sorting-decision
+ * 技巧：左右兩邊的有效高度取較大值, 配對
+ * 筆記：箱子可以從左或右推進去，所以第 i 間房的有效高度是「從左邊來的前綴最小值」與「從右邊來的後綴最小值」中較大的那個；之後每間房互不影響，就變成「箱子配房間」：兩邊都由小到大排序，小箱子配最小的放得下的房間，能配幾個就是答案。
+ */
+class Solution {
+public:
+    int maxBoxesInWarehouse(vector<int>& boxes, vector<int>& warehouse) {
+        int n = warehouse.size();
+        vector<int> prefix(n), suffix(n);
+        prefix[0] = warehouse[0];
+        for (int i = 1; i < n; i++) prefix[i] = min(prefix[i - 1], warehouse[i]);          // 從左邊進來能到的高度
+        suffix[n - 1] = warehouse[n - 1];
+        for (int i = n - 2; i >= 0; i--) suffix[i] = min(suffix[i + 1], warehouse[i]);     // 從右邊進來能到的高度
+        vector<int> effective(n);
+        for (int i = 0; i < n; i++) effective[i] = max(prefix[i], suffix[i]);              // 兩邊選比較高的進入方式
+        sort(effective.begin(), effective.end());
+        vector<int> sorted = boxes;
+        sort(sorted.begin(), sorted.end());
+        int j = 0;
+        for (int h : effective) {                      // 房間由矮到高，用目前最小的箱子去配
+            if (j < (int)sorted.size() && sorted[j] <= h) j++;
+        }
+        return j;
+    }
+};
+```
+
+### 1989
+```cpp
+/**
+ * 題目：1989. Maximum Number of People That Can Be Caught in Tag
+ * 連結：[1989. Maximum Number of People That Can Be Caught in Tag](https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：greedy-selection-constraints
+ * 技巧：兩串位置雙指標配對
+ * 筆記：鬼（1）與一般人（0）各自把位置依序存起來，雙指標比較：一般人太靠左（超出鬼的左邊界）就換下一個一般人，太靠右（超出右邊界）就換下一個鬼，剛好在範圍內就配成功；因為位置已經排序，每次都配最左邊能配的一定不會吃虧。
+ */
+class Solution {
+public:
+    int catchMaximumAmountofPeople(vector<int>& team, int dist) {
+        vector<int> its, others;                       // 鬼的位置、一般人的位置（由左到右）
+        for (int i = 0; i < (int)team.size(); i++) {
+            (team[i] == 1 ? its : others).push_back(i);
+        }
+        int i = 0, j = 0, count = 0;
+        while (i < (int)its.size() && j < (int)others.size()) {
+            if (others[j] < its[i] - dist) j++;        // 這個人在鬼的左邊太遠，任何後面的鬼也抓不到他
+            else if (others[j] > its[i] + dist) i++;   // 這個人在右邊太遠，這隻鬼沒辦法抓到他或更右邊的人
+            else { count++; i++; j++; }                // 在範圍內，配成功
+        }
+        return count;
+    }
+};
+```
+
+### 1874
+```cpp
+/**
+ * 題目：1874. Minimize Product Sum of Two Arrays
+ * 連結：[1874. Minimize Product Sum of Two Arrays](https://leetcode.com/problems/minimize-product-sum-of-two-arrays/)
+ * 難度：Medium
+ * 時間複雜度：O(N log N)
+ * 空間複雜度：O(1)
+ * 分類主題：greedy-exchange-argument
+ * 技巧：重排不等式, 一個升冪一個降冪
+ * 筆記：要讓兩個陣列對應位置的乘積總和最小，根據重排不等式，把一個陣列由小到大、另一個由大到小排序再相乘相加；直覺是大的數字要配小的數字，交換任何一對都不會變得更小。
+ */
+class Solution {
+public:
+    int minProductSum(vector<int>& nums1, vector<int>& nums2) {
+        sort(nums1.begin(), nums1.end());              // 升冪
+        sort(nums2.rbegin(), nums2.rend());            // 降冪
+        int sum = 0;
+        for (size_t i = 0; i < nums1.size(); i++) sum += nums1[i] * nums2[i];
+        return sum;
+    }
+};
+```
+
+### 2098
+```cpp
+/**
+ * 題目：2098. Subsequence of Size K With the Largest Even Sum
+ * 連結：[2098. Subsequence of Size K With the Largest Even Sum](https://leetcode.com/problems/subsequence-of-size-k-with-the-largest-even-sum/)
+ * 難度：Medium
+ * 時間複雜度：O(N log N)
+ * 空間複雜度：O(1)
+ * 分類主題：greedy-selection-constraints
+ * 技巧：先取最大的 K 個, 奇偶不對就做一次最小的替換
+ * 筆記：先取最大的 K 個數，總和是偶數就完成；是奇數就要換一個數字改變奇偶，有兩種換法——把選中的最小奇數換成沒選的最大偶數，或把選中的最小偶數換成沒選的最大奇數——兩種都試取總和較大的，兩種都不可能就回傳 -1。
+ */
+class Solution {
+public:
+    long long largestEvenSum(vector<int>& nums, int k) {
+        sort(nums.rbegin(), nums.rend());              // 由大到小
+        long long sum = 0;
+        int minOddIn = -1, minEvenIn = -1;             // 選中的數字裡，最小的奇數與最小的偶數
+        for (int i = 0; i < k; i++) {
+            sum += nums[i];
+            (nums[i] % 2 ? minOddIn : minEvenIn) = nums[i];   // 由大到小走，最後一個覆蓋的就是最小的
+        }
+        if (sum % 2 == 0) return sum;
+        int maxEvenOut = -1, maxOddOut = -1;           // 沒選中的數字裡，最大的偶數與最大的奇數
+        for (int i = k; i < (int)nums.size(); i++) {
+            if (nums[i] % 2 == 0 && maxEvenOut == -1) maxEvenOut = nums[i];
+            if (nums[i] % 2 == 1 && maxOddOut == -1) maxOddOut = nums[i];
+        }
+        long long best = -1;
+        if (minOddIn != -1 && maxEvenOut != -1) best = max(best, sum - minOddIn + maxEvenOut);    // 奇數換偶數
+        if (minEvenIn != -1 && maxOddOut != -1) best = max(best, sum - minEvenIn + maxOddOut);    // 偶數換奇數
+        return best;
+    }
+};
+```
+
+### 2214
+```cpp
+/**
+ * 題目：2214. Minimum Health to Beat Game
+ * 連結：[2214. Minimum Health to Beat Game](https://leetcode.com/problems/minimum-health-to-beat-game/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：greedy
+ * 技巧：護甲用在傷害最大的那一關
+ * 筆記：護甲最多只能抵銷 armor 點傷害（而且不能超過那一關的傷害），所以用在傷害最大的那一關最划算，能省下 min(armor, 最大傷害)；全程血量必須維持大於 0，因此需要的血量是 總傷害 - 省下的傷害 + 1。
+ */
+class Solution {
+public:
+    long long minimumHealth(vector<int>& damage, int armor) {
+        long long total = accumulate(damage.begin(), damage.end(), 0LL);
+        int maxDamage = *max_element(damage.begin(), damage.end());
+        return total - min(armor, maxDamage) + 1;      // + 1：任何時候血量都不能歸零
+    }
+};
+```
+
+### 2268
+```cpp
+/**
+ * 題目：2268. Minimum Number of Keypresses
+ * 連結：[2268. Minimum Number of Keypresses](https://leetcode.com/problems/minimum-number-of-keypresses/)
+ * 難度：Medium
+ * 時間複雜度：O(N + 26 log 26)
+ * 空間複雜度：O(1)
+ * 分類主題：greedy-sorting-decision
+ * 技巧：頻率高的字母放在按一下就能打出的位置
+ * 筆記：9 個按鍵、每個鍵最多放 3 個字母，所以前 9 個位置各要按 1 下、接著 9 個要按 2 下、最後 8 個要按 3 下；把字母依出現次數由大到小排好，出現越多的配越少的按鍵次數，總按鍵數就最小。
+ */
+class Solution {
+public:
+    int minimumKeypresses(string s) {
+        int freq[26] = {};
+        for (char c : s) freq[c - 'a']++;
+        vector<int> sorted(freq, freq + 26);
+        sort(sorted.rbegin(), sorted.rend());          // 出現次數由多到少
+        int ans = 0;
+        for (int i = 0; i < 26; i++) {
+            ans += sorted[i] * (i / 9 + 1);            // 前 9 個字母按 1 下，接著 9 個按 2 下，其餘按 3 下
+        }
+        return ans;
+    }
+};
+```

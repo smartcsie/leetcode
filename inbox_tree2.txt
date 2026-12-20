@@ -1,0 +1,511 @@
+########## Tree 第 2 批（13 題：N 元樹、Trie、NestedInteger、迭代器、複製、運算式樹）##########
+用法：python3 tools/import_inbox.py inbox_tree2.txt --dry-run   （先檢查）
+      python3 tools/import_inbox.py inbox_tree2.txt             （真的匯入）
+注意：這一批的類別定義（Node、NestedInteger、Codec、Trie ...）LeetCode 都會預先提供，
+      解答區塊裡只放你要提交的那一段。
+
+
+### 1506
+```cpp
+/**
+ * 題目：1506. Find Root of N-Ary Tree
+ * 連結：[1506. Find Root of N-Ary Tree](https://leetcode.com/problems/find-root-of-n-ary-tree/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：tree-traversal
+ * 技巧：XOR 抵消, 根節點不是任何人的子節點
+ * 筆記：每個非根節點都會被它的父節點「提到」一次，所以把所有節點的值與所有子節點的值全部 XOR 起來，成對的值互相抵消，剩下的就是根節點的值（節點值互不相同）；最後再掃一次找出那個節點，額外空間 O(1)。
+ */
+class Solution {
+public:
+    Node* findRoot(vector<Node*> tree) {
+        int x = 0;
+        for (Node* node : tree) {
+            x ^= node->val;                            // 每個節點本身出現一次
+            for (Node* child : node->children) x ^= child->val;   // 每個非根節點會再當一次子節點，互相抵消
+        }
+        for (Node* node : tree) {
+            if (node->val == x) return node;           // 只剩根節點的值
+        }
+        return nullptr;
+    }
+};
+```
+
+### 1522
+```cpp
+/**
+ * 題目：1522. Diameter of N-Ary Tree
+ * 連結：[1522. Diameter of N-Ary Tree](https://leetcode.com/problems/diameter-of-n-ary-tree/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(H)
+ * 分類主題：tree-dfs-global
+ * 技巧：記錄最深與次深的子樹高度
+ * 筆記：以某個節點為「轉折點」的最長路徑，是它最深的兩棵子樹高度相加；DFS 回傳這個節點往下的最大高度，同時用全域變數記錄最長的兩段相加，單純的直徑問題從二元樹推廣到 N 元樹。
+ */
+class Solution {
+public:
+    int diameter(Node* root) {
+        int best = 0;
+        function<int(Node*)> height = [&](Node* node) -> int {
+            int top1 = 0, top2 = 0;                    // 往下最深與次深的兩個子樹高度（以邊數計）
+            for (Node* child : node->children) {
+                int h = height(child) + 1;             // 經過這條邊再往下的高度
+                if (h > top1) { top2 = top1; top1 = h; }
+                else if (h > top2) top2 = h;
+            }
+            best = max(best, top1 + top2);             // 以 node 為最高點的路徑長度
+            return top1;
+        };
+        height(root);
+        return best;
+    }
+};
+```
+
+### 428
+```cpp
+/**
+ * 題目：428. Serialize and Deserialize N-ary Tree
+ * 連結：[428. Serialize and Deserialize N-ary Tree](https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/)
+ * 難度：Hard
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：tree-traversal
+ * 技巧：前序走訪, 每個節點記錄子節點個數
+ * 筆記：N 元樹沒有左右之分，所以每個節點寫成「值 子節點個數」兩個數字、用空格隔開，前序輸出；反序列化時依序讀值與個數，再遞迴讀出那麼多個子樹，剛好還原原本的結構。
+ */
+class Codec {
+public:
+    // Encodes a tree to a single string.
+    string serialize(Node* root) {
+        string out;
+        function<void(Node*)> dfs = [&](Node* node) {
+            if (!node) return;
+            out += to_string(node->val) + " " + to_string(node->children.size()) + " ";
+            for (Node* child : node->children) dfs(child);
+        };
+        dfs(root);
+        return out;
+    }
+
+    // Decodes your encoded data to tree.
+    Node* deserialize(string data) {
+        if (data.empty()) return nullptr;
+        stringstream ss(data);
+        function<Node*()> build = [&]() -> Node* {
+            int val, count;
+            ss >> val >> count;                        // 先讀值，再讀它有幾個子節點
+            Node* node = new Node(val);
+            for (int i = 0; i < count; i++) node->children.push_back(build());
+            return node;
+        };
+        return build();
+    }
+};
+```
+
+### 431
+```cpp
+/**
+ * 題目：431. Encode N-ary Tree to Binary Tree
+ * 連結：[431. Encode N-ary Tree to Binary Tree](https://leetcode.com/problems/encode-n-ary-tree-to-binary-tree/)
+ * 難度：Hard
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(H)
+ * 分類主題：tree-traversal
+ * 技巧：左孩子右兄弟表示法
+ * 筆記：二元樹的 left 指向「第一個子節點」，right 指向「下一個兄弟」，這樣 N 元樹的每個節點都能唯一對應到一個二元樹節點；解碼時沿著 left 走到第一個子節點，再沿著 right 一路走完所有兄弟。
+ */
+class Codec {
+public:
+    // Encodes an n-ary tree to a binary tree.
+    TreeNode* encode(Node* root) {
+        if (!root) return nullptr;
+        TreeNode* node = new TreeNode(root->val);
+        TreeNode* tail = nullptr;                      // 目前兄弟鏈的最後一個節點
+        for (Node* child : root->children) {
+            TreeNode* encoded = encode(child);
+            if (!tail) node->left = encoded;           // 第一個子節點掛在 left
+            else tail->right = encoded;                // 其餘子節點串成 right 的鏈
+            tail = encoded;
+        }
+        return node;
+    }
+
+    // Decodes your binary tree to an n-ary tree.
+    Node* decode(TreeNode* root) {
+        if (!root) return nullptr;
+        Node* node = new Node(root->val);
+        for (TreeNode* c = root->left; c; c = c->right) {    // 沿著 right 走完所有兄弟
+            node->children.push_back(decode(c));
+        }
+        return node;
+    }
+};
+```
+
+### 1490
+```cpp
+/**
+ * 題目：1490. Clone N-ary Tree
+ * 連結：[1490. Clone N-ary Tree](https://leetcode.com/problems/clone-n-ary-tree/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(H)
+ * 分類主題：tree-traversal
+ * 技巧：遞迴深拷貝
+ * 筆記：對每個節點建立新節點，再對每個子節點遞迴複製後接上去，因為是樹而不是一般圖，不會有重複走訪或環的問題，不需要額外的雜湊表。
+ */
+class Solution {
+public:
+    Node* cloneTree(Node* root) {
+        if (!root) return nullptr;
+        Node* copy = new Node(root->val);
+        for (Node* child : root->children) copy->children.push_back(cloneTree(child));
+        return copy;
+    }
+};
+```
+
+### 1516
+```cpp
+/**
+ * 題目：1516. Move Sub-Tree of N-Ary Tree
+ * 連結：[1516. Move Sub-Tree of N-Ary Tree](https://leetcode.com/problems/move-sub-tree-of-n-ary-tree/)
+ * 難度：Hard
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：tree-traversal
+ * 技巧：記錄父節點, 分成 q 在 p 子樹內或外兩種情況
+ * 筆記：先處理 p 本來就是 q 的子節點的情況（什麼都不用改）；若 q 不在 p 的子樹內，把 p 從原父節點移除再接到 q 最後；若 q 在 p 的子樹內，要先把 q 從它的父節點拿掉，讓 q 頂替 p 在 p 父節點下的位置（p 是根就讓 q 成為新的根），最後 p 接到 q 的最後面。
+ */
+class Solution {
+public:
+    Node* moveSubTree(Node* root, Node* p, Node* q) {
+        unordered_map<Node*, Node*> parent;            // 每個節點的父節點
+        parent[root] = nullptr;
+        vector<Node*> stack = {root};
+        while (!stack.empty()) {
+            Node* node = stack.back();
+            stack.pop_back();
+            for (Node* child : node->children) {
+                parent[child] = node;
+                stack.push_back(child);
+            }
+        }
+        if (parent[p] == q) return root;               // p 已經是 q 的子節點，不用動
+        bool qInsideP = false;                         // q 是否在 p 的子樹裡（往上爬父節點判斷）
+        for (Node* cur = q; cur; cur = parent[cur]) {
+            if (cur == p) { qInsideP = true; break; }
+        }
+        auto removeChild = [](Node* par, Node* child) {
+            par->children.erase(find(par->children.begin(), par->children.end(), child));
+        };
+        if (!qInsideP) {
+            removeChild(parent[p], p);                 // p 不是根（q 不在 p 子樹時，p 一定不是根）
+            q->children.push_back(p);
+            return root;
+        }
+        removeChild(parent[q], q);                     // 先把 q 從原本的父節點拿掉
+        q->children.push_back(p);                      // p 變成 q 的最後一個子節點
+        if (p == root) return q;                       // p 是根：q 成為新的根
+        Node* pp = parent[p];
+        replace(pp->children.begin(), pp->children.end(), p, q);   // q 頂替 p 原本的位置
+        return root;
+    }
+};
+```
+
+### 1804
+```cpp
+/**
+ * 題目：1804. Implement Trie II (Prefix Tree)
+ * 連結：[1804. Implement Trie II (Prefix Tree)](https://leetcode.com/problems/implement-trie-ii-prefix-tree/)
+ * 難度：Medium
+ * 時間複雜度：O(L)
+ * 空間複雜度：O(總字元數)
+ * 分類主題：trie
+ * 技巧：節點記錄經過次數與結尾次數
+ * 筆記：每個節點多記兩個計數：有幾個單字「經過」這個節點（用來回答前綴數量），以及有幾個單字「在這裡結尾」（用來回答完全相同的數量）；刪除時沿路徑把經過次數減 1、結尾次數減 1，不需要真的刪節點。
+ */
+class Trie {
+    struct Node {
+        Node* next[26] = {};
+        int pass = 0;                                  // 有幾個單字經過這個節點
+        int end = 0;                                   // 有幾個單字剛好在這裡結尾
+    };
+    Node* root = new Node();
+
+public:
+    Trie() {}
+
+    void insert(string word) {
+        Node* cur = root;
+        for (char ch : word) {
+            int i = ch - 'a';
+            if (!cur->next[i]) cur->next[i] = new Node();
+            cur = cur->next[i];
+            cur->pass++;
+        }
+        cur->end++;
+    }
+
+    int countWordsEqualTo(string word) {
+        Node* cur = root;
+        for (char ch : word) {
+            cur = cur->next[ch - 'a'];
+            if (!cur) return 0;
+        }
+        return cur->end;
+    }
+
+    int countWordsStartingWith(string prefix) {
+        Node* cur = root;
+        for (char ch : prefix) {
+            cur = cur->next[ch - 'a'];
+            if (!cur) return 0;
+        }
+        return cur->pass;
+    }
+
+    void erase(string word) {                          // 題目保證這個單字一定存在
+        Node* cur = root;
+        for (char ch : word) {
+            cur = cur->next[ch - 'a'];
+            cur->pass--;
+        }
+        cur->end--;
+    }
+};
+```
+
+### 1858
+```cpp
+/**
+ * 題目：1858. Longest Word With All Prefixes
+ * 連結：[1858. Longest Word With All Prefixes](https://leetcode.com/problems/longest-word-with-all-prefixes/)
+ * 難度：Medium
+ * 時間複雜度：O(L)
+ * 空間複雜度：O(L)
+ * 分類主題：trie
+ * 技巧：Trie 只走「本身是單字」的節點, 字母順序 DFS
+ * 筆記：把所有單字放進 Trie 並標記結尾，只沿著「結尾標記為真」的節點往下 DFS，走得到的單字就保證所有前綴都在字典裡；DFS 時依 a 到 z 的順序走，並且只在嚴格更長時才更新答案，同樣長度時自然留下字典序最小的，L 是所有單字的總長度。
+ */
+class Solution {
+    struct Node {
+        Node* next[26] = {};
+        bool isWord = false;
+    };
+
+public:
+    string longestWord(vector<string>& words) {
+        Node* root = new Node();
+        for (const string& w : words) {
+            Node* cur = root;
+            for (char ch : w) {
+                int i = ch - 'a';
+                if (!cur->next[i]) cur->next[i] = new Node();
+                cur = cur->next[i];
+            }
+            cur->isWord = true;
+        }
+        string best, path;
+        function<void(Node*)> dfs = [&](Node* node) {
+            for (int i = 0; i < 26; i++) {             // 依字母順序，同長度時字典序小的會先被記錄
+                Node* child = node->next[i];
+                if (!child || !child->isWord) continue;   // 這個前綴本身不是單字，不能再往下
+                path.push_back('a' + i);
+                if (path.size() > best.size()) best = path;
+                dfs(child);
+                path.pop_back();
+            }
+        };
+        dfs(root);
+        return best;
+    }
+};
+```
+
+### 339
+```cpp
+/**
+ * 題目：339. Nested List Weight Sum
+ * 連結：[339. Nested List Weight Sum](https://leetcode.com/problems/nested-list-weight-sum/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(D)
+ * 分類主題：tree-dfs-global
+ * 技巧：遞迴帶深度
+ * 筆記：把巢狀清單當成樹，整數是葉子；DFS 時帶著目前深度，遇到整數就加上「數值 × 深度」，遇到清單就用深度加 1 往裡面遞迴；N 是所有整數與清單的總數，D 是最大深度。
+ */
+class Solution {
+public:
+    int depthSum(vector<NestedInteger>& nestedList) {
+        function<int(const vector<NestedInteger>&, int)> dfs = [&](const vector<NestedInteger>& list, int depth) -> int {
+            int total = 0;
+            for (const NestedInteger& item : list) {
+                if (item.isInteger()) total += item.getInteger() * depth;
+                else total += dfs(item.getList(), depth + 1);   // 進入下一層
+            }
+            return total;
+        };
+        return dfs(nestedList, 1);
+    }
+};
+```
+
+### 364
+```cpp
+/**
+ * 題目：364. Nested List Weight Sum II
+ * 連結：[364. Nested List Weight Sum II](https://leetcode.com/problems/nested-list-weight-sum-ii/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(D)
+ * 分類主題：tree-dfs-global
+ * 技巧：權重公式展開, 只要一遍 DFS
+ * 筆記：整數的權重是「最大深度 - 深度 + 1」，展開後等於 (最大深度 + 1) × 所有整數的和 - Σ(整數 × 深度)；所以 DFS 一遍同時記錄整數總和、整數乘深度的總和、以及有整數出現的最大深度，最後套公式即可（空清單不算深度，所以最大深度只由整數決定）。
+ */
+class Solution {
+public:
+    int depthSumInverse(vector<NestedInteger>& nestedList) {
+        int sumVal = 0;                                // 所有整數的總和
+        int sumValDepth = 0;                           // Σ 整數 × 深度
+        int maxDepth = 0;                              // 整數出現過的最大深度
+        function<void(const vector<NestedInteger>&, int)> dfs = [&](const vector<NestedInteger>& list, int depth) {
+            for (const NestedInteger& item : list) {
+                if (item.isInteger()) {
+                    sumVal += item.getInteger();
+                    sumValDepth += item.getInteger() * depth;
+                    maxDepth = max(maxDepth, depth);
+                } else {
+                    dfs(item.getList(), depth + 1);
+                }
+            }
+        };
+        dfs(nestedList, 1);
+        return (maxDepth + 1) * sumVal - sumValDepth;  // Σ 整數 × (最大深度 - 深度 + 1)
+    }
+};
+```
+
+### 1586
+```cpp
+/**
+ * 題目：1586. Binary Search Tree Iterator II
+ * 連結：[1586. Binary Search Tree Iterator II](https://leetcode.com/problems/binary-search-tree-iterator-ii/)
+ * 難度：Medium
+ * 時間複雜度：O(1) 均攤
+ * 空間複雜度：O(H + 已走訪個數)
+ * 分類主題：binary-search-tree
+ * 技巧：堆疊延遲中序走訪, 已走訪值存成陣列
+ * 筆記：用堆疊做延遲的中序走訪，往前走（next）時才真的展開下一個節點並把值存進陣列，往回走（prev）就直接用陣列索引移動，不需要再碰樹；索引 idx 指向目前「最後被回傳的值」，起始是 -1。
+ */
+class BSTIterator {
+    stack<TreeNode*> st;                               // 還沒走訪的左鏈
+    vector<int> seen;                                  // 已經走訪過的值（中序）
+    int idx = -1;                                      // 目前指到 seen 的哪一格
+
+    void pushLeft(TreeNode* node) {
+        for (; node; node = node->left) st.push(node);
+    }
+
+public:
+    BSTIterator(TreeNode* root) {
+        pushLeft(root);
+    }
+
+    bool hasNext() {
+        return idx + 1 < (int)seen.size() || !st.empty();
+    }
+
+    int next() {
+        idx++;
+        if (idx == (int)seen.size()) {                 // 需要展開新的節點
+            TreeNode* node = st.top();
+            st.pop();
+            pushLeft(node->right);
+            seen.push_back(node->val);
+        }
+        return seen[idx];
+    }
+
+    bool hasPrev() {
+        return idx > 0;
+    }
+
+    int prev() {
+        return seen[--idx];
+    }
+};
+```
+
+### 1612
+```cpp
+/**
+ * 題目：1612. Check If Two Expression Trees are Equivalent
+ * 連結：[1612. Check If Two Expression Trees are Equivalent](https://leetcode.com/problems/check-if-two-expression-trees-are-equivalent/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(H)
+ * 分類主題：tree-dfs-global
+ * 技巧：只有加法時統計每個變數出現次數
+ * 筆記：運算式樹只有加號，加法滿足交換律與結合律，所以兩棵樹等價等於「每個變數出現的次數都相同」；各自 DFS 統計 26 個字母的出現次數再比較；若進階版有減號，只要把右子樹的符號反過來統計即可。
+ */
+class Solution {
+public:
+    bool checkEquivalence(Node* root1, Node* root2) {
+        array<int, 26> cnt1{}, cnt2{};
+        function<void(Node*, array<int, 26>&)> dfs = [&](Node* node, array<int, 26>& cnt) {
+            if (!node) return;
+            if (node->val != '+') cnt[node->val - 'a']++;   // 葉子是變數，內部節點都是加號
+            dfs(node->left, cnt);
+            dfs(node->right, cnt);
+        };
+        dfs(root1, cnt1);
+        dfs(root2, cnt2);
+        return cnt1 == cnt2;
+    }
+};
+```
+
+### 1485
+```cpp
+/**
+ * 題目：1485. Clone Binary Tree With Random Pointer
+ * 連結：[1485. Clone Binary Tree With Random Pointer](https://leetcode.com/problems/clone-binary-tree-with-random-pointer/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：tree-dfs-global
+ * 技巧：雜湊表對應原節點與複本, 兩遍處理
+ * 筆記：random 指標可以指到樹中的任何節點，包括還沒被複製的，所以先走一遍為每個原節點建立複本並記在雜湊表，再走第二遍用雜湊表把 left、right、random 全部接起來。
+ */
+class Solution {
+public:
+    NodeCopy* copyRandomBinaryTree(Node* root) {
+        unordered_map<Node*, NodeCopy*> copy;          // 原節點 -> 複本
+        function<void(Node*)> create = [&](Node* node) {
+            if (!node) return;
+            copy[node] = new NodeCopy(node->val);
+            create(node->left);
+            create(node->right);
+        };
+        create(root);
+        function<void(Node*)> link = [&](Node* node) {
+            if (!node) return;
+            NodeCopy* c = copy[node];
+            c->left = node->left ? copy[node->left] : nullptr;
+            c->right = node->right ? copy[node->right] : nullptr;
+            c->random = node->random ? copy[node->random] : nullptr;   // random 可能指向樹裡任何節點
+            link(node->left);
+            link(node->right);
+        };
+        link(root);
+        return root ? copy[root] : nullptr;
+    }
+};
+```

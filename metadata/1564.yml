@@ -1,0 +1,17 @@
+number: 1564
+title: Put Boxes Into the Warehouse I
+url: https://leetcode.com/problems/put-boxes-into-the-warehouse-i/
+solutions:
+- file: Solution_1564.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Greedy Sorting Decision
+  topics:
+  - greedy-sorting-decision
+  time: O(N log N + M log M)
+  space: O(N)
+  familiarity: 生疏
+  note: 箱子只能從左邊推進去，要到達第 i 間房，前面所有房間都要夠高，所以第 i 間的有效高度是前綴最小值（會變成非遞增）；把箱子由大到小排序，從左往右每間房間找「放得下的最大箱子」，放不下的箱子直接丟掉。
+  tricks:
+  - 前綴最小值當有效高度
+  - 大箱子配前面的房間

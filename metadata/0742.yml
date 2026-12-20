@@ -1,0 +1,18 @@
+number: 742
+title: Closest Leaf in a Binary Tree
+url: https://leetcode.com/problems/closest-leaf-in-a-binary-tree/
+solutions:
+- file: Solution_0742.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Bfs Level Order
+  topics:
+  - tree-bfs-level-order
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 最近的葉子可能在目標節點的子樹裡，也可能要先往上走再往下，所以先 DFS 記錄每個節點的 parent 並找到值為 k 的節點，再從它開始往左、右、parent
+    三個方向做 BFS，第一個碰到的葉子（沒有任何子節點）就是答案。
+  tricks:
+  - 記錄 parent 把樹變成無向圖
+  - 從目標節點 BFS
