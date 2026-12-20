@@ -1,6 +1,6 @@
 # backtracking-combination
 
-## 🔴 生疏（20）
+## 🔴 生疏（26）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15,8 +15,13 @@
 | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | 🟡 M | Backtracking Combination | [C++](../problems/0090.md) | O(n\*S) | O(n) | ✅ 已同步官方解答 |
 | 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | 🟡 M | Backtracking Combination | [C++](../problems/0131.md) | O(N × 2^N) | O(N) |  |
 | 216 | [Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | 🟡 M | Backtracking | [C++](../problems/0216.md) | O(C(9,K)) | O(K) |  |
+| 254 | [Factor Combinations](https://leetcode.com/problems/factor-combinations/) | 🟡 M | Backtracking Combination | [C++](../problems/0254.md) | O(N^(1/2) 至指數級) | O(log N) |  |
+| 320 | [Generalized Abbreviation](https://leetcode.com/problems/generalized-abbreviation/) | 🟡 M | Backtracking Combination | [C++](../problems/0320.md) | O(N × 2^N) | O(N) |  |
+| 411 | [Minimum Unique Word Abbreviation](https://leetcode.com/problems/minimum-unique-word-abbreviation/) | 🔴 H | Backtracking Combination | [C++](../problems/0411.md) | O(2^M × W) | O(W) |  |
+| 465 | [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/) | 🔴 H | Backtracking Combination | [C++](../problems/0465.md) | O(N!) | O(N) |  |
 | 638 | [Shopping Offers](https://leetcode.com/problems/shopping-offers/) | 🟡 M | Backtracking Combination | [C++](../problems/0638.md) | O(∏(needs[i]+1)) | O(∏(needs[i]+1)) | ❌ 官方沒有解答 |
 | 784 | [Letter Case Permutation](https://leetcode.com/problems/letter-case-permutation/) | 🟡 M | Backtracking | [C++](../problems/0784.md) | O(2ᴺ) | O(N) |  |
+| 1087 | [Brace Expansion](https://leetcode.com/problems/brace-expansion/) | 🟡 M | Backtracking Combination | [C++](../problems/1087.md) | O(K^G × G) | O(G) |  |
 | 1239 | [Maximum Length of a Concatenated String with Unique Characters](https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/) | 🟡 M | Backtracking Combination | [C++](../problems/1239.md) | O(2ᴺ) | O(n) | ✅ 已同步官方解答 |
 | 1239 | [Maximum Length of a Concatenated String with Unique Characters](https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/) | 🟡 M | Backtracking Combination | [C++](../problems/1239.md) | O(C(n, k) \* m) |  | ⏳ 尚未同步 |
 | 1255 | [Maximum Score Words Formed by Letters](https://leetcode.com/problems/maximum-score-words-formed-by-letters/) | 🔴 H | Backtracking Combination | [C++](../problems/1255.md) | O(2^N) | O(26) |  |
@@ -24,6 +29,7 @@
 | 1593 | [Split a String Into the Max Number of Unique Substrings](https://leetcode.com/problems/split-a-string-into-the-max-number-of-unique-substrings/) | 🟡 M | Backtracking Combination | [C++](../problems/1593.md) | O(N\*2^(N-1)) | O(N) |  |
 | 2044 | [Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/) | 🟡 M | Backtracking Combination | [C++](../problems/2044.md) | O(2^n) | O(n) | ✅ 已同步官方解答 |
 | 2094 | [Finding 3-Digit Even Numbers](https://leetcode.com/problems/finding-3-digit-even-numbers/) | 🟢 E | Backtracking Combination, Hash Table | [C++](../problems/2094.md) | O(N) | O(1) |  |
+| 2152 | [Minimum Number of Lines to Cover Points](https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/) | 🟡 M | Backtracking Combination | [C++](../problems/2152.md) | O(2^N × N) | O(2^N) |  |
 
 ## 🟠 再練習（0）
 

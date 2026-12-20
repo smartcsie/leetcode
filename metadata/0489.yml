@@ -1,0 +1,18 @@
+number: 489
+title: Robot Room Cleaner
+url: https://leetcode.com/problems/robot-room-cleaner/
+solutions:
+- file: Solution_0489.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Backtracking Grid
+  topics:
+  - backtracking-grid
+  time: O(N - M)
+  space: O(N - M)
+  familiarity: 生疏
+  note: 機器人不知道地圖也不知道自己的絕對座標，所以把起點當作 (0, 0)、起始方向當作「上」，用相對座標記錄清掃過的格子；DFS 時每個格子依序嘗試四個方向，能走就遞迴，回來之後先轉
+    180 度走回原本的格子再轉回來，維持方向一致；N 是格子數，M 是障礙數。
+  tricks:
+  - 用相對座標記錄走過的格子
+  - 回溯時原地掉頭

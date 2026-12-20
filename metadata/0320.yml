@@ -1,0 +1,18 @@
+number: 320
+title: Generalized Abbreviation
+url: https://leetcode.com/problems/generalized-abbreviation/
+solutions:
+- file: Solution_0320.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Backtracking Combination
+  topics:
+  - backtracking-combination
+  time: O(N × 2^N)
+  space: O(N)
+  familiarity: 生疏
+  note: 每個字元只有兩種選擇：縮寫（把連續縮寫的計數加 1）或保留（先把累積的計數寫成數字再接上這個字元、計數歸零），全部走完再把尾端剩下的計數補上，總共
+    2^N 種結果。
+  tricks:
+  - 每個字元「縮寫或保留」二選一
+  - 累計連續縮寫的個數

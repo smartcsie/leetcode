@@ -1,15 +1,15 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：171 題　⬜ 未收錄：312 題（其中 🔢 SQL 160 題暫不列出）
+- **Premium 題目總數：** 483 題　✅ 已收錄：188 題　⬜ 未收錄：295 題（其中 🔢 SQL 160 題暫不列出）
 - 🟢 E：已收錄 35 / 共 99
-- 🟡 M：已收錄 111 / 共 286
-- 🔴 H：已收錄 25 / 共 98
+- 🟡 M：已收錄 122 / 共 286
+- 🔴 H：已收錄 31 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（171）
+## ✅ 已收錄（188）
 
 ### 🔢 Math（8）
 
@@ -135,6 +135,28 @@
 | 1836 | [Remove Duplicates From an Unsorted Linked List](https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/) | 🟡 M | 🟢 熟練 | [C++](problems/1836.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
 | 2046 | [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M | 🟣 易忘 | [C++](problems/2046.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
+### 🔢 Backtracking（17）
+
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 247 | [Strobogrammatic Number II](https://leetcode.com/problems/strobogrammatic-number-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0247.md) | O(5^(N/2)) | O(N) |  |
+| 248 | [Strobogrammatic Number III](https://leetcode.com/problems/strobogrammatic-number-iii/) | 🔴 H | 🔴 生疏 | [C++](problems/0248.md) | O(5^(D/2)) | O(D) |  |
+| 254 | [Factor Combinations](https://leetcode.com/problems/factor-combinations/) | 🟡 M | 🔴 生疏 | [C++](problems/0254.md) | O(N^(1/2) 至指數級) | O(log N) |  |
+| 267 | [Palindrome Permutation II](https://leetcode.com/problems/palindrome-permutation-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0267.md) | O((N/2)!) | O(N) |  |
+| 291 | [Word Pattern II](https://leetcode.com/problems/word-pattern-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0291.md) | O(C(N, P)) | O(N) |  |
+| 294 | [Flip Game II](https://leetcode.com/problems/flip-game-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0294.md) | O(N × 2^N) | O(2^N) |  |
+| 320 | [Generalized Abbreviation](https://leetcode.com/problems/generalized-abbreviation/) | 🟡 M | 🔴 生疏 | [C++](problems/0320.md) | O(N × 2^N) | O(N) |  |
+| 351 | [Android Unlock Patterns](https://leetcode.com/problems/android-unlock-patterns/) | 🟡 M | 🔴 生疏 | [C++](problems/0351.md) | O(9!) | O(1) |  |
+| 411 | [Minimum Unique Word Abbreviation](https://leetcode.com/problems/minimum-unique-word-abbreviation/) | 🔴 H | 🔴 生疏 | [C++](problems/0411.md) | O(2^M × W) | O(W) |  |
+| 425 | [Word Squares](https://leetcode.com/problems/word-squares/) | 🔴 H | 🔴 生疏 | [C++](problems/0425.md) | O(N × 26^L) | O(N × L) |  |
+| 465 | [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/) | 🔴 H | 🔴 生疏 | [C++](problems/0465.md) | O(N!) | O(N) |  |
+| 489 | [Robot Room Cleaner](https://leetcode.com/problems/robot-room-cleaner/) | 🔴 H | 🔴 生疏 | [C++](problems/0489.md) | O(N - M) | O(N - M) |  |
+| 1087 | [Brace Expansion](https://leetcode.com/problems/brace-expansion/) | 🟡 M | 🔴 生疏 | [C++](problems/1087.md) | O(K^G × G) | O(G) |  |
+| 1088 | [Confusing Number II](https://leetcode.com/problems/confusing-number-ii/) | 🔴 H | 🔴 生疏 | [C++](problems/1088.md) | O(5^D) | O(D) |  |
+| 1215 | [Stepping Numbers](https://leetcode.com/problems/stepping-numbers/) | 🟡 M | 🔴 生疏 | [C++](problems/1215.md) | O(2^D) | O(2^D) |  |
+| 2152 | [Minimum Number of Lines to Cover Points](https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/) | 🟡 M | 🔴 生疏 | [C++](problems/2152.md) | O(2^N × N) | O(2^N) |  |
+| 2174 | [Remove All Ones With Row and Column Flips II](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/2174.md) | O(2^(M × N) × M × N) | O(2^(M × N)) |  |
+
 ### 🧩 Dynamic Programming（29）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
@@ -249,13 +271,13 @@
 
 ---
 
-## ⬜ 未收錄（152）
+## ⬜ 未收錄（135）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🔢 Backtracking（17）](#premium-missing-backtracking)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
 ### 🔢 Math（10）
@@ -380,29 +402,6 @@
 | [Basic Calculator III](https://leetcode.com/problems/basic-calculator-iii/) | 🔴 H |
 | [Number of Valid Subarrays](https://leetcode.com/problems/number-of-valid-subarrays/) | 🔴 H |
 | [Build Binary Expression Tree From Infix Expression](https://leetcode.com/problems/build-binary-expression-tree-from-infix-expression/) | 🔴 H |
-
-<a id="premium-missing-backtracking"></a>
-### 🔢 Backtracking（17）
-
-| 題目 | 難度 |
-| --- | --- |
-| [Strobogrammatic Number II](https://leetcode.com/problems/strobogrammatic-number-ii/) | 🟡 M |
-| [Factor Combinations](https://leetcode.com/problems/factor-combinations/) | 🟡 M |
-| [Palindrome Permutation II](https://leetcode.com/problems/palindrome-permutation-ii/) | 🟡 M |
-| [Word Pattern II](https://leetcode.com/problems/word-pattern-ii/) | 🟡 M |
-| [Flip Game II](https://leetcode.com/problems/flip-game-ii/) | 🟡 M |
-| [Generalized Abbreviation](https://leetcode.com/problems/generalized-abbreviation/) | 🟡 M |
-| [Android Unlock Patterns](https://leetcode.com/problems/android-unlock-patterns/) | 🟡 M |
-| [Brace Expansion](https://leetcode.com/problems/brace-expansion/) | 🟡 M |
-| [Stepping Numbers](https://leetcode.com/problems/stepping-numbers/) | 🟡 M |
-| [Minimum Number of Lines to Cover Points](https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/) | 🟡 M |
-| [Remove All Ones With Row and Column Flips II](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/) | 🟡 M |
-| [Strobogrammatic Number III](https://leetcode.com/problems/strobogrammatic-number-iii/) | 🔴 H |
-| [Minimum Unique Word Abbreviation](https://leetcode.com/problems/minimum-unique-word-abbreviation/) | 🔴 H |
-| [Word Squares](https://leetcode.com/problems/word-squares/) | 🔴 H |
-| [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/) | 🔴 H |
-| [Robot Room Cleaner](https://leetcode.com/problems/robot-room-cleaner/) | 🔴 H |
-| [Confusing Number II](https://leetcode.com/problems/confusing-number-ii/) | 🔴 H |
 
 <a id="premium-missing-graph"></a>
 ### 🕸️ Graph（34）

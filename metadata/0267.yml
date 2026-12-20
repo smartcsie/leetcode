@@ -1,0 +1,17 @@
+number: 267
+title: Palindrome Permutation II
+url: https://leetcode.com/problems/palindrome-permutation-ii/
+solutions:
+- file: Solution_0267.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Backtracking Permutation
+  topics:
+  - backtracking-permutation
+  time: O((N/2)!)
+  space: O(N)
+  familiarity: 生疏
+  note: 能組成回文的條件是出現奇數次的字元最多一個；把每個字元用掉一半（兩兩一對）後只需要排列左半邊，以「剩餘次數」表回溯（同一層同一字元只選一次，所以不會產生重複排列），最後再接上中間字元與反轉的左半邊。
+  tricks:
+  - 只排列左半邊
+  - 出現次數剩餘表避免重複

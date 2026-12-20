@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1044 / 4143 題（最後更新：2026-12-17 22:14）
-- **目前收錄總題目數：** 1168 題　🔴 生疏：592 題　🟠 再練習：101 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：345 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1185 題　🔴 生疏：609 題　🟠 再練習：101 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：345 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 893 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 910 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（81）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（40）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（45）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（9）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（84）](#review-greedy)　[🔢 Backtracking（31）](#review-backtracking)　[🔢 Sliding Window（27）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（81）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（40）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（45）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（9）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（84）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（27）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -956,7 +956,7 @@
 | 🔵 鞏固中 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | 🟢 E | Greedy Parity Contribution | [C++](problems/0453.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-backtracking"></a>
-#### 🔢 Backtracking（31）
+#### 🔢 Backtracking（48）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -976,10 +976,25 @@
 | 🔴 生疏 | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | 🟡 M | Backtracking Combination | [C++](problems/0090.md) | O(n\*S) | O(n) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | 🟡 M | Backtracking Combination | [C++](problems/0131.md) | O(N × 2^N) | O(N) |  |
 | 🔴 生疏 | 216 | [Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | 🟡 M | Backtracking | [C++](problems/0216.md) | O(C(9,K)) | O(K) |  |
+| 🔴 生疏 | 247 | [Strobogrammatic Number II](https://leetcode.com/problems/strobogrammatic-number-ii/) | 🟡 M | Backtracking Constraint | [C++](problems/0247.md) | O(5^(N/2)) | O(N) |  |
+| 🔴 生疏 | 248 | [Strobogrammatic Number III](https://leetcode.com/problems/strobogrammatic-number-iii/) | 🔴 H | Backtracking Constraint | [C++](problems/0248.md) | O(5^(D/2)) | O(D) |  |
+| 🔴 生疏 | 254 | [Factor Combinations](https://leetcode.com/problems/factor-combinations/) | 🟡 M | Backtracking Combination | [C++](problems/0254.md) | O(N^(1/2) 至指數級) | O(log N) |  |
+| 🔴 生疏 | 267 | [Palindrome Permutation II](https://leetcode.com/problems/palindrome-permutation-ii/) | 🟡 M | Backtracking Permutation | [C++](problems/0267.md) | O((N/2)!) | O(N) |  |
+| 🔴 生疏 | 291 | [Word Pattern II](https://leetcode.com/problems/word-pattern-ii/) | 🟡 M | Backtracking Constraint | [C++](problems/0291.md) | O(C(N, P)) | O(N) |  |
+| 🔴 生疏 | 294 | [Flip Game II](https://leetcode.com/problems/flip-game-ii/) | 🟡 M | Backtracking Constraint | [C++](problems/0294.md) | O(N × 2^N) | O(2^N) |  |
+| 🔴 生疏 | 320 | [Generalized Abbreviation](https://leetcode.com/problems/generalized-abbreviation/) | 🟡 M | Backtracking Combination | [C++](problems/0320.md) | O(N × 2^N) | O(N) |  |
+| 🔴 生疏 | 351 | [Android Unlock Patterns](https://leetcode.com/problems/android-unlock-patterns/) | 🟡 M | Backtracking Constraint | [C++](problems/0351.md) | O(9!) | O(1) |  |
+| 🔴 生疏 | 411 | [Minimum Unique Word Abbreviation](https://leetcode.com/problems/minimum-unique-word-abbreviation/) | 🔴 H | Backtracking Combination | [C++](problems/0411.md) | O(2^M × W) | O(W) |  |
+| 🔴 生疏 | 425 | [Word Squares](https://leetcode.com/problems/word-squares/) | 🔴 H | Backtracking Constraint | [C++](problems/0425.md) | O(N × 26^L) | O(N × L) |  |
+| 🔴 生疏 | 465 | [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/) | 🔴 H | Backtracking Combination | [C++](problems/0465.md) | O(N!) | O(N) |  |
+| 🔴 生疏 | 489 | [Robot Room Cleaner](https://leetcode.com/problems/robot-room-cleaner/) | 🔴 H | Backtracking Grid | [C++](problems/0489.md) | O(N - M) | O(N - M) |  |
 | 🔴 生疏 | 526 | [Beautiful Arrangement](https://leetcode.com/problems/beautiful-arrangement/) | 🟡 M | Backtracking Permutation | [C++](problems/0526.md) | O(K) | O(N) |  |
 | 🔴 生疏 | 638 | [Shopping Offers](https://leetcode.com/problems/shopping-offers/) | 🟡 M | Backtracking Combination | [C++](problems/0638.md) | O(∏(needs[i]+1)) | O(∏(needs[i]+1)) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 784 | [Letter Case Permutation](https://leetcode.com/problems/letter-case-permutation/) | 🟡 M | Backtracking | [C++](problems/0784.md) | O(2ᴺ) | O(N) |  |
 | 🔴 生疏 | 980 | [Unique Paths III](https://leetcode.com/problems/unique-paths-iii/) | 🔴 H | Backtracking Grid | [C++](problems/0980.md) | O(4^(可走格數)) | O(M × N) |  |
+| 🔴 生疏 | 1087 | [Brace Expansion](https://leetcode.com/problems/brace-expansion/) | 🟡 M | Backtracking Combination | [C++](problems/1087.md) | O(K^G × G) | O(G) |  |
+| 🔴 生疏 | 1088 | [Confusing Number II](https://leetcode.com/problems/confusing-number-ii/) | 🔴 H | Backtracking Constraint | [C++](problems/1088.md) | O(5^D) | O(D) |  |
+| 🔴 生疏 | 1215 | [Stepping Numbers](https://leetcode.com/problems/stepping-numbers/) | 🟡 M | Backtracking Constraint | [C++](problems/1215.md) | O(2^D) | O(2^D) |  |
 | 🔴 生疏 | 1219 | [Path with Maximum Gold](https://leetcode.com/problems/path-with-maximum-gold/) | 🟡 M | Backtracking Grid | [C++](problems/1219.md) | O(4^(有金子的格數)) | O(M × N) |  |
 | 🔴 生疏 | 1238 | [Circular Permutation in Binary Representation](https://leetcode.com/problems/circular-permutation-in-binary-representation/) | 🟡 M | Backtracking Permutation | [C++](problems/1238.md) | O(2^N) | O(2^N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1239 | [Maximum Length of a Concatenated String with Unique Characters](https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/) | 🟡 M | Backtracking Combination | [C++](problems/1239.md) | O(2ᴺ) | O(n) | ✅ 已同步官方解答 |
@@ -990,6 +1005,8 @@
 | 🔴 生疏 | 1947 | [Maximum Compatibility Score Sum](https://leetcode.com/problems/maximum-compatibility-score-sum/) | 🟡 M | Backtracking Permutation | [C++](problems/1947.md) | O(M!) | O(M) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2044 | [Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/) | 🟡 M | Backtracking Combination | [C++](problems/2044.md) | O(2^n) | O(n) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 2094 | [Finding 3-Digit Even Numbers](https://leetcode.com/problems/finding-3-digit-even-numbers/) | 🟢 E | Backtracking Combination, Hash Table | [C++](problems/2094.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 2152 | [Minimum Number of Lines to Cover Points](https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/) | 🟡 M | Backtracking Combination | [C++](problems/2152.md) | O(2^N × N) | O(2^N) |  |
+| 🔴 生疏 | 2174 | [Remove All Ones With Row and Column Flips II](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/) | 🟡 M | Backtracking Grid | [C++](problems/2174.md) | O(2^(M × N) × M × N) | O(2^(M × N)) |  |
 | 🔴 生疏 | 2305 | [Fair Distribution of Cookies](https://leetcode.com/problems/fair-distribution-of-cookies/) | 🟡 M | Backtracking Constraint | [C++](problems/2305.md) | O(K^N) | O(N) |  |
 
 <a id="review-sliding-window"></a>
@@ -1049,10 +1066,10 @@
 | [array-negative-marking](topics/array-negative-marking.md) | 1 | 1 | 2 | 0 | 0 | 3 | 0 | 7 |
 | [array-prefix-sum](topics/array-prefix-sum.md) | 17 | 2 | 1 | 0 | 0 | 3 | 0 | 23 |
 | [array-suffix-sum](topics/array-suffix-sum.md) | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 2 |
-| [backtracking-combination](topics/backtracking-combination.md) | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 17 |
-| [backtracking-constraint](topics/backtracking-constraint.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [backtracking-grid](topics/backtracking-grid.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [backtracking-permutation](topics/backtracking-permutation.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
+| [backtracking-combination](topics/backtracking-combination.md) | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 23 |
+| [backtracking-constraint](topics/backtracking-constraint.md) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 11 |
+| [backtracking-grid](topics/backtracking-grid.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
+| [backtracking-permutation](topics/backtracking-permutation.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | [binary-search](topics/binary-search.md) | 5 | 1 | 1 | 1 | 0 | 2 | 0 | 10 |
 | [binary-search-build-in](topics/binary-search-build-in.md) | 6 | 0 | 2 | 3 | 0 | 1 | 0 | 12 |
 | [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 4 | 2 | 2 | 5 | 0 | 0 | 0 | 13 |
