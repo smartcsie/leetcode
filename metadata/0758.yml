@@ -1,0 +1,18 @@
+number: 758
+title: Bold Words in String
+url: https://leetcode.com/problems/bold-words-in-string/
+solutions:
+- file: Solution_0758.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - String
+  topics:
+  - string
+  time: O(N × M × L)
+  space: O(N)
+  familiarity: 生疏
+  note: 做法與 Add Bold Tag in String 相同（只是參數順序是 words 在前）：把每個關鍵字在字串中所有出現位置所涵蓋的字元標記為粗體，再掃描一次，粗體區段的開頭加
+    <b>、結尾加 </b>，重疊與相鄰的區段因為連續標記，自然合併成一對標籤。
+  tricks:
+  - 標記要粗體的字元
+  - 連續的粗體字元共用一對標籤

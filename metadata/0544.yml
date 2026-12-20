@@ -1,0 +1,18 @@
+number: 544
+title: Output Contest Matches
+url: https://leetcode.com/problems/output-contest-matches/
+solutions:
+- file: Solution_0544.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - String
+  topics:
+  - string
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: n 支隊伍依排名由 1 到 n，每一輪把第一名和最後一名配對、第二名和倒數第二名配對……，每一對用 (a,b) 表示，下一輪的「隊伍」就是上一輪的配對字串，再繼續頭尾配對，直到只剩下一個字串就是最終賽程；n
+    保證是 2 的冪，所以每輪恰好折半。
+  tricks:
+  - 每一輪頭尾配對
+  - 用字串表示賽程

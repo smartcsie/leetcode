@@ -1,0 +1,18 @@
+number: 1065
+title: Index Pairs of a String
+url: https://leetcode.com/problems/index-pairs-of-a-string/
+solutions:
+- file: Solution_1065.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - String Substring
+  topics:
+  - string-substring
+  time: O(N^2 × L)
+  space: O(W × L)
+  familiarity: 生疏
+  note: text 長度最多只有 100，直接枚舉所有起點 i 與終點 j 的子字串，若它在單字集合裡就把 [i, j] 加入答案；因為外層先走起點、內層再走終點，產生的順序天然就是題目要求的「先依
+    i、再依 j 由小到大」。
+  tricks:
+  - 枚舉所有子字串
+  - 用集合判斷是否在單字表中

@@ -1,0 +1,20 @@
+number: 1538
+title: Guess the Majority in a Hidden Array
+url: https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/
+solutions:
+- file: Solution_1538.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Math
+  topics:
+  - math
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 陣列只有 0 和 1，query(a, b, c, d) 回傳 4（四個相同）、2（三個相同）或 0（二對二）；若已知三個位置 (x, y, z)，query(x,
+    y, z, i) 的結果只由 arr[i] 決定，而且 arr[i] 不同結果一定不同，所以要判斷 arr[i] 與 arr[0] 是否相同，只要比較 query(1,
+    2, 3, i) 與 query(1, 2, 3, 0) 是否相等；位置 1 到 3 則改用另一組基準（包含位置 4）以同樣方式比較；統計與 0 號位置相同或不同的個數，回傳多數那一邊的任一索引，個數相等回傳
+    -1。
+  tricks:
+  - 固定三個基準位置
+  - 用兩次 query 結果是否相同判斷某位置與 0 號位置是否同值

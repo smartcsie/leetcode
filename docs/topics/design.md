@@ -1,6 +1,6 @@
 # design
 
-## 🔴 生疏（10）
+## 🔴 生疏（11）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | 208 | [Implement Trie](https://leetcode.com/problems/implement-trie/) | 🟡 M | Design | [C++](../problems/0208.md) | O(L) | O(N \* L) |  |
 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues) | 🟢 E | Design, Queue | [C++](../problems/0225.md) | O(N) | O(N) |  |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) | 🟢 E | Design | [C++](../problems/0232.md) | O(1) | O(N) |  |
+| 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | 🟡 M | Design | [C++](../problems/0271.md) | O(N) | O(1) |  |
 | 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable) | 🟢 E | Design | [C++](../problems/0303.md) | O(N) | O(N) |  |
 | 705 | [Design HashSet](https://leetcode.com/problems/design-hashset) | 🟢 E | Design, Hash Table | [C++](../problems/0705.md) | O(1) | O(N) |  |
 | 706 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 E | Design, Hash Table | [C++](../problems/0706.md) | O(N/K) | O(M+K) |  |

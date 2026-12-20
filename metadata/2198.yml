@@ -1,0 +1,19 @@
+number: 2198
+title: Number of Single Divisor Triplets
+url: https://leetcode.com/problems/number-of-single-divisor-triplets/
+solutions:
+- file: Solution_2198.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Math
+  topics:
+  - math
+  time: O(V^3)
+  space: O(V)
+  familiarity: 生疏
+  note: 數字的值最多只有 100 種，所以不要枚舉索引，改成枚舉「三個值 a ≤ b ≤ c」，用每個值的出現次數算出有多少種選出三個不同索引的方法（三個值都相同用
+    C(cnt, 3)、兩個相同用 C(cnt, 2) × 另一個的次數、都不同直接相乘）；再檢查三數之和能被其中幾個數整除（按三個位置各算一次），恰好一個才算，符合時每個索引集合有
+    6 種排列順序，所以答案要乘 6。
+  tricks:
+  - 值域只有 1 到 100
+  - 枚舉三個值並用次數相乘計算組合數

@@ -1,10 +1,11 @@
 # math-geometry
 
-## 🔴 生疏（2）
+## 🔴 生疏（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 469 | [Convex Polygon](https://leetcode.com/problems/convex-polygon/) | 🟡 M | Math Geometry | [C++](../problems/0469.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 1924 | [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | 🔴 H | Math Geometry | [C++](../problems/1924.md) | O(N) | O(1) |  |
 | 1956 | [Minimum Time For K Virus Variants to Spread](https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread/) | 🔴 H | Math Geometry | [C++](../problems/1956.md) | O(100 × 100 × N) | O(N) |  |
 
 ## 🟠 再練習（0）

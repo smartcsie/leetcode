@@ -1,43 +1,71 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：262 題　⬜ 未收錄：221 題（其中 🔢 SQL 160 題暫不列出）
-- 🟢 E：已收錄 35 / 共 99
-- 🟡 M：已收錄 175 / 共 286
-- 🔴 H：已收錄 52 / 共 98
+- **Premium 題目總數：** 483 題　✅ 已收錄：291 題　⬜ 未收錄：192 題（其中 🔢 SQL 160 題暫不列出）
+- 🟢 E：已收錄 39 / 共 99
+- 🟡 M：已收錄 192 / 共 286
+- 🔴 H：已收錄 60 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（262）
+## ✅ 已收錄（291）
 
-### 🔢 Math（9）
+### 🔢 Math（19）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 296 | [Best Meeting Point](https://leetcode.com/problems/best-meeting-point/) | 🔴 H | 🔴 生疏 | [C++](problems/0296.md) | O(M × N) | O(M × N) |  |
 | 469 | [Convex Polygon](https://leetcode.com/problems/convex-polygon/) | 🟡 M | 🔴 生疏 | [C++](problems/0469.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 573 | [Squirrel Simulation](https://leetcode.com/problems/squirrel-simulation/) | 🟡 M | 🔴 生疏 | [C++](problems/0573.md) | O(N) | O(1) |  |
 | 625 | [Minimum Factorization](https://leetcode.com/problems/minimum-factorization/) | 🟡 M | 🟠 再練習 | [C++](problems/0625.md) | O(log num) | O(1) | ✅ 已同步官方解答 |
+| 660 | [Remove 9](https://leetcode.com/problems/remove-9/) | 🔴 H | 🔴 生疏 | [C++](problems/0660.md) | O(log N) | O(1) |  |
 | 800 | [Similar RGB Color](https://leetcode.com/problems/similar-rgb-color/) | 🟢 E | 🟠 再練習 | [C++](problems/0800.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1056 | [Confusing Number](https://leetcode.com/problems/confusing-number/) | 🟢 E | 🔴 生疏 | [C++](problems/1056.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
+| 1067 | [Digit Count in Range](https://leetcode.com/problems/digit-count-in-range/) | 🔴 H | 🔴 生疏 | [C++](problems/1067.md) | O(log N) | O(1) |  |
 | 1085 | [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) | 🟢 E | 🟢 熟練 | [C++](problems/1085.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1118 | [Number of Days in a Month](https://leetcode.com/problems/number-of-days-in-a-month/) | 🟢 E | 🔵 鞏固中 | [C++](problems/1118.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1134 | [Armstrong Number](https://leetcode.com/problems/armstrong-number/) | 🟢 E | 🟢 熟練 | [C++](problems/1134.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 1271 | [Hexspeak](https://leetcode.com/problems/hexspeak/) | 🟢 E | 🔴 生疏 | [C++](problems/1271.md) | O(log num) | O(log num) | ✅ 已同步官方解答 |
+| 1538 | [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) | 🟡 M | 🔴 生疏 | [C++](problems/1538.md) | O(N) | O(1) |  |
+| 1842 | [Next Palindrome Using Same Digits](https://leetcode.com/problems/next-palindrome-using-same-digits/) | 🔴 H | 🔴 生疏 | [C++](problems/1842.md) | O(N) | O(N) |  |
+| 1924 | [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | 🔴 H | 🔴 生疏 | [C++](problems/1924.md) | O(N) | O(1) |  |
 | 1956 | [Minimum Time For K Virus Variants to Spread](https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread/) | 🔴 H | 🔴 生疏 | [C++](problems/1956.md) | O(100 × 100 × N) | O(N) |  |
+| 1999 | [Smallest Greater Multiple Made of Two Digits](https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/) | 🟡 M | 🔴 生疏 | [C++](problems/1999.md) | O(2^10) | O(2^10) |  |
+| 2005 | [Subtree Removal Game with Fibonacci Tree](https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree/) | 🔴 H | 🔴 生疏 | [C++](problems/2005.md) | O(N) | O(N) |  |
+| 2198 | [Number of Single Divisor Triplets](https://leetcode.com/problems/number-of-single-divisor-triplets/) | 🟡 M | 🔴 生疏 | [C++](problems/2198.md) | O(V^3) | O(V) |  |
 
-### 🔗 String（3）
+### 🔗 String（19）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 157 | [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4/) | 🟢 E | 🔴 生疏 | [C++](problems/0157.md) | O(N) | O(1) |  |
+| 158 | [Read N Characters Given read4 II - Call Multiple Times](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/) | 🔴 H | 🔴 生疏 | [C++](problems/0158.md) | O(N) | O(1) |  |
+| 161 | [One Edit Distance](https://leetcode.com/problems/one-edit-distance/) | 🟡 M | 🔴 生疏 | [C++](problems/0161.md) | O(N) | O(1) |  |
 | 246 | [Strobogrammatic Number](https://leetcode.com/problems/strobogrammatic-number/) | 🟢 E | 🟠 再練習 | [C++](problems/0246.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 293 | [Flip Game](https://leetcode.com/problems/flip-game/) | 🟢 E | 🔴 生疏 | [C++](problems/0293.md) | O(N^2) | O(1) |  |
+| 418 | [Sentence Screen Fitting](https://leetcode.com/problems/sentence-screen-fitting/) | 🟡 M | 🔴 生疏 | [C++](problems/0418.md) | O(R) | O(L) |  |
+| 527 | [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | 🔴 H | 🔴 生疏 | [C++](problems/0527.md) | O(N × L × K) | O(N × L) |  |
+| 544 | [Output Contest Matches](https://leetcode.com/problems/output-contest-matches/) | 🟡 M | 🔴 生疏 | [C++](problems/0544.md) | O(N) | O(N) |  |
+| 555 | [Split Concatenated Strings](https://leetcode.com/problems/split-concatenated-strings/) | 🟡 M | 🔴 生疏 | [C++](problems/0555.md) | O(L^2) | O(L) |  |
+| 616 | [Add Bold Tag in String](https://leetcode.com/problems/add-bold-tag-in-string/) | 🟡 M | 🔴 生疏 | [C++](problems/0616.md) | O(N × M × L) | O(N) |  |
+| 681 | [Next Closest Time](https://leetcode.com/problems/next-closest-time/) | 🟡 M | 🔴 生疏 | [C++](problems/0681.md) | O(1) | O(1) |  |
+| 758 | [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | 🟡 M | 🔴 生疏 | [C++](problems/0758.md) | O(N × M × L) | O(N) |  |
+| 1065 | [Index Pairs of a String](https://leetcode.com/problems/index-pairs-of-a-string/) | 🟢 E | 🔴 生疏 | [C++](problems/1065.md) | O(N^2 × L) | O(W × L) |  |
+| 1180 | [Count Substrings with Only One Distinct Letter](https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter/) | 🟢 E | 🔴 生疏 | [C++](problems/1180.md) | O(N) | O(1) |  |
 | 1427 | [Perform String Shifts](https://leetcode.com/problems/perform-string-shifts/) | 🟢 E | 🟢 熟練 | [C++](problems/1427.md) | O(N + M) | O(1) | ✅ 已同步官方解答 |
+| 1698 | [Number of Distinct Substrings in a String](https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/) | 🟡 M | 🔴 生疏 | [C++](problems/1698.md) | O(N^2 × log N) | O(N) |  |
+| 1794 | [Count Pairs of Equal Substrings With Minimum Difference](https://leetcode.com/problems/count-pairs-of-equal-substrings-with-minimum-difference/) | 🟡 M | 🔴 生疏 | [C++](problems/1794.md) | O(N + M) | O(1) |  |
+| 1933 | [Check if String Is Decomposable Into Value-Equal Substrings](https://leetcode.com/problems/check-if-string-is-decomposable-into-value-equal-substrings/) | 🟢 E | 🔴 生疏 | [C++](problems/1933.md) | O(N) | O(1) |  |
+| 2083 | [Substrings That Begin and End With the Same Letter](https://leetcode.com/problems/substrings-that-begin-and-end-with-the-same-letter/) | 🟡 M | 🔴 生疏 | [C++](problems/2083.md) | O(N) | O(1) |  |
 
-### 📊 Bit Manipulation（1）
+### 📊 Bit Manipulation（3）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 751 | [IP to CIDR](https://leetcode.com/problems/ip-to-cidr/) | 🟡 M | 🔴 生疏 | [C++](problems/0751.md) | O(log N × 32) | O(log N) |  |
 | 1256 | [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M | 🟣 易忘 | [C++](problems/1256.md) | O(log N) | O(log N) | ❌ 官方沒有解答 |
+| 2128 | [Remove All Ones With Row and Column Flips](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips/) | 🟡 M | 🔴 生疏 | [C++](problems/2128.md) | O(M × N) | O(1) |  |
 
 ### 🍱 Array（34）
 
@@ -348,62 +376,21 @@
 | 2204 | [Distance to a Cycle in Undirected Graph](https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/) | 🔴 H | 🔴 生疏 | [C++](problems/2204.md) | O(N) | O(N) |  |
 | 2307 | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | 🔴 H | 🔴 生疏 | [C++](problems/2307.md) | O(N + E) | O(N + E) |  |
 
+### 🎨 Design（1）
+
+| # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | 🟡 M | 🔴 生疏 | [C++](problems/0271.md) | O(N) | O(1) |  |
+
 ---
 
-## ⬜ 未收錄（61）
+## ⬜ 未收錄（32）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
-
-<a id="premium-missing-math"></a>
-### 🔢 Math（10）
-
-| 題目 | 難度 |
-| --- | --- |
-| [Squirrel Simulation](https://leetcode.com/problems/squirrel-simulation/) | 🟡 M |
-| [Number of Single Divisor Triplets](https://leetcode.com/problems/number-of-single-divisor-triplets/) | 🟡 M |
-| [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) | 🟡 M |
-| [Smallest Greater Multiple Made of Two Digits](https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/) | 🟡 M |
-| [Best Meeting Point](https://leetcode.com/problems/best-meeting-point/) | 🔴 H |
-| [Remove 9](https://leetcode.com/problems/remove-9/) | 🔴 H |
-| [Digit Count in Range](https://leetcode.com/problems/digit-count-in-range/) | 🔴 H |
-| [Next Palindrome Using Same Digits](https://leetcode.com/problems/next-palindrome-using-same-digits/) | 🔴 H |
-| [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | 🔴 H |
-| [Subtree Removal Game with Fibonacci Tree](https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree/) | 🔴 H |
-
-<a id="premium-missing-string"></a>
-### 🔗 String（17）
-
-| 題目 | 難度 |
-| --- | --- |
-| [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4/) | 🟢 E |
-| [Index Pairs of a String](https://leetcode.com/problems/index-pairs-of-a-string/) | 🟢 E |
-| [Count Substrings with Only One Distinct Letter](https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter/) | 🟢 E |
-| [Check if String Is Decomposable Into Value-Equal Substrings](https://leetcode.com/problems/check-if-string-is-decomposable-into-value-equal-substrings/) | 🟢 E |
-| [One Edit Distance](https://leetcode.com/problems/one-edit-distance/) | 🟡 M |
-| [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | 🟡 M |
-| [Sentence Screen Fitting](https://leetcode.com/problems/sentence-screen-fitting/) | 🟡 M |
-| [Output Contest Matches](https://leetcode.com/problems/output-contest-matches/) | 🟡 M |
-| [Split Concatenated Strings](https://leetcode.com/problems/split-concatenated-strings/) | 🟡 M |
-| [Add Bold Tag in String](https://leetcode.com/problems/add-bold-tag-in-string/) | 🟡 M |
-| [Next Closest Time](https://leetcode.com/problems/next-closest-time/) | 🟡 M |
-| [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | 🟡 M |
-| [Number of Distinct Substrings in a String](https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/) | 🟡 M |
-| [Count Pairs of Equal Substrings With Minimum Difference](https://leetcode.com/problems/count-pairs-of-equal-substrings-with-minimum-difference/) | 🟡 M |
-| [Substrings That Begin and End With the Same Letter](https://leetcode.com/problems/substrings-that-begin-and-end-with-the-same-letter/) | 🟡 M |
-| [Read N Characters Given read4 II - Call Multiple Times](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/) | 🔴 H |
-| [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | 🔴 H |
-
-<a id="premium-missing-bit-manipulation"></a>
-### 📊 Bit Manipulation（2）
-
-| 題目 | 難度 |
-| --- | --- |
-| [IP to CIDR](https://leetcode.com/problems/ip-to-cidr/) | 🟡 M |
-| [Remove All Ones With Row and Column Flips](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips/) | 🟡 M |
+📌 **快速跳轉：** [⛓️ Linked List（1）](#premium-missing-linked-list)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-linked-list"></a>
 ### ⛓️ Linked List（1）

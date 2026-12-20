@@ -1,0 +1,17 @@
+number: 1794
+title: Count Pairs of Equal Substrings With Minimum Difference
+url: https://leetcode.com/problems/count-pairs-of-equal-substrings-with-minimum-difference/
+solutions:
+- file: Solution_1794.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - String Substring
+  topics:
+  - string-substring
+  time: O(N + M)
+  space: O(1)
+  familiarity: 生疏
+  note: 要讓 j - a 最小（j 是第一個字串子字串的結尾、a 是第二個字串子字串的開頭），任何長度大於 1 的相等子字串，其首字母配對的長度 1 子字串都有更小的差值，所以只需要考慮長度為
+    1 的子字串，也就是找相同字母在 firstString 的位置 i 與在 secondString 的位置 a，讓 i - a 最小；對每個字母，最佳配對一定是它在第一個字串第一次出現的位置與在第二個字串最後一次出現的位置；最後統計有幾個字母達到全局最小差值。
+  tricks:
+  - 最小差值一定出現在長度 1 的子字串

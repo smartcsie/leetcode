@@ -1,0 +1,18 @@
+number: 527
+title: Word Abbreviation
+url: https://leetcode.com/problems/word-abbreviation/
+solutions:
+- file: Solution_0527.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - String
+  topics:
+  - string
+  time: O(N × L × K)
+  space: O(N × L)
+  familiarity: 生疏
+  note: 初始縮寫是「第一個字母 + 中間字母數 + 最後一個字母」，若縮寫沒有比原單字短就保留原單字；把縮寫相同的單字分成一組，組內有多個單字就代表衝突，這些單字的前綴長度全部加
+    1（例如 i + 2 + e 變成 in + 1 + e）後重新計算，不斷重複直到每個縮寫都獨一無二；沒有衝突的單字前綴長度不再變動。
+  tricks:
+  - 衝突的單字同時增加前綴長度
+  - 重複直到沒有衝突
