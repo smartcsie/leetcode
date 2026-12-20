@@ -1,9 +1,10 @@
 # hash-table-counting
 
-## 🔴 生疏（19）
+## 🔴 生疏（20）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 170 | [Two Sum III - Data structure design](https://leetcode.com/problems/two-sum-iii-data-structure-design/) | 🟢 E | Hash Table Counting | [C++](../problems/0170.md) | O(1) | O(N) |  |
 | 244 | [Shortest Word Distance II](https://leetcode.com/problems/shortest-word-distance-ii/) | 🟡 M | Hash Table Counting | [C++](../problems/0244.md) | O(A + B) | O(N) |  |
 | 249 | [Group Shifted Strings](https://leetcode.com/problems/group-shifted-strings/) | 🟡 M | Hash Table Counting | [C++](../problems/0249.md) | O(N × L) | O(N × L) |  |
 | 266 | [Palindrome Permutation](https://leetcode.com/problems/palindrome-permutation/) | 🟢 E | Hash Table Counting | [C++](../problems/0266.md) | O(N) | O(1) |  |

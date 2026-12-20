@@ -1,0 +1,19 @@
+number: 1474
+title: Delete N Nodes After M Nodes of a Linked List
+url: https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/
+solutions:
+- file: Solution_1474.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Linked List
+  topics:
+  - linked-list
+  time: O(L)
+  space: O(1)
+  familiarity: 生疏
+  note: 用指標 cur 從頭開始，每一輪先往後走 m − 1 步停在要保留的最後一個節點（途中遇到結尾就結束），再用另一個指標往後跳過 n 個節點，把 cur
+    的 next 直接接到跳過之後的節點，然後從該節點繼續下一輪。
+  tricks:
+  - 走 m 步保留
+  - 再刪 n 個節點
+  - 重複直到結尾

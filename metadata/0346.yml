@@ -1,0 +1,17 @@
+number: 346
+title: Moving Average from Data Stream
+url: https://leetcode.com/problems/moving-average-from-data-stream/
+solutions:
+- file: Solution_0346.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Queue
+  topics:
+  - queue
+  time: O(1)
+  space: O(size)
+  familiarity: 生疏
+  note: 用佇列保存最近 size 個數字並同步維護總和，新增數字時先加入佇列與總和，若超過 size 就把最舊的數字彈出並從總和扣掉，平均值就是總和除以佇列大小。
+  tricks:
+  - 佇列保存視窗內的元素
+  - 同步維護總和

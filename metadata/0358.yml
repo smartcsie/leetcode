@@ -1,0 +1,16 @@
+number: 358
+title: Rearrange String k Distance Apart
+url: https://leetcode.com/problems/rearrange-string-k-distance-apart/
+solutions:
+- file: Solution_0358.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Greedy Priority Queue
+  topics:
+  - greedy-priority-queue
+  time: O(N log 26)
+  space: O(1)
+  familiarity: 生疏
+  note: 每次從最大堆取出剩餘次數最多的字元放到結果中，並把它放進冷卻佇列，當冷卻佇列長度達到 k 時，最早進入的字元已經離開冷卻區（與下次出現至少間隔 k），可以把它放回堆中繼續使用；如果過程中堆已經空了但字串還沒排完，代表無法重排，回傳空字串。
+  tricks:
+  - 最大堆挑剩餘次數最多的字元 + 冷卻佇列

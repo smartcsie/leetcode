@@ -1,0 +1,16 @@
+number: 635
+title: Design Log Storage System
+url: https://leetcode.com/problems/design-log-storage-system/
+solutions:
+- file: Solution_0635.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - String
+  topics:
+  - string
+  time: O(1)
+  space: O(N)
+  familiarity: 生疏
+  note: 時間字串格式固定，字典序等於時間先後，所以依 Year、Month、Day、Hour、Minute、Second 對應的前綴長度（4、7、10、13、16、19）截取起訖時間與每筆日誌的時間，只比較到指定粒度，落在區間內的日誌編號就是答案。
+  tricks:
+  - 依粒度截取時間字串前綴再做字典序比較

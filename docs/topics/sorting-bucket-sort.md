@@ -1,11 +1,12 @@
 # sorting-bucket-sort
 
-## 🔴 生疏（2）
+## 🔴 生疏（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 164 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | 🟡 M | Sorting Bucket Sort | [C++](../problems/0164.md) | O(N) | O(N) |  |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency) | 🟡 M | Sorting Bucket Sort, Hash Table, Bucket Sort | [C++](../problems/0451.md) | O(N) | O(N) |  |
+| 1057 | [Campus Bikes](https://leetcode.com/problems/campus-bikes/) | 🟡 M | Sorting Bucket Sort | [C++](../problems/1057.md) | O(N × M) | O(N × M) |  |
 
 ## 🟠 再練習（0）
 

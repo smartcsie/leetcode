@@ -1,0 +1,16 @@
+number: 359
+title: Logger Rate Limiter
+url: https://leetcode.com/problems/logger-rate-limiter/
+solutions:
+- file: Solution_0359.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Hash Table Mapping
+  topics:
+  - hash-table-mapping
+  time: O(1)
+  space: O(M)
+  familiarity: 生疏
+  note: 用雜湊表記錄每則訊息最後一次被印出的時間戳，新訊息若從未出現，或與上次印出時間相差至少 10 秒，就允許印出並更新時間，否則拒絕且不更新。
+  tricks:
+  - 雜湊表記錄每則訊息上一次允許印出的時間

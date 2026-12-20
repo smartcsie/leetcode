@@ -1,11 +1,13 @@
 # hash-table-mapping
 
-## 🔴 生疏（3）
+## 🔴 生疏（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman) | 🟡 M | Hash Table Mapping, Hash Table, String | [C++](../problems/0012.md) | O(1) | O(1) |  |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer) | 🟢 E | Hash Table Mapping, Hash Table, String | [C++](../problems/0013.md) | O(N) | O(1) |  |
+| 359 | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) | 🟢 E | Hash Table Mapping | [C++](../problems/0359.md) | O(1) | O(M) |  |
+| 1166 | [Design File System](https://leetcode.com/problems/design-file-system/) | 🟡 M | Hash Table Mapping | [C++](../problems/1166.md) | O(L) | O(N × L) |  |
 | 2451 | [Odd String Difference](https://leetcode.com/problems/odd-string-difference/) | 🟢 E | Hash Table Mapping | [C++](../problems/2451.md) | O(N \* L) | O(N \* L) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（4）

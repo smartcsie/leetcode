@@ -1,6 +1,6 @@
 # design
 
-## 🔴 生疏（11）
+## 🔴 生疏（23）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,10 +10,22 @@
 | 208 | [Implement Trie](https://leetcode.com/problems/implement-trie/) | 🟡 M | Design | [C++](../problems/0208.md) | O(L) | O(N \* L) |  |
 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues) | 🟢 E | Design, Queue | [C++](../problems/0225.md) | O(N) | O(N) |  |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) | 🟢 E | Design | [C++](../problems/0232.md) | O(1) | O(N) |  |
+| 251 | [Flatten 2D Vector](https://leetcode.com/problems/flatten-2d-vector/) | 🟡 M | Design | [C++](../problems/0251.md) | O(1) | O(1) |  |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | 🟡 M | Design | [C++](../problems/0271.md) | O(N) | O(1) |  |
 | 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable) | 🟢 E | Design | [C++](../problems/0303.md) | O(N) | O(N) |  |
+| 308 | [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/) | 🔴 H | Design | [C++](../problems/0308.md) | O(log M × log N) | O(M × N) |  |
+| 348 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/) | 🟡 M | Design | [C++](../problems/0348.md) | O(1) | O(N) |  |
+| 353 | [Design Snake Game](https://leetcode.com/problems/design-snake-game/) | 🟡 M | Design | [C++](../problems/0353.md) | O(1) | O(N) |  |
+| 379 | [Design Phone Directory](https://leetcode.com/problems/design-phone-directory/) | 🟡 M | Design | [C++](../problems/0379.md) | O(1) | O(N) |  |
+| 631 | [Design Excel Sum Formula](https://leetcode.com/problems/design-excel-sum-formula/) | 🔴 H | Design | [C++](../problems/0631.md) | O(格子數 × 公式項數) | O(格子數 × 公式項數) |  |
 | 705 | [Design HashSet](https://leetcode.com/problems/design-hashset) | 🟢 E | Design, Hash Table | [C++](../problems/0705.md) | O(1) | O(N) |  |
 | 706 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 E | Design, Hash Table | [C++](../problems/0706.md) | O(N/K) | O(M+K) |  |
+| 716 | [Max Stack](https://leetcode.com/problems/max-stack/) | 🔴 H | Design | [C++](../problems/0716.md) | O(1) | O(N) |  |
+| 1188 | [Design Bounded Blocking Queue](https://leetcode.com/problems/design-bounded-blocking-queue/) | 🟡 M | Design | [C++](../problems/1188.md) | O(1) | O(capacity) |  |
+| 1279 | [Traffic Light Controlled Intersection](https://leetcode.com/problems/traffic-light-controlled-intersection/) | 🟢 E | Design | [C++](../problems/1279.md) | O(1) | O(1) |  |
+| 1500 | [Design a File Sharing System](https://leetcode.com/problems/design-a-file-sharing-system/) | 🟡 M | Design | [C++](../problems/1500.md) | O(C log N) | O(N × C) |  |
+| 1756 | [Design Most Recently Used Queue](https://leetcode.com/problems/design-most-recently-used-queue/) | 🟡 M | Design | [C++](../problems/1756.md) | O(N) | O(N) |  |
+| 2254 | [Design Video Sharing Platform](https://leetcode.com/problems/design-video-sharing-platform/) | 🔴 H | Design | [C++](../problems/2254.md) | O(L + log N) | O(總影片長度) |  |
 | 2667 | [Create Hello World Function](https://leetcode.com/problems/create-hello-world-function/) | 🟢 E | Greedy, Closure, Function Design | [C++](../problems/2667.md) | O(1) | O(1) |  |
 
 ## 🟠 再練習（0）

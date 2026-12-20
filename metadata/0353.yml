@@ -1,0 +1,16 @@
+number: 353
+title: Design Snake Game
+url: https://leetcode.com/problems/design-snake-game/
+solutions:
+- file: Solution_0353.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Design
+  topics:
+  - design
+  time: O(1)
+  space: O(N)
+  familiarity: 生疏
+  note: 用雙端佇列保存蛇身（頭在尾端）並用集合記錄佔用的格子，每步先算出新頭的位置，撞牆回傳 -1；沒吃到食物時蛇尾會同時移動，所以要先把尾巴移除再判斷是否撞到自己（新頭可以走進剛離開的尾巴格子），吃到食物則尾巴保留、分數加一。
+  tricks:
+  - 雙端佇列保存蛇身 + 集合快速判斷是否撞到自己

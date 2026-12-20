@@ -1,0 +1,16 @@
+number: 1242
+title: Web Crawler Multithreaded
+url: https://leetcode.com/problems/web-crawler-multithreaded/
+solutions:
+- file: Solution_1242.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Bfs
+  topics:
+  - graph-bfs
+  time: O(V + E)
+  space: O(V)
+  familiarity: 生疏
+  note: 多個執行緒共用一個工作佇列與已拜訪集合，每個執行緒取出一個網址後解鎖去呼叫 getUrls（最耗時的部分在鎖外平行執行），再加鎖把同主機且尚未拜訪的新網址加入佇列；用「待處理數量」（已入佇列但還沒處理完的網址數）判斷何時結束，歸零時喚醒所有等待中的執行緒讓它們離開。
+  tricks:
+  - 工作佇列 + 多個工作執行緒 + 「待處理數量」判斷結束

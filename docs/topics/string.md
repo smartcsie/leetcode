@@ -1,6 +1,6 @@
 # string
 
-## 🔴 生疏（21）
+## 🔴 生疏（23）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,9 @@
 | 527 | [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | 🔴 H | String | [C++](../problems/0527.md) | O(N × L × K) | O(N × L) |  |
 | 544 | [Output Contest Matches](https://leetcode.com/problems/output-contest-matches/) | 🟡 M | String | [C++](../problems/0544.md) | O(N) | O(N) |  |
 | 555 | [Split Concatenated Strings](https://leetcode.com/problems/split-concatenated-strings/) | 🟡 M | String | [C++](../problems/0555.md) | O(L^2) | O(L) |  |
+| 604 | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) | 🟢 E | String | [C++](../problems/0604.md) | O(1) | O(1) |  |
 | 616 | [Add Bold Tag in String](https://leetcode.com/problems/add-bold-tag-in-string/) | 🟡 M | String | [C++](../problems/0616.md) | O(N × M × L) | O(N) |  |
+| 635 | [Design Log Storage System](https://leetcode.com/problems/design-log-storage-system/) | 🟡 M | String | [C++](../problems/0635.md) | O(1) | O(N) |  |
 | 681 | [Next Closest Time](https://leetcode.com/problems/next-closest-time/) | 🟡 M | String | [C++](../problems/0681.md) | O(1) | O(1) |  |
 | 758 | [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | 🟡 M | String | [C++](../problems/0758.md) | O(N × M × L) | O(N) |  |
 | 791 | [Custom Sort String](https://leetcode.com/problems/custom-sort-string/) | 🟡 M | String, Counting Sort | [C++](../problems/0791.md) | O(N+M) | O(1) |  |

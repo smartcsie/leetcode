@@ -1,0 +1,18 @@
+number: 1628
+title: Design an Expression Tree With Evaluate Function
+url: https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/
+solutions:
+- file: Solution_1628.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Stack
+  topics:
+  - stack
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 由左到右掃描後序表達式，遇到數字就建立葉節點推入堆疊，遇到運算子就彈出兩個節點（先彈出的是右子樹、後彈出的是左子樹）建立運算子節點再推回，最後堆疊剩下的就是根；evaluate
+    用虛擬函式遞迴計算，除法為整數除法（向零取整）。
+  tricks:
+  - 後序表達式用堆疊建樹
+  - 運算子節點多型 evaluate

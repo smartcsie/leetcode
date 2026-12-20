@@ -1,6 +1,6 @@
 # graph-bfs
 
-## 🔴 生疏（11）
+## 🔴 生疏（12）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | 582 | [Kill Process](https://leetcode.com/problems/kill-process/) | 🟡 M | Graph Bfs | [C++](../problems/0582.md) | O(N) | O(N) |  |
 | 1197 | [Minimum Knight Moves](https://leetcode.com/problems/minimum-knight-moves/) | 🟡 M | Graph Bfs | [C++](../problems/1197.md) | O(X × Y) | O(X × Y) |  |
 | 1236 | [Web Crawler](https://leetcode.com/problems/web-crawler/) | 🟡 M | Graph Bfs | [C++](../problems/1236.md) | O(V + E) | O(V) |  |
+| 1242 | [Web Crawler Multithreaded](https://leetcode.com/problems/web-crawler-multithreaded/) | 🟡 M | Graph Bfs | [C++](../problems/1242.md) | O(V + E) | O(V) |  |
 | 1245 | [Tree Diameter](https://leetcode.com/problems/tree-diameter/) | 🟡 M | Graph Bfs | [C++](../problems/1245.md) | O(N) | O(N) |  |
 | 1306 | [Jump Game III](https://leetcode.com/problems/jump-game-iii/) | 🟡 M | Graph Bfs | [C++](../problems/1306.md) | O(N) | O(N) |  |
 | 1730 | [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) | 🟡 M | Graph Bfs | [C++](../problems/1730.md) | O(M × N) | O(M × N) |  |

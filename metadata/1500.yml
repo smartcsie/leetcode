@@ -1,0 +1,16 @@
+number: 1500
+title: Design a File Sharing System
+url: https://leetcode.com/problems/design-a-file-sharing-system/
+solutions:
+- file: Solution_1500.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Design
+  topics:
+  - design
+  time: O(C log N)
+  space: O(N × C)
+  familiarity: 生疏
+  note: 用最小堆管理可重複使用的使用者編號（沒有可回收的才用下一個新編號），再用「區塊 → 擁有該區塊的使用者有序集合」回答請求，並記錄每個使用者擁有哪些區塊，離開時把他從所有區塊集合中移除，請求成功（回傳非空）時請求者也成為該區塊的擁有者。
+  tricks:
+  - 最小堆回收使用者編號 + 每個區塊對應擁有者集合
