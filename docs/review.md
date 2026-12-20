@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1044 / 4143 題（最後更新：2026-12-17 22:14）
-- **目前收錄總題目數：** 1185 題　🔴 生疏：609 題　🟠 再練習：101 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：345 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1219 題　🔴 生疏：643 題　🟠 再練習：101 題　🟣 易忘：71 題　🔵 鞏固中：57 題　🟤 準熟練：2 題　🟢 熟練：345 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 910 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 944 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（81）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（40）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（45）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（9）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（84）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（27）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（10）](#review-design)　[🔢 Math（81）](#review-math)　[📊 Bit Manipulation（46）](#review-bit-manipulation)　[🔗 String（33）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（40）](#review-binary-search)　[⛓️ Linked List（27）](#review-linked-list)　[👥 Pointers（46）](#review-pointers)　[🔑 Hash Table（45）](#review-hash-table)　[📚 Stack（22）](#review-stack)　[📚 Priority Queue（7）](#review-priority-queue)　[📚 Queue（2）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（43）](#review-graph)　[📊 Sorting（39）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（84）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（27）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（10）
@@ -663,19 +663,53 @@
 | 🔴 生疏 | 3759 | [Count Elements With at Least K Greater Values](https://leetcode.com/problems/count-elements-with-at-least-k-greater-values/) | 🟡 M | Quick Select | [C++](problems/3759.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-graph"></a>
-#### 🕸️ Graph（9）
+#### 🕸️ Graph（43）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🔴 生疏 | 127 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | 🔴 H | Graph Bfs | [C++](problems/0127.md) | O(N·L·26) | O(N·L) |  |
 | 🔴 生疏 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | 🟡 M | Graph Dfs, DFS, BFS, Union-Find | [C++](problems/0200.md) | O(M×N) | O(1) |  |
 | 🔴 生疏 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | 🟡 M | Topological Sort | [C++](problems/0207.md) | O(V+E) | O(V+E) |  |
+| 🔴 生疏 | 261 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | 🟡 M | Union Find | [C++](problems/0261.md) | O(E × α(N)) | O(N) |  |
+| 🔴 生疏 | 269 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | 🔴 H | Topological Sort | [C++](problems/0269.md) | O(C) | O(1) |  |
+| 🔴 生疏 | 286 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | 🟡 M | Graph Bfs | [C++](problems/0286.md) | O(M × N) | O(M × N) |  |
+| 🔴 生疏 | 305 | [Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/) | 🔴 H | Union Find | [C++](problems/0305.md) | O(K × α(M × N)) | O(M × N) |  |
+| 🔴 生疏 | 317 | [Shortest Distance from All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | 🔴 H | Graph Bfs | [C++](problems/0317.md) | O(K × M × N) | O(M × N) |  |
+| 🔴 生疏 | 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | 🟡 M | Union Find | [C++](problems/0323.md) | O(E × α(N)) | O(N) |  |
+| 🔴 生疏 | 444 | [Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/) | 🟡 M | Topological Sort | [C++](problems/0444.md) | O(N + S) | O(N + S) |  |
+| 🔴 生疏 | 490 | [The Maze](https://leetcode.com/problems/the-maze/) | 🟡 M | Graph Bfs | [C++](problems/0490.md) | O(M × N × (M + N)) | O(M × N) |  |
+| 🔴 生疏 | 499 | [The Maze III](https://leetcode.com/problems/the-maze-iii/) | 🔴 H | Graph Shortest Path | [C++](problems/0499.md) | O(M × N × (M + N) × log(M × N)) | O(M × N) |  |
+| 🔴 生疏 | 505 | [The Maze II](https://leetcode.com/problems/the-maze-ii/) | 🟡 M | Graph Shortest Path | [C++](problems/0505.md) | O(M × N × (M + N) × log(M × N)) | O(M × N) |  |
 | 🔴 生疏 | 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | 🟡 M | Union Find | [C++](problems/0547.md) | O(N²·α(N)) | O(N) |  |
+| 🔴 生疏 | 582 | [Kill Process](https://leetcode.com/problems/kill-process/) | 🟡 M | Graph Bfs | [C++](problems/0582.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 694 | [Number of Distinct Islands](https://leetcode.com/problems/number-of-distinct-islands/) | 🟡 M | Graph Dfs | [C++](problems/0694.md) | O(M × N) | O(M × N) |  |
+| 🔴 生疏 | 711 | [Number of Distinct Islands II](https://leetcode.com/problems/number-of-distinct-islands-ii/) | 🔴 H | Graph Dfs | [C++](problems/0711.md) | O(M × N × log(M × N)) | O(M × N) |  |
+| 🔴 生疏 | 737 | [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/) | 🟡 M | Union Find | [C++](problems/0737.md) | O(P + L) | O(P) |  |
 | 🔴 生疏 | 743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | 🟡 M | Graph Shortest Path | [C++](problems/0743.md) | O(E·logV) | O(V+E) |  |
+| 🔴 生疏 | 1059 | [All Paths from Source Lead to Destination](https://leetcode.com/problems/all-paths-from-source-lead-to-destination/) | 🟡 M | Graph Dfs | [C++](problems/1059.md) | O(N + E) | O(N + E) |  |
+| 🔴 生疏 | 1101 | [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) | 🟡 M | Union Find | [C++](problems/1101.md) | O(L × log L) | O(N) |  |
+| 🔴 生疏 | 1102 | [Path With Maximum Minimum Value](https://leetcode.com/problems/path-with-maximum-minimum-value/) | 🟡 M | Graph Shortest Path | [C++](problems/1102.md) | O(M × N × log(M × N)) | O(M × N) |  |
+| 🔴 生疏 | 1135 | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | 🟡 M | Union Find | [C++](problems/1135.md) | O(E × log E) | O(N) |  |
+| 🔴 生疏 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | 🟡 M | Topological Sort | [C++](problems/1136.md) | O(N + E) | O(N + E) |  |
+| 🔴 生疏 | 1168 | [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | 🔴 H | Union Find | [C++](problems/1168.md) | O((N + P) × log(N + P)) | O(N + P) |  |
+| 🔴 生疏 | 1197 | [Minimum Knight Moves](https://leetcode.com/problems/minimum-knight-moves/) | 🟡 M | Graph Bfs | [C++](problems/1197.md) | O(X × Y) | O(X × Y) |  |
+| 🔴 生疏 | 1236 | [Web Crawler](https://leetcode.com/problems/web-crawler/) | 🟡 M | Graph Bfs | [C++](problems/1236.md) | O(V + E) | O(V) |  |
+| 🔴 生疏 | 1245 | [Tree Diameter](https://leetcode.com/problems/tree-diameter/) | 🟡 M | Graph Bfs | [C++](problems/1245.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 1258 | [Synonymous Sentences](https://leetcode.com/problems/synonymous-sentences/) | 🟡 M | Union Find | [C++](problems/1258.md) | O(K^W × W) | O(W) |  |
 | 🔴 生疏 | 1306 | [Jump Game III](https://leetcode.com/problems/jump-game-iii/) | 🟡 M | Graph Bfs | [C++](problems/1306.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 1306 | [Jump Game III](https://leetcode.com/problems/jump-game-iii/) | 🟡 M | Graph Dfs | [C++](problems/1306.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 1584 | [Minimum Cost to Connect All Points](https://leetcode.com/problems/minimum-cost-to-connect-all-points/) | 🟡 M | Graph Mst | [C++](problems/1584.md) | O(N²) | O(N) |  |
+| 🔴 生疏 | 1724 | [Checking Existence of Edge Length Limited Paths II](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths-ii/) | 🔴 H | Union Find | [C++](problems/1724.md) | O(E × log E + (N + Q) × log N) | O(N × log N) |  |
+| 🔴 生疏 | 1730 | [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) | 🟡 M | Graph Bfs | [C++](problems/1730.md) | O(M × N) | O(M × N) |  |
+| 🔴 生疏 | 1778 | [Shortest Path in a Hidden Grid](https://leetcode.com/problems/shortest-path-in-a-hidden-grid/) | 🟡 M | Graph Dfs | [C++](problems/1778.md) | O(M × N) | O(M × N) |  |
+| 🔴 生疏 | 1810 | [Minimum Path Cost in a Hidden Grid](https://leetcode.com/problems/minimum-path-cost-in-a-hidden-grid/) | 🟡 M | Graph Shortest Path | [C++](problems/1810.md) | O(M × N × log(M × N)) | O(M × N) |  |
+| 🔴 生疏 | 1820 | [Maximum Number of Accepted Invitations](https://leetcode.com/problems/maximum-number-of-accepted-invitations/) | 🟡 M | Graph Dfs | [C++](problems/1820.md) | O(M × M × N) | O(N) |  |
+| 🔴 生疏 | 2077 | [Paths in Maze That Lead to Same Room](https://leetcode.com/problems/paths-in-maze-that-lead-to-same-room/) | 🟡 M | Graph Dfs | [C++](problems/2077.md) | O(E × N / 64) | O(N × N / 64) |  |
+| 🔴 生疏 | 2093 | [Minimum Cost to Reach City With Discounts](https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/) | 🟡 M | Graph Shortest Path | [C++](problems/2093.md) | O((N × D + E × D) × log(N × D)) | O(N × D) |  |
+| 🔴 生疏 | 2123 | [Minimum Operations to Remove Adjacent Ones in Matrix](https://leetcode.com/problems/minimum-operations-to-remove-adjacent-ones-in-matrix/) | 🔴 H | Graph Dfs | [C++](problems/2123.md) | O(E × sqrt(V)) | O(V + E) |  |
 | 🔴 生疏 | 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H | Union Find | [C++](problems/2158.md) | O((U + N) × α) | O(U) |  |
+| 🔴 生疏 | 2204 | [Distance to a Cycle in Undirected Graph](https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/) | 🔴 H | Graph Bfs | [C++](problems/2204.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 2307 | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | 🔴 H | Union Find | [C++](problems/2307.md) | O(N + E) | O(N + E) |  |
 
 <a id="review-sorting"></a>
 #### 📊 Sorting（39）
@@ -1102,10 +1136,10 @@
 | [dynamic-programming](topics/dynamic-programming.md) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
 | [fast-slow-pointers](topics/fast-slow-pointers.md) | 1 | 4 | 1 | 0 | 1 | 6 | 0 | 13 |
 | [fixed-size-sliding-window](topics/fixed-size-sliding-window.md) | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 13 |
-| [graph-bfs](topics/graph-bfs.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [graph-dfs](topics/graph-dfs.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [graph-bfs](topics/graph-bfs.md) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 11 |
+| [graph-dfs](topics/graph-dfs.md) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
 | [graph-mst](topics/graph-mst.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [graph-shortest-path](topics/graph-shortest-path.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| [graph-shortest-path](topics/graph-shortest-path.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | [greedy](topics/greedy.md) | 12 | 3 | 2 | 0 | 0 | 6 | 0 | 23 |
 | [greedy-coin-change](topics/greedy-coin-change.md) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [greedy-digit-construction](topics/greedy-digit-construction.md) | 7 | 0 | 0 | 0 | 0 | 1 | 0 | 8 |
@@ -1165,7 +1199,7 @@
 | [string-state-machine](topics/string-state-machine.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [string-substring](topics/string-substring.md) | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 2 |
 | [string-substring-enumeration](topics/string-substring-enumeration.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [topological-sort](topics/topological-sort.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| [topological-sort](topics/topological-sort.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [tree](topics/tree.md) | 0 | 2 | 0 | 0 | 0 | 3 | 0 | 5 |
 | [tree-bfs-level-order](topics/tree-bfs-level-order.md) | 6 | 3 | 3 | 0 | 0 | 8 | 0 | 20 |
 | [tree-construction](topics/tree-construction.md) | 3 | 0 | 0 | 1 | 0 | 0 | 0 | 4 |
@@ -1180,6 +1214,6 @@
 | [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 3 |
 | [two-pointers-same](topics/two-pointers-same.md) | 6 | 6 | 1 | 4 | 0 | 4 | 0 | 21 |
 | [two-pointers-swap](topics/two-pointers-swap.md) | 1 | 0 | 0 | 2 | 0 | 12 | 0 | 15 |
-| [union-find](topics/union-find.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [union-find](topics/union-find.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
 | [variable-size-sliding-window](topics/variable-size-sliding-window.md) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
 

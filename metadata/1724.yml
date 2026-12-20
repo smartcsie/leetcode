@@ -1,0 +1,17 @@
+number: 1724
+title: Checking Existence of Edge Length Limited Paths II
+url: https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths-ii/
+solutions:
+- file: Solution_1724.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Union Find
+  topics:
+  - union-find
+  time: O(E × log E + (N + Q) × log N)
+  space: O(N × log N)
+  familiarity: 生疏
+  note: 兩點之間是否存在「所有邊都小於 limit」的路徑，等價於它們在最小生成森林上的路徑「最大邊」是否小於 limit（最小生成樹路徑會讓最大邊盡可能小）；建構時用
+    Kruskal 建出森林，再用倍增表記錄每個節點往上 2^k 層的祖先與這段路徑的最大邊，查詢時先確認兩點同一棵樹，再把兩點提升到同一深度後一起往上找 LCA，過程中取最大邊比較即可。
+  tricks:
+  - 最小生成森林 + 倍增法查路徑最大邊

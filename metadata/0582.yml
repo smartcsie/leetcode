@@ -1,0 +1,17 @@
+number: 582
+title: Kill Process
+url: https://leetcode.com/problems/kill-process/
+solutions:
+- file: Solution_0582.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Bfs
+  topics:
+  - graph-bfs
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 殺掉一個行程時，它所有後代行程也會一起被殺，所以先用 ppid 建立「父行程 -> 子行程清單」，再從要殺的行程做 BFS（或 DFS）走遍整棵子樹，走過的就是答案（順序不限）。
+  tricks:
+  - 建父到子的鄰接表
+  - BFS 展開子樹

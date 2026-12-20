@@ -1,0 +1,18 @@
+number: 1236
+title: Web Crawler
+url: https://leetcode.com/problems/web-crawler/
+solutions:
+- file: Solution_1236.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Bfs
+  topics:
+  - graph-bfs
+  time: O(V + E)
+  space: O(V)
+  familiarity: 生疏
+  note: 把網址當節點、頁面上的連結當邊，從 startUrl 做 BFS；每個網址最多只抓一次（用 visited 集合去重），而且只會跟進「主機名稱與 startUrl
+    相同」的連結，主機名稱就是 http:// 後面到下一個斜線（或字串結尾）之間的部分。
+  tricks:
+  - BFS + visited 集合
+  - 只走同主機名稱的網址

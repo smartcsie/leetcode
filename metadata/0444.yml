@@ -1,0 +1,18 @@
+number: 444
+title: Sequence Reconstruction
+url: https://leetcode.com/problems/sequence-reconstruction/
+solutions:
+- file: Solution_0444.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Topological Sort
+  topics:
+  - topological-sort
+  time: O(N + S)
+  space: O(N + S)
+  familiarity: 生疏
+  note: 每個 sequence 內相鄰兩個數字形成一條「先後」邊；nums 是唯一最短超序列，等價於這張圖的拓撲順序唯一且就是 nums——做 Kahn 演算法時，只要任何時刻佇列裡有兩個以上的節點，順序就不唯一；另外每次取出的節點要和
+    nums 對應位置相同，最後也要剛好取完 n 個；S 是所有 sequence 的總長度。
+  tricks:
+  - 拓撲排序
+  - 佇列長度必須恆為 1

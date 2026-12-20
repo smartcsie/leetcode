@@ -1,10 +1,15 @@
 # graph-shortest-path
 
-## 🔴 生疏（1）
+## 🔴 生疏（6）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 499 | [The Maze III](https://leetcode.com/problems/the-maze-iii/) | 🔴 H | Graph Shortest Path | [C++](../problems/0499.md) | O(M × N × (M + N) × log(M × N)) | O(M × N) |  |
+| 505 | [The Maze II](https://leetcode.com/problems/the-maze-ii/) | 🟡 M | Graph Shortest Path | [C++](../problems/0505.md) | O(M × N × (M + N) × log(M × N)) | O(M × N) |  |
 | 743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | 🟡 M | Graph Shortest Path | [C++](../problems/0743.md) | O(E·logV) | O(V+E) |  |
+| 1102 | [Path With Maximum Minimum Value](https://leetcode.com/problems/path-with-maximum-minimum-value/) | 🟡 M | Graph Shortest Path | [C++](../problems/1102.md) | O(M × N × log(M × N)) | O(M × N) |  |
+| 1810 | [Minimum Path Cost in a Hidden Grid](https://leetcode.com/problems/minimum-path-cost-in-a-hidden-grid/) | 🟡 M | Graph Shortest Path | [C++](../problems/1810.md) | O(M × N × log(M × N)) | O(M × N) |  |
+| 2093 | [Minimum Cost to Reach City With Discounts](https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/) | 🟡 M | Graph Shortest Path | [C++](../problems/2093.md) | O((N × D + E × D) × log(N × D)) | O(N × D) |  |
 
 ## 🟠 再練習（0）
 

@@ -1,0 +1,18 @@
+number: 269
+title: Alien Dictionary
+url: https://leetcode.com/problems/alien-dictionary/
+solutions:
+- file: Solution_0269.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Topological Sort
+  topics:
+  - topological-sort
+  time: O(C)
+  space: O(1)
+  familiarity: 生疏
+  note: 字典序只能從「相鄰兩個單字第一個不同的字元」得到順序關係（前者字元排在後者前面），把這些關係建成有向圖後做拓撲排序；若出現環，或是前面的單字比後面的單字長且後者是前者的前綴（例如
+    abc 排在 ab 前面），代表順序矛盾，回傳空字串；C 是所有單字的總字元數。
+  tricks:
+  - 相鄰單字找第一個不同字元建邊
+  - 拓撲排序

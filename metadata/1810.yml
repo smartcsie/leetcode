@@ -1,0 +1,18 @@
+number: 1810
+title: Minimum Path Cost in a Hidden Grid
+url: https://leetcode.com/problems/minimum-path-cost-in-a-hidden-grid/
+solutions:
+- file: Solution_1810.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Shortest Path
+  topics:
+  - graph-shortest-path
+  time: O(M × N × log(M × N))
+  space: O(M × N)
+  familiarity: 生疏
+  note: 和 Hidden Grid I 一樣先用 DFS 以相對座標探索全部可達的格子，並且記下「走進這一格的成本」（move 的回傳值，起點不計入成本）；探索完後以起點為源頭跑
+    Dijkstra，邊權就是進入目標格的成本，找到目標格就回傳累積成本，探索不到目標回傳 -1。
+  tricks:
+  - DFS 探索並記錄進入每格的成本
+  - 再跑 Dijkstra

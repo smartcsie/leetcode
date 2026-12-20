@@ -1,15 +1,15 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：188 題　⬜ 未收錄：295 題（其中 🔢 SQL 160 題暫不列出）
+- **Premium 題目總數：** 483 題　✅ 已收錄：222 題　⬜ 未收錄：261 題（其中 🔢 SQL 160 題暫不列出）
 - 🟢 E：已收錄 35 / 共 99
-- 🟡 M：已收錄 122 / 共 286
-- 🔴 H：已收錄 31 / 共 98
+- 🟡 M：已收錄 146 / 共 286
+- 🔴 H：已收錄 41 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（188）
+## ✅ 已收錄（222）
 
 ### 🔢 Math（8）
 
@@ -263,21 +263,55 @@
 | 1973 | [Count Nodes Equal to Sum of Descendants](https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/) | 🟡 M | 🔴 生疏 | [C++](problems/1973.md) | O(N) | O(H) |  |
 | 2277 | [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) | 🔴 H | 🔴 生疏 | [C++](problems/2277.md) | O(Q × N) | O(N) |  |
 
-### 🕸️ Graph（1）
+### 🕸️ Graph（35）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 261 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | 🟡 M | 🔴 生疏 | [C++](problems/0261.md) | O(E × α(N)) | O(N) |  |
+| 269 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | 🔴 H | 🔴 生疏 | [C++](problems/0269.md) | O(C) | O(1) |  |
+| 286 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | 🟡 M | 🔴 生疏 | [C++](problems/0286.md) | O(M × N) | O(M × N) |  |
+| 305 | [Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/) | 🔴 H | 🔴 生疏 | [C++](problems/0305.md) | O(K × α(M × N)) | O(M × N) |  |
+| 317 | [Shortest Distance from All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | 🔴 H | 🔴 生疏 | [C++](problems/0317.md) | O(K × M × N) | O(M × N) |  |
+| 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | 🟡 M | 🔴 生疏 | [C++](problems/0323.md) | O(E × α(N)) | O(N) |  |
+| 444 | [Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/) | 🟡 M | 🔴 生疏 | [C++](problems/0444.md) | O(N + S) | O(N + S) |  |
+| 490 | [The Maze](https://leetcode.com/problems/the-maze/) | 🟡 M | 🔴 生疏 | [C++](problems/0490.md) | O(M × N × (M + N)) | O(M × N) |  |
+| 499 | [The Maze III](https://leetcode.com/problems/the-maze-iii/) | 🔴 H | 🔴 生疏 | [C++](problems/0499.md) | O(M × N × (M + N) × log(M × N)) | O(M × N) |  |
+| 505 | [The Maze II](https://leetcode.com/problems/the-maze-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0505.md) | O(M × N × (M + N) × log(M × N)) | O(M × N) |  |
+| 582 | [Kill Process](https://leetcode.com/problems/kill-process/) | 🟡 M | 🔴 生疏 | [C++](problems/0582.md) | O(N) | O(N) |  |
+| 694 | [Number of Distinct Islands](https://leetcode.com/problems/number-of-distinct-islands/) | 🟡 M | 🔴 生疏 | [C++](problems/0694.md) | O(M × N) | O(M × N) |  |
+| 711 | [Number of Distinct Islands II](https://leetcode.com/problems/number-of-distinct-islands-ii/) | 🔴 H | 🔴 生疏 | [C++](problems/0711.md) | O(M × N × log(M × N)) | O(M × N) |  |
+| 737 | [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/) | 🟡 M | 🔴 生疏 | [C++](problems/0737.md) | O(P + L) | O(P) |  |
+| 1059 | [All Paths from Source Lead to Destination](https://leetcode.com/problems/all-paths-from-source-lead-to-destination/) | 🟡 M | 🔴 生疏 | [C++](problems/1059.md) | O(N + E) | O(N + E) |  |
+| 1101 | [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) | 🟡 M | 🔴 生疏 | [C++](problems/1101.md) | O(L × log L) | O(N) |  |
+| 1102 | [Path With Maximum Minimum Value](https://leetcode.com/problems/path-with-maximum-minimum-value/) | 🟡 M | 🔴 生疏 | [C++](problems/1102.md) | O(M × N × log(M × N)) | O(M × N) |  |
+| 1135 | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | 🟡 M | 🔴 生疏 | [C++](problems/1135.md) | O(E × log E) | O(N) |  |
+| 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | 🟡 M | 🔴 生疏 | [C++](problems/1136.md) | O(N + E) | O(N + E) |  |
+| 1168 | [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | 🔴 H | 🔴 生疏 | [C++](problems/1168.md) | O((N + P) × log(N + P)) | O(N + P) |  |
+| 1197 | [Minimum Knight Moves](https://leetcode.com/problems/minimum-knight-moves/) | 🟡 M | 🔴 生疏 | [C++](problems/1197.md) | O(X × Y) | O(X × Y) |  |
+| 1236 | [Web Crawler](https://leetcode.com/problems/web-crawler/) | 🟡 M | 🔴 生疏 | [C++](problems/1236.md) | O(V + E) | O(V) |  |
+| 1245 | [Tree Diameter](https://leetcode.com/problems/tree-diameter/) | 🟡 M | 🔴 生疏 | [C++](problems/1245.md) | O(N) | O(N) |  |
+| 1258 | [Synonymous Sentences](https://leetcode.com/problems/synonymous-sentences/) | 🟡 M | 🔴 生疏 | [C++](problems/1258.md) | O(K^W × W) | O(W) |  |
+| 1724 | [Checking Existence of Edge Length Limited Paths II](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths-ii/) | 🔴 H | 🔴 生疏 | [C++](problems/1724.md) | O(E × log E + (N + Q) × log N) | O(N × log N) |  |
+| 1730 | [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) | 🟡 M | 🔴 生疏 | [C++](problems/1730.md) | O(M × N) | O(M × N) |  |
+| 1778 | [Shortest Path in a Hidden Grid](https://leetcode.com/problems/shortest-path-in-a-hidden-grid/) | 🟡 M | 🔴 生疏 | [C++](problems/1778.md) | O(M × N) | O(M × N) |  |
+| 1810 | [Minimum Path Cost in a Hidden Grid](https://leetcode.com/problems/minimum-path-cost-in-a-hidden-grid/) | 🟡 M | 🔴 生疏 | [C++](problems/1810.md) | O(M × N × log(M × N)) | O(M × N) |  |
+| 1820 | [Maximum Number of Accepted Invitations](https://leetcode.com/problems/maximum-number-of-accepted-invitations/) | 🟡 M | 🔴 生疏 | [C++](problems/1820.md) | O(M × M × N) | O(N) |  |
+| 2077 | [Paths in Maze That Lead to Same Room](https://leetcode.com/problems/paths-in-maze-that-lead-to-same-room/) | 🟡 M | 🔴 生疏 | [C++](problems/2077.md) | O(E × N / 64) | O(N × N / 64) |  |
+| 2093 | [Minimum Cost to Reach City With Discounts](https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/) | 🟡 M | 🔴 生疏 | [C++](problems/2093.md) | O((N × D + E × D) × log(N × D)) | O(N × D) |  |
+| 2123 | [Minimum Operations to Remove Adjacent Ones in Matrix](https://leetcode.com/problems/minimum-operations-to-remove-adjacent-ones-in-matrix/) | 🔴 H | 🔴 生疏 | [C++](problems/2123.md) | O(E × sqrt(V)) | O(V + E) |  |
 | 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H | 🔴 生疏 | [C++](problems/2158.md) | O((U + N) × α) | O(U) |  |
+| 2204 | [Distance to a Cycle in Undirected Graph](https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/) | 🔴 H | 🔴 生疏 | [C++](problems/2204.md) | O(N) | O(N) |  |
+| 2307 | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | 🔴 H | 🔴 生疏 | [C++](problems/2307.md) | O(N + E) | O(N + E) |  |
 
 ---
 
-## ⬜ 未收錄（135）
+## ⬜ 未收錄（101）
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
 🔢 SQL 另有 160 題未收錄，暫不列出。
 
-📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🕸️ Graph（34）](#premium-missing-graph)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
+📌 **快速跳轉：** [🔢 Math（10）](#premium-missing-math)　[🔗 String（17）](#premium-missing-string)　[📊 Bit Manipulation（2）](#premium-missing-bit-manipulation)　[🔍 Binary Search（12）](#premium-missing-binary-search)　[🔢 Sliding Window（4）](#premium-missing-sliding-window)　[🔑 Hash Table（12）](#premium-missing-hash-table)　[👥 Pointers（4）](#premium-missing-pointers)　[⛓️ Linked List（1）](#premium-missing-linked-list)　[📚 Stack（8）](#premium-missing-stack)　[🎨 Design（23）](#premium-missing-design)　[📊 Sorting（2）](#premium-missing-sorting)　[📚 Priority Queue（3）](#premium-missing-priority-queue)　[📄 Other（3）](#premium-missing-other)
 
 <a id="premium-missing-math"></a>
 ### 🔢 Math（10）
@@ -402,46 +436,6 @@
 | [Basic Calculator III](https://leetcode.com/problems/basic-calculator-iii/) | 🔴 H |
 | [Number of Valid Subarrays](https://leetcode.com/problems/number-of-valid-subarrays/) | 🔴 H |
 | [Build Binary Expression Tree From Infix Expression](https://leetcode.com/problems/build-binary-expression-tree-from-infix-expression/) | 🔴 H |
-
-<a id="premium-missing-graph"></a>
-### 🕸️ Graph（34）
-
-| 題目 | 難度 |
-| --- | --- |
-| [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | 🟡 M |
-| [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | 🟡 M |
-| [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | 🟡 M |
-| [Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/) | 🟡 M |
-| [The Maze](https://leetcode.com/problems/the-maze/) | 🟡 M |
-| [The Maze II](https://leetcode.com/problems/the-maze-ii/) | 🟡 M |
-| [All Paths from Source Lead to Destination](https://leetcode.com/problems/all-paths-from-source-lead-to-destination/) | 🟡 M |
-| [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) | 🟡 M |
-| [Kill Process](https://leetcode.com/problems/kill-process/) | 🟡 M |
-| [Number of Distinct Islands](https://leetcode.com/problems/number-of-distinct-islands/) | 🟡 M |
-| [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/) | 🟡 M |
-| [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) | 🟡 M |
-| [Path With Maximum Minimum Value](https://leetcode.com/problems/path-with-maximum-minimum-value/) | 🟡 M |
-| [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | 🟡 M |
-| [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | 🟡 M |
-| [Minimum Knight Moves](https://leetcode.com/problems/minimum-knight-moves/) | 🟡 M |
-| [Tree Diameter](https://leetcode.com/problems/tree-diameter/) | 🟡 M |
-| [Synonymous Sentences](https://leetcode.com/problems/synonymous-sentences/) | 🟡 M |
-| [Web Crawler](https://leetcode.com/problems/web-crawler/) | 🟡 M |
-| [Shortest Path in a Hidden Grid](https://leetcode.com/problems/shortest-path-in-a-hidden-grid/) | 🟡 M |
-| [Minimum Path Cost in a Hidden Grid](https://leetcode.com/problems/minimum-path-cost-in-a-hidden-grid/) | 🟡 M |
-| [Maximum Number of Accepted Invitations](https://leetcode.com/problems/maximum-number-of-accepted-invitations/) | 🟡 M |
-| [Paths in Maze That Lead to Same Room](https://leetcode.com/problems/paths-in-maze-that-lead-to-same-room/) | 🟡 M |
-| [Minimum Cost to Reach City With Discounts](https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/) | 🟡 M |
-| [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | 🔴 H |
-| [Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/) | 🔴 H |
-| [Shortest Distance from All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | 🔴 H |
-| [The Maze III](https://leetcode.com/problems/the-maze-iii/) | 🔴 H |
-| [Number of Distinct Islands II](https://leetcode.com/problems/number-of-distinct-islands-ii/) | 🔴 H |
-| [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | 🔴 H |
-| [Distance to a Cycle in Undirected Graph](https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/) | 🔴 H |
-| [Checking Existence of Edge Length Limited Paths II](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths-ii/) | 🔴 H |
-| [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | 🔴 H |
-| [Minimum Operations to Remove Adjacent Ones in Matrix](https://leetcode.com/problems/minimum-operations-to-remove-adjacent-ones-in-matrix/) | 🔴 H |
 
 <a id="premium-missing-design"></a>
 ### 🎨 Design（23）

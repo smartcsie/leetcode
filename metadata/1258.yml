@@ -1,0 +1,18 @@
+number: 1258
+title: Synonymous Sentences
+url: https://leetcode.com/problems/synonymous-sentences/
+solutions:
+- file: Solution_1258.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Union Find
+  topics:
+  - union-find
+  time: O(K^W × W)
+  space: O(W)
+  familiarity: 生疏
+  note: 同義關係可以傳遞，所以先用並查集把同義詞分成群組，每個群組內排序；接著把句子拆成單字，屬於某個群組的單字有「群組內所有單字」可以選，其他單字只有自己，用回溯展開所有組合，最後整體再按字典序排序回傳；W
+    是句子單字數，K 是群組大小。
+  tricks:
+  - 並查集分同義詞群組
+  - 回溯展開所有組合再排序

@@ -1,10 +1,13 @@
 # topological-sort
 
-## 🔴 生疏（1）
+## 🔴 生疏（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | 🟡 M | Topological Sort | [C++](../problems/0207.md) | O(V+E) | O(V+E) |  |
+| 269 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | 🔴 H | Topological Sort | [C++](../problems/0269.md) | O(C) | O(1) |  |
+| 444 | [Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/) | 🟡 M | Topological Sort | [C++](../problems/0444.md) | O(N + S) | O(N + S) |  |
+| 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | 🟡 M | Topological Sort | [C++](../problems/1136.md) | O(N + E) | O(N + E) |  |
 
 ## 🟠 再練習（0）
 
