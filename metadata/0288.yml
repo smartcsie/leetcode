@@ -1,0 +1,16 @@
+number: 288
+title: Unique Word Abbreviation
+url: https://leetcode.com/problems/unique-word-abbreviation/
+solutions:
+- file: Solution_0288.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Hash Table Counting
+  topics:
+  - hash-table-counting
+  time: O(1)
+  space: O(N)
+  familiarity: 生疏
+  note: 縮寫規則是「首字母 + 中間字母數 + 尾字母」，長度不超過 2 的單字縮寫就是它自己；建構時把字典中每個單字依縮寫分組，用集合去除重複單字；查詢時，若該縮寫沒有任何字典單字，或這個縮寫對應的集合裡只有查詢的這個單字本身，就是唯一的。
+  tricks:
+  - 縮寫對應到字典中不同單字的集合

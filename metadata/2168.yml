@@ -1,0 +1,19 @@
+number: 2168
+title: Unique Substrings With Equal Digit Frequency
+url: https://leetcode.com/problems/unique-substrings-with-equal-digit-frequency/
+solutions:
+- file: Solution_2168.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Hash Table Counting
+  topics:
+  - hash-table-counting
+  time: O(N^2 × 10)
+  space: O(N^2)
+  familiarity: 生疏
+  note: 對每個起點往右延伸，逐步維護 10 個數字的出現次數；子字串合法的條件是所有出現過的數字次數都相同，也就是長度能被「不同數字個數」整除，且恰有那麼多個數字的次數等於「長度
+    ÷ 不同數字個數」；為了只算不重複的子字串，用滾動雜湊（模 2^61 - 1）代表子字串並丟進集合，不必真的存整個字串。
+  tricks:
+  - 枚舉所有子字串
+  - 滾動雜湊去重
+  - 次數表檢查是否等頻

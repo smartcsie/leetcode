@@ -1,0 +1,417 @@
+########## Hash Table（12 題）##########
+用法：python3 tools/import_inbox.py inbox_hash.txt --dry-run   （先檢查）
+      python3 tools/import_inbox.py inbox_hash.txt             （真的匯入）
+題號對照（網頁上只有標題，這裡補上題號）：
+  244 Shortest Word Distance II     249 Group Shifted Strings     288 Unique Word Abbreviation
+  325 Maximum Size Subarray Sum Equals k     356 Line Reflection     1152 Analyze User Website Visit Pattern
+  1153 String Transforms Into Another String     1181 Before and After Puzzle     1554 Strings Differ by One Character
+  1570 Dot Product of Two Sparse Vectors     1983 Widest Pair of Indices With Equal Range Sum
+  2168 Unique Substrings With Equal Digit Frequency
+244、288、1570 是設計題，區塊內放的是各自的類別（WordDistance、ValidWordAbbr、SparseVector）。
+
+
+### 244
+```cpp
+/**
+ * 題目：244. Shortest Word Distance II
+ * 連結：[244. Shortest Word Distance II](https://leetcode.com/problems/shortest-word-distance-ii/)
+ * 難度：Medium
+ * 時間複雜度：O(A + B)
+ * 空間複雜度：O(N)
+ * 分類主題：hash-table-counting
+ * 技巧：預先記錄每個單字的位置清單, 查詢時雙指針合併
+ * 筆記：建構時用雜湊表把每個單字出現的所有索引（天然由小到大）存起來；查詢兩個單字時，這兩份索引清單都是有序的，用雙指針從頭走，每次計算目前兩個索引的差距，並移動較小的那個指針（因為移動較大的只會讓差距變大），A、B 分別是兩個清單的長度。
+ */
+class WordDistance {
+    unordered_map<string, vector<int>> pos;                  // 單字 -> 出現的索引清單
+public:
+    WordDistance(vector<string>& wordsDict) {
+        for (int i = 0; i < (int)wordsDict.size(); i++) pos[wordsDict[i]].push_back(i);
+    }
+
+    int shortest(string word1, string word2) {
+        const vector<int>& a = pos[word1];
+        const vector<int>& b = pos[word2];
+        size_t i = 0, j = 0;
+        int best = INT_MAX;
+        while (i < a.size() && j < b.size()) {
+            best = min(best, abs(a[i] - b[j]));
+            if (a[i] < b[j]) i++;                            // 移動較小的，才有機會縮短距離
+            else j++;
+        }
+        return best;
+    }
+};
+```
+
+### 249
+```cpp
+/**
+ * 題目：249. Group Shifted Strings
+ * 連結：[249. Group Shifted Strings](https://leetcode.com/problems/group-shifted-strings/)
+ * 難度：Medium
+ * 時間複雜度：O(N × L)
+ * 空間複雜度：O(N × L)
+ * 分類主題：hash-table-counting
+ * 技巧：把字串正規化成「第一個字母為 a」的形式當 key
+ * 筆記：同一組的字串彼此只差整體平移，也就是相鄰字母的差值完全相同；把每個字串整體往回平移到第一個字母變成 'a'（用 (c - first + 26) % 26 處理環狀），得到的正規化字串就是這一組的唯一 key，用雜湊表分組即可。
+ */
+class Solution {
+public:
+    vector<vector<string>> groupStrings(vector<string>& strings) {
+        unordered_map<string, vector<string>> groups;
+        for (const string& s : strings) {
+            string key = s;
+            int shift = s[0] - 'a';
+            for (char& c : key) c = 'a' + (c - 'a' - shift + 26) % 26;   // 平移後第一個字母會變成 'a'
+            groups[key].push_back(s);
+        }
+        vector<vector<string>> res;
+        for (auto& [key, g] : groups) res.push_back(move(g));
+        return res;
+    }
+};
+```
+
+### 288
+```cpp
+/**
+ * 題目：288. Unique Word Abbreviation
+ * 連結：[288. Unique Word Abbreviation](https://leetcode.com/problems/unique-word-abbreviation/)
+ * 難度：Medium
+ * 時間複雜度：O(1)
+ * 空間複雜度：O(N)
+ * 分類主題：hash-table-counting
+ * 技巧：縮寫對應到字典中不同單字的集合
+ * 筆記：縮寫規則是「首字母 + 中間字母數 + 尾字母」，長度不超過 2 的單字縮寫就是它自己；建構時把字典中每個單字依縮寫分組，用集合去除重複單字；查詢時，若該縮寫沒有任何字典單字，或這個縮寫對應的集合裡只有查詢的這個單字本身，就是唯一的。
+ */
+class ValidWordAbbr {
+    unordered_map<string, unordered_set<string>> groups;     // 縮寫 -> 字典中擁有此縮寫的不同單字
+    string abbr(const string& w) {
+        if (w.size() <= 2) return w;
+        return string(1, w.front()) + to_string(w.size() - 2) + w.back();
+    }
+public:
+    ValidWordAbbr(vector<string>& dictionary) {
+        for (const string& w : dictionary) groups[abbr(w)].insert(w);
+    }
+
+    bool isUnique(string word) {
+        auto it = groups.find(abbr(word));
+        if (it == groups.end()) return true;                 // 沒有任何單字用這個縮寫
+        return it->second.size() == 1 && it->second.count(word);   // 只有它自己
+    }
+};
+```
+
+### 325
+```cpp
+/**
+ * 題目：325. Maximum Size Subarray Sum Equals k
+ * 連結：[325. Maximum Size Subarray Sum Equals k](https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：hash-table-counting
+ * 技巧：前綴和 + 雜湊表記錄最早出現的位置
+ * 筆記：子陣列 (i, j] 的和等於 k，等價於 prefix[j] - prefix[i] = k；掃描時用雜湊表記錄每個前綴和「第一次」出現的位置（越早越能讓子陣列越長），每走到一個位置就查 prefix - k 有沒有出現過，有的話長度就是目前位置減去它出現的位置；前綴和 0 要先放在位置 -1。
+ */
+class Solution {
+public:
+    int maxSubArrayLen(vector<int>& nums, int k) {
+        unordered_map<long long, int> first;                 // 前綴和 -> 第一次出現的索引
+        first[0] = -1;
+        long long sum = 0;
+        int best = 0;
+        for (int i = 0; i < (int)nums.size(); i++) {
+            sum += nums[i];
+            auto it = first.find(sum - k);
+            if (it != first.end()) best = max(best, i - it->second);
+            first.emplace(sum, i);                           // 已經存在就不覆蓋，保留最早的位置
+        }
+        return best;
+    }
+};
+```
+
+### 356
+```cpp
+/**
+ * 題目：356. Line Reflection
+ * 連結：[356. Line Reflection](https://leetcode.com/problems/line-reflection/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：hash-table-counting
+ * 技巧：對稱軸由最小與最大 x 決定, 雜湊集合檢查鏡像點
+ * 筆記：若存在垂直對稱軸，最左與最右的點一定互為鏡像，所以對稱軸的位置是 (minX + maxX) / 2；為了避免小數，用 sum = minX + maxX 表示，點 (x, y) 的鏡像點就是 (sum - x, y)；把所有點放進集合（自動去除重複的點），逐一檢查每個點的鏡像點是否也在集合中。
+ */
+class Solution {
+public:
+    bool isReflected(vector<vector<int>>& points) {
+        set<pair<int, int>> pts;
+        int minX = INT_MAX, maxX = INT_MIN;
+        for (const vector<int>& p : points) {
+            pts.insert({p[0], p[1]});
+            minX = min(minX, p[0]);
+            maxX = max(maxX, p[0]);
+        }
+        long long sum = (long long)minX + maxX;              // 對稱軸 x = sum / 2
+        for (const auto& p : pts) {
+            if (!pts.count({(int)(sum - p.first), p.second})) return false;
+        }
+        return true;
+    }
+};
+```
+
+### 1152
+```cpp
+/**
+ * 題目：1152. Analyze User Website Visit Pattern
+ * 連結：[1152. Analyze User Website Visit Pattern](https://leetcode.com/problems/analyze-user-website-visit-pattern/)
+ * 難度：Medium
+ * 時間複雜度：O(N × log N + U × V^3)
+ * 空間複雜度：O(N + P)
+ * 分類主題：hash-table-counting
+ * 技巧：依時間分組後枚舉每個使用者的 3 元組, 用集合避免重複計次
+ * 筆記：先依時間戳排序，把每個使用者造訪的網站依序放進清單；對每個使用者枚舉所有 i < j < k 的三個網站（三元組模式），先放進集合去重（同一個使用者重複出現的模式只算一次），再把每個模式的使用者數加一；最後取使用者數最多的模式，數量相同時取字典序最小，用 map 由小到大走訪並只在嚴格更大時更新即可。
+ */
+class Solution {
+public:
+    vector<string> mostVisitedPattern(vector<string>& username, vector<int>& timestamp, vector<string>& website) {
+        int n = username.size();
+        vector<int> order(n);
+        iota(order.begin(), order.end(), 0);
+        sort(order.begin(), order.end(), [&](int a, int b) { return timestamp[a] < timestamp[b]; });
+        unordered_map<string, vector<string>> visits;        // 使用者 -> 依時間排序的網站
+        for (int idx : order) visits[username[idx]].push_back(website[idx]);
+        map<vector<string>, int> count;                      // 模式 -> 有多少使用者做過
+        for (auto& [user, sites] : visits) {
+            set<vector<string>> patterns;
+            int m = sites.size();
+            for (int i = 0; i < m; i++)
+                for (int j = i + 1; j < m; j++)
+                    for (int k = j + 1; k < m; k++) patterns.insert({sites[i], sites[j], sites[k]});
+            for (const auto& p : patterns) count[p]++;
+        }
+        vector<string> best;
+        int bestCount = 0;
+        for (const auto& [pattern, c] : count) {             // map 由字典序小到大走訪
+            if (c > bestCount) {
+                bestCount = c;
+                best = pattern;
+            }
+        }
+        return best;
+    }
+};
+```
+
+### 1153
+```cpp
+/**
+ * 題目：1153. String Transforms Into Another String
+ * 連結：[1153. String Transforms Into Another String](https://leetcode.com/problems/string-transforms-into-another-string/)
+ * 難度：Hard
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(1)
+ * 分類主題：hash-table-counting
+ * 技巧：字母映射必須一致, 且需要一個空閒字母做中繼
+ * 筆記：每次操作會把 str1 中某個字母的所有出現位置同時換成另一個字母，所以 str1 的每個字母必須對應到唯一的目標字母（映射不能衝突）；如果映射中有環（例如 a→b、b→a），需要一個「沒被用到的字母」當暫存才能完成，因此當 str2 已經用滿 26 個字母時沒有空閒字母，只有 str1 與 str2 完全相同才能成功；其餘情況只要映射一致就可以。
+ */
+class Solution {
+public:
+    bool canConvert(string str1, string str2) {
+        if (str1 == str2) return true;
+        unordered_map<char, char> mapping;
+        for (size_t i = 0; i < str1.size(); i++) {
+            auto it = mapping.find(str1[i]);
+            if (it == mapping.end()) mapping[str1[i]] = str2[i];
+            else if (it->second != str2[i]) return false;    // 同一個字母不能變成兩種不同字母
+        }
+        set<char> targets(str2.begin(), str2.end());
+        return targets.size() < 26;                          // 還要有一個沒被用到的字母才能解環
+    }
+};
+```
+
+### 1181
+```cpp
+/**
+ * 題目：1181. Before and After Puzzle
+ * 連結：[1181. Before and After Puzzle](https://leetcode.com/problems/before-and-after-puzzle/)
+ * 難度：Medium
+ * 時間複雜度：O(N^2 × L)
+ * 空間複雜度：O(N^2 × L)
+ * 分類主題：hash-table-counting
+ * 技巧：記錄每個片語的首尾單字, 兩兩配對後用 set 去重排序
+ * 筆記：先把每個片語的第一個單字與最後一個單字取出；對每一對不同的片語 (i, j)，若 i 的最後一個單字等於 j 的第一個單字，就把 i 完整接上 j 去掉第一個單字的部分，共用的單字只保留一份；結果要求不重複且字典序排序，直接放進 set 即可。
+ */
+class Solution {
+public:
+    vector<string> beforeAndAfterPuzzles(vector<string>& phrases) {
+        int n = phrases.size();
+        vector<string> first(n), last(n);
+        for (int i = 0; i < n; i++) {
+            size_t sp = phrases[i].find(' ');
+            first[i] = sp == string::npos ? phrases[i] : phrases[i].substr(0, sp);
+            size_t rp = phrases[i].rfind(' ');
+            last[i] = rp == string::npos ? phrases[i] : phrases[i].substr(rp + 1);
+        }
+        set<string> res;
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                if (i == j || last[i] != first[j]) continue;
+                res.insert(phrases[i] + phrases[j].substr(first[j].size()));   // 共用的單字只保留一份
+            }
+        }
+        return vector<string>(res.begin(), res.end());
+    }
+};
+```
+
+### 1554
+```cpp
+/**
+ * 題目：1554. Strings Differ by One Character
+ * 連結：[1554. Strings Differ by One Character](https://leetcode.com/problems/strings-differ-by-one-character/)
+ * 難度：Medium
+ * 時間複雜度：O(N × L)
+ * 空間複雜度：O(N × L)
+ * 分類主題：hash-table-counting
+ * 技巧：每個位置換成萬用字元後放進集合偵測重複
+ * 筆記：兩個長度相同的不同字串只差一個字元，等價於「把某個相同位置換成萬用字元 '*' 之後兩者變成同一個字串」；對每個字串的每個位置產生一個遮罩後的版本，丟進集合，若某個遮罩版本已經存在就代表有兩個字串只差那個位置（題目保證字串彼此不同）。
+ */
+class Solution {
+public:
+    bool differByOne(vector<string>& dict) {
+        unordered_set<string> seen;
+        for (const string& w : dict) {
+            string t = w;
+            for (size_t i = 0; i < t.size(); i++) {
+                char keep = t[i];
+                t[i] = '*';                                  // 這個位置當作萬用字元
+                if (!seen.insert(t).second) return true;     // 已經有別的字串遮罩後長得一樣
+                t[i] = keep;
+            }
+        }
+        return false;
+    }
+};
+```
+
+### 1570
+```cpp
+/**
+ * 題目：1570. Dot Product of Two Sparse Vectors
+ * 連結：[1570. Dot Product of Two Sparse Vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/)
+ * 難度：Medium
+ * 時間複雜度：O(A + B)
+ * 空間複雜度：O(A)
+ * 分類主題：hash-table-counting
+ * 技巧：只儲存非零項的 (索引, 值), 雙指針相乘
+ * 筆記：稀疏向量大部分是 0，所以只存非零的 (索引, 值) 配對（索引天然遞增）；計算內積時用雙指針走過兩邊的非零清單，索引相同才相乘累加，索引較小的那一邊往前移，時間只與非零項數量有關。
+ */
+class SparseVector {
+    vector<pair<int, int>> nz;                               // (索引, 值)，只保留非零項
+public:
+    SparseVector(vector<int>& nums) {
+        for (int i = 0; i < (int)nums.size(); i++)
+            if (nums[i] != 0) nz.push_back({i, nums[i]});
+    }
+
+    int dotProduct(SparseVector& vec) {
+        int result = 0;
+        size_t i = 0, j = 0;
+        while (i < nz.size() && j < vec.nz.size()) {
+            if (nz[i].first == vec.nz[j].first) {
+                result += nz[i].second * vec.nz[j].second;
+                i++;
+                j++;
+            } else if (nz[i].first < vec.nz[j].first) {
+                i++;
+            } else {
+                j++;
+            }
+        }
+        return result;
+    }
+};
+```
+
+### 1983
+```cpp
+/**
+ * 題目：1983. Widest Pair of Indices With Equal Range Sum
+ * 連結：[1983. Widest Pair of Indices With Equal Range Sum](https://leetcode.com/problems/widest-pair-of-indices-with-equal-range-sum/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：hash-table-counting
+ * 技巧：兩陣列的差的前綴和, 相同前綴值之間的區間總和為 0
+ * 筆記：區間 [i, j] 內兩個陣列總和相等，等價於兩陣列「逐項相減」後這段區間的和為 0；令 diff 為逐項相減的前綴和，只要兩個位置的前綴和相同，它們之間的區間總和就是 0，用雜湊表記錄每個前綴和第一次出現的位置，之後遇到相同值就計算距離（答案定義為 j - i + 1）並取最大。
+ */
+class Solution {
+public:
+    int widestPairOfIndices(vector<int>& nums1, vector<int>& nums2) {
+        unordered_map<int, int> first;                       // 前綴差值 -> 第一次出現時已處理的元素個數
+        first[0] = 0;
+        int diff = 0, best = 0;
+        for (int i = 0; i < (int)nums1.size(); i++) {
+            diff += nums1[i] - nums2[i];
+            auto it = first.find(diff);
+            if (it == first.end()) first[diff] = i + 1;
+            else best = max(best, i + 1 - it->second);       // 這一段的元素個數就是寬度
+        }
+        return best;
+    }
+};
+```
+
+### 2168
+```cpp
+/**
+ * 題目：2168. Unique Substrings With Equal Digit Frequency
+ * 連結：[2168. Unique Substrings With Equal Digit Frequency](https://leetcode.com/problems/unique-substrings-with-equal-digit-frequency/)
+ * 難度：Medium
+ * 時間複雜度：O(N^2 × 10)
+ * 空間複雜度：O(N^2)
+ * 分類主題：hash-table-counting
+ * 技巧：枚舉所有子字串, 滾動雜湊去重, 次數表檢查是否等頻
+ * 筆記：對每個起點往右延伸，逐步維護 10 個數字的出現次數；子字串合法的條件是所有出現過的數字次數都相同，也就是長度能被「不同數字個數」整除，且恰有那麼多個數字的次數等於「長度 ÷ 不同數字個數」；為了只算不重複的子字串，用滾動雜湊（模 2^61 - 1）代表子字串並丟進集合，不必真的存整個字串。
+ */
+class Solution {
+public:
+    int equalDigitFrequency(string s) {
+        const unsigned long long MOD = (1ULL << 61) - 1;
+        const unsigned long long BASE = 131;
+        auto mulmod = [&](unsigned long long a, unsigned long long b) {
+            __uint128_t t = (__uint128_t)a * b;
+            unsigned long long lo = (unsigned long long)(t & MOD), hi = (unsigned long long)(t >> 61);
+            unsigned long long r = lo + hi;
+            if (r >= MOD) r -= MOD;
+            return r;
+        };
+        int n = s.size();
+        unordered_set<unsigned long long> seen;
+        for (int i = 0; i < n; i++) {
+            int freq[10] = {};
+            int distinct = 0;
+            unsigned long long h = 0;
+            for (int j = i; j < n; j++) {
+                int d = s[j] - '0';
+                if (freq[d]++ == 0) distinct++;
+                h = (mulmod(h, BASE) + d + 1) % MOD;         // 加 1 避免數字 0 讓不同長度的子字串雜湊值相同
+                int len = j - i + 1;
+                if (len % distinct != 0) continue;
+                int each = len / distinct, match = 0;
+                for (int c = 0; c < 10; c++)
+                    if (freq[c] == each) match++;
+                if (match == distinct) seen.insert(h);
+            }
+        }
+        return seen.size();
+    }
+};
+```

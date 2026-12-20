@@ -1,10 +1,14 @@
 # two-pointers-other
 
-## 🔴 生疏（1）
+## 🔴 生疏（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 360 | [Sort Transformed Array](https://leetcode.com/problems/sort-transformed-array/) | 🟡 M | Two Pointers Other | [C++](../problems/0360.md) | O(N) | O(N) |  |
 | 408 | [Valid Word Abbreviation](https://leetcode.com/problems/valid-word-abbreviation/) | 🟢 E | Two Pointers Other | [C++](../problems/0408.md) | O(N + M) | O(1) |  |
+| 1229 | [Meeting Scheduler](https://leetcode.com/problems/meeting-scheduler/) | 🟡 M | Two Pointers Other | [C++](../problems/1229.md) | O(N × log N + M × log M) | O(1) |  |
+| 1868 | [Product of Two Run-Length Encoded Arrays](https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/) | 🟡 M | Two Pointers Other | [C++](../problems/1868.md) | O(N + M) | O(1) |  |
+| 1885 | [Count Pairs in Two Arrays](https://leetcode.com/problems/count-pairs-in-two-arrays/) | 🟡 M | Two Pointers Other | [C++](../problems/1885.md) | O(N × log N) | O(N) |  |
 
 ## 🟠 再練習（1）
 

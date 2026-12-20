@@ -1,0 +1,139 @@
+########## Sliding Window（4 題）##########
+用法：python3 tools/import_inbox.py inbox_sliding.txt --dry-run   （先檢查）
+      python3 tools/import_inbox.py inbox_sliding.txt             （真的匯入）
+題號對照（網頁上只有標題，這裡補上題號）：
+  683 K Empty Slots     1852 Distinct Numbers in Each Subarray
+  2067 Number of Equal Count Substrings     2107 Number of Unique Flavors After Sharing K Candies
+
+
+### 683
+```cpp
+/**
+ * 題目：683. K Empty Slots
+ * 連結：[683. K Empty Slots](https://leetcode.com/problems/k-empty-slots/)
+ * 難度：Hard
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：fixed-size-sliding-window
+ * 技巧：反過來記錄每個位置的開燈日, 滑動長度 k+2 的視窗
+ * 筆記：先建立 days[p] = 位置 p 的燈泡在第幾天被打開；找兩端位置 left、right = left + k + 1，兩端的開燈日都比中間所有位置早，這時兩端亮、中間 k 個都還沒亮，答案候選是 max(days[left], days[right])；掃描位置 i 時，若 i 剛好走到 right，代表中間都比兩端晚，記錄答案並把視窗往右搬；若中途遇到某個 days[i] 比任一端早，視窗作廢，直接從 i 重新開始。
+ */
+class Solution {
+public:
+    int kEmptySlots(vector<int>& bulbs, int k) {
+        int n = bulbs.size();
+        vector<int> days(n);
+        for (int i = 0; i < n; i++) days[bulbs[i] - 1] = i + 1;   // 位置（0 起算）-> 第幾天亮
+        int left = 0, right = k + 1;
+        int ans = INT_MAX;
+        for (int i = 0; right < n; i++) {
+            if (i == right) {                                // 中間 k 個都比兩端晚亮
+                ans = min(ans, max(days[left], days[right]));
+                left = i;
+                right = i + k + 1;
+            } else if (days[i] < days[left] || days[i] < days[right]) {
+                left = i;                                    // 中間有人比端點早亮，視窗作廢，從 i 重新開始
+                right = i + k + 1;
+            }
+        }
+        return ans == INT_MAX ? -1 : ans;
+    }
+};
+```
+
+### 1852
+```cpp
+/**
+ * 題目：1852. Distinct Numbers in Each Subarray
+ * 連結：[1852. Distinct Numbers in Each Subarray](https://leetcode.com/problems/distinct-numbers-in-each-subarray/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(K)
+ * 分類主題：fixed-size-sliding-window
+ * 技巧：固定長度視窗, 雜湊表計次數
+ * 筆記：視窗大小固定為 k，用雜湊表記錄視窗內每個數字的出現次數；視窗右移時把新進入的數字次數加一，離開的數字次數減一（減到 0 就從表中刪掉），表的大小就是目前視窗內不同數字的個數。
+ */
+class Solution {
+public:
+    vector<int> distinctNumbers(vector<int>& nums, int k) {
+        unordered_map<int, int> cnt;
+        vector<int> res;
+        for (int i = 0; i < (int)nums.size(); i++) {
+            cnt[nums[i]]++;                                  // 新進入視窗
+            if (i >= k && --cnt[nums[i - k]] == 0) cnt.erase(nums[i - k]);   // 離開視窗
+            if (i >= k - 1) res.push_back(cnt.size());
+        }
+        return res;
+    }
+};
+```
+
+### 2067
+```cpp
+/**
+ * 題目：2067. Number of Equal Count Substrings
+ * 連結：[2067. Number of Equal Count Substrings](https://leetcode.com/problems/number-of-equal-count-substrings/)
+ * 難度：Medium
+ * 時間複雜度：O(26 × N)
+ * 空間複雜度：O(1)
+ * 分類主題：fixed-size-sliding-window
+ * 技巧：枚舉不同字母個數 t, 視窗長度固定為 t × count
+ * 筆記：子字串裡每個出現的字母都剛好出現 count 次，所以只要它有 t 種不同字母，長度就一定是 t × count；因此對 t = 1 到 26 各做一次固定長度的滑動視窗，維護視窗內「不同字母數」與「出現次數剛好等於 count 的字母數」，兩者都等於 t 就代表這個視窗是合法子字串。
+ */
+class Solution {
+public:
+    int equalCountSubstrings(string s, int count) {
+        int n = s.size(), ans = 0;
+        for (int t = 1; t <= 26; t++) {
+            int len = t * count;
+            if (len > n) break;
+            int freq[26] = {};
+            int distinct = 0, good = 0;                      // good：出現次數剛好是 count 的字母數
+            for (int i = 0; i < n; i++) {
+                int c = s[i] - 'a';                          // 加入右端
+                if (freq[c]++ == 0) distinct++;
+                if (freq[c] == count) good++;
+                else if (freq[c] == count + 1) good--;
+                if (i >= len) {                              // 移出左端
+                    int d = s[i - len] - 'a';
+                    if (freq[d] == count) good--;
+                    else if (freq[d] == count + 1) good++;
+                    if (--freq[d] == 0) distinct--;
+                }
+                if (i >= len - 1 && distinct == t && good == t) ans++;
+            }
+        }
+        return ans;
+    }
+};
+```
+
+### 2107
+```cpp
+/**
+ * 題目：2107. Number of Unique Flavors After Sharing K Candies
+ * 連結：[2107. Number of Unique Flavors After Sharing K Candies](https://leetcode.com/problems/number-of-unique-flavors-after-sharing-k-candies/)
+ * 難度：Medium
+ * 時間複雜度：O(N)
+ * 空間複雜度：O(N)
+ * 分類主題：fixed-size-sliding-window
+ * 技巧：固定長度視窗代表分出去的糖果, 維護視窗外的種類數
+ * 筆記：要分享出去連續的 k 顆糖果，剩下的就是視窗外的糖果；先統計所有糖果的次數與種類數，視窗往右移時，新進入視窗的糖果從「剩下」的統計中扣掉（次數變成 0 時種類數減一），離開視窗的糖果加回去（次數從 0 變 1 時種類數加一），每個視窗位置都取種類數的最大值。
+ */
+class Solution {
+public:
+    int shareCandies(vector<int>& candies, int k) {
+        unordered_map<int, int> cnt;
+        for (int c : candies) cnt[c]++;
+        int unique = cnt.size();
+        if (k == 0) return unique;
+        int best = 0;
+        for (int i = 0; i < (int)candies.size(); i++) {
+            if (--cnt[candies[i]] == 0) unique--;            // 這顆被分享出去
+            if (i >= k && cnt[candies[i - k]]++ == 0) unique++;   // 離開視窗，歸還給自己
+            if (i >= k - 1) best = max(best, unique);
+        }
+        return best;
+    }
+};
+```

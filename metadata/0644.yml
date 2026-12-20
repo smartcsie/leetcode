@@ -1,0 +1,18 @@
+number: 644
+title: Maximum Average Subarray II
+url: https://leetcode.com/problems/maximum-average-subarray-ii/
+solutions:
+- file: Solution_0644.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Binary Search On Answer
+  topics:
+  - binary-search-on-answer
+  time: O(N × log((Max - Min) / ε))
+  space: O(1)
+  familiarity: 生疏
+  note: 猜一個平均值 mid，把每個元素減掉 mid，若存在長度至少 k 的子陣列總和大於等於 0，代表實際最大平均值至少是 mid，答案往上調，否則往下調；判斷時用前綴和，維護「前綴位置至少落後
+    k」的最小前綴和，這樣每個結尾只要用 O(1) 比較；迭代足夠多次（這裡 100 次）就能達到題目要求的精度。
+  tricks:
+  - 二分搜尋平均值
+  - 每個元素減去猜測值後找長度至少 k 的非負和子陣列

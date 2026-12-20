@@ -1,14 +1,17 @@
 # binary-search
 
-## 🔴 生疏（5）
+## 🔴 生疏（8）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H | Binary Search | [C++](../problems/0004.md) | O(log(min(M,N))) | O(1) |  |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) | 🟡 M | Binary Search, Binary Search | [C++](../problems/0033.md) | O(logN) | O(1) |  |
 | 81 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii) | 🟡 M | Binary Search | [C++](../problems/0081.md) | O(N) | O(1) |  |
+| 302 | [Smallest Rectangle Enclosing Black Pixels](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/) | 🔴 H | Binary Search | [C++](../problems/0302.md) | O(M × log N + N × log M) | O(1) |  |
 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | 🟢 E | Binary Search | [C++](../problems/0441.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 786 | [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) | 🟡 M | Binary Search | [C++](../problems/0786.md) | O(N log(1/ε)) | O(1) |  |
+| 1274 | [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) | 🔴 H | Binary Search | [C++](../problems/1274.md) | O(S × log(Size)) | O(log(Size)) |  |
+| 1533 | [Find the Index of the Large Integer](https://leetcode.com/problems/find-the-index-of-the-large-integer/) | 🟡 M | Binary Search | [C++](../problems/1533.md) | O(log N) | O(1) |  |
 
 ## 🟠 再練習（0）
 

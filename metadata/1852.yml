@@ -1,0 +1,17 @@
+number: 1852
+title: Distinct Numbers in Each Subarray
+url: https://leetcode.com/problems/distinct-numbers-in-each-subarray/
+solutions:
+- file: Solution_1852.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Fixed Size Sliding Window
+  topics:
+  - fixed-size-sliding-window
+  time: O(N)
+  space: O(K)
+  familiarity: 生疏
+  note: 視窗大小固定為 k，用雜湊表記錄視窗內每個數字的出現次數；視窗右移時把新進入的數字次數加一，離開的數字次數減一（減到 0 就從表中刪掉），表的大小就是目前視窗內不同數字的個數。
+  tricks:
+  - 固定長度視窗
+  - 雜湊表計次數

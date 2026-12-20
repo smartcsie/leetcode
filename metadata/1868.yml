@@ -1,0 +1,18 @@
+number: 1868
+title: Product of Two Run-Length Encoded Arrays
+url: https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/
+solutions:
+- file: Solution_1868.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Two Pointers Other
+  topics:
+  - two-pointers-other
+  time: O(N + M)
+  space: O(1)
+  familiarity: 生疏
+  note: 兩個 RLE 陣列的對應位置相乘，所以每次取兩邊目前剩餘長度的較小值 len，產生一段「值相乘、長度 len」的結果，兩邊各自扣掉 len，剩餘長度為
+    0 的那邊指針往後移；輸出同樣必須是壓縮過的 RLE，所以若新段的值與結果最後一段相同，要直接把長度加上去而不是新增一段。
+  tricks:
+  - 雙指針同步消耗兩邊的連續段
+  - 結果相鄰同值要合併
