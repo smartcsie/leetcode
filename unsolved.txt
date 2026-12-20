@@ -1,0 +1,277 @@
+有筆記但 LeetCode 未 AC：共 275 題（僅付費題）
+題號	題目	難度	付費	狀態
+157	Read N Characters Given Read4	Easy	付費	未嘗試
+158	Read N Characters Given read4 II - Call Multiple Times	Hard	付費	未嘗試
+159	Longest Substring with At Most Two Distinct Characters	Medium	付費	未嘗試
+161	One Edit Distance	Medium	付費	未嘗試
+170	Two Sum III - Data structure design	Easy	付費	未嘗試
+244	Shortest Word Distance II	Medium	付費	未嘗試
+245	Shortest Word Distance III	Medium	付費	未嘗試
+247	Strobogrammatic Number II	Medium	付費	未嘗試
+248	Strobogrammatic Number III	Hard	付費	未嘗試
+249	Group Shifted Strings	Medium	付費	未嘗試
+250	Count Univalue Subtrees	Medium	付費	未嘗試
+251	Flatten 2D Vector	Medium	付費	未嘗試
+254	Factor Combinations	Medium	付費	未嘗試
+255	Verify Preorder Sequence in Binary Search Tree	Medium	付費	未嘗試
+256	Paint House	Medium	付費	未嘗試
+261	Graph Valid Tree	Medium	付費	未嘗試
+265	Paint House II	Hard	付費	未嘗試
+266	Palindrome Permutation	Easy	付費	未嘗試
+267	Palindrome Permutation II	Medium	付費	未嘗試
+269	Alien Dictionary	Hard	付費	未嘗試
+270	Closest Binary Search Tree Value	Easy	付費	未嘗試
+271	Encode and Decode Strings	Medium	付費	未嘗試
+272	Closest Binary Search Tree Value II	Hard	付費	未嘗試
+276	Paint Fence	Medium	付費	未嘗試
+277	Find the Celebrity	Medium	付費	未嘗試
+281	Zigzag Iterator	Medium	付費	未嘗試
+285	Inorder Successor in BST	Medium	付費	未嘗試
+286	Walls and Gates	Medium	付費	未嘗試
+288	Unique Word Abbreviation	Medium	付費	未嘗試
+291	Word Pattern II	Medium	付費	未嘗試
+293	Flip Game	Easy	付費	未嘗試
+294	Flip Game II	Medium	付費	未嘗試
+296	Best Meeting Point	Hard	付費	未嘗試
+298	Binary Tree Longest Consecutive Sequence	Medium	付費	未嘗試
+302	Smallest Rectangle Enclosing Black Pixels	Hard	付費	未嘗試
+305	Number of Islands II	Hard	付費	未嘗試
+308	Range Sum Query 2D - Mutable	Medium	付費	未嘗試
+311	Sparse Matrix Multiplication	Medium	付費	未嘗試
+314	Binary Tree Vertical Order Traversal	Medium	付費	未嘗試
+317	Shortest Distance from All Buildings	Hard	付費	未嘗試
+320	Generalized Abbreviation	Medium	付費	未嘗試
+323	Number of Connected Components in an Undirected Graph	Medium	付費	未嘗試
+325	Maximum Size Subarray Sum Equals k	Medium	付費	未嘗試
+333	Largest BST Subtree	Medium	付費	未嘗試
+339	Nested List Weight Sum	Medium	付費	未嘗試
+340	Longest Substring with At Most K Distinct Characters	Medium	付費	未嘗試
+346	Moving Average from Data Stream	Easy	付費	未嘗試
+348	Design Tic-Tac-Toe	Medium	付費	未嘗試
+351	Android Unlock Patterns	Medium	付費	未嘗試
+353	Design Snake Game	Medium	付費	未嘗試
+356	Line Reflection	Medium	付費	未嘗試
+358	Rearrange String k Distance Apart	Hard	付費	未嘗試
+359	Logger Rate Limiter	Easy	付費	未嘗試
+360	Sort Transformed Array	Medium	付費	未嘗試
+361	Bomb Enemy	Medium	付費	未嘗試
+362	Design Hit Counter	Medium	付費	未嘗試
+364	Nested List Weight Sum II	Medium	付費	未嘗試
+366	Find Leaves of Binary Tree	Medium	付費	未嘗試
+370	Range Addition	Medium	付費	未嘗試
+379	Design Phone Directory	Medium	付費	未嘗試
+408	Valid Word Abbreviation	Easy	付費	未嘗試
+411	Minimum Unique Word Abbreviation	Hard	付費	未嘗試
+418	Sentence Screen Fitting	Medium	付費	未嘗試
+422	Valid Word Square	Easy	付費	未嘗試
+425	Word Squares	Hard	付費	未嘗試
+426	Convert Binary Search Tree to Sorted Doubly Linked List	Medium	付費	未嘗試
+428	Serialize and Deserialize N-ary Tree	Hard	付費	未嘗試
+431	Encode N-ary Tree to Binary Tree	Hard	付費	未嘗試
+439	Ternary Expression Parser	Medium	付費	未嘗試
+444	Sequence Reconstruction	Medium	付費	未嘗試
+465	Optimal Account Balancing	Hard	付費	未嘗試
+471	Encode String with Shortest Length	Hard	付費	未嘗試
+484	Find Permutation	Medium	付費	未嘗試
+487	Max Consecutive Ones II	Medium	付費	未嘗試
+489	Robot Room Cleaner	Hard	付費	未嘗試
+490	The Maze	Medium	付費	未嘗試
+499	The Maze III	Hard	付費	未嘗試
+505	The Maze II	Medium	付費	未嘗試
+510	Inorder Successor in BST II	Medium	付費	未嘗試
+527	Word Abbreviation	Hard	付費	未嘗試
+533	Lonely Pixel II	Medium	付費	未嘗試
+536	Construct Binary Tree from String	Medium	付費	未嘗試
+544	Output Contest Matches	Medium	付費	未嘗試
+545	Boundary of Binary Tree	Medium	付費	未嘗試
+548	Split Array with Equal Sum	Hard	付費	未嘗試
+549	Binary Tree Longest Consecutive Sequence II	Medium	付費	未嘗試
+555	Split Concatenated Strings	Medium	付費	未嘗試
+562	Longest Line of Consecutive One in Matrix	Medium	付費	未嘗試
+568	Maximum Vacation Days	Hard	付費	未嘗試
+573	Squirrel Simulation	Medium	付費	未嘗試
+582	Kill Process	Medium	付費	未嘗試
+588	Design In-Memory File System	Hard	付費	未嘗試
+604	Design Compressed String Iterator	Easy	付費	未嘗試
+616	Add Bold Tag in String	Medium	付費	未嘗試
+631	Design Excel Sum Formula	Hard	付費	未嘗試
+634	Find the Derangement of An Array	Medium	付費	未嘗試
+635	Design Log Storage System	Medium	付費	未嘗試
+642	Design Search Autocomplete System	Hard	付費	未嘗試
+644	Maximum Average Subarray II	Hard	付費	未嘗試
+651	4 Keys Keyboard	Medium	付費	未嘗試
+656	Coin Path	Hard	付費	未嘗試
+660	Remove 9	Hard	付費	未嘗試
+663	Equal Tree Partition	Medium	付費	未嘗試
+666	Path Sum IV	Medium	付費	未嘗試
+681	Next Closest Time	Medium	付費	未嘗試
+683	K Empty Slots	Hard	付費	未嘗試
+694	Number of Distinct Islands	Medium	付費	未嘗試
+711	Number of Distinct Islands II	Hard	付費	未嘗試
+716	Max Stack	Hard	付費	未嘗試
+723	Candy Crush	Medium	付費	未嘗試
+727	Minimum Window Subsequence	Hard	付費	未嘗試
+737	Sentence Similarity II	Medium	付費	未嘗試
+742	Closest Leaf in a Binary Tree	Medium	付費	未嘗試
+750	Number Of Corner Rectangles	Medium	付費	未嘗試
+751	IP to CIDR	Medium	付費	未嘗試
+755	Pour Water	Medium	付費	未嘗試
+758	Bold Words in String	Medium	付費	未嘗試
+759	Employee Free Time	Hard	付費	未嘗試
+772	Basic Calculator III	Hard	付費	未嘗試
+774	Minimize Max Distance to Gas Station	Hard	付費	未嘗試
+776	Split BST	Medium	付費	未嘗試
+1055	Shortest Way to Form String	Medium	付費	未嘗試
+1057	Campus Bikes	Medium	付費	未嘗試
+1058	Minimize Rounding Error to Meet Target	Medium	付費	未嘗試
+1059	All Paths from Source Lead to Destination	Medium	付費	未嘗試
+1063	Number of Valid Subarrays	Hard	付費	未嘗試
+1065	Index Pairs of a String	Easy	付費	未嘗試
+1066	Campus Bikes II	Medium	付費	未嘗試
+1067	Digit Count in Range	Hard	付費	未嘗試
+1087	Brace Expansion	Medium	付費	未嘗試
+1088	Confusing Number II	Hard	付費	未嘗試
+1100	Find K-Length Substrings With No Repeated Characters	Medium	付費	未嘗試
+1101	The Earliest Moment When Everyone Become Friends	Medium	付費	未嘗試
+1102	Path With Maximum Minimum Value	Medium	付費	未嘗試
+1120	Maximum Average Subtree	Medium	付費	未嘗試
+1133	Largest Unique Number	Easy	付費	未嘗試
+1135	Connecting Cities With Minimum Cost	Medium	付費	未嘗試
+1136	Parallel Courses	Medium	付費	未嘗試
+1151	Minimum Swaps to Group All 1's Together	Medium	付費	未嘗試
+1152	Analyze User Website Visit Pattern	Medium	付費	未嘗試
+1153	String Transforms Into Another String	Hard	付費	未嘗試
+1166	Design File System	Medium	付費	未嘗試
+1167	Minimum Cost to Connect Sticks	Medium	付費	未嘗試
+1168	Optimize Water Distribution in a Village	Hard	付費	未嘗試
+1176	Diet Plan Performance	Easy	付費	未嘗試
+1180	Count Substrings with Only One Distinct Letter	Easy	付費	未嘗試
+1181	Before and After Puzzle	Medium	付費	未嘗試
+1182	Shortest Distance to Target Color	Medium	付費	未嘗試
+1183	Maximum Number of Ones	Hard	付費	未嘗試
+1188	Design Bounded Blocking Queue	Medium	付費	未嘗試
+1196	How Many Apples Can You Put into the Basket	Easy	付費	未嘗試
+1197	Minimum Knight Moves	Medium	付費	未嘗試
+1199	Minimum Time to Build Blocks	Hard	付費	未嘗試
+1215	Stepping Numbers	Medium	付費	未嘗試
+1216	Valid Palindrome III	Hard	付費	未嘗試
+1229	Meeting Scheduler	Medium	付費	未嘗試
+1230	Toss Strange Coins	Medium	付費	未嘗試
+1231	Divide Chocolate	Hard	付費	未嘗試
+1236	Web Crawler	Medium	付費	未嘗試
+1242	Web Crawler Multithreaded	Medium	付費	未嘗試
+1243	Array Transformation	Easy	付費	未嘗試
+1244	Design A Leaderboard	Medium	付費	未嘗試
+1245	Tree Diameter	Medium	付費	未嘗試
+1246	Palindrome Removal	Hard	付費	未嘗試
+1257	Smallest Common Region	Medium	付費	未嘗試
+1258	Synonymous Sentences	Medium	付費	未嘗試
+1259	Handshakes That Don't Cross	Hard	付費	未嘗試
+1272	Remove Interval	Medium	付費	未嘗試
+1273	Delete Tree Nodes	Medium	付費	未嘗試
+1274	Number of Ships in a Rectangle	Hard	付費	未嘗試
+1279	Traffic Light Controlled Intersection	Easy	付費	未嘗試
+1429	First Unique Number	Medium	付費	未嘗試
+1430	Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree	Medium	付費	未嘗試
+1469	Find All The Lonely Nodes	Easy	付費	未嘗試
+1474	Delete N Nodes After M Nodes of a Linked List	Easy	付費	未嘗試
+1485	Clone Binary Tree With Random Pointer	Medium	付費	未嘗試
+1500	Design a File Sharing System	Medium	付費	未嘗試
+1506	Find Root of N-Ary Tree	Medium	付費	未嘗試
+1516	Move Sub-Tree of N-Ary Tree	Hard	付費	未嘗試
+1522	Diameter of N-Ary Tree	Medium	付費	未嘗試
+1533	Find the Index of the Large Integer	Medium	付費	未嘗試
+1538	Guess the Majority in a Hidden Array	Medium	付費	未嘗試
+1548	The Most Similar Path in a Graph	Hard	付費	未嘗試
+1554	Strings Differ by One Character	Medium	付費	未嘗試
+1564	Put Boxes Into the Warehouse I	Medium	付費	未嘗試
+1570	Dot Product of Two Sparse Vectors	Medium	付費	未嘗試
+1580	Put Boxes Into the Warehouse II	Medium	付費	未嘗試
+1586	Binary Search Tree Iterator II	Medium	付費	未嘗試
+1597	Build Binary Expression Tree From Infix Expression	Hard	付費	未嘗試
+1602	Find Nearest Right Node in Binary Tree	Medium	付費	未嘗試
+1612	Check If Two Expression Trees are Equivalent	Medium	付費	未嘗試
+1618	Maximum Font to Fit a Sentence in a Screen	Medium	付費	未嘗試
+1628	Design an Expression Tree With Evaluate Function	Medium	付費	未嘗試
+1644	Lowest Common Ancestor of a Binary Tree II	Medium	付費	未嘗試
+1650	Lowest Common Ancestor of a Binary Tree III	Medium	付費	未嘗試
+1660	Correct a Binary Tree	Medium	付費	未嘗試
+1666	Change the Root of a Binary Tree	Medium	付費	未嘗試
+1676	Lowest Common Ancestor of a Binary Tree IV	Medium	付費	未嘗試
+1682	Longest Palindromic Subsequence II	Medium	付費	未嘗試
+1692	Count Ways to Distribute Candies	Hard	付費	未嘗試
+1698	Number of Distinct Substrings in a String	Medium	付費	未嘗試
+1708	Largest Subarray Length K	Easy	付費	未嘗試
+1714	Sum Of Special Evenly-Spaced Elements In Array	Hard	付費	未嘗試
+1724	Checking Existence of Edge Length Limited Paths II	Hard	付費	未嘗試
+1730	Shortest Path to Get Food	Medium	付費	未嘗試
+1740	Find Distance in a Binary Tree	Medium	付費	未嘗試
+1746	Maximum Subarray Sum After One Operation	Medium	付費	未嘗試
+1756	Design Most Recently Used Queue	Medium	付費	未嘗試
+1762	Buildings With an Ocean View	Medium	付費	未嘗試
+1772	Sort Features by Popularity	Medium	付費	未嘗試
+1778	Shortest Path in a Hidden Grid	Medium	付費	未嘗試
+1788	Maximize the Beauty of the Garden	Hard	付費	未嘗試
+1794	Count Pairs of Equal Substrings With Minimum Difference	Medium	付費	未嘗試
+1804	Implement Trie II (Prefix Tree)	Medium	付費	未嘗試
+1810	Minimum Path Cost in a Hidden Grid	Medium	付費	未嘗試
+1820	Maximum Number of Accepted Invitations	Medium	付費	未嘗試
+1826	Faulty Sensor	Easy	付費	未嘗試
+1842	Next Palindrome Using Same Digits	Hard	付費	未嘗試
+1852	Distinct Numbers in Each Subarray	Medium	付費	未嘗試
+1858	Longest Word With All Prefixes	Medium	付費	未嘗試
+1868	Product of Two Run-Length Encoded Arrays	Medium	付費	未嘗試
+1874	Minimize Product Sum of Two Arrays	Medium	付費	未嘗試
+1885	Count Pairs in Two Arrays	Medium	付費	未嘗試
+1891	Cutting Ribbons	Medium	付費	未嘗試
+1902	Depth of BST Given Insertion Order	Medium	付費	未嘗試
+1908	Game of Nim	Medium	付費	未嘗試
+1918	Kth Smallest Subarray Sum	Medium	付費	未嘗試
+1924	Erect the Fence II	Hard	付費	未嘗試
+1933	Check if String Is Decomposable Into Value-Equal Substrings	Easy	付費	未嘗試
+1950	Maximum of Minimum Values in All Subarrays	Medium	付費	未嘗試
+1956	Minimum Time For K Virus Variants to Spread	Hard	付費	未嘗試
+1966	Binary Searchable Numbers in an Unsorted Array	Medium	付費	未嘗試
+1973	Count Nodes Equal to Sum of Descendants	Medium	付費	未嘗試
+1983	Widest Pair of Indices With Equal Range Sum	Medium	付費	未嘗試
+1989	Maximum Number of People That Can Be Caught in Tag	Medium	付費	未嘗試
+1999	Smallest Greater Multiple Made of Two Digits	Medium	付費	未嘗試
+2005	Subtree Removal Game with Fibonacci Tree	Hard	付費	未嘗試
+2015	Average Height of Buildings in Each Segment	Medium	付費	未嘗試
+2021	Brightest Position on Street	Medium	付費	未嘗試
+2031	Count Subarrays With More Ones Than Zeros	Medium	付費	未嘗試
+2036	Maximum Alternating Subarray Sum	Medium	付費	未嘗試
+2052	Minimum Cost to Separate Sentence Into Rows	Medium	付費	未嘗試
+2061	Number of Spaces Cleaning Robot Cleaned	Medium	付費	未嘗試
+2067	Number of Equal Count Substrings	Medium	付費	未嘗試
+2077	Paths in Maze That Lead to Same Room	Medium	付費	未嘗試
+2083	Substrings That Begin and End With the Same Letter	Medium	付費	未嘗試
+2093	Minimum Cost to Reach City With Discounts	Medium	付費	未嘗試
+2098	Subsequence of Size K With the Largest Even Sum	Medium	付費	未嘗試
+2107	Number of Unique Flavors After Sharing K Candies	Medium	付費	未嘗試
+2113	Elements in Array After Removing and Replacing Elements	Medium	付費	未嘗試
+2123	Minimum Operations to Remove Adjacent Ones in Matrix	Hard	付費	未嘗試
+2128	Remove All Ones With Row and Column Flips	Medium	付費	未嘗試
+2137	Pour Water Between Buckets to Make Water Levels Equal	Medium	付費	未嘗試
+2143	Choose Numbers From Two Arrays in Range	Hard	付費	未嘗試
+2152	Minimum Number of Lines to Cover Points	Medium	付費	未嘗試
+2158	Amount of New Area Painted Each Day	Hard	付費	未嘗試
+2168	Unique Substrings With Equal Digit Frequency	Medium	付費	未嘗試
+2174	Remove All Ones With Row and Column Flips II	Medium	付費	未嘗試
+2184	Number of Ways to Build Sturdy Brick Wall	Medium	付費	未嘗試
+2189	Number of Ways to Build House of Cards	Medium	付費	未嘗試
+2198	Number of Single Divisor Triplets	Medium	付費	未嘗試
+2204	Distance to a Cycle in Undirected Graph	Hard	付費	未嘗試
+2214	Minimum Health to Beat Game	Medium	付費	未嘗試
+2219	Maximum Sum Score of Array	Medium	付費	未嘗試
+2229	Check if an Array Is Consecutive	Easy	付費	未嘗試
+2237	Count Positions on Street With Required Brightness	Medium	付費	未嘗試
+2247	Maximum Cost of Trip With K Highways	Hard	付費	未嘗試
+2254	Design Video Sharing Platform	Hard	付費	未嘗試
+2263	Make Array Non-decreasing or Non-increasing	Hard	付費	未嘗試
+2268	Minimum Number of Keypresses	Medium	付費	未嘗試
+2277	Closest Node to Path in Tree	Hard	付費	未嘗試
+2282	Number of People That Can Be Seen in a Grid	Medium	付費	未嘗試
+2291	Maximum Profit From Trading Stocks	Medium	付費	未嘗試
+2297	Jump Game VIII	Medium	付費	未嘗試
+2307	Check for Contradictions in Equations	Hard	付費	未嘗試
