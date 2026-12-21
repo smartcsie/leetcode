@@ -11,15 +11,16 @@
 class Solution {
 public:
     double minmaxGasDist(vector<int>& stations, int k) {
-        double lo = 0, hi = 1e8;
-        while (hi - lo > 1e-6) {
-            double mid = (lo + hi) / 2;
+        double left = 0, right = 1e8;
+        static constexpr double DIST = 1e-6;
+        while (right - left > DIST) {
+            double mid = (left + right) / 2;
             long long need = 0;
             for (size_t i = 0; i + 1 < stations.size(); i++)
                 need += (long long)((stations[i + 1] - stations[i]) / mid);   // 這一段要加幾個站
-            if (need <= k) hi = mid;                         // mid 夠大，可以再試更小
-            else lo = mid;
+            if (need <= k) right = mid;                         // mid 夠大，可以再試更小
+            else left = mid;
         }
-        return hi;
+        return right;
     }
 };
