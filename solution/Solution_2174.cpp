@@ -12,33 +12,17 @@ class Solution {
 public:
     int removeOnes(vector<vector<int>>& grid) {
         int m = grid.size(), n = grid[0].size();
-        int start = 0;
-        for (int i = 0; i < m; i++)
-            for (int j = 0; j < n; j++)
-                if (grid[i][j]) start |= 1 << (i * n + j);
-        vector<int> rowMask(m, 0), colMask(n, 0);      // 每一列、每一欄對應的位元
-        for (int i = 0; i < m; i++)
+        int ans = INT_MAX;
+        for (int i = 0; i < m; i++) {
             for (int j = 0; j < n; j++) {
-                rowMask[i] |= 1 << (i * n + j);
-                colMask[j] |= 1 << (i * n + j);
-            }
-        vector<int> dist(1 << (m * n), -1);
-        queue<int> q;
-        dist[start] = 0;
-        q.push(start);
-        while (!q.empty()) {
-            int state = q.front();
-            q.pop();
-            if (state == 0) return dist[state];
-            for (int p = 0; p < m * n; p++) {
-                if (!(state >> p & 1)) continue;       // 只能選值為 1 的格子
-                int next = state & ~rowMask[p / n] & ~colMask[p % n];
-                if (dist[next] < 0) {
-                    dist[next] = dist[state] + 1;
-                    q.push(next);
+                if (grid[i][j] == 1) {
+                    vector<vector<int>> next = grid;
+                    for (int y = 0; y < n; y++) next[i][y] = 0;
+                    for (int x = 0; x < m; x++) next[x][j] = 0;
+                    ans = min(ans, 1 + removeOnes(next));
                 }
             }
         }
-        return -1;
+        return ans == INT_MAX ? 0 : ans;
     }
 };
