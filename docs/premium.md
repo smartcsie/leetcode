@@ -1,15 +1,15 @@
 # 🔒 Premium 題目清單
 
-- **Premium 題目總數：** 483 題　✅ 已收錄：323 題　⬜ 未收錄：160 題（其中 🔢 SQL 160 題暫不列出）
-- 🟢 E：已收錄 46 / 共 99
-- 🟡 M：已收錄 210 / 共 286
+- **Premium 題目總數：** 450 題　✅ 已收錄：321 題　⬜ 未收錄：129 題（其中 🔢 SQL 129 題暫不列出）
+- 🟢 E：已收錄 46 / 共 82
+- 🟡 M：已收錄 208 / 共 270
 - 🔴 H：已收錄 67 / 共 98
 
 這份頁面是自動產生的，不要直接編輯，下次重新產生時會被覆蓋掉。
 
 ---
 
-## ✅ 已收錄（323）
+## ✅ 已收錄（321）
 
 ### 🔢 Math（19）
 
@@ -280,17 +280,15 @@
 | 2291 | [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) | 🟡 M | 🔴 生疏 | [C++](problems/2291.md) | O(N × budget) | O(budget) |  |
 | 2297 | [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) | 🟡 M | 🔴 生疏 | [C++](problems/2297.md) | O(N) | O(N) |  |
 
-### 🧩 Greedy（17）
+### 🧩 Greedy（15）
 
 | # | 題目 | 難度 | 熟悉度 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 280 | [Wiggle Sort](https://leetcode.com/problems/wiggle-sort/) | 🟡 M | 🟠 再練習 | [C++](problems/0280.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 358 | [Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/) | 🔴 H | 🔴 生疏 | [C++](problems/0358.md) | O(N log 26) | O(1) |  |
 | 484 | [Find Permutation](https://leetcode.com/problems/find-permutation/) | 🟡 M | 🔴 生疏 | [C++](problems/0484.md) | O(N) | O(1) |  |
-| 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays) | 🟡 M | 🟠 再練習 | [C++](problems/0624.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1055 | [Shortest Way to Form String](https://leetcode.com/problems/shortest-way-to-form-string/) | 🟡 M | 🔴 生疏 | [C++](problems/1055.md) | O(S × T) | O(1) |  |
 | 1058 | [Minimize Rounding Error to Meet Target](https://leetcode.com/problems/minimize-rounding-error-to-meet-target/) | 🟡 M | 🔴 生疏 | [C++](problems/1058.md) | O(N log N) | O(N) |  |
-| 1061 | [Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | 🟡 M | 🔴 生疏 | [C++](problems/1061.md) | O(N + M \* α(26)) | O(26) |  |
 | 1183 | [Maximum Number of Ones](https://leetcode.com/problems/maximum-number-of-ones/) | 🔴 H | 🔴 生疏 | [C++](problems/1183.md) | O(L^2 log L) | O(L^2) |  |
 | 1196 | [How Many Apples Can You Put into the Basket](https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket/) | 🟢 E | 🔴 生疏 | [C++](problems/1196.md) | O(N log N) | O(1) |  |
 | 1199 | [Minimum Time to Build Blocks](https://leetcode.com/problems/minimum-time-to-build-blocks/) | 🔴 H | 🔴 生疏 | [C++](problems/1199.md) | O(N log N) | O(N) |  |
@@ -435,5 +433,5 @@
 
 清單裡的序號不是題號，所以這裡沒有題號欄；連結是用標題推出來的網址，少數題目可能對不上。
 
-🔢 SQL 另有 160 題未收錄，暫不列出。
+🔢 SQL 另有 129 題未收錄，暫不列出。
 

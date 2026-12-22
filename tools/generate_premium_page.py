@@ -85,6 +85,14 @@ def load_categories(path):
     return cats
 
 
+def load_paid_titles(path):
+    """讀 paid_titles.txt（一行一個標題），回傳正規化標題集合；檔案不存在回傳 None。"""
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding='utf-8') as f:
+        return {norm(l.strip()) for l in f if l.strip() and not l.startswith('#')}
+
+
 def joined(problem, getter):
     """把一題所有解法的某個欄位合併成一個儲存格：
     解法順序跟題解頁一致（複雜度由低到高），重複的值只留一個，空值略過，多個值用 <br> 分行。"""
@@ -116,6 +124,14 @@ def main():
                                         'premium_categories.txt'))
 
     premium, bad_lines = load_premium(list_path)
+
+    # 防呆：只保留 LeetCode 官方標示為付費的題目（tools/paid_titles.txt，由 sync_paid_titles.py 產生）
+    paid = load_paid_titles(os.path.join(os.path.dirname(os.path.abspath(list_path)), 'paid_titles.txt'))
+    not_paid = []
+    if paid is not None:
+        not_paid = [it for it in premium if norm(it['title']) not in paid]
+        premium = [it for it in premium if norm(it['title']) in paid]
+
     problems = gs.load_metadata(meta_dir)
     by_title = {norm(p['title']): p for p in problems}
 
@@ -261,6 +277,13 @@ def main():
             print(f"⚠️ 有 {len(unknown)} 題沒有在 premium_categories.txt 裡，已歸到 📄 Other：")
             for t in unknown[:10]:
                 print('   ', t)
+    if paid is None:
+        print("⚠️ 找不到 paid_titles.txt，沒有驗證付費狀態；請先執行 python3 tools/sync_paid_titles.py")
+    elif not_paid:
+        print(f"⚠️ 有 {len(not_paid)} 題不是付費題，已排除，不會出現在 premium.md：")
+        for it in not_paid:
+            print('   ', it['title'])
+        print("   （請執行 python3 tools/sync_paid_titles.py --apply 把它們從 premium_list.txt 移除）")
     if bad_lines:
         print(f"⚠️ 有 {len(bad_lines)} 行格式無法解析，已略過：")
         for l in bad_lines[:10]:
