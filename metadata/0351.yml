@@ -11,6 +11,7 @@ solutions:
   time: O(9!)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 兩個數字之間如果隔著第三個數字（例如 1 到 3 隔著 2），中間那個必須已經走過才能連；預先建好 skip 表，DFS 時檢查；起點 1、3、7、9
     對稱、起點 2、4、6、8 對稱，所以只要算起點 1、2、5 再乘上 4、4、1。
   tricks:

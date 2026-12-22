@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 元素最多 2000 個，直接用陣列保存 1 到 n，fetch 第 k 個時把它從陣列中刪除再放到尾端並回傳，每次 O(N) 已足夠；若要更快可以改用分塊（sqrt
     分解）或樹狀陣列配合二分搜尋。
   tricks:

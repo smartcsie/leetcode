@@ -11,6 +11,7 @@ solutions:
   time: O(N^2)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 一列有 k 個三角形需要 3k-1 張牌（2k 張組成三角形、k-1 張水平牌），而且每往上一列三角形數必須嚴格變少，所以問題等於「用不同的 3k-1
     湊出剛好 n 張」的 0/1 背包方法數。
   tricks:

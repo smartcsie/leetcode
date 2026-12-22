@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 答案第 k 項是「所有長度為 k 的子陣列的最小值」中最大的那個；對每個元素 nums[i]，用單調堆疊找出它當最小值時能延伸的最大長度 len（左右各到第一個更小的元素之前），那麼
     nums[i] 就是某個長度為 len 的子陣列的最小值，先更新 ans[len - 1]；又因為較短的子陣列最小值只會更大，所以最後從長度 n 往短的方向做
     ans[k] = max(ans[k], ans[k+1])。

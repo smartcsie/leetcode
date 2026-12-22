@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 固定長度 k 的視窗，用 repeated 記錄「出現 2 次以上的字母種類數」，等於 0 就代表視窗內沒有重複；k 大於 26 時不可能有答案，直接回傳
     0。
   tricks:

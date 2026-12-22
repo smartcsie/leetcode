@@ -11,6 +11,7 @@ solutions:
   time: O(M × N)
   space: O(M × N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 某個黑點成立的條件是「所在列與欄的黑點數都是 target，而且該欄所有黑點所在的列內容完全相同」；等價於：這一列黑點數是 target，且完全相同的列剛好有
     target 個，再數這一列中黑點數為 target 的欄。
   tricks:

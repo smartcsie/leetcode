@@ -11,6 +11,7 @@ solutions:
   time: O(N + M)
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 兩個指標分別走 word 和 abbr，遇到數字就讓 word 的指標跳過那麼多格；前導零（包含單獨的 0）不合法，且先檢查 num 是否超過剩餘長度，避免
     i + num 溢位。
   tricks:

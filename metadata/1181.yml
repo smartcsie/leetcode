@@ -11,6 +11,7 @@ solutions:
   time: O(N^2 × L)
   space: O(N^2 × L)
   familiarity: 生疏
+  official_solution: pending
   note: 先把每個片語的第一個單字與最後一個單字取出；對每一對不同的片語 (i, j)，若 i 的最後一個單字等於 j 的第一個單字，就把 i 完整接上 j
     去掉第一個單字的部分，共用的單字只保留一份；結果要求不重複且字典序排序，直接放進 set 即可。
   tricks:

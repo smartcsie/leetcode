@@ -1,0 +1,16 @@
+number: 1216
+title: Valid Palindrome III
+url: https://leetcode.com/problems/valid-palindrome-iii/
+solutions:
+- file: Solution_1216.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Dp Interval
+  topics:
+  - dp-interval
+  time: O(N^2)
+  space: O(N^2)
+  familiarity: 生疏
+  note: 最多刪除 k 個字元變成回文，等於 N 減去最長回文子序列的長度要不超過 k；最長回文子序列用區間 DP：兩端相同就是內部加 2，不同就取去掉其中一端的較大值。
+  tricks:
+  - 最長回文子序列

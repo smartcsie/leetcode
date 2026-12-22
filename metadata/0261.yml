@@ -11,6 +11,7 @@ solutions:
   time: O(E × α(N))
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: n 個節點要成為一棵樹，必須「恰好 n-1 條邊」且「沒有環」（兩者成立就自動連通）；先檢查邊數，再用並查集逐條加邊，只要某條邊的兩端已經在同一個集合就代表出現環，回傳
     false。
   tricks:

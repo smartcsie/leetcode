@@ -1,0 +1,17 @@
+number: 1102
+title: Path With Maximum Minimum Value
+url: https://leetcode.com/problems/path-with-maximum-minimum-value/
+solutions:
+- file: Solution_1102.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Shortest Path
+  topics:
+  - graph-shortest-path
+  time: O(M × N × log(M × N))
+  space: O(M × N)
+  familiarity: 生疏
+  note: 路徑的分數是路徑上的最小值，要讓它最大；用最大堆每次取出「目前分數最高」的格子往外擴張，走到鄰格時新的分數是 min(目前分數, 鄰格的值)，第一次取出終點時的分數就是答案，因為更好的路徑一定會比它更早被取出。
+  tricks:
+  - 最大堆 Dijkstra
+  - 路徑分數取最小值

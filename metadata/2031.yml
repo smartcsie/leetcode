@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 1 當 +1、0 當 -1，子陣列 1 比 0 多等於前綴和變大；前綴和每次只會 +1 或 -1，所以「比目前前綴和小的歷史前綴和個數」可以 O(1)
     增減維護，不需要巢狀迴圈或樹狀陣列。
   tricks:

@@ -4,13 +4,13 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 245 | [Shortest Word Distance III](https://leetcode.com/problems/shortest-word-distance-iii/) | 🟡 M | Array Linear Scan | [C++](../problems/0245.md) | O(N × L) | O(1) |  |
-| 277 | [Find the Celebrity](https://leetcode.com/problems/find-the-celebrity/) | 🟡 M | Array Linear Scan | [C++](../problems/0277.md) | O(N) | O(1) |  |
-| 755 | [Pour Water](https://leetcode.com/problems/pour-water/) | 🟡 M | Array Linear Scan | [C++](../problems/0755.md) | O(V × N) | O(1) |  |
+| 245 | [Shortest Word Distance III](https://leetcode.com/problems/shortest-word-distance-iii/) | 🟡 M | Array Linear Scan | [C++](../problems/0245.md) | O(N × L) | O(1) | ⏳ 尚未同步 |
+| 277 | [Find the Celebrity](https://leetcode.com/problems/find-the-celebrity/) | 🟡 M | Array Linear Scan | [C++](../problems/0277.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 755 | [Pour Water](https://leetcode.com/problems/pour-water/) | 🟡 M | Array Linear Scan | [C++](../problems/0755.md) | O(V × N) | O(1) | ❌ 官方沒有解答 |
 | 1013 | [Partition Array Into Three Parts With Equal Sum](https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/) | 🟢 E | Array Linear Scan, Greedy, Prefix Sum | [C++](../problems/1013.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 1182 | [Shortest Distance to Target Color](https://leetcode.com/problems/shortest-distance-to-target-color/) | 🟡 M | Array Linear Scan | [C++](../problems/1182.md) | O(N + Q) | O(N) |  |
+| 1182 | [Shortest Distance to Target Color](https://leetcode.com/problems/shortest-distance-to-target-color/) | 🟡 M | Array Linear Scan | [C++](../problems/1182.md) | O(N + Q) | O(N) | ⏳ 尚未同步 |
 | 1608 | [Special Array With X Elements Greater Than or Equal X](https://leetcode.com/problems/special-array-with-x-elements-greater-than-or-equal-x/) | 🟢 E | Array Linear Scan | [C++](../problems/1608.md) | O(N + V) | O(V) |  |
-| 1826 | [Faulty Sensor](https://leetcode.com/problems/faulty-sensor/) | 🟢 E | Array Linear Scan | [C++](../problems/1826.md) | O(N) | O(1) |  |
+| 1826 | [Faulty Sensor](https://leetcode.com/problems/faulty-sensor/) | 🟢 E | Array Linear Scan | [C++](../problems/1826.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | 🟢 E | Array Linear Scan | [C++](../problems/1920.md) | O(N) | O(1) |  |
 | 2006 | [Count Number of Pairs With Absolute Difference K](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/) | 🟢 E | Array Linear Scan, Hash Table, Frequency Map | [C++](../problems/2006.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 

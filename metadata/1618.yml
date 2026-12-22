@@ -11,6 +11,7 @@ solutions:
   time: O(L × log F)
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 字型由小到大排序，字型越大每個字元的寬度與高度都不會變小，所以「能否放進螢幕」具有單調性；對字型清單二分搜尋最大的可行字型：先檢查高度不超過 h，再把整段文字所有字元的寬度加總（超過
     w 就可以提早結束），可行就記錄並往大的字型找，否則往小的找，都不行回傳 -1。
   tricks:

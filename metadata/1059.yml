@@ -11,6 +11,7 @@ solutions:
   time: O(N + E)
   space: O(N + E)
   familiarity: 生疏
+  official_solution: pending
   note: 要保證從 source 出發的「所有」路徑都剛好結束在 destination，必須同時滿足：路徑上不能出現環（否則可以無限繞）、所有沒有出邊的節點都必須是
     destination；DFS 時用 0 未訪問、1 訪問中、2 已確認安全三種狀態，走到訪問中的節點就代表有環，走到沒有出邊的節點就檢查它是不是 destination，已確認安全的節點不必重算。
   tricks:

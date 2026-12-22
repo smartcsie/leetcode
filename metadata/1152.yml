@@ -11,6 +11,7 @@ solutions:
   time: O(N × log N + U × V^3)
   space: O(N + P)
   familiarity: 生疏
+  official_solution: pending
   note: 先依時間戳排序，把每個使用者造訪的網站依序放進清單；對每個使用者枚舉所有 i < j < k 的三個網站（三元組模式），先放進集合去重（同一個使用者重複出現的模式只算一次），再把每個模式的使用者數加一；最後取使用者數最多的模式，數量相同時取字典序最小，用
     map 由小到大走訪並只在嚴格更大時更新即可。
   tricks:

@@ -11,6 +11,7 @@ solutions:
   time: O((N + P) × log(N + P))
   space: O(N + P)
   familiarity: 生疏
+  official_solution: pending
   note: 在房子自己挖井等於「連到一個虛擬的水源節點 0，邊權是挖井成本」，這樣所有房子都要供水就變成：把 n+1 個節點全部連通的最小生成樹；把挖井的邊和水管的邊混在一起排序，用
     Kruskal 加入即可。
   tricks:

@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 某個字母出現了 c 次，從這些位置裡任選兩個當頭尾（可以選同一個位置，代表長度為 1 的子字串）都是合法子字串，共 c(c-1)/2 + c = c(c+1)/2
     個；也可以掃描時把「這個字母之前出現過的次數 + 1」加進答案，兩種做法結果相同。
   tricks:

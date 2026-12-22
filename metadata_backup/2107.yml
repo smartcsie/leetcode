@@ -1,0 +1,18 @@
+number: 2107
+title: Number of Unique Flavors After Sharing K Candies
+url: https://leetcode.com/problems/number-of-unique-flavors-after-sharing-k-candies/
+solutions:
+- file: Solution_2107.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Fixed Size Sliding Window
+  topics:
+  - fixed-size-sliding-window
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 要分享出去連續的 k 顆糖果，剩下的就是視窗外的糖果；先統計所有糖果的次數與種類數，視窗往右移時，新進入視窗的糖果從「剩下」的統計中扣掉（次數變成
+    0 時種類數減一），離開視窗的糖果加回去（次數從 0 變 1 時種類數加一），每個視窗位置都取種類數的最大值。
+  tricks:
+  - 固定長度視窗代表分出去的糖果
+  - 維護視窗外的種類數

@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: pending
   note: 兩個節點的距離等於「LCA 到 p 的距離 + LCA 到 q 的距離」；先用標準的 LCA 遞迴找到 LCA，再各自從 LCA 往下找出目標值的深度，p
     與 q 相同時距離為 0。
   tricks:

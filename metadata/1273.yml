@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 先用 parent 陣列建出每個節點的子節點清單，再用後序 DFS 計算每棵子樹的「值總和」與「剩下的節點數」；某棵子樹的總和是 0 就整棵移除（節點數記為
     0），所以父節點累加的是移除之後的結果。
   tricks:

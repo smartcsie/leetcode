@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: pending
   note: 後序回傳「是否為 BST、節點數、最小值、最大值」；左右都是 BST 且 左最大 < 自己 < 右最小 才是 BST；空子樹的 min 設 INT_MAX、max
     設 INT_MIN，比較自然成立，不用特判。
   tricks:

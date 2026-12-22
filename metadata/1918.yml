@@ -11,6 +11,7 @@ solutions:
   time: O(N × log Sum)
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 元素全是正數，所以子陣列和會隨範圍變大而變大，可以用滑動視窗在 O(N) 內算出「和不超過 x 的子陣列有幾個」；對 x 二分搜尋最小的值使得這個個數至少
     k，就是第 k 小的子陣列和（若個數剛好跨過 k，那個 x 一定是某個子陣列真實的和）。
   tricks:

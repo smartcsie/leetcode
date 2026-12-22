@@ -11,6 +11,7 @@ solutions:
   time: O(M × N × (M + N) × log(M × N))
   space: O(M × N)
   familiarity: 生疏
+  official_solution: pending
   note: 和 The Maze 一樣把「停下來的位置」當節點，但這題要求最短距離，所以邊權是這一次滾動走過的格數，改用 Dijkstra（優先佇列）；終點必須是停下來的位置，找不到就回傳
     -1。
   tricks:

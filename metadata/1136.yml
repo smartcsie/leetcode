@@ -11,6 +11,7 @@ solutions:
   time: O(N + E)
   space: O(N + E)
   familiarity: 生疏
+  official_solution: pending
   note: 每學期可以修所有「先修課都已修完」的課，也就是入度為 0 的課程；用 Kahn 演算法一層一層處理，每處理完一層就是過了一個學期，最後若修完的課程數不到
     n 代表有環（修不完），回傳 -1。
   tricks:

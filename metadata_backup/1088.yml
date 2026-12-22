@@ -1,0 +1,22 @@
+number: 1088
+title: Confusing Number II
+url: https://leetcode.com/problems/confusing-number-ii/
+solutions:
+- file: Solution_1088.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Backtracking Constraint
+  topics:
+  - backtracking-constraint
+  time: O(5^D)
+  space: O(D)
+  familiarity: 生疏
+  note: 只有 0、1、6、8、9 旋轉後仍是數字，所以只生成這五個數字組成的數字；每在尾端接上一位數字 d，旋轉後的值就是「d 旋轉後的數字放在最前面」，也就是
+    rot(d) × 10^(目前位數) + 目前旋轉值，這樣不用每次重新反轉整個數字；旋轉後與原值不同就是困惑數，D 是 n 的位數。
+  tricks:
+  - 只用 0
+  - '1'
+  - '6'
+  - '8'
+  - 9 生成數字
+  - 同步維護旋轉後的值

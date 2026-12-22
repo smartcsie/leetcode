@@ -1,0 +1,18 @@
+number: 2297
+title: Jump Game VIII
+url: https://leetcode.com/problems/jump-game-viii/
+solutions:
+- file: Solution_2297.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Dynamic Programming
+  topics:
+  - dynamic-programming
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 從 i 能跳的位置其實只有兩個：右邊第一個不小於 nums[i] 的位置（中間都比較小），以及右邊第一個小於 nums[i] 的位置（中間都不小於它）；用單調堆疊各找一次，再由左往右做最短路
+    DP 即可。
+  tricks:
+  - 單調堆疊找下一個大於等於與下一個更小
+  - 最短路 DP

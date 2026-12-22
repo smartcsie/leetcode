@@ -11,6 +11,7 @@ solutions:
   time: O(M × M × N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 男生和女生各自一邊，grid[i][j] = 1 代表第 i 個男生可以邀請第 j 個女生，每人最多只能接受一次邀請，這就是二分圖最大匹配；用匈牙利演算法，對每個男生嘗試找一個女生，若女生已經被別人邀請，就試著讓原本邀請她的男生改邀請別人（遞迴找增廣路徑）。
   tricks:
   - 二分圖最大匹配（匈牙利演算法）

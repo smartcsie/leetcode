@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 鬼（1）與一般人（0）各自把位置依序存起來，雙指標比較：一般人太靠左（超出鬼的左邊界）就換下一個一般人，太靠右（超出右邊界）就換下一個鬼，剛好在範圍內就配成功；因為位置已經排序，每次都配最左邊能配的一定不會吃虧。
   tricks:
   - 兩串位置雙指標配對

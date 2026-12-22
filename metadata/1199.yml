@@ -11,6 +11,7 @@ solutions:
   time: O(N log N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 把「分裂工人」反過來看，等於把所有積木合併成一棵二元樹，兩棵子樹合併的父節點花費是 split 加上兩者耗時的較大值；為了讓最大值盡量小，每次都合併目前耗時最小的兩個，用最小堆取出最小兩個
     a ≤ b，放回 b + split，最後剩下的一個值就是最短總時間。
   tricks:

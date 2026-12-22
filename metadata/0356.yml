@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 若存在垂直對稱軸，最左與最右的點一定互為鏡像，所以對稱軸的位置是 (minX + maxX) / 2；為了避免小數，用 sum = minX + maxX
     表示，點 (x, y) 的鏡像點就是 (sum - x, y)；把所有點放進集合（自動去除重複的點），逐一檢查每個點的鏡像點是否也在集合中。
   tricks:

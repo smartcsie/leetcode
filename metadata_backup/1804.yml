@@ -1,0 +1,17 @@
+number: 1804
+title: Implement Trie II (Prefix Tree)
+url: https://leetcode.com/problems/implement-trie-ii-prefix-tree/
+solutions:
+- file: Solution_1804.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Trie
+  topics:
+  - trie
+  time: O(L)
+  space: O(總字元數)
+  familiarity: 生疏
+  note: 每個節點多記兩個計數：有幾個單字「經過」這個節點（用來回答前綴數量），以及有幾個單字「在這裡結尾」（用來回答完全相同的數量）；刪除時沿路徑把經過次數減
+    1、結尾次數減 1，不需要真的刪節點。
+  tricks:
+  - 節點記錄經過次數與結尾次數

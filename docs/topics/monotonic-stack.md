@@ -5,15 +5,15 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 85 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | 🔴 H | Monotonic Stack | [C++](../problems/0085.md) | O(M\*N) | O(N) |  |
-| 255 | [Verify Preorder Sequence in Binary Search Tree](https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/) | 🟡 M | Monotonic Stack | [C++](../problems/0255.md) | O(N) | O(N) |  |
+| 255 | [Verify Preorder Sequence in Binary Search Tree](https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/) | 🟡 M | Monotonic Stack | [C++](../problems/0255.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii) | 🟡 M | Array, Stack, Monotonic Stack | [C++](../problems/0503.md) | O(N) | O(N) |  |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures) | 🟡 M | Stack, Monotonic Stack | [C++](../problems/0739.md) | O(N) | O(N) |  |
 | 1019 | [Next Greater Node In Linked List](https://leetcode.com/problems/next-greater-node-in-linked-list/) | 🟡 M | Linked List, Monotonic Stack | [C++](../problems/1019.md) | O(N) | O(N) |  |
-| 1063 | [Number of Valid Subarrays](https://leetcode.com/problems/number-of-valid-subarrays/) | 🟡 M | Monotonic Stack | [C++](../problems/1063.md) | O(N) | O(N) |  |
+| 1063 | [Number of Valid Subarrays](https://leetcode.com/problems/number-of-valid-subarrays/) | 🟡 M | Monotonic Stack | [C++](../problems/1063.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 1475 | [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop) | 🟢 E | Array, Stack, Monotonic Stack | [C++](../problems/1475.md) | O(N) | O(N) |  |
-| 1762 | [Buildings With an Ocean View](https://leetcode.com/problems/buildings-with-an-ocean-view/) | 🟡 M | Monotonic Stack | [C++](../problems/1762.md) | O(N) | O(1) |  |
-| 1950 | [Maximum of Minimum Values in All Subarrays](https://leetcode.com/problems/maximum-of-minimum-values-in-all-subarrays/) | 🔴 H | Monotonic Stack | [C++](../problems/1950.md) | O(N) | O(N) |  |
-| 2282 | [Number of People That Can Be Seen in a Grid](https://leetcode.com/problems/number-of-people-that-can-be-seen-in-a-grid/) | 🟡 M | Monotonic Stack | [C++](../problems/2282.md) | O(M × N) | O(M + N) |  |
+| 1762 | [Buildings With an Ocean View](https://leetcode.com/problems/buildings-with-an-ocean-view/) | 🟡 M | Monotonic Stack | [C++](../problems/1762.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 1950 | [Maximum of Minimum Values in All Subarrays](https://leetcode.com/problems/maximum-of-minimum-values-in-all-subarrays/) | 🔴 H | Monotonic Stack | [C++](../problems/1950.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 2282 | [Number of People That Can Be Seen in a Grid](https://leetcode.com/problems/number-of-people-that-can-be-seen-in-a-grid/) | 🟡 M | Monotonic Stack | [C++](../problems/2282.md) | O(M × N) | O(M + N) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（3）
 

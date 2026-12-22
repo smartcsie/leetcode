@@ -1,0 +1,17 @@
+number: 536
+title: Construct Binary Tree from String
+url: https://leetcode.com/problems/construct-binary-tree-from-string/
+solutions:
+- file: Solution_0536.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Traversal
+  topics:
+  - tree-traversal
+  time: O(N)
+  space: O(H)
+  familiarity: 生疏
+  note: 格式是「整數 加上 最多兩組括號」，第一組括號是左子樹、第二組是右子樹；遞迴時先讀（可能為負的）整數建立節點，如果下一個字元是左括號就解析左子樹並跳過右括號，再看是否還有第二組括號；只有一組括號時一定是左子樹。
+  tricks:
+  - 遞迴下降解析
+  - 共用一個索引

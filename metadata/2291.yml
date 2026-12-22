@@ -11,6 +11,7 @@ solutions:
   time: O(N × budget)
   space: O(budget)
   familiarity: 生疏
+  official_solution: no-solution
   note: 每支股票最多買一次，成本是 present[i]、價值是 future[i] - present[i]；利潤不是正的就不用考慮，其餘做標準 0/1
     背包，dp[b] 表示花費不超過 b 的最大利潤。
   tricks:

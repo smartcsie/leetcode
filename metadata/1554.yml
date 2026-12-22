@@ -11,6 +11,7 @@ solutions:
   time: O(N × L)
   space: O(N × L)
   familiarity: 生疏
+  official_solution: no-solution
   note: 兩個長度相同的不同字串只差一個字元，等價於「把某個相同位置換成萬用字元 '
   tricks:
   - 每個位置換成萬用字元後放進集合偵測重複

@@ -11,6 +11,7 @@ solutions:
   time: O(1)
   space: O(W)
   familiarity: 生疏
+  official_solution: pending
   note: 時間戳是遞增的，所以用佇列依序保存每次點擊的時間，查詢時把早於 timestamp − 299（也就是不在最近 300 秒內）的點擊從前端彈出，佇列剩下的數量就是答案。
   tricks:
   - 佇列保存時間戳

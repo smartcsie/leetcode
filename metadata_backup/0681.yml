@@ -1,0 +1,18 @@
+number: 681
+title: Next Closest Time
+url: https://leetcode.com/problems/next-closest-time/
+solutions:
+- file: Solution_0681.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - String
+  topics:
+  - string
+  time: O(1)
+  space: O(1)
+  familiarity: 生疏
+  note: 一天只有 1440 分鐘，從目前時間開始每次加一分鐘（跨過午夜會繞回 00:00），檢查新時間的四個數字是否都屬於原本時間出現過的數字集合，第一個符合的就是答案；全部數字都相同時（例如
+    11:11）繞了一整天會回到自己，所以最後直接回傳原時間。
+  tricks:
+  - 往後逐分鐘嘗試
+  - 檢查數字是否都來自原本的四個數字

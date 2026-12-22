@@ -1,0 +1,17 @@
+number: 428
+title: Serialize and Deserialize N-ary Tree
+url: https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/
+solutions:
+- file: Solution_0428.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Tree Traversal
+  topics:
+  - tree-traversal
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: N 元樹沒有左右之分，所以每個節點寫成「值 子節點個數」兩個數字、用空格隔開，前序輸出；反序列化時依序讀值與個數，再遞迴讀出那麼多個子樹，剛好還原原本的結構。
+  tricks:
+  - 前序走訪
+  - 每個節點記錄子節點個數

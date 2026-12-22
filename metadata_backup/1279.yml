@@ -1,0 +1,17 @@
+number: 1279
+title: Traffic Light Controlled Intersection
+url: https://leetcode.com/problems/traffic-light-controlled-intersection/
+solutions:
+- file: Solution_1279.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Design
+  topics:
+  - design
+  time: O(1)
+  space: O(1)
+  familiarity: 生疏
+  note: 用一個互斥鎖保護目前綠燈所在的道路編號（一開始是道路 1），車輛抵達時先加鎖，如果自己的道路不是綠燈就先呼叫 turnGreen 並更新狀態，再呼叫
+    crossCar 通過，整個過程都在鎖內，因此不會出現兩條路同時通行，也不會在已經是綠燈時重複切換。
+  tricks:
+  - 互斥鎖保護「目前綠燈在哪條路」的狀態

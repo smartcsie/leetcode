@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: pending
   note: 中序走訪剛好依序拜訪由小到大的節點，用 prev 記住上一個拜訪的節點，把 prev->right 指向目前節點、目前節點的 left 指向 prev；走完之後再把最小的節點和最大的節點互相連起來形成環狀，left
     當 prev、right 當 next。
   tricks:

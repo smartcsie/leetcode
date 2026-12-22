@@ -1,0 +1,16 @@
+number: 311
+title: Sparse Matrix Multiplication
+url: https://leetcode.com/problems/sparse-matrix-multiplication/
+solutions:
+- file: Solution_0311.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - 2d Array
+  topics:
+  - 2d-array
+  time: O(M × K × N)
+  space: O(1)
+  familiarity: 生疏
+  note: 改成 i-k-j 的順序，遇到 mat1[i][k] 是 0 就整行跳過，稀疏矩陣時會省下大量乘法；最壞情況仍是 O(M × K × N)，空間只有輸出矩陣。
+  tricks:
+  - 跳過零元素

@@ -1,0 +1,17 @@
+number: 2263
+title: Make Array Non-decreasing or Non-increasing
+url: https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/
+solutions:
+- file: Solution_2263.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Dynamic Programming
+  topics:
+  - dynamic-programming
+  time: O(N log N)
+  space: O(N)
+  familiarity: 生疏
+  note: 變成非遞減的最少加減 1 次數，可用最大堆貪心：每個數先放進堆，若堆頂比目前數大就必須把堆頂降到目前數，成本是差值，並把堆頂換成目前數；非遞增只要把陣列反過來做同一件事，最後取兩者較小的。
+  tricks:
+  - 斜率優化（最大堆）
+  - 正反各做一次

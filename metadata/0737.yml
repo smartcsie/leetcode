@@ -11,6 +11,7 @@ solutions:
   time: O(P + L)
   space: O(P)
   familiarity: 生疏
+  official_solution: pending
   note: 這題的相似關係可以傳遞（a 和 b 相似、b 和 c 相似，則 a 和 c 也相似），所以把每組相似單字用並查集合併成同一個群組；兩個句子長度相同，且每個位置的兩個單字要嘛相等、要嘛屬於同一個群組，就是相似句子；P
     是相似對數量、L 是句子長度。
   tricks:

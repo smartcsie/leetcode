@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 跟 159 同一個模板，只是把上限 2 換成 k；k 為 0 時視窗會一直收縮到空，答案自然是 0，不需要特判。
   tricks:
   - 計數陣列

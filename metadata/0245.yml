@@ -11,6 +11,7 @@ solutions:
   time: O(N × L)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 一次掃描記錄兩個單字最近出現的位置；word1 與 word2 相同時，改成計算「相鄰兩次出現」的距離，所以要先更新距離、再更新位置；L 是單字比對的長度。
   tricks:
   - 記錄最近出現位置

@@ -11,6 +11,7 @@ solutions:
   time: O(N + 26 log 26)
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 9 個按鍵、每個鍵最多放 3 個字母，所以前 9 個位置各要按 1 下、接著 9 個要按 2 下、最後 8 個要按 3 下；把字母依出現次數由大到小排好，出現越多的配越少的按鍵次數，總按鍵數就最小。
   tricks:
   - 頻率高的字母放在按一下就能打出的位置

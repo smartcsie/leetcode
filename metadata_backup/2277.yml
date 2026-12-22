@@ -1,0 +1,17 @@
+number: 2277
+title: Closest Node to Path in Tree
+url: https://leetcode.com/problems/closest-node-to-path-in-tree/
+solutions:
+- file: Solution_2277.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Tree Dfs Path
+  topics:
+  - tree-dfs-path
+  time: O(Q × N)
+  space: O(N)
+  familiarity: 生疏
+  note: 樹上 start、end、node 三個點，路徑 start 到 end 上離 node 最近的點，正好是這三個點兩兩 LCA（以 0 為根）中深度最大的那一個；先
+    BFS 算出每個節點的父節點與深度，每次詢問往上爬算三個 LCA 再挑最深的，N 最多 1000 所以直接往上爬就夠快。
+  tricks:
+  - 三個節點的「中心點」是三組 LCA 中最深的那個

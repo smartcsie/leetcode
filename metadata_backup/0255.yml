@@ -1,0 +1,18 @@
+number: 255
+title: Verify Preorder Sequence in Binary Search Tree
+url: https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/
+solutions:
+- file: Solution_0255.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Monotonic Stack
+  topics:
+  - monotonic-stack
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 前序走訪時，每往右子樹走一次，就代表之前的某個祖先成為「左邊界」，之後所有節點都必須比它大；用堆疊保存目前還在「往左走」的祖先，遇到比堆疊頂端大的數字，就一路彈出所有比它小的節點，最後一個被彈出的值成為新的下界
+    lower，往後只要出現小於 lower 的數字就不合法。
+  tricks:
+  - 單調遞減堆疊
+  - 記錄目前的下界

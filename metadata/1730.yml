@@ -11,6 +11,7 @@ solutions:
   time: O(M × N)
   space: O(M × N)
   familiarity: 生疏
+  official_solution: pending
   note: 格子 '
   tricks:
   - 從起點 BFS 到任意食物

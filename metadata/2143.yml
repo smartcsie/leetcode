@@ -11,6 +11,7 @@ solutions:
   time: O(N × S)
   space: O(S)
   familiarity: 生疏
+  official_solution: no-solution
   note: 區間內每個位置從 nums1 取 +a、從 nums2 取 -b，總和為 0 就是平衡；dp[d] 是「以目前位置結尾、差值為 d」的選法數（起點可以是任何位置），每個位置更新後把
     dp[0] 累加進答案；S 是所有位置兩者較大值的總和，也是差值的範圍。
   tricks:

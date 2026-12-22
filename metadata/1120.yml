@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: pending
   note: 後序回傳子樹的「總和」與「節點數」，在每個節點更新最大平均值；總和用 long long，除法時才轉 double。
   tricks:
   - 後序遍歷

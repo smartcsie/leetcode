@@ -11,6 +11,7 @@ solutions:
   time: O(1)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 用雜湊表記錄每個玩家目前的分數，addScore 累加、reset 直接刪除；查詢 top K 時，掃過所有分數並用大小為 K 的最小堆保留最大的
     K 個，最後把堆內分數加總。
   tricks:

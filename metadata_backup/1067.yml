@@ -1,0 +1,19 @@
+number: 1067
+title: Digit Count in Range
+url: https://leetcode.com/problems/digit-count-in-range/
+solutions:
+- file: Solution_1067.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Math Digit Decomposition
+  topics:
+  - math-digit-decomposition
+  time: O(log N)
+  space: O(1)
+  familiarity: 生疏
+  note: 答案 = count(high) − count(low − 1)，其中 count(n) 是數字 d 在 1 到 n 所有數字中出現的總次數；對每個位數
+    p（個位、十位……），把 n 拆成 高位部分 high、目前位 cur、低位部分 low：該位出現 d 的次數是 high × p 加上一個依 cur 與
+    d 大小而定的修正（cur > d 多 p 個、cur = d 多 low + 1 個）；d = 0 時要避開前導零，所以高位部分要從 1 開始算，少一輪。
+  tricks:
+  - 逐位計算某個數字在 1 到 n 中出現的次數
+  - 用前綴相減

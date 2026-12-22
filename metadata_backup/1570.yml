@@ -1,0 +1,18 @@
+number: 1570
+title: Dot Product of Two Sparse Vectors
+url: https://leetcode.com/problems/dot-product-of-two-sparse-vectors/
+solutions:
+- file: Solution_1570.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Hash Table Counting
+  topics:
+  - hash-table-counting
+  time: O(A + B)
+  space: O(A)
+  familiarity: 生疏
+  note: 稀疏向量大部分是 0，所以只存非零的 (索引, 值) 配對（索引天然遞增）；計算內積時用雙指針走過兩邊的非零清單，索引相同才相乘累加，索引較小的那一邊往前移，時間只與非零項數量有關。
+  tricks:
+  - 只儲存非零項的 (索引
+  - 值)
+  - 雙指針相乘

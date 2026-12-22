@@ -1,0 +1,18 @@
+number: 1983
+title: Widest Pair of Indices With Equal Range Sum
+url: https://leetcode.com/problems/widest-pair-of-indices-with-equal-range-sum/
+solutions:
+- file: Solution_1983.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Hash Table Counting
+  topics:
+  - hash-table-counting
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 區間 [i, j] 內兩個陣列總和相等，等價於兩陣列「逐項相減」後這段區間的和為 0；令 diff 為逐項相減的前綴和，只要兩個位置的前綴和相同，它們之間的區間總和就是
+    0，用雜湊表記錄每個前綴和第一次出現的位置，之後遇到相同值就計算距離（答案定義為 j - i + 1）並取最大。
+  tricks:
+  - 兩陣列的差的前綴和
+  - 相同前綴值之間的區間總和為 0

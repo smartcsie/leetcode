@@ -11,6 +11,7 @@ solutions:
   time: O(N log N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 新插入的值在 BST 裡一定會接在「已存在的值中，比它小的最大值（前驅）」或「比它大的最小值（後繼）」之下，而且是這兩者中比較深的那一個的子節點；所以用有序的
     map 找前驅與後繼，深度就是兩者較大者加 1，不需要真的建樹（輸入排序時樹會退化成 N 層，遞迴建樹會爆）。
   tricks:

@@ -1,0 +1,17 @@
+number: 296
+title: Best Meeting Point
+url: https://leetcode.com/problems/best-meeting-point/
+solutions:
+- file: Solution_0296.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Math
+  topics:
+  - math
+  time: O(M × N)
+  space: O(M × N)
+  familiarity: 生疏
+  note: 曼哈頓距離 = 列的距離 + 行的距離，兩個方向互相獨立，所以可以分開求最佳會合點；一維情況下，使所有點到某個位置的距離總和最小的位置就是中位數；因此把所有人的列座標、行座標分別收集起來（掃描時列座標天然排序，行座標用逐欄掃描收集），取各自的中位數，再加總每個人到中位數的距離。
+  tricks:
+  - 曼哈頓距離可拆成行與列各自獨立
+  - 取中位數

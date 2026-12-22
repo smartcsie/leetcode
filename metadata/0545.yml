@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: pending
   note: 分成 root、左邊界（不含葉子，有左走左，沒有左才走右）、所有葉子（由左到右）、右邊界（不含葉子，反向加入）四段拼接；root 本身是葉子時只輸出一次。
   tricks:
   - 左邊界

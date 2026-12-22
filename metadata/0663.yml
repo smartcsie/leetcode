@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 切掉一條邊會分出一棵子樹，要找某個「非 root」的子樹和剛好是總和的一半；後序最後一個加入的是 root，必須排除（否則總和為 0 的樹會誤判成
     true）；總和用 long long。
   tricks:

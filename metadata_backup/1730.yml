@@ -1,0 +1,16 @@
+number: 1730
+title: Shortest Path to Get Food
+url: https://leetcode.com/problems/shortest-path-to-get-food/
+solutions:
+- file: Solution_1730.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Bfs
+  topics:
+  - graph-bfs
+  time: O(M × N)
+  space: O(M × N)
+  familiarity: 生疏
+  note: 格子 '
+  tricks:
+  - 從起點 BFS 到任意食物

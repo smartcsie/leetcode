@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 護甲最多只能抵銷 armor 點傷害（而且不能超過那一關的傷害），所以用在傷害最大的那一關最划算，能省下 min(armor, 最大傷害)；全程血量必須維持大於
     0，因此需要的血量是 總傷害 - 省下的傷害 + 1。
   tricks:

@@ -11,6 +11,7 @@ solutions:
   time: O(N × log N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 條件 nums1[i] + nums1[j] > nums2[i] + nums2[j] 移項後變成 (nums1[i] - nums2[i]) +
     (nums1[j] - nums2[j]) > 0，令 d[i] = nums1[i] - nums2[i]，問題就變成「陣列中有多少對 i < j 滿足
     d[i] + d[j] > 0」；因為只數對數、與順序無關，所以排序後用雙指針：若 d[l] + d[r] > 0，則 l 到 r-1 之間的每個數與 r

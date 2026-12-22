@@ -11,6 +11,7 @@ solutions:
   time: O(V × N)
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 每一滴水先往左找：只要旁邊不比目前高就能繼續流，記錄「最低且最靠近 k」的位置（嚴格更低才更新，所以同高度保留較近的）；左邊沒有比 k 更低的才往右找，兩邊都沒有就停在
     k。
   tricks:

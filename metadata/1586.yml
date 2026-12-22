@@ -11,6 +11,7 @@ solutions:
   time: O(1)
   space: O(H + 已走訪個數)
   familiarity: 生疏
+  official_solution: pending
   note: 用堆疊做延遲的中序走訪，往前走（next）時才真的展開下一個節點並把值存進陣列，往回走（prev）就直接用陣列索引移動，不需要再碰樹；索引 idx
     指向目前「最後被回傳的值」，起始是 -1。
   tricks:

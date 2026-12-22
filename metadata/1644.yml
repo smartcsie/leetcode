@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: pending
   note: 跟 236 不同，p 或 q 可能不在樹裡；所以不能遇到 p/q 就提早返回，要先把左右子樹走完才計數，最後確認一共找到 2 個才回傳答案，否則回傳
     nullptr。
   tricks:

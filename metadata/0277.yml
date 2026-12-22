@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 先用一輪淘汰出唯一的候選人：cand 認識 i，cand 就不可能是名人，換成 i；再用一輪驗證候選人不認識任何人、而且所有人都認識他；呼叫 knows
     最多 3N 次。
   tricks:

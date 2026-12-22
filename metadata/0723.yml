@@ -11,6 +11,7 @@ solutions:
   time: O((M × N)^2)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 每一輪先把橫向、直向連續三個以上的糖果標成負數（用 abs 判斷，避免標記互相干擾），再依欄由下往上把正數擠到底部、剩下補 0；直到某一輪沒有任何標記為止，原地完成不需要額外矩陣。
   tricks:
   - 負數標記

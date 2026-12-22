@@ -11,6 +11,7 @@ solutions:
   time: O(1)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 用佇列保存目前可用的號碼，再用陣列標記每個號碼是否可用，get 從佇列取出一個並標記為已用，release 只在號碼原本已被使用時才放回佇列，避免重複釋放造成同一號碼出現兩次。
   tricks:
   - 佇列保存可用號碼 + 布林陣列標記是否可用

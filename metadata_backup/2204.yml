@@ -1,0 +1,18 @@
+number: 2204
+title: Distance to a Cycle in Undirected Graph
+url: https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/
+solutions:
+- file: Solution_2204.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Graph Bfs
+  topics:
+  - graph-bfs
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 圖是連通且只有一個環；反覆移除度數為 1 的葉子節點（像拓撲排序），最後剩下沒被移除的節點就是環上的節點；再把環上所有節點當作起點（距離 0）做多源
+    BFS，每個節點第一次被碰到的層數就是到環的最短距離。
+  tricks:
+  - 拓撲式剝葉找出環
+  - 再從環做多源 BFS

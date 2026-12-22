@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 回文由前半部（以及奇數長度時正中間的字元）完全決定，後半部是前半部的鏡像；要用相同的數字組成下一個更大的回文，就是對前半部做「下一個字典序排列」（next_permutation），中間字元不變，再把新的前半部反轉接到後面；若前半部已經是最大排列，沒有下一個，就回傳空字串。
   tricks:
   - 只對前半部做下一個排列

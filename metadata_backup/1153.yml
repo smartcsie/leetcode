@@ -1,0 +1,18 @@
+number: 1153
+title: String Transforms Into Another String
+url: https://leetcode.com/problems/string-transforms-into-another-string/
+solutions:
+- file: Solution_1153.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Hash Table Counting
+  topics:
+  - hash-table-counting
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 每次操作會把 str1 中某個字母的所有出現位置同時換成另一個字母，所以 str1 的每個字母必須對應到唯一的目標字母（映射不能衝突）；如果映射中有環（例如
+    a→b、b→a），需要一個「沒被用到的字母」當暫存才能完成，因此當 str2 已經用滿 26 個字母時沒有空閒字母，只有 str1 與 str2 完全相同才能成功；其餘情況只要映射一致就可以。
+  tricks:
+  - 字母映射必須一致
+  - 且需要一個空閒字母做中繼

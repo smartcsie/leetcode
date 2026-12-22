@@ -11,6 +11,7 @@ solutions:
   time: O(N^2)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: dp[i] 是按 i 次鍵後螢幕上最多的 A；要嘛直接再按一個 A，要嘛先用 j 次得到 dp[j]，接著 Ctrl-A、Ctrl-C 用掉 2 次，剩下
     i-j-2 次全部貼上，總共變成 dp[j] × (i-j-1)。
   tricks:

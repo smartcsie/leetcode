@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 殺掉一個行程時，它所有後代行程也會一起被殺，所以先用 ppid 建立「父行程 -> 子行程清單」，再從要殺的行程做 BFS（或 DFS）走遍整棵子樹，走過的就是答案（順序不限）。
   tricks:
   - 建父到子的鄰接表

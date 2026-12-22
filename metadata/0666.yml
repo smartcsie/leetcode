@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 每個三位數是「深度、位置、值」，深度 d 位置 p 的左右子節點編號固定是 (d+1, 2p-1) 與 (d+1, 2p)；把「深度位置」兩位數當鍵存值，DFS
     時累加路徑和，走到葉子（沒有任何子節點）就把路徑和加進答案。
   tricks:

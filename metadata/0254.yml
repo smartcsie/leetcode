@@ -11,6 +11,7 @@ solutions:
   time: O(N^(1/2) 至指數級)
   space: O(log N)
   familiarity: 生疏
+  official_solution: pending
   note: 每次從 start 開始挑一個因數 i（i × i ≤ n）當目前組合的下一個因數，剩下的 n / i 本身又可以當作最後一個因數收進答案，或繼續往下拆；因數保持非遞減就不會出現重複的組合，n
     本身不能單獨當答案。
   tricks:

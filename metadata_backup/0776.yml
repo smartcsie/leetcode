@@ -1,0 +1,18 @@
+number: 776
+title: Split BST
+url: https://leetcode.com/problems/split-bst/
+solutions:
+- file: Solution_0776.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Binary Search Tree
+  topics:
+  - binary-search-tree
+  time: O(H)
+  space: O(H)
+  familiarity: 生疏
+  note: 目前節點 <= target 時，它和左子樹整個都留在較小的那棵，只需要繼續切右子樹，把切出的較小部分接回 root->right；大於 target
+    時對稱處理；每層只往一邊遞迴，所以是 O(H)。
+  tricks:
+  - 遞迴切割
+  - 回傳兩棵樹的根

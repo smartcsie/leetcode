@@ -6,11 +6,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 M | Array, Simulation | [C++](../problems/0054.md) | O(M\*N) | O(1) |  |
 | 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | 🟡 M | Array, Simulation | [C++](../problems/0059.md) | O(N²) | O(1) |  |
-| 1243 | [Array Transformation](https://leetcode.com/problems/array-transformation/) | 🟢 E | Array | [C++](../problems/1243.md) | O(N × V) | O(N) |  |
+| 1243 | [Array Transformation](https://leetcode.com/problems/array-transformation/) | 🟢 E | Array | [C++](../problems/1243.md) | O(N × V) | O(N) | ❌ 官方沒有解答 |
 | 1534 | [Count Good Triplets](https://leetcode.com/problems/count-good-triplets/) | 🟢 E | Array, Brute Force | [C++](../problems/1534.md) | O(N³) | O(1) |  |
-| 1714 | [Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/) | 🔴 H | Array | [C++](../problems/1714.md) | O((N + Q) × √N) | O(N + Q) |  |
+| 1714 | [Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/) | 🔴 H | Array | [C++](../problems/1714.md) | O((N + Q) × √N) | O(N + Q) | ❌ 官方沒有解答 |
 | 1995 | [Count Special Quadruplets](https://leetcode.com/problems/count-special-quadruplets/) | 🟢 E | Array, Brute Force | [C++](../problems/1995.md) | O(N⁴) | O(1) | ❌ 官方沒有解答 |
-| 2113 | [Elements in Array After Removing and Replacing Elements](https://leetcode.com/problems/elements-in-array-after-removing-and-replacing-elements/) | 🟡 M | Array | [C++](../problems/2113.md) | O(Q) | O(1) |  |
+| 2113 | [Elements in Array After Removing and Replacing Elements](https://leetcode.com/problems/elements-in-array-after-removing-and-replacing-elements/) | 🟡 M | Array | [C++](../problems/2113.md) | O(Q) | O(1) | ❌ 官方沒有解答 |
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | 🟢 E | Array, Two Pointers, Sorting | [C++](../problems/2824.md) | O(N²) | O(1) | ❌ 官方沒有解答 |
 | 3069 | [Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | 🟢 E | Array, Simulation | [C++](../problems/3069.md) | O(N) | O(N) |  |
 | 3162 | [Find the Number of Good Pairs I](https://leetcode.com/problems/find-the-number-of-good-pairs-i/) | 🟢 E | Array, Brute Force | [C++](../problems/3162.md) | O(N\*M) | O(1) | ❌ 官方沒有解答 |

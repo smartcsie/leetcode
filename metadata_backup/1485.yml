@@ -1,0 +1,18 @@
+number: 1485
+title: Clone Binary Tree With Random Pointer
+url: https://leetcode.com/problems/clone-binary-tree-with-random-pointer/
+solutions:
+- file: Solution_1485.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Dfs Global
+  topics:
+  - tree-dfs-global
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: random 指標可以指到樹中的任何節點，包括還沒被複製的，所以先走一遍為每個原節點建立複本並記在雜湊表，再走第二遍用雜湊表把 left、right、random
+    全部接起來。
+  tricks:
+  - 雜湊表對應原節點與複本
+  - 兩遍處理

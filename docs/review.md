@@ -24,22 +24,22 @@
 | 🔴 生疏 | 208 | [Implement Trie](https://leetcode.com/problems/implement-trie/) | 🟡 M | Design | [C++](problems/0208.md) | O(L) | O(N \* L) |  |
 | 🔴 生疏 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues) | 🟢 E | Design, Queue | [C++](problems/0225.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) | 🟢 E | Design | [C++](problems/0232.md) | O(1) | O(N) |  |
-| 🔴 生疏 | 251 | [Flatten 2D Vector](https://leetcode.com/problems/flatten-2d-vector/) | 🟡 M | Design | [C++](problems/0251.md) | O(1) | O(1) |  |
-| 🔴 生疏 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | 🟡 M | Design | [C++](problems/0271.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 251 | [Flatten 2D Vector](https://leetcode.com/problems/flatten-2d-vector/) | 🟡 M | Design | [C++](problems/0251.md) | O(1) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | 🟡 M | Design | [C++](problems/0271.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable) | 🟢 E | Design | [C++](problems/0303.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 308 | [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/) | 🔴 H | Design | [C++](problems/0308.md) | O(log M × log N) | O(M × N) |  |
-| 🔴 生疏 | 348 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/) | 🟡 M | Design | [C++](problems/0348.md) | O(1) | O(N) |  |
-| 🔴 生疏 | 353 | [Design Snake Game](https://leetcode.com/problems/design-snake-game/) | 🟡 M | Design | [C++](problems/0353.md) | O(1) | O(N) |  |
-| 🔴 生疏 | 379 | [Design Phone Directory](https://leetcode.com/problems/design-phone-directory/) | 🟡 M | Design | [C++](problems/0379.md) | O(1) | O(N) |  |
-| 🔴 生疏 | 631 | [Design Excel Sum Formula](https://leetcode.com/problems/design-excel-sum-formula/) | 🔴 H | Design | [C++](problems/0631.md) | O(格子數 × 公式項數) | O(格子數 × 公式項數) |  |
+| 🔴 生疏 | 308 | [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/) | 🔴 H | Design | [C++](problems/0308.md) | O(log M × log N) | O(M × N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 348 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/) | 🟡 M | Design | [C++](problems/0348.md) | O(1) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 353 | [Design Snake Game](https://leetcode.com/problems/design-snake-game/) | 🟡 M | Design | [C++](problems/0353.md) | O(1) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 379 | [Design Phone Directory](https://leetcode.com/problems/design-phone-directory/) | 🟡 M | Design | [C++](problems/0379.md) | O(1) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 631 | [Design Excel Sum Formula](https://leetcode.com/problems/design-excel-sum-formula/) | 🔴 H | Design | [C++](problems/0631.md) | O(格子數 × 公式項數) | O(格子數 × 公式項數) | ⏳ 尚未同步 |
 | 🔴 生疏 | 705 | [Design HashSet](https://leetcode.com/problems/design-hashset) | 🟢 E | Design, Hash Table | [C++](problems/0705.md) | O(1) | O(N) |  |
 | 🔴 生疏 | 706 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 E | Design, Hash Table | [C++](problems/0706.md) | O(N/K) | O(M+K) |  |
-| 🔴 生疏 | 716 | [Max Stack](https://leetcode.com/problems/max-stack/) | 🔴 H | Design | [C++](problems/0716.md) | O(1) | O(N) |  |
-| 🔴 生疏 | 1188 | [Design Bounded Blocking Queue](https://leetcode.com/problems/design-bounded-blocking-queue/) | 🟡 M | Design | [C++](problems/1188.md) | O(1) | O(capacity) |  |
-| 🔴 生疏 | 1279 | [Traffic Light Controlled Intersection](https://leetcode.com/problems/traffic-light-controlled-intersection/) | 🟢 E | Design | [C++](problems/1279.md) | O(1) | O(1) |  |
-| 🔴 生疏 | 1500 | [Design a File Sharing System](https://leetcode.com/problems/design-a-file-sharing-system/) | 🟡 M | Design | [C++](problems/1500.md) | O(C log N) | O(N × C) |  |
-| 🔴 生疏 | 1756 | [Design Most Recently Used Queue](https://leetcode.com/problems/design-most-recently-used-queue/) | 🟡 M | Design | [C++](problems/1756.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 2254 | [Design Video Sharing Platform](https://leetcode.com/problems/design-video-sharing-platform/) | 🔴 H | Design | [C++](problems/2254.md) | O(L + log N) | O(總影片長度) |  |
+| 🔴 生疏 | 716 | [Max Stack](https://leetcode.com/problems/max-stack/) | 🔴 H | Design | [C++](problems/0716.md) | O(1) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1188 | [Design Bounded Blocking Queue](https://leetcode.com/problems/design-bounded-blocking-queue/) | 🟡 M | Design | [C++](problems/1188.md) | O(1) | O(capacity) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1279 | [Traffic Light Controlled Intersection](https://leetcode.com/problems/traffic-light-controlled-intersection/) | 🟢 E | Design | [C++](problems/1279.md) | O(1) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1500 | [Design a File Sharing System](https://leetcode.com/problems/design-a-file-sharing-system/) | 🟡 M | Design | [C++](problems/1500.md) | O(C log N) | O(N × C) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1756 | [Design Most Recently Used Queue](https://leetcode.com/problems/design-most-recently-used-queue/) | 🟡 M | Design | [C++](problems/1756.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 2254 | [Design Video Sharing Platform](https://leetcode.com/problems/design-video-sharing-platform/) | 🔴 H | Design | [C++](problems/2254.md) | O(L + log N) | O(總影片長度) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2667 | [Create Hello World Function](https://leetcode.com/problems/create-hello-world-function/) | 🟢 E | Greedy, Closure, Function Design | [C++](problems/2667.md) | O(1) | O(1) |  |
 
 <a id="review-math"></a>
@@ -63,12 +63,12 @@
 | 🔴 生疏 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 M | Math Combination | [C++](problems/0062.md) | O(min(M,N)) | O(1) |  |
 | 🔴 生疏 | 119 | [Pascal's Triangle II](https://leetcode.com/problems/pascal-triangle-ii/) | 🟢 E | Math Combination | [C++](problems/0119.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 202 | [Happy Number](https://leetcode.com/problems/happy-number) | 🟢 E | Math | [C++](problems/0202.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
-| 🔴 生疏 | 296 | [Best Meeting Point](https://leetcode.com/problems/best-meeting-point/) | 🔴 H | Math | [C++](problems/0296.md) | O(M × N) | O(M × N) |  |
+| 🔴 生疏 | 296 | [Best Meeting Point](https://leetcode.com/problems/best-meeting-point/) | 🔴 H | Math | [C++](problems/0296.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 396 | [Rotate Function](https://leetcode.com/problems/rotate-function/) | 🟡 M | Math, Array | [C++](problems/0396.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | 🟢 E | Math Formula | [C++](problems/0441.md) | O(logN) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 469 | [Convex Polygon](https://leetcode.com/problems/convex-polygon/) | 🟡 M | Math Geometry | [C++](problems/0469.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 573 | [Squirrel Simulation](https://leetcode.com/problems/squirrel-simulation/) | 🟡 M | Math | [C++](problems/0573.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 660 | [Remove 9](https://leetcode.com/problems/remove-9/) | 🔴 H | Math | [C++](problems/0660.md) | O(log N) | O(1) |  |
+| 🔴 生疏 | 573 | [Squirrel Simulation](https://leetcode.com/problems/squirrel-simulation/) | 🟡 M | Math | [C++](problems/0573.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 660 | [Remove 9](https://leetcode.com/problems/remove-9/) | 🔴 H | Math | [C++](problems/0660.md) | O(log N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 810 | [Chalkboard XOR Game](https://leetcode.com/problems/chalkboard-xor-game/) | 🔴 H | Math Game Theory | [C++](problems/0810.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E | Math Formula | [C++](problems/0812.md) | O(N³) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 866 | [Prime Palindrome](https://leetcode.com/problems/prime-palindrome/) | 🟡 M | Math Prime | [C++](problems/0866.md) | O(sqrt(10^9)) | O(1) | 🌟 優於官方解答 |
@@ -76,19 +76,19 @@
 | 🔴 生疏 | 949 | [Largest Time for Given Digits](https://leetcode.com/problems/largest-time-for-given-digits/) | 🟡 M | Math Permutation | [C++](problems/0949.md) | O(1) | O(1) |  |
 | 🔴 生疏 | 970 | [Powerful Integers](https://leetcode.com/problems/powerful-integers/) | 🟡 M | Math, Hash Table | [C++](problems/0970.md) | O(MN) | O(S) |  |
 | 🔴 生疏 | 1056 | [Confusing Number](https://leetcode.com/problems/confusing-number/) | 🟢 E | Math Digit Decomposition | [C++](problems/1056.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
-| 🔴 生疏 | 1067 | [Digit Count in Range](https://leetcode.com/problems/digit-count-in-range/) | 🔴 H | Math Digit Decomposition | [C++](problems/1067.md) | O(log N) | O(1) |  |
+| 🔴 生疏 | 1067 | [Digit Count in Range](https://leetcode.com/problems/digit-count-in-range/) | 🔴 H | Math Digit Decomposition | [C++](problems/1067.md) | O(log N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1271 | [Hexspeak](https://leetcode.com/problems/hexspeak/) | 🟢 E | Math Digit Decomposition | [C++](problems/1271.md) | O(log num) | O(log num) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 1375 | [Number of Times Binary String Is Prefix-Aligned](https://leetcode.com/problems/number-of-times-binary-string-is-prefix-aligned/) | 🟡 M | Math, Simulation, Greedy | [C++](problems/1375.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1399 | [Count Largest Group](https://leetcode.com/problems/count-largest-group/) | 🟢 E | Math Digit Decomposition, Digit Manipulation, Counting | [C++](problems/1399.md) | O(N \* D) | O(1) |  |
-| 🔴 生疏 | 1538 | [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) | 🟡 M | Math | [C++](problems/1538.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1842 | [Next Palindrome Using Same Digits](https://leetcode.com/problems/next-palindrome-using-same-digits/) | 🔴 H | Math Palindrome | [C++](problems/1842.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1924 | [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | 🔴 H | Math Geometry | [C++](problems/1924.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 1538 | [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) | 🟡 M | Math | [C++](problems/1538.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1842 | [Next Palindrome Using Same Digits](https://leetcode.com/problems/next-palindrome-using-same-digits/) | 🔴 H | Math Palindrome | [C++](problems/1842.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1924 | [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | 🔴 H | Math Geometry | [C++](problems/1924.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E | Math | [C++](problems/1925.md) | O(N²) | O(1) |  |
 | 🔴 生疏 | 1927 | [Sum Game](https://leetcode.com/problems/sum-game/) | 🟡 M | Math Game Theory, Game Theory | [C++](problems/1927.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1956 | [Minimum Time For K Virus Variants to Spread](https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread/) | 🔴 H | Math Geometry | [C++](problems/1956.md) | O(100 × 100 × N) | O(N) |  |
-| 🔴 生疏 | 1999 | [Smallest Greater Multiple Made of Two Digits](https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/) | 🟡 M | Math | [C++](problems/1999.md) | O(2^10) | O(2^10) |  |
-| 🔴 生疏 | 2005 | [Subtree Removal Game with Fibonacci Tree](https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree/) | 🔴 H | Math Game Theory | [C++](problems/2005.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 2198 | [Number of Single Divisor Triplets](https://leetcode.com/problems/number-of-single-divisor-triplets/) | 🟡 M | Math | [C++](problems/2198.md) | O(V^3) | O(V) |  |
+| 🔴 生疏 | 1956 | [Minimum Time For K Virus Variants to Spread](https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread/) | 🔴 H | Math Geometry | [C++](problems/1956.md) | O(100 × 100 × N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1999 | [Smallest Greater Multiple Made of Two Digits](https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/) | 🟡 M | Math | [C++](problems/1999.md) | O(2^10) | O(2^10) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2005 | [Subtree Removal Game with Fibonacci Tree](https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree/) | 🔴 H | Math Game Theory | [C++](problems/2005.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2198 | [Number of Single Divisor Triplets](https://leetcode.com/problems/number-of-single-divisor-triplets/) | 🟡 M | Math | [C++](problems/2198.md) | O(V^3) | O(V) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2293 | [Min Max Game](https://leetcode.com/problems/min-max-game/) | 🟢 E | Math Simulation | [C++](problems/2293.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2310 | [Sum of Numbers With Units Digit K](https://leetcode.com/problems/sum-of-numbers-with-units-digit-k/) | 🟡 M | Math, Enumeration | [C++](problems/2310.md) | O(10) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2396 | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | 🟡 M | Math Palindrome | [C++](problems/2396.md) | O(1) | O(1) | ❌ 官方沒有解答 |
@@ -156,11 +156,11 @@
 | 🔴 生疏 | 78 | [Subsets](https://leetcode.com/problems/subsets) | 🟡 M | Bit Bitmask Subset Enumeration | [C++](problems/0078.md) | O(n2ᴺ) | O(n) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | 🟡 M | Bit Manipulation | [C++](problems/0416.md) | O(N\*S/W) | O(S/W) | 🌟 優於官方解答 |
 | 🔴 生疏 | 421 | [Maximum XOR of Two Numbers in an Array](https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/) | 🟡 M | Bit Manipulation Xor | [C++](problems/0421.md) | O(N\*L) | O(N) |  |
-| 🔴 生疏 | 751 | [IP to CIDR](https://leetcode.com/problems/ip-to-cidr/) | 🟡 M | Bit Manipulation | [C++](problems/0751.md) | O(log N × 32) | O(log N) |  |
+| 🔴 生疏 | 751 | [IP to CIDR](https://leetcode.com/problems/ip-to-cidr/) | 🟡 M | Bit Manipulation | [C++](problems/0751.md) | O(log N × 32) | O(log N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1442 | [Count Triplets That Can Form Two Arrays of Equal XOR](https://leetcode.com/problems/count-triplets-that-can-form-two-arrays-of-equal-xor/) | 🟡 M | Bit Manipulation Xor, Prefix XOR | [C++](problems/1442.md) | O(N²) | O(1) |  |
 | 🔴 生疏 | 1680 | [Concatenation of Consecutive Binary Numbers](https://leetcode.com/problems/concatenation-of-consecutive-binary-numbers/) | 🟡 M | Bit Manipulation, Bit Manipulation | [C++](problems/1680.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2044 | [Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/) | 🟡 M | Bit Manipulation Or | [C++](problems/2044.md) | O(n\*M) | O(M) | ✅ 已同步官方解答 |
-| 🔴 生疏 | 2128 | [Remove All Ones With Row and Column Flips](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips/) | 🟡 M | Bit Manipulation Xor | [C++](problems/2128.md) | O(M × N) | O(1) |  |
+| 🔴 生疏 | 2128 | [Remove All Ones With Row and Column Flips](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips/) | 🟡 M | Bit Manipulation Xor | [C++](problems/2128.md) | O(M × N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2206 | [Divide Array Into Equal Pairs](https://leetcode.com/problems/divide-array-into-equal-pairs) | 🟢 E | Bit Manipulation, Hash Table, Counting | [C++](problems/2206.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2397 | [Maximum Rows Covered by Columns](https://leetcode.com/problems/maximum-rows-covered-by-columns/) | 🟡 M | Bit Bitmask Subset Enumeration | [C++](problems/2397.md) | O(2ᴺ\*M+M\*N) | O(M) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2411 | [Smallest Subarrays With Maximum Bitwise OR](https://leetcode.com/problems/smallest-subarrays-with-maximum-bitwise-or/) | 🟡 M | Bit Manipulation Or | [C++](problems/2411.md) | O(N×30) | O(30) |  |
@@ -212,31 +212,31 @@
 | 🔴 生疏 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string) | 🟢 E | String Kmp | [C++](problems/0028.md) | O(N\*M) | O(1) |  |
 | 🔴 生疏 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | 🟡 M | String, String | [C++](problems/0043.md) | O(M\*N) | O(M+N) |  |
 | 🔴 生疏 | 65 | [Valid Number](https://leetcode.com/problems/valid-number/) | 🔴 H | String State Machine, State Machine | [C++](problems/0065.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 157 | [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4/) | 🟢 E | String | [C++](problems/0157.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 158 | [Read N Characters Given read4 II - Call Multiple Times](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/) | 🔴 H | String | [C++](problems/0158.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 161 | [One Edit Distance](https://leetcode.com/problems/one-edit-distance/) | 🟡 M | String | [C++](problems/0161.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 293 | [Flip Game](https://leetcode.com/problems/flip-game/) | 🟢 E | String | [C++](problems/0293.md) | O(N^2) | O(1) |  |
-| 🔴 生疏 | 418 | [Sentence Screen Fitting](https://leetcode.com/problems/sentence-screen-fitting/) | 🟡 M | String | [C++](problems/0418.md) | O(R) | O(L) |  |
+| 🔴 生疏 | 157 | [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4/) | 🟢 E | String | [C++](problems/0157.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 158 | [Read N Characters Given read4 II - Call Multiple Times](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/) | 🔴 H | String | [C++](problems/0158.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 161 | [One Edit Distance](https://leetcode.com/problems/one-edit-distance/) | 🟡 M | String | [C++](problems/0161.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 293 | [Flip Game](https://leetcode.com/problems/flip-game/) | 🟢 E | String | [C++](problems/0293.md) | O(N^2) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 418 | [Sentence Screen Fitting](https://leetcode.com/problems/sentence-screen-fitting/) | 🟡 M | String | [C++](problems/0418.md) | O(R) | O(L) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern) | 🟢 E | String Kmp, KMP | [C++](problems/0459.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 524 | [Longest Word in Dictionary through Deleting](https://leetcode.com/problems/longest-word-in-dictionary-through-deleting/) | 🟡 M | String, Two Pointers | [C++](problems/0524.md) | O(DlogD+D\*M) | O(1) |  |
-| 🔴 生疏 | 527 | [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | 🔴 H | String | [C++](problems/0527.md) | O(N × L × K) | O(N × L) |  |
-| 🔴 生疏 | 544 | [Output Contest Matches](https://leetcode.com/problems/output-contest-matches/) | 🟡 M | String | [C++](problems/0544.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 555 | [Split Concatenated Strings](https://leetcode.com/problems/split-concatenated-strings/) | 🟡 M | String | [C++](problems/0555.md) | O(L^2) | O(L) |  |
-| 🔴 生疏 | 604 | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) | 🟢 E | String | [C++](problems/0604.md) | O(1) | O(1) |  |
-| 🔴 生疏 | 616 | [Add Bold Tag in String](https://leetcode.com/problems/add-bold-tag-in-string/) | 🟡 M | String | [C++](problems/0616.md) | O(N × M × L) | O(N) |  |
-| 🔴 生疏 | 635 | [Design Log Storage System](https://leetcode.com/problems/design-log-storage-system/) | 🟡 M | String | [C++](problems/0635.md) | O(1) | O(N) |  |
-| 🔴 生疏 | 681 | [Next Closest Time](https://leetcode.com/problems/next-closest-time/) | 🟡 M | String | [C++](problems/0681.md) | O(1) | O(1) |  |
-| 🔴 生疏 | 758 | [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | 🟡 M | String | [C++](problems/0758.md) | O(N × M × L) | O(N) |  |
+| 🔴 生疏 | 527 | [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | 🔴 H | String | [C++](problems/0527.md) | O(N × L × K) | O(N × L) | ⏳ 尚未同步 |
+| 🔴 生疏 | 544 | [Output Contest Matches](https://leetcode.com/problems/output-contest-matches/) | 🟡 M | String | [C++](problems/0544.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 555 | [Split Concatenated Strings](https://leetcode.com/problems/split-concatenated-strings/) | 🟡 M | String | [C++](problems/0555.md) | O(L^2) | O(L) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 604 | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) | 🟢 E | String | [C++](problems/0604.md) | O(1) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 616 | [Add Bold Tag in String](https://leetcode.com/problems/add-bold-tag-in-string/) | 🟡 M | String | [C++](problems/0616.md) | O(N × M × L) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 635 | [Design Log Storage System](https://leetcode.com/problems/design-log-storage-system/) | 🟡 M | String | [C++](problems/0635.md) | O(1) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 681 | [Next Closest Time](https://leetcode.com/problems/next-closest-time/) | 🟡 M | String | [C++](problems/0681.md) | O(1) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 758 | [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | 🟡 M | String | [C++](problems/0758.md) | O(N × M × L) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 791 | [Custom Sort String](https://leetcode.com/problems/custom-sort-string/) | 🟡 M | String, Counting Sort | [C++](problems/0791.md) | O(N+M) | O(1) |  |
 | 🔴 生疏 | 833 | [Find And Replace in String](https://leetcode.com/problems/find-and-replace-in-string/) | 🟡 M | String | [C++](problems/0833.md) | O(N+M\*K) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1016 | [Binary String With Substrings Representing 1 To N](https://leetcode.com/problems/binary-string-with-substrings-representing-1-to-n/) | 🟡 M | String | [C++](problems/1016.md) | O(N\*LEN) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1016 | [Binary String With Substrings Representing 1 To N](https://leetcode.com/problems/binary-string-with-substrings-representing-1-to-n/) | 🟡 M | String | [C++](problems/1016.md) | O(L^2 log L) | O(logn) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1065 | [Index Pairs of a String](https://leetcode.com/problems/index-pairs-of-a-string/) | 🟢 E | String Substring | [C++](problems/1065.md) | O(N^2 × L) | O(W × L) |  |
-| 🔴 生疏 | 1180 | [Count Substrings with Only One Distinct Letter](https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter/) | 🟢 E | String Substring | [C++](problems/1180.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1698 | [Number of Distinct Substrings in a String](https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/) | 🟡 M | String Substring | [C++](problems/1698.md) | O(N^2 × log N) | O(N) |  |
-| 🔴 生疏 | 1794 | [Count Pairs of Equal Substrings With Minimum Difference](https://leetcode.com/problems/count-pairs-of-equal-substrings-with-minimum-difference/) | 🟡 M | String Substring | [C++](problems/1794.md) | O(N + M) | O(1) |  |
-| 🔴 生疏 | 1933 | [Check if String Is Decomposable Into Value-Equal Substrings](https://leetcode.com/problems/check-if-string-is-decomposable-into-value-equal-substrings/) | 🟢 E | String | [C++](problems/1933.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 2083 | [Substrings That Begin and End With the Same Letter](https://leetcode.com/problems/substrings-that-begin-and-end-with-the-same-letter/) | 🟡 M | String Substring | [C++](problems/2083.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 1065 | [Index Pairs of a String](https://leetcode.com/problems/index-pairs-of-a-string/) | 🟢 E | String Substring | [C++](problems/1065.md) | O(N^2 × L) | O(W × L) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1180 | [Count Substrings with Only One Distinct Letter](https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter/) | 🟢 E | String Substring | [C++](problems/1180.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1698 | [Number of Distinct Substrings in a String](https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/) | 🟡 M | String Substring | [C++](problems/1698.md) | O(N^2 × log N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1794 | [Count Pairs of Equal Substrings With Minimum Difference](https://leetcode.com/problems/count-pairs-of-equal-substrings-with-minimum-difference/) | 🟡 M | String Substring | [C++](problems/1794.md) | O(N + M) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1933 | [Check if String Is Decomposable Into Value-Equal Substrings](https://leetcode.com/problems/check-if-string-is-decomposable-into-value-equal-substrings/) | 🟢 E | String | [C++](problems/1933.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2083 | [Substrings That Begin and End With the Same Letter](https://leetcode.com/problems/substrings-that-begin-and-end-with-the-same-letter/) | 🟡 M | String Substring | [C++](problems/2083.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 2138 | [Divide a String Into Groups of Size k](https://leetcode.com/problems/divide-a-string-into-groups-of-size-k/) | 🟢 E | String | [C++](problems/2138.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 3304 | [Find the K-th Character in String Game I](https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/) | 🟢 E | Simulation, Recursion | [C++](problems/3304.md) | O(K) | O(K) |  |
 | 🔴 生疏 | 3407 | [Substring Matching Pattern](https://leetcode.com/problems/substring-matching-pattern/) | 🟢 E | String, Pattern Matching | [C++](problems/3407.md) | O(N+M) | O(M) | ❌ 官方沒有解答 |
@@ -276,32 +276,32 @@
 | 🔴 生疏 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 E | Array Boyer Moore | [C++](problems/0169.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | 🟡 M | Array, Voting Algorithm | [C++](problems/0229.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](problems/0238.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 245 | [Shortest Word Distance III](https://leetcode.com/problems/shortest-word-distance-iii/) | 🟡 M | Array Linear Scan | [C++](problems/0245.md) | O(N × L) | O(1) |  |
-| 🔴 生疏 | 277 | [Find the Celebrity](https://leetcode.com/problems/find-the-celebrity/) | 🟡 M | Array Linear Scan | [C++](problems/0277.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 245 | [Shortest Word Distance III](https://leetcode.com/problems/shortest-word-distance-iii/) | 🟡 M | Array Linear Scan | [C++](problems/0245.md) | O(N × L) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 277 | [Find the Celebrity](https://leetcode.com/problems/find-the-celebrity/) | 🟡 M | Array Linear Scan | [C++](problems/0277.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 304 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable) | 🟡 M | Array Prefix Sum, Matrix, Prefix Sum | [C++](problems/0304.md) | O(M\*N) | O(M\*N) |  |
-| 🔴 生疏 | 311 | [Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/) | 🟡 M | 2d Array | [C++](problems/0311.md) | O(M × K × N) | O(1) |  |
-| 🔴 生疏 | 361 | [Bomb Enemy](https://leetcode.com/problems/bomb-enemy/) | 🟡 M | 2d Array | [C++](problems/0361.md) | O(M × N) | O(N) |  |
-| 🔴 生疏 | 370 | [Range Addition](https://leetcode.com/problems/range-addition/) | 🟡 M | Array Difference Array | [C++](problems/0370.md) | O(N + K) | O(1) |  |
-| 🔴 生疏 | 422 | [Valid Word Square](https://leetcode.com/problems/valid-word-square/) | 🟢 E | 2d Array | [C++](problems/0422.md) | O(L) | O(1) |  |
+| 🔴 生疏 | 311 | [Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/) | 🟡 M | 2d Array | [C++](problems/0311.md) | O(M × K × N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 361 | [Bomb Enemy](https://leetcode.com/problems/bomb-enemy/) | 🟡 M | 2d Array | [C++](problems/0361.md) | O(M × N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 370 | [Range Addition](https://leetcode.com/problems/range-addition/) | 🟡 M | Array Difference Array | [C++](problems/0370.md) | O(N + K) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 422 | [Valid Word Square](https://leetcode.com/problems/valid-word-square/) | 🟢 E | 2d Array | [C++](problems/0422.md) | O(L) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | 🟡 M | Array Interval | [C++](problems/0435.md) | O(NlogN) | O(1) |  |
 | 🔴 生疏 | 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | 🟡 M | Prefix Sum, Hash Map | [C++](problems/0523.md) | O(N) | O(min(N,K)) |  |
-| 🔴 生疏 | 533 | [Lonely Pixel II](https://leetcode.com/problems/lonely-pixel-ii/) | 🟡 M | 2d Array | [C++](problems/0533.md) | O(M × N) | O(M × N) |  |
-| 🔴 生疏 | 548 | [Split Array with Equal Sum](https://leetcode.com/problems/split-array-with-equal-sum/) | 🔴 H | Array Prefix Sum | [C++](problems/0548.md) | O(N^2) | O(N) |  |
+| 🔴 生疏 | 533 | [Lonely Pixel II](https://leetcode.com/problems/lonely-pixel-ii/) | 🟡 M | 2d Array | [C++](problems/0533.md) | O(M × N) | O(M × N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 548 | [Split Array with Equal Sum](https://leetcode.com/problems/split-array-with-equal-sum/) | 🔴 H | Array Prefix Sum | [C++](problems/0548.md) | O(N^2) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) | 🟡 M | Array Prefix Sum, Hash Table, Prefix Sum | [C++](problems/0560.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 696 | [Count Binary Substrings](https://leetcode.com/problems/count-binary-substrings/) | 🟢 E | Array Continuous Counting | [C++](problems/0696.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 697 | [Degree of an Array](https://leetcode.com/problems/degree-of-an-array/) | 🟢 E | Array Continuous Counting, Hash Map, One-pass | [C++](problems/0697.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 723 | [Candy Crush](https://leetcode.com/problems/candy-crush/) | 🟡 M | 2d Array | [C++](problems/0723.md) | O((M × N)^2) | O(1) |  |
-| 🔴 生疏 | 750 | [Number Of Corner Rectangles](https://leetcode.com/problems/number-of-corner-rectangles/) | 🟡 M | 2d Array | [C++](problems/0750.md) | O(R^2 × C / 64) | O(R × C / 64) |  |
-| 🔴 生疏 | 755 | [Pour Water](https://leetcode.com/problems/pour-water/) | 🟡 M | Array Linear Scan | [C++](problems/0755.md) | O(V × N) | O(1) |  |
-| 🔴 生疏 | 759 | [Employee Free Time](https://leetcode.com/problems/employee-free-time/) | 🔴 H | Array Interval | [C++](problems/0759.md) | O(N log N) | O(N) |  |
+| 🔴 生疏 | 723 | [Candy Crush](https://leetcode.com/problems/candy-crush/) | 🟡 M | 2d Array | [C++](problems/0723.md) | O((M × N)^2) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 750 | [Number Of Corner Rectangles](https://leetcode.com/problems/number-of-corner-rectangles/) | 🟡 M | 2d Array | [C++](problems/0750.md) | O(R^2 × C / 64) | O(R × C / 64) | ⏳ 尚未同步 |
+| 🔴 生疏 | 755 | [Pour Water](https://leetcode.com/problems/pour-water/) | 🟡 M | Array Linear Scan | [C++](problems/0755.md) | O(V × N) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 759 | [Employee Free Time](https://leetcode.com/problems/employee-free-time/) | 🔴 H | Array Interval | [C++](problems/0759.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 830 | [Positions of Large Groups](https://leetcode.com/problems/positions-of-large-groups/) | 🟢 E | Array Continuous Counting | [C++](problems/0830.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 930 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](problems/0930.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 930 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | 🟡 M | Array Prefix Sum | [C++](problems/0930.md) | O(N^2) | O(N) |  |
 | 🔴 生疏 | 986 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | 🟡 M | Array Interval, Two Pointers, Interval Processing | [C++](problems/0986.md) | O(M+N) | O(1) |  |
 | 🔴 生疏 | 1013 | [Partition Array Into Three Parts With Equal Sum](https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/) | 🟢 E | Array Linear Scan, Greedy, Prefix Sum | [C++](problems/1013.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1182 | [Shortest Distance to Target Color](https://leetcode.com/problems/shortest-distance-to-target-color/) | 🟡 M | Array Linear Scan | [C++](problems/1182.md) | O(N + Q) | O(N) |  |
-| 🔴 生疏 | 1243 | [Array Transformation](https://leetcode.com/problems/array-transformation/) | 🟢 E | Array | [C++](problems/1243.md) | O(N × V) | O(N) |  |
-| 🔴 生疏 | 1272 | [Remove Interval](https://leetcode.com/problems/remove-interval/) | 🟡 M | Array Interval | [C++](problems/1272.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 1182 | [Shortest Distance to Target Color](https://leetcode.com/problems/shortest-distance-to-target-color/) | 🟡 M | Array Linear Scan | [C++](problems/1182.md) | O(N + Q) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1243 | [Array Transformation](https://leetcode.com/problems/array-transformation/) | 🟢 E | Array | [C++](problems/1243.md) | O(N × V) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1272 | [Remove Interval](https://leetcode.com/problems/remove-interval/) | 🟡 M | Array Interval | [C++](problems/1272.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1288 | [Remove Covered Intervals](https://leetcode.com/problems/remove-covered_intervals/) | 🟡 M | Array Interval, Greedy | [C++](problems/1288.md) | O(NlogN) | O(logN) |  |
 | 🔴 生疏 | 1422 | [Maximum Score After Splitting a String](https://leetcode.com/problems/maximum-score-after-splitting-a-string/) | 🟢 E | Array Prefix Sum | [C++](problems/1422.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1428 | [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) | 🟡 M | 2d Array | [C++](problems/1428.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
@@ -310,24 +310,24 @@
 | 🔴 生疏 | 1608 | [Special Array With X Elements Greater Than or Equal X](https://leetcode.com/problems/special-array-with-x-elements-greater-than-or-equal-x/) | 🟢 E | Array Linear Scan | [C++](problems/1608.md) | O(N + V) | O(V) |  |
 | 🔴 生疏 | 1629 | [Slowest Key](https://leetcode.com/problems/slowest-key/) | 🟢 E | Array Min Max | [C++](problems/1629.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1685 | [Sum of Absolute Differences in a Sorted Array](https://leetcode.com/problems/sum-of-absolute-differences-in-a-sorted-array/) | 🟡 M | Array, Prefix Sum, Math | [C++](problems/1685.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1708 | [Largest Subarray Length K](https://leetcode.com/problems/largest-subarray-length-k/) | 🟢 E | Array Min Max | [C++](problems/1708.md) | O(N) | O(K) |  |
-| 🔴 生疏 | 1714 | [Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/) | 🔴 H | Array | [C++](problems/1714.md) | O((N + Q) × √N) | O(N + Q) |  |
+| 🔴 生疏 | 1708 | [Largest Subarray Length K](https://leetcode.com/problems/largest-subarray-length-k/) | 🟢 E | Array Min Max | [C++](problems/1708.md) | O(N) | O(K) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1714 | [Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/) | 🔴 H | Array | [C++](problems/1714.md) | O((N + Q) × √N) | O(N + Q) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | 🟢 E | Array Prefix Sum, Prefix Sum | [C++](problems/1732.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1738 | [Find Kth Largest XOR Coordinate Value](https://leetcode.com/problems/find-kth-largest-xor-coordinate-value/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](problems/1738.md) | O(M\*N) | O(M\*N) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | 🔴 H | Array Prefix Sum | [C++](problems/1788.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1826 | [Faulty Sensor](https://leetcode.com/problems/faulty-sensor/) | 🟢 E | Array Linear Scan | [C++](problems/1826.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | 🔴 H | Array Prefix Sum | [C++](problems/1788.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1826 | [Faulty Sensor](https://leetcode.com/problems/faulty-sensor/) | 🟢 E | Array Linear Scan | [C++](problems/1826.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1909 | [Remove One Element to Make the Array Strictly Increasing](https://leetcode.com/problems/remove-one-element-to-make-the-array-strictly-increasing/) | 🟢 E | Array Continuous Counting | [C++](problems/1909.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | 🟢 E | Array Linear Scan | [C++](problems/1920.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1966 | [Binary Searchable Numbers in an Unsorted Array](https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/) | 🟡 M | Array Min Max | [C++](problems/1966.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 1966 | [Binary Searchable Numbers in an Unsorted Array](https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/) | 🟡 M | Array Min Max | [C++](problems/1966.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1995 | [Count Special Quadruplets](https://leetcode.com/problems/count-special-quadruplets/) | 🟢 E | Array, Brute Force | [C++](problems/1995.md) | O(N⁴) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2006 | [Count Number of Pairs With Absolute Difference K](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/) | 🟢 E | Array Linear Scan, Hash Table, Frequency Map | [C++](problems/2006.md) | O(N) | O(N) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2015 | [Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/) | 🟡 M | Array Difference Array | [C++](problems/2015.md) | O(N log N) | O(N) |  |
-| 🔴 生疏 | 2021 | [Brightest Position on Street](https://leetcode.com/problems/brightest-position-on-street/) | 🟡 M | Array Difference Array | [C++](problems/2021.md) | O(N log N) | O(N) |  |
-| 🔴 生疏 | 2031 | [Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/) | 🟡 M | Array Prefix Sum | [C++](problems/2031.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 2061 | [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) | 🟡 M | 2d Array | [C++](problems/2061.md) | O(M × N) | O(M × N) |  |
-| 🔴 生疏 | 2113 | [Elements in Array After Removing and Replacing Elements](https://leetcode.com/problems/elements-in-array-after-removing-and-replacing-elements/) | 🟡 M | Array | [C++](problems/2113.md) | O(Q) | O(1) |  |
-| 🔴 生疏 | 2219 | [Maximum Sum Score of Array](https://leetcode.com/problems/maximum-sum-score-of-array/) | 🟡 M | Array Prefix Sum | [C++](problems/2219.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 2237 | [Count Positions on Street With Required Brightness](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/) | 🟡 M | Array Difference Array | [C++](problems/2237.md) | O(N + M) | O(N) |  |
+| 🔴 生疏 | 2015 | [Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/) | 🟡 M | Array Difference Array | [C++](problems/2015.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2021 | [Brightest Position on Street](https://leetcode.com/problems/brightest-position-on-street/) | 🟡 M | Array Difference Array | [C++](problems/2021.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2031 | [Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/) | 🟡 M | Array Prefix Sum | [C++](problems/2031.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2061 | [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) | 🟡 M | 2d Array | [C++](problems/2061.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 2113 | [Elements in Array After Removing and Replacing Elements](https://leetcode.com/problems/elements-in-array-after-removing-and-replacing-elements/) | 🟡 M | Array | [C++](problems/2113.md) | O(Q) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2219 | [Maximum Sum Score of Array](https://leetcode.com/problems/maximum-sum-score-of-array/) | 🟡 M | Array Prefix Sum | [C++](problems/2219.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2237 | [Count Positions on Street With Required Brightness](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/) | 🟡 M | Array Difference Array | [C++](problems/2237.md) | O(N + M) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](problems/2256.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2609 | [Find the Longest Balanced Substring](https://leetcode.com/problems/find-the-longest-balanced-substring-of-a-binary-string/) | 🟢 E | Greedy, Two Counters | [C++](problems/2609.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | 🟢 E | Array, Two Pointers, Sorting | [C++](problems/2824.md) | O(N²) | O(1) | ❌ 官方沒有解答 |
@@ -383,67 +383,67 @@
 | 🔴 生疏 | 116 | [Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) | 🟡 M | Tree Dfs Path | [C++](problems/0116.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 117 | [Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | 🟡 M | Tree Bfs Level Order, BFS, Queue | [C++](problems/0117.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum) | 🔴 H | Tree Dfs Global, Recursion, DP | [C++](problems/0124.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 250 | [Count Univalue Subtrees](https://leetcode.com/problems/count-univalue-subtrees/) | 🟡 M | Tree Dfs Global | [C++](problems/0250.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 270 | [Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/) | 🟢 E | Binary Search Tree | [C++](problems/0270.md) | O(H) | O(1) |  |
-| 🔴 生疏 | 272 | [Closest Binary Search Tree Value II](https://leetcode.com/problems/closest-binary-search-tree-value-ii/) | 🔴 H | Binary Search Tree | [C++](problems/0272.md) | O(N) | O(H + K) |  |
-| 🔴 生疏 | 285 | [Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/) | 🟡 M | Binary Search Tree | [C++](problems/0285.md) | O(H) | O(1) |  |
-| 🔴 生疏 | 298 | [Binary Tree Longest Consecutive Sequence](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/) | 🟡 M | Tree Dfs Path | [C++](problems/0298.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 314 | [Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/) | 🟡 M | Tree Bfs Level Order | [C++](problems/0314.md) | O(N log N) | O(N) |  |
-| 🔴 生疏 | 333 | [Largest BST Subtree](https://leetcode.com/problems/largest-bst-subtree/) | 🟡 M | Tree Dfs Global | [C++](problems/0333.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 339 | [Nested List Weight Sum](https://leetcode.com/problems/nested-list-weight-sum/) | 🟡 M | Tree Dfs Global | [C++](problems/0339.md) | O(N) | O(D) |  |
-| 🔴 生疏 | 364 | [Nested List Weight Sum II](https://leetcode.com/problems/nested-list-weight-sum-ii/) | 🟡 M | Tree Dfs Global | [C++](problems/0364.md) | O(N) | O(D) |  |
-| 🔴 生疏 | 366 | [Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/) | 🟡 M | Tree Dfs Global | [C++](problems/0366.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 250 | [Count Univalue Subtrees](https://leetcode.com/problems/count-univalue-subtrees/) | 🟡 M | Tree Dfs Global | [C++](problems/0250.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 🔴 生疏 | 270 | [Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/) | 🟢 E | Binary Search Tree | [C++](problems/0270.md) | O(H) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 272 | [Closest Binary Search Tree Value II](https://leetcode.com/problems/closest-binary-search-tree-value-ii/) | 🔴 H | Binary Search Tree | [C++](problems/0272.md) | O(N) | O(H + K) | ⏳ 尚未同步 |
+| 🔴 生疏 | 285 | [Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/) | 🟡 M | Binary Search Tree | [C++](problems/0285.md) | O(H) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 298 | [Binary Tree Longest Consecutive Sequence](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/) | 🟡 M | Tree Dfs Path | [C++](problems/0298.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 🔴 生疏 | 314 | [Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/) | 🟡 M | Tree Bfs Level Order | [C++](problems/0314.md) | O(N log N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 333 | [Largest BST Subtree](https://leetcode.com/problems/largest-bst-subtree/) | 🟡 M | Tree Dfs Global | [C++](problems/0333.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 🔴 生疏 | 339 | [Nested List Weight Sum](https://leetcode.com/problems/nested-list-weight-sum/) | 🟡 M | Tree Dfs Global | [C++](problems/0339.md) | O(N) | O(D) | ⏳ 尚未同步 |
+| 🔴 生疏 | 364 | [Nested List Weight Sum II](https://leetcode.com/problems/nested-list-weight-sum-ii/) | 🟡 M | Tree Dfs Global | [C++](problems/0364.md) | O(N) | O(D) | ⏳ 尚未同步 |
+| 🔴 生疏 | 366 | [Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/) | 🟡 M | Tree Dfs Global | [C++](problems/0366.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 421 | [Maximum XOR of Two Numbers in an Array](https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/) | 🟡 M | Trie | [C++](problems/0421.md) | O(N\*L) | O(N\*L) | ✅ 已同步官方解答 |
-| 🔴 生疏 | 426 | [Convert Binary Search Tree to Sorted Doubly Linked List](https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/) | 🟡 M | Binary Search Tree | [C++](problems/0426.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 428 | [Serialize and Deserialize N-ary Tree](https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/) | 🔴 H | Tree Traversal | [C++](problems/0428.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 431 | [Encode N-ary Tree to Binary Tree](https://leetcode.com/problems/encode-n-ary-tree-to-binary-tree/) | 🔴 H | Tree Traversal | [C++](problems/0431.md) | O(N) | O(H) |  |
+| 🔴 生疏 | 426 | [Convert Binary Search Tree to Sorted Doubly Linked List](https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/) | 🟡 M | Binary Search Tree | [C++](problems/0426.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 🔴 生疏 | 428 | [Serialize and Deserialize N-ary Tree](https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/) | 🔴 H | Tree Traversal | [C++](problems/0428.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 431 | [Encode N-ary Tree to Binary Tree](https://leetcode.com/problems/encode-n-ary-tree-to-binary-tree/) | 🔴 H | Tree Traversal | [C++](problems/0431.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 🔴 生疏 | 437 | [Path Sum III](https://leetcode.com/problems/path-sum-iii/) | 🟡 M | Tree Dfs Global, DFS, Prefix Sum | [C++](problems/0437.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 510 | [Inorder Successor in BST II](https://leetcode.com/problems/inorder-successor-in-bst-ii/) | 🟡 M | Binary Search Tree | [C++](problems/0510.md) | O(H) | O(1) |  |
-| 🔴 生疏 | 536 | [Construct Binary Tree from String](https://leetcode.com/problems/construct-binary-tree-from-string/) | 🟡 M | Tree Traversal | [C++](problems/0536.md) | O(N) | O(H) |  |
+| 🔴 生疏 | 510 | [Inorder Successor in BST II](https://leetcode.com/problems/inorder-successor-in-bst-ii/) | 🟡 M | Binary Search Tree | [C++](problems/0510.md) | O(H) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 536 | [Construct Binary Tree from String](https://leetcode.com/problems/construct-binary-tree-from-string/) | 🟡 M | Tree Traversal | [C++](problems/0536.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 🔴 生疏 | 538 | [Convert BST to Greater Tree](https://leetcode.com/problems/convert-bst-to-greater-tree/) | 🟡 M | Tree Traversal, BST, Reverse In-order Traversal | [C++](problems/0538.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 545 | [Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/) | 🟡 M | Tree Traversal | [C++](problems/0545.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 549 | [Binary Tree Longest Consecutive Sequence II](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence-ii/) | 🟡 M | Tree Dfs Global | [C++](problems/0549.md) | O(N) | O(H) |  |
+| 🔴 生疏 | 545 | [Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/) | 🟡 M | Tree Traversal | [C++](problems/0545.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 🔴 生疏 | 549 | [Binary Tree Longest Consecutive Sequence II](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence-ii/) | 🟡 M | Tree Dfs Global | [C++](problems/0549.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 🔴 生疏 | 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree) | 🟢 E | Tree Dfs Path | [C++](problems/0572.md) | O(N\*M) | O(H) |  |
-| 🔴 生疏 | 588 | [Design In-Memory File System](https://leetcode.com/problems/design-in-memory-file-system/) | 🔴 H | Trie | [C++](problems/0588.md) | O(路徑長度 + 目錄項目數) | O(總內容長度) |  |
+| 🔴 生疏 | 588 | [Design In-Memory File System](https://leetcode.com/problems/design-in-memory-file-system/) | 🔴 H | Trie | [C++](problems/0588.md) | O(路徑長度 + 目錄項目數) | O(總內容長度) | ⏳ 尚未同步 |
 | 🔴 生疏 | 606 | [Construct String from Binary Tree](https://leetcode.com/problems/construct-string-from-binary-tree/) | 🟢 E | Tree Dfs Path | [C++](problems/0606.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 642 | [Design Search Autocomplete System](https://leetcode.com/problems/design-search-autocomplete-system/) | 🔴 H | Trie | [C++](problems/0642.md) | O(符合前綴的句子數 log) | O(總字元數) |  |
+| 🔴 生疏 | 642 | [Design Search Autocomplete System](https://leetcode.com/problems/design-search-autocomplete-system/) | 🔴 H | Trie | [C++](problems/0642.md) | O(符合前綴的句子數 log) | O(總字元數) | ⏳ 尚未同步 |
 | 🔴 生疏 | 648 | [Replace Words](https://leetcode.com/problems/replace-words/) | 🟡 M | Trie | [C++](problems/0648.md) | O(N\*L+M\*K) | O(D\*L) |  |
 | 🔴 生疏 | 652 | [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) | 🟡 M | Tree Dfs Global, DFS, Hash Table, Serialization | [C++](problems/0652.md) | O(N²) | O(N²) |  |
 | 🔴 生疏 | 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree, Hash Table | [C++](problems/0653.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree | [C++](problems/0653.md) | O(n) | O(n) |  |
-| 🔴 生疏 | 663 | [Equal Tree Partition](https://leetcode.com/problems/equal-tree-partition/) | 🟡 M | Tree Dfs Global | [C++](problems/0663.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 666 | [Path Sum IV](https://leetcode.com/problems/path-sum-iv/) | 🟡 M | Tree Dfs Path | [C++](problems/0666.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 663 | [Equal Tree Partition](https://leetcode.com/problems/equal-tree-partition/) | 🟡 M | Tree Dfs Global | [C++](problems/0663.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 666 | [Path Sum IV](https://leetcode.com/problems/path-sum-iv/) | 🟡 M | Tree Dfs Path | [C++](problems/0666.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 687 | [Longest Univalue Path](https://leetcode.com/problems/longest-univalue-path/) | 🟡 M | Tree Dfs Global, DFS | [C++](problems/0687.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 742 | [Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/0742.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 776 | [Split BST](https://leetcode.com/problems/split-bst/) | 🟡 M | Binary Search Tree | [C++](problems/0776.md) | O(H) | O(H) |  |
+| 🔴 生疏 | 742 | [Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/0742.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 776 | [Split BST](https://leetcode.com/problems/split-bst/) | 🟡 M | Binary Search Tree | [C++](problems/0776.md) | O(H) | O(H) | ⏳ 尚未同步 |
 | 🔴 生疏 | 863 | [All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/) | 🟡 M | Tree Dfs Path, DFS, Hash Table | [C++](problems/0863.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 889 | [Construct Binary Tree from Preorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/) | 🟡 M | Tree Construction, Recursion | [C++](problems/0889.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 897 | [Increasing Order Search Tree](https://leetcode.com/problems/increasing-order-search-tree/) | 🟢 E | Tree Dfs Path, DFS, In-order | [C++](problems/0897.md) | O(N) | O(H) |  |
 | 🔴 生疏 | 1008 | [Construct Binary Search Tree from Preorder Traversal](https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/) | 🟡 M | Binary Search Tree, BST, DFS | [C++](problems/1008.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 1038 | [Binary Search Tree to Greater Sum Tree](https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/) | 🟡 M | Binary Search Tree, BST | [C++](problems/1038.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 1120 | [Maximum Average Subtree](https://leetcode.com/problems/maximum-average-subtree/) | 🟡 M | Tree Dfs Global | [C++](problems/1120.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 1257 | [Smallest Common Region](https://leetcode.com/problems/smallest-common-region/) | 🟡 M | Tree Dfs Path | [C++](problems/1257.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1273 | [Delete Tree Nodes](https://leetcode.com/problems/delete-tree-nodes/) | 🟡 M | Tree Dfs Global | [C++](problems/1273.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1430 | [Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree](https://leetcode.com/problems/check-if-a-string-is-a-valid-sequence-from-root-to-leaves-path-in-a-binary-tree/) | 🟡 M | Tree Dfs Path | [C++](problems/1430.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 1485 | [Clone Binary Tree With Random Pointer](https://leetcode.com/problems/clone-binary-tree-with-random-pointer/) | 🟡 M | Tree Dfs Global | [C++](problems/1485.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1506 | [Find Root of N-Ary Tree](https://leetcode.com/problems/find-root-of-n-ary-tree/) | 🟡 M | Tree Traversal | [C++](problems/1506.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1516 | [Move Sub-Tree of N-Ary Tree](https://leetcode.com/problems/move-sub-tree-of-n-ary-tree/) | 🔴 H | Tree Traversal | [C++](problems/1516.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1522 | [Diameter of N-Ary Tree](https://leetcode.com/problems/diameter-of-n-ary-tree/) | 🟡 M | Tree Dfs Global | [C++](problems/1522.md) | O(N) | O(H) |  |
+| 🔴 生疏 | 1120 | [Maximum Average Subtree](https://leetcode.com/problems/maximum-average-subtree/) | 🟡 M | Tree Dfs Global | [C++](problems/1120.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1257 | [Smallest Common Region](https://leetcode.com/problems/smallest-common-region/) | 🟡 M | Tree Dfs Path | [C++](problems/1257.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1273 | [Delete Tree Nodes](https://leetcode.com/problems/delete-tree-nodes/) | 🟡 M | Tree Dfs Global | [C++](problems/1273.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1430 | [Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree](https://leetcode.com/problems/check-if-a-string-is-a-valid-sequence-from-root-to-leaves-path-in-a-binary-tree/) | 🟡 M | Tree Dfs Path | [C++](problems/1430.md) | O(N) | O(H) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1485 | [Clone Binary Tree With Random Pointer](https://leetcode.com/problems/clone-binary-tree-with-random-pointer/) | 🟡 M | Tree Dfs Global | [C++](problems/1485.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1506 | [Find Root of N-Ary Tree](https://leetcode.com/problems/find-root-of-n-ary-tree/) | 🟡 M | Tree Traversal | [C++](problems/1506.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1516 | [Move Sub-Tree of N-Ary Tree](https://leetcode.com/problems/move-sub-tree-of-n-ary-tree/) | 🔴 H | Tree Traversal | [C++](problems/1516.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1522 | [Diameter of N-Ary Tree](https://leetcode.com/problems/diameter-of-n-ary-tree/) | 🟡 M | Tree Dfs Global | [C++](problems/1522.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1530 | [Number of Good Leaf Nodes Pairs](https://leetcode.com/problems/number-of-good-leaf-nodes-pairs/) | 🟡 M | Tree Dfs Global, DFS, Post-order | [C++](problems/1530.md) | O(N×D²) | O(H×D) |  |
-| 🔴 生疏 | 1586 | [Binary Search Tree Iterator II](https://leetcode.com/problems/binary-search-tree-iterator-ii/) | 🟡 M | Binary Search Tree | [C++](problems/1586.md) | O(1) | O(H + 已走訪個數) |  |
-| 🔴 生疏 | 1602 | [Find Nearest Right Node in Binary Tree](https://leetcode.com/problems/find-nearest-right-node-in-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/1602.md) | O(N) | O(W) |  |
-| 🔴 生疏 | 1612 | [Check If Two Expression Trees are Equivalent](https://leetcode.com/problems/check-if-two-expression-trees-are-equivalent/) | 🟡 M | Tree Dfs Global | [C++](problems/1612.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 1644 | [Lowest Common Ancestor of a Binary Tree II](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-ii/) | 🟡 M | Tree Dfs Global | [C++](problems/1644.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 1650 | [Lowest Common Ancestor of a Binary Tree III](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/) | 🟡 M | Tree Dfs Path | [C++](problems/1650.md) | O(H) | O(1) |  |
-| 🔴 生疏 | 1660 | [Correct a Binary Tree](https://leetcode.com/problems/correct-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/1660.md) | O(N) | O(W) |  |
-| 🔴 生疏 | 1666 | [Change the Root of a Binary Tree](https://leetcode.com/problems/change-the-root-of-a-binary-tree/) | 🟡 M | Tree Traversal | [C++](problems/1666.md) | O(H) | O(1) |  |
-| 🔴 生疏 | 1676 | [Lowest Common Ancestor of a Binary Tree IV](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iv/) | 🟡 M | Tree Dfs Path | [C++](problems/1676.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 1740 | [Find Distance in a Binary Tree](https://leetcode.com/problems/find-distance-in-a-binary-tree/) | 🟡 M | Tree Dfs Path | [C++](problems/1740.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 1804 | [Implement Trie II (Prefix Tree)](https://leetcode.com/problems/implement-trie-ii-prefix-tree/) | 🟡 M | Trie | [C++](problems/1804.md) | O(L) | O(總字元數) |  |
-| 🔴 生疏 | 1858 | [Longest Word With All Prefixes](https://leetcode.com/problems/longest-word-with-all-prefixes/) | 🟡 M | Trie | [C++](problems/1858.md) | O(L) | O(L) |  |
-| 🔴 生疏 | 1902 | [Depth of BST Given Insertion Order](https://leetcode.com/problems/depth-of-bst-given-insertion-order/) | 🟡 M | Binary Search Tree | [C++](problems/1902.md) | O(N log N) | O(N) |  |
-| 🔴 生疏 | 1973 | [Count Nodes Equal to Sum of Descendants](https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/) | 🟡 M | Tree Dfs Global | [C++](problems/1973.md) | O(N) | O(H) |  |
-| 🔴 生疏 | 2277 | [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) | 🔴 H | Tree Dfs Path | [C++](problems/2277.md) | O(Q × N) | O(N) |  |
+| 🔴 生疏 | 1586 | [Binary Search Tree Iterator II](https://leetcode.com/problems/binary-search-tree-iterator-ii/) | 🟡 M | Binary Search Tree | [C++](problems/1586.md) | O(1) | O(H + 已走訪個數) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1602 | [Find Nearest Right Node in Binary Tree](https://leetcode.com/problems/find-nearest-right-node-in-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/1602.md) | O(N) | O(W) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1612 | [Check If Two Expression Trees are Equivalent](https://leetcode.com/problems/check-if-two-expression-trees-are-equivalent/) | 🟡 M | Tree Dfs Global | [C++](problems/1612.md) | O(N) | O(H) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1644 | [Lowest Common Ancestor of a Binary Tree II](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-ii/) | 🟡 M | Tree Dfs Global | [C++](problems/1644.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1650 | [Lowest Common Ancestor of a Binary Tree III](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/) | 🟡 M | Tree Dfs Path | [C++](problems/1650.md) | O(H) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1660 | [Correct a Binary Tree](https://leetcode.com/problems/correct-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/1660.md) | O(N) | O(W) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1666 | [Change the Root of a Binary Tree](https://leetcode.com/problems/change-the-root-of-a-binary-tree/) | 🟡 M | Tree Traversal | [C++](problems/1666.md) | O(H) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1676 | [Lowest Common Ancestor of a Binary Tree IV](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iv/) | 🟡 M | Tree Dfs Path | [C++](problems/1676.md) | O(N) | O(H) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1740 | [Find Distance in a Binary Tree](https://leetcode.com/problems/find-distance-in-a-binary-tree/) | 🟡 M | Tree Dfs Path | [C++](problems/1740.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1804 | [Implement Trie II (Prefix Tree)](https://leetcode.com/problems/implement-trie-ii-prefix-tree/) | 🟡 M | Trie | [C++](problems/1804.md) | O(L) | O(總字元數) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1858 | [Longest Word With All Prefixes](https://leetcode.com/problems/longest-word-with-all-prefixes/) | 🟡 M | Trie | [C++](problems/1858.md) | O(L) | O(L) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1902 | [Depth of BST Given Insertion Order](https://leetcode.com/problems/depth-of-bst-given-insertion-order/) | 🟡 M | Binary Search Tree | [C++](problems/1902.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1973 | [Count Nodes Equal to Sum of Descendants](https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/) | 🟡 M | Tree Dfs Global | [C++](problems/1973.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 🔴 生疏 | 2277 | [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) | 🔴 H | Tree Dfs Path | [C++](problems/2277.md) | O(Q × N) | O(N) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | 🟢 E | Tree Dfs Path | [C++](problems/0110.md) | O(n) | O(h) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers) | 🟡 M | Tree Dfs Path | [C++](problems/0129.md) | O(n) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal) | 🟢 E | Tree Traversal | [C++](problems/0144.md) | O(N) | O(H) | ✅ 已同步官方解答 |
@@ -480,27 +480,27 @@
 | 🔴 生疏 | 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | 🔴 H | Sliding Window, Ordered Map, Bucket | [C++](problems/0220.md) | O(Nlog(min(N,K))) | O(min(N,K)) |  |
 | 🔴 生疏 | 275 | [H-Index II](https://leetcode.com/problems/h-index-ii/) | 🟡 M | Binary Search Find Right Bound | [C++](problems/0275.md) | O(log N) | O(1) |  |
 | 🔴 生疏 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | 🟡 M | Binary Search Build In, Binary Search | [C++](problems/0300.md) | O(NlogN) | O(N) |  |
-| 🔴 生疏 | 302 | [Smallest Rectangle Enclosing Black Pixels](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/) | 🔴 H | Binary Search | [C++](problems/0302.md) | O(M × log N + N × log M) | O(1) |  |
+| 🔴 生疏 | 302 | [Smallest Rectangle Enclosing Black Pixels](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/) | 🔴 H | Binary Search | [C++](problems/0302.md) | O(M × log N + N × log M) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | 🟡 M | Binary Search, Matrix | [C++](problems/0378.md) | O(Nlog(max-min)) | O(1) |  |
 | 🔴 生疏 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | 🟢 E | Binary Search | [C++](problems/0441.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 611 | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | 🟡 M | Binary Search Find Right Bound | [C++](problems/0611.md) | O(N²logN) | O(1) |  |
-| 🔴 生疏 | 644 | [Maximum Average Subarray II](https://leetcode.com/problems/maximum-average-subarray-ii/) | 🔴 H | Binary Search On Answer | [C++](problems/0644.md) | O(N × log((Max - Min) / ε)) | O(1) |  |
+| 🔴 生疏 | 644 | [Maximum Average Subarray II](https://leetcode.com/problems/maximum-average-subarray-ii/) | 🔴 H | Binary Search On Answer | [C++](problems/0644.md) | O(N × log((Max - Min) / ε)) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 702 | [Search in a Sorted Array of Unknown Size](https://leetcode.com/problems/search-in-a-sorted-array-of-unknown-size/) | 🟡 M | Binary Search Find Left Bound | [C++](problems/0702.md) | O(log T) | O(1) | ✅ 已同步官方解答 |
-| 🔴 生疏 | 774 | [Minimize Max Distance to Gas Station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/) | 🔴 H | Binary Search On Answer | [C++](problems/0774.md) | O(N × log(Max / ε)) | O(1) |  |
+| 🔴 生疏 | 774 | [Minimize Max Distance to Gas Station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/) | 🔴 H | Binary Search On Answer | [C++](problems/0774.md) | O(N × log(Max / ε)) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 786 | [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) | 🟡 M | Binary Search | [C++](problems/0786.md) | O(N log(1/ε)) | O(1) |  |
 | 🔴 生疏 | 1062 | [Longest Repeating Substring](https://leetcode.com/problems/longest-repeating-substring/) | 🟡 M | Binary Search Find Left Bound | [C++](problems/1062.md) | O(N² log N) | O(N) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 1170 | [Compare Strings by Frequency](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character/) | 🟡 M | Sorting, Binary Search | [C++](problems/1170.md) | O(NlogN+MlogN) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | 🟡 M | Binary Search | [C++](problems/1201.md) | O(log(2E9)) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1231 | [Divide Chocolate](https://leetcode.com/problems/divide-chocolate/) | 🔴 H | Binary Search On Answer | [C++](problems/1231.md) | O(N × log(Sum)) | O(1) |  |
-| 🔴 生疏 | 1274 | [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) | 🔴 H | Binary Search | [C++](problems/1274.md) | O(S × log(Size)) | O(log(Size)) |  |
-| 🔴 生疏 | 1533 | [Find the Index of the Large Integer](https://leetcode.com/problems/find-the-index-of-the-large-integer/) | 🟡 M | Binary Search | [C++](problems/1533.md) | O(log N) | O(1) |  |
+| 🔴 生疏 | 1231 | [Divide Chocolate](https://leetcode.com/problems/divide-chocolate/) | 🔴 H | Binary Search On Answer | [C++](problems/1231.md) | O(N × log(Sum)) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1274 | [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) | 🔴 H | Binary Search | [C++](problems/1274.md) | O(S × log(Size)) | O(log(Size)) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1533 | [Find the Index of the Large Integer](https://leetcode.com/problems/find-the-index-of-the-large-integer/) | 🟡 M | Binary Search | [C++](problems/1533.md) | O(log N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1539 | [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number) | 🟢 E | Binary Search Find Right Bound | [C++](problems/1539.md) | O(logN) | O(1) |  |
-| 🔴 生疏 | 1618 | [Maximum Font to Fit a Sentence in a Screen](https://leetcode.com/problems/maximum-font-to-fit-a-sentence-in-a-screen/) | 🟡 M | Binary Search On Answer | [C++](problems/1618.md) | O(L × log F) | O(1) |  |
+| 🔴 生疏 | 1618 | [Maximum Font to Fit a Sentence in a Screen](https://leetcode.com/problems/maximum-font-to-fit-a-sentence-in-a-screen/) | 🟡 M | Binary Search On Answer | [C++](problems/1618.md) | O(L × log F) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1818 | [Minimum Absolute Sum Difference](https://leetcode.com/problems/minimum-absolute-sum-difference/) | 🟡 M | Binary Search, Greedy | [C++](problems/1818.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1891 | [Cutting Ribbons](https://leetcode.com/problems/cutting-ribbons/) | 🟡 M | Binary Search On Answer | [C++](problems/1891.md) | O(N × log Max) | O(1) |  |
-| 🔴 生疏 | 1918 | [Kth Smallest Subarray Sum](https://leetcode.com/problems/kth-smallest-subarray-sum/) | 🟡 M | Binary Search On Answer | [C++](problems/1918.md) | O(N × log Sum) | O(1) |  |
+| 🔴 生疏 | 1891 | [Cutting Ribbons](https://leetcode.com/problems/cutting-ribbons/) | 🟡 M | Binary Search On Answer | [C++](problems/1891.md) | O(N × log Max) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1918 | [Kth Smallest Subarray Sum](https://leetcode.com/problems/kth-smallest-subarray-sum/) | 🟡 M | Binary Search On Answer | [C++](problems/1918.md) | O(N × log Sum) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1930 | [Unique Length-3 Palindromic Subsequences](https://leetcode.com/problems/unique-length-3-palindromic-subsequences/) | 🟡 M | Binary Search Build In, Hash | [C++](problems/1930.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 2137 | [Pour Water Between Buckets to Make Water Levels Equal](https://leetcode.com/problems/pour-water-between-buckets-to-make-water-levels-equal/) | 🟡 M | Binary Search On Answer | [C++](problems/2137.md) | O(N × log(Max / ε)) | O(1) |  |
+| 🔴 生疏 | 2137 | [Pour Water Between Buckets to Make Water Levels Equal](https://leetcode.com/problems/pour-water-between-buckets-to-make-water-levels-equal/) | 🟡 M | Binary Search On Answer | [C++](problems/2137.md) | O(N × log(Max / ε)) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2195 | [Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) | 🟡 M | Binary Search On Answer, Binary Search | [C++](problems/2195.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2476 | [Closest Nodes Queries in a Binary Search Tree](https://leetcode.com/problems/closest-nodes-queries-in-a-binary-search-tree/) | 🟡 M | BST, Binary Search | [C++](problems/2476.md) | O(N+QlogN) | O(N) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E | Binary Search | [C++](problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
@@ -544,7 +544,7 @@
 | 🔴 生疏 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list) | 🟢 E | Linked List | [C++](problems/0234.md) |  |  |  |
 | 🔴 生疏 | 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list) | 🟢 E | Linked List | [C++](problems/0237.md) | O(1) | O(1) |  |
 | 🔴 生疏 | 1290 | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | 🟢 E | Linked List, Bit Manipulation | [C++](problems/1290.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1474 | [Delete N Nodes After M Nodes of a Linked List](https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/) | 🟢 E | Linked List | [C++](problems/1474.md) | O(L) | O(1) |  |
+| 🔴 生疏 | 1474 | [Delete N Nodes After M Nodes of a Linked List](https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/) | 🟢 E | Linked List | [C++](problems/1474.md) | O(L) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1721 | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list) | 🟡 M | Linked List | [C++](problems/1721.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1721 | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list) | 🟡 M | Linked List | [C++](problems/1721.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2487 | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | 🟡 M | Linked List, Monotonic Stack, Recursion | [C++](problems/2487.md) | O(N) | O(N) |  |
@@ -582,18 +582,18 @@
 | 🔴 生疏 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 M | Array, Two Pointers | [C++](problems/0031.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | 🟡 M | Linked List, Fast-Slow Pointers | [C++](problems/0142.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges) | 🟢 E | Array, Two Pointers | [C++](problems/0228.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 360 | [Sort Transformed Array](https://leetcode.com/problems/sort-transformed-array/) | 🟡 M | Two Pointers Other | [C++](problems/0360.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 408 | [Valid Word Abbreviation](https://leetcode.com/problems/valid-word-abbreviation/) | 🟢 E | Two Pointers Other | [C++](problems/0408.md) | O(N + M) | O(1) |  |
+| 🔴 生疏 | 360 | [Sort Transformed Array](https://leetcode.com/problems/sort-transformed-array/) | 🟡 M | Two Pointers Other | [C++](problems/0360.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 408 | [Valid Word Abbreviation](https://leetcode.com/problems/valid-word-abbreviation/) | 🟢 E | Two Pointers Other | [C++](problems/0408.md) | O(N + M) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | 🟡 M | Two Pointers | [C++](problems/0443.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 611 | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | 🟡 M | Two Pointers Opposite | [C++](problems/0611.md) | O(N²) | O(1) |  |
 | 🔴 生疏 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 M | Two Pointers Center Expansion, DP | [C++](problems/0647.md) | O(N²) | O(N²) |  |
 | 🔴 生疏 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | 🟢 E | Two Pointers Opposite | [C++](problems/0680.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 777 | [Swap Adjacent in LR String](https://leetcode.com/problems/swap-adjacent-in-lr-string/) | 🟡 M | Two Pointers Same, Two Pointers | [C++](problems/0777.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1089 | [Duplicate Zeros](https://leetcode.com/problems/duplicate-zeros) | 🟢 E | Array, Two Pointers | [C++](problems/1089.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1229 | [Meeting Scheduler](https://leetcode.com/problems/meeting-scheduler/) | 🟡 M | Two Pointers Other | [C++](problems/1229.md) | O(N × log N + M × log M) | O(1) |  |
+| 🔴 生疏 | 1229 | [Meeting Scheduler](https://leetcode.com/problems/meeting-scheduler/) | 🟡 M | Two Pointers Other | [C++](problems/1229.md) | O(N × log N + M × log M) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1332 | [Remove Palindromic Subsequences](https://leetcode.com/problems/remove-palindromic-subsequences/) | 🟢 E | Two Pointers Opposite | [C++](problems/1332.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1868 | [Product of Two Run-Length Encoded Arrays](https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/) | 🟡 M | Two Pointers Other | [C++](problems/1868.md) | O(N + M) | O(1) |  |
-| 🔴 生疏 | 1885 | [Count Pairs in Two Arrays](https://leetcode.com/problems/count-pairs-in-two-arrays/) | 🟡 M | Two Pointers Other | [C++](problems/1885.md) | O(N × log N) | O(N) |  |
+| 🔴 生疏 | 1868 | [Product of Two Run-Length Encoded Arrays](https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/) | 🟡 M | Two Pointers Other | [C++](problems/1868.md) | O(N + M) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1885 | [Count Pairs in Two Arrays](https://leetcode.com/problems/count-pairs-in-two-arrays/) | 🟡 M | Two Pointers Other | [C++](problems/1885.md) | O(N × log N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 3794 | [Reverse String Prefix](https://leetcode.com/problems/reverse-string-prefix/) | 🟢 E | Two Pointers Swap, Two Pointers | [C++](problems/3794.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M | Fast Slow Pointers | [C++](problems/0287.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1198 | [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows/) | 🟡 M | Two Pointers Other | [C++](problems/1198.md) | O(MN); | O(M) | ✅ 已同步官方解答 |
@@ -635,31 +635,31 @@
 | 🔴 生疏 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman) | 🟡 M | Hash Table Mapping, Hash Table, String | [C++](problems/0012.md) | O(1) | O(1) |  |
 | 🔴 生疏 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer) | 🟢 E | Hash Table Mapping, Hash Table, String | [C++](problems/0013.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | 🟡 M | Hash Table Existence, Hash Table | [C++](problems/0128.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 170 | [Two Sum III - Data structure design](https://leetcode.com/problems/two-sum-iii-data-structure-design/) | 🟢 E | Hash Table Counting | [C++](problems/0170.md) | O(1) | O(N) |  |
+| 🔴 生疏 | 170 | [Two Sum III - Data structure design](https://leetcode.com/problems/two-sum-iii-data-structure-design/) | 🟢 E | Hash Table Counting | [C++](problems/0170.md) | O(1) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 202 | [Happy Number](https://leetcode.com/problems/happy-number) | 🟢 E | Hash Table Existence | [C++](problems/0202.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii) | 🟢 E | Hash Table Existence | [C++](problems/0219.md) | O(N) | O(min(N,K)) |  |
-| 🔴 生疏 | 244 | [Shortest Word Distance II](https://leetcode.com/problems/shortest-word-distance-ii/) | 🟡 M | Hash Table Counting | [C++](problems/0244.md) | O(A + B) | O(N) |  |
-| 🔴 生疏 | 249 | [Group Shifted Strings](https://leetcode.com/problems/group-shifted-strings/) | 🟡 M | Hash Table Counting | [C++](problems/0249.md) | O(N × L) | O(N × L) |  |
-| 🔴 生疏 | 266 | [Palindrome Permutation](https://leetcode.com/problems/palindrome-permutation/) | 🟢 E | Hash Table Counting | [C++](problems/0266.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 288 | [Unique Word Abbreviation](https://leetcode.com/problems/unique-word-abbreviation/) | 🟡 M | Hash Table Counting | [C++](problems/0288.md) | O(1) | O(N) |  |
-| 🔴 生疏 | 325 | [Maximum Size Subarray Sum Equals k](https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/) | 🟡 M | Hash Table Counting | [C++](problems/0325.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 356 | [Line Reflection](https://leetcode.com/problems/line-reflection/) | 🟡 M | Hash Table Counting | [C++](problems/0356.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 359 | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) | 🟢 E | Hash Table Mapping | [C++](problems/0359.md) | O(1) | O(M) |  |
+| 🔴 生疏 | 244 | [Shortest Word Distance II](https://leetcode.com/problems/shortest-word-distance-ii/) | 🟡 M | Hash Table Counting | [C++](problems/0244.md) | O(A + B) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 249 | [Group Shifted Strings](https://leetcode.com/problems/group-shifted-strings/) | 🟡 M | Hash Table Counting | [C++](problems/0249.md) | O(N × L) | O(N × L) | ⏳ 尚未同步 |
+| 🔴 生疏 | 266 | [Palindrome Permutation](https://leetcode.com/problems/palindrome-permutation/) | 🟢 E | Hash Table Counting | [C++](problems/0266.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 288 | [Unique Word Abbreviation](https://leetcode.com/problems/unique-word-abbreviation/) | 🟡 M | Hash Table Counting | [C++](problems/0288.md) | O(1) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 325 | [Maximum Size Subarray Sum Equals k](https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/) | 🟡 M | Hash Table Counting | [C++](problems/0325.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 356 | [Line Reflection](https://leetcode.com/problems/line-reflection/) | 🟡 M | Hash Table Counting | [C++](problems/0356.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 359 | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/) | 🟢 E | Hash Table Mapping | [C++](problems/0359.md) | O(1) | O(M) | ⏳ 尚未同步 |
 | 🔴 生疏 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii) | 🟡 M | Hash Table Existence, Hash Table | [C++](problems/0454.md) | O(N²) | O(N²) |  |
 | 🔴 生疏 | 532 | [K-diff Pairs in an Array](https://leetcode.com/problems/k-diff-pairs-in-an-array/) | 🟡 M | Hash Table Existence | [C++](problems/0532.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 594 | [Longest Harmonious Subsequence](https://leetcode.com/problems/longest-harmonious-subsequence/) | 🟢 E | Hash Table Existence | [C++](problems/0594.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 916 | [Word Subsets](https://leetcode.com/problems/word-subsets/) | 🟡 M | Hash Table Counting, Hash Table, Counting | [C++](problems/0916.md) | O(N \* L) | O(1) |  |
 | 🔴 生疏 | 939 | [Minimum Area Rectangle](https://leetcode.com/problems/minimum-area-rectangle/) | 🟡 M | Hash Table Uniqueness | [C++](problems/0939.md) | O(N²) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1121 | [Divide Array Into Increasing Sequences](https://leetcode.com/problems/divide-array-into-increasing-sequences/) | 🔴 H | Hash Table Counting | [C++](problems/1121.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 🔴 生疏 | 1152 | [Analyze User Website Visit Pattern](https://leetcode.com/problems/analyze-user-website-visit-pattern/) | 🟡 M | Hash Table Counting | [C++](problems/1152.md) | O(N × log N + U × V^3) | O(N + P) |  |
-| 🔴 生疏 | 1153 | [String Transforms Into Another String](https://leetcode.com/problems/string-transforms-into-another-string/) | 🔴 H | Hash Table Counting | [C++](problems/1153.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1166 | [Design File System](https://leetcode.com/problems/design-file-system/) | 🟡 M | Hash Table Mapping | [C++](problems/1166.md) | O(L) | O(N × L) |  |
-| 🔴 生疏 | 1181 | [Before and After Puzzle](https://leetcode.com/problems/before-and-after-puzzle/) | 🟡 M | Hash Table Counting | [C++](problems/1181.md) | O(N^2 × L) | O(N^2 × L) |  |
-| 🔴 生疏 | 1554 | [Strings Differ by One Character](https://leetcode.com/problems/strings-differ-by-one-character/) | 🟡 M | Hash Table Counting | [C++](problems/1554.md) | O(N × L) | O(N × L) |  |
-| 🔴 生疏 | 1570 | [Dot Product of Two Sparse Vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/) | 🟡 M | Hash Table Counting | [C++](problems/1570.md) | O(A + B) | O(A) |  |
-| 🔴 生疏 | 1983 | [Widest Pair of Indices With Equal Range Sum](https://leetcode.com/problems/widest-pair-of-indices-with-equal-range-sum/) | 🟡 M | Hash Table Counting | [C++](problems/1983.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 1152 | [Analyze User Website Visit Pattern](https://leetcode.com/problems/analyze-user-website-visit-pattern/) | 🟡 M | Hash Table Counting | [C++](problems/1152.md) | O(N × log N + U × V^3) | O(N + P) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1153 | [String Transforms Into Another String](https://leetcode.com/problems/string-transforms-into-another-string/) | 🔴 H | Hash Table Counting | [C++](problems/1153.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1166 | [Design File System](https://leetcode.com/problems/design-file-system/) | 🟡 M | Hash Table Mapping | [C++](problems/1166.md) | O(L) | O(N × L) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1181 | [Before and After Puzzle](https://leetcode.com/problems/before-and-after-puzzle/) | 🟡 M | Hash Table Counting | [C++](problems/1181.md) | O(N^2 × L) | O(N^2 × L) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1554 | [Strings Differ by One Character](https://leetcode.com/problems/strings-differ-by-one-character/) | 🟡 M | Hash Table Counting | [C++](problems/1554.md) | O(N × L) | O(N × L) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1570 | [Dot Product of Two Sparse Vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/) | 🟡 M | Hash Table Counting | [C++](problems/1570.md) | O(A + B) | O(A) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1983 | [Widest Pair of Indices With Equal Range Sum](https://leetcode.com/problems/widest-pair-of-indices-with-equal-range-sum/) | 🟡 M | Hash Table Counting | [C++](problems/1983.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2023 | [Number of Pairs of Strings With Concatenation Equal to Target](https://leetcode.com/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target/) | 🟡 M | Hash Table, String, Single-Pass | [C++](problems/2023.md) | O(N\*L) | O(N) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2168 | [Unique Substrings With Equal Digit Frequency](https://leetcode.com/problems/unique-substrings-with-equal-digit-frequency/) | 🟡 M | Hash Table Counting | [C++](problems/2168.md) | O(N^2 × 10) | O(N^2) |  |
+| 🔴 生疏 | 2168 | [Unique Substrings With Equal Digit Frequency](https://leetcode.com/problems/unique-substrings-with-equal-digit-frequency/) | 🟡 M | Hash Table Counting | [C++](problems/2168.md) | O(N^2 × 10) | O(N^2) | ⏳ 尚未同步 |
 | 🔴 生疏 | 2342 | [Max Sum of a Pair With Equal Sum of Digits](https://leetcode.com/problems/max-sum-of-a-pair-with-equal-sum-of-digits/) | 🟡 M | Hash Table Existence, Hash Table | [C++](problems/2342.md) | O(N\*logM) | O(N) |  |
 | 🔴 生疏 | 2395 | [Find Subarrays With Equal Sum](https://leetcode.com/problems/find-subarrays-with-equal-sum/) | 🟢 E | Hash Table Existence, Hash Table | [C++](problems/2395.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2451 | [Odd String Difference](https://leetcode.com/problems/odd-string-difference/) | 🟢 E | Hash Table Mapping | [C++](problems/2451.md) | O(N \* L) | O(N \* L) | ❌ 官方沒有解答 |
@@ -689,21 +689,21 @@
 | 🟠 再練習 | 1209 | [Remove All Adjacent Duplicates in String II](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii) | 🟡 M | Stack | [C++](problems/1209.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 32 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses) | 🔴 H | String, Stack, DP | [C++](problems/0032.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 85 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | 🔴 H | Monotonic Stack | [C++](problems/0085.md) | O(M\*N) | O(N) |  |
-| 🔴 生疏 | 255 | [Verify Preorder Sequence in Binary Search Tree](https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/) | 🟡 M | Monotonic Stack | [C++](problems/0255.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 439 | [Ternary Expression Parser](https://leetcode.com/problems/ternary-expression-parser/) | 🟡 M | Stack | [C++](problems/0439.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 255 | [Verify Preorder Sequence in Binary Search Tree](https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/) | 🟡 M | Monotonic Stack | [C++](problems/0255.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 439 | [Ternary Expression Parser](https://leetcode.com/problems/ternary-expression-parser/) | 🟡 M | Stack | [C++](problems/0439.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 445 | [Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii) | 🟡 M | Stack | [C++](problems/0445.md) | O(N+M) | O(N+M) |  |
 | 🔴 生疏 | 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii) | 🟡 M | Array, Stack, Monotonic Stack | [C++](problems/0503.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures) | 🟡 M | Stack, Monotonic Stack | [C++](problems/0739.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 772 | [Basic Calculator III](https://leetcode.com/problems/basic-calculator-iii/) | 🔴 H | Stack | [C++](problems/0772.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 772 | [Basic Calculator III](https://leetcode.com/problems/basic-calculator-iii/) | 🔴 H | Stack | [C++](problems/0772.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1019 | [Next Greater Node In Linked List](https://leetcode.com/problems/next-greater-node-in-linked-list/) | 🟡 M | Linked List, Monotonic Stack | [C++](problems/1019.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1063 | [Number of Valid Subarrays](https://leetcode.com/problems/number-of-valid-subarrays/) | 🟡 M | Monotonic Stack | [C++](problems/1063.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 1063 | [Number of Valid Subarrays](https://leetcode.com/problems/number-of-valid-subarrays/) | 🟡 M | Monotonic Stack | [C++](problems/1063.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1475 | [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop) | 🟢 E | Array, Stack, Monotonic Stack | [C++](problems/1475.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1597 | [Build Binary Expression Tree From Infix Expression](https://leetcode.com/problems/build-binary-expression-tree-from-infix-expression/) | 🔴 H | Stack | [C++](problems/1597.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1628 | [Design an Expression Tree With Evaluate Function](https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/) | 🟡 M | Stack | [C++](problems/1628.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1762 | [Buildings With an Ocean View](https://leetcode.com/problems/buildings-with-an-ocean-view/) | 🟡 M | Monotonic Stack | [C++](problems/1762.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1950 | [Maximum of Minimum Values in All Subarrays](https://leetcode.com/problems/maximum-of-minimum-values-in-all-subarrays/) | 🔴 H | Monotonic Stack | [C++](problems/1950.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 1597 | [Build Binary Expression Tree From Infix Expression](https://leetcode.com/problems/build-binary-expression-tree-from-infix-expression/) | 🔴 H | Stack | [C++](problems/1597.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1628 | [Design an Expression Tree With Evaluate Function](https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/) | 🟡 M | Stack | [C++](problems/1628.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1762 | [Buildings With an Ocean View](https://leetcode.com/problems/buildings-with-an-ocean-view/) | 🟡 M | Monotonic Stack | [C++](problems/1762.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1950 | [Maximum of Minimum Values in All Subarrays](https://leetcode.com/problems/maximum-of-minimum-values-in-all-subarrays/) | 🔴 H | Monotonic Stack | [C++](problems/1950.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1963 | [Minimum Number of Swaps to Make the String Balanced](https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced) | 🟡 M | Stack, Greedy | [C++](problems/1963.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 2282 | [Number of People That Can Be Seen in a Grid](https://leetcode.com/problems/number-of-people-that-can-be-seen-in-a-grid/) | 🟡 M | Monotonic Stack | [C++](problems/2282.md) | O(M × N) | O(M + N) |  |
+| 🔴 生疏 | 2282 | [Number of People That Can Be Seen in a Grid](https://leetcode.com/problems/number-of-people-that-can-be-seen-in-a-grid/) | 🟡 M | Monotonic Stack | [C++](problems/2282.md) | O(M × N) | O(M + N) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | 🟢 E | Stack Adjacent Removal | [C++](problems/1047.md) | O(N) | O(N) |  |
 | 🔵 鞏固中 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | 🟡 M | Stack | [C++](problems/0150.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | 🟡 M | Stack | [C++](problems/0921.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -725,8 +725,8 @@
 | 🔴 生疏 | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream) | 🟢 E | Priority Queue | [C++](problems/0703.md) | O(NlogK) | O(K) |  |
 | 🔴 生疏 | 786 | [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) | 🟡 M | Priority Queue, Binary Search | [C++](problems/0786.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | 🟢 E | Priority Queue, Heap (Priority Queue) | [C++](problems/1046.md) | O(NlogN) | O(N) |  |
-| 🔴 生疏 | 1167 | [Minimum Cost to Connect Sticks](https://leetcode.com/problems/minimum-cost-to-connect-sticks/) | 🟡 M | Priority Queue | [C++](problems/1167.md) | O(N log N) | O(N) |  |
-| 🔴 生疏 | 1244 | [Design A Leaderboard](https://leetcode.com/problems/design-a-leaderboard/) | 🟡 M | Priority Queue | [C++](problems/1244.md) | O(1) | O(N) |  |
+| 🔴 生疏 | 1167 | [Minimum Cost to Connect Sticks](https://leetcode.com/problems/minimum-cost-to-connect-sticks/) | 🟡 M | Priority Queue | [C++](problems/1167.md) | O(N log N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1244 | [Design A Leaderboard](https://leetcode.com/problems/design-a-leaderboard/) | 🟡 M | Priority Queue | [C++](problems/1244.md) | O(1) | O(N) | ⏳ 尚未同步 |
 
 <a id="review-queue"></a>
 #### 📚 Queue（6）
@@ -734,11 +734,11 @@
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🔴 生疏 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | 🔴 H | Monotonic Queue, Sliding Window | [C++](problems/0239.md) | O(N) | O(K) |  |
-| 🔴 生疏 | 281 | [Zigzag Iterator](https://leetcode.com/problems/zigzag-iterator/) | 🟡 M | Queue | [C++](problems/0281.md) | O(1) | O(K) |  |
-| 🔴 生疏 | 346 | [Moving Average from Data Stream](https://leetcode.com/problems/moving-average-from-data-stream/) | 🟢 E | Queue | [C++](problems/0346.md) | O(1) | O(size) |  |
-| 🔴 生疏 | 362 | [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) | 🟡 M | Queue | [C++](problems/0362.md) | O(1) | O(W) |  |
+| 🔴 生疏 | 281 | [Zigzag Iterator](https://leetcode.com/problems/zigzag-iterator/) | 🟡 M | Queue | [C++](problems/0281.md) | O(1) | O(K) | ⏳ 尚未同步 |
+| 🔴 生疏 | 346 | [Moving Average from Data Stream](https://leetcode.com/problems/moving-average-from-data-stream/) | 🟢 E | Queue | [C++](problems/0346.md) | O(1) | O(size) | ⏳ 尚未同步 |
+| 🔴 生疏 | 362 | [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/) | 🟡 M | Queue | [C++](problems/0362.md) | O(1) | O(W) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1291 | [Sequential Digits](https://leetcode.com/problems/sequential-digits/) | 🟡 M | Queue, Brute Force | [C++](problems/1291.md) | O(1) | O(1) |  |
-| 🔴 生疏 | 1429 | [First Unique Number](https://leetcode.com/problems/first-unique-number/) | 🟡 M | Queue | [C++](problems/1429.md) | O(1) | O(N) |  |
+| 🔴 生疏 | 1429 | [First Unique Number](https://leetcode.com/problems/first-unique-number/) | 🟡 M | Queue | [C++](problems/1429.md) | O(1) | O(N) | ⏳ 尚未同步 |
 
 <a id="review-quick-select"></a>
 #### 📚 Quick Select（8）
@@ -762,47 +762,47 @@
 | 🔴 生疏 | 127 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | 🔴 H | Graph Bfs | [C++](problems/0127.md) | O(N·L·26) | O(N·L) |  |
 | 🔴 生疏 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | 🟡 M | Graph Dfs, DFS, BFS, Union-Find | [C++](problems/0200.md) | O(M×N) | O(1) |  |
 | 🔴 生疏 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | 🟡 M | Topological Sort | [C++](problems/0207.md) | O(V+E) | O(V+E) |  |
-| 🔴 生疏 | 261 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | 🟡 M | Union Find | [C++](problems/0261.md) | O(E × α(N)) | O(N) |  |
-| 🔴 生疏 | 269 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | 🔴 H | Topological Sort | [C++](problems/0269.md) | O(C) | O(1) |  |
-| 🔴 生疏 | 286 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | 🟡 M | Graph Bfs | [C++](problems/0286.md) | O(M × N) | O(M × N) |  |
-| 🔴 生疏 | 305 | [Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/) | 🔴 H | Union Find | [C++](problems/0305.md) | O(K × α(M × N)) | O(M × N) |  |
-| 🔴 生疏 | 317 | [Shortest Distance from All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | 🔴 H | Graph Bfs | [C++](problems/0317.md) | O(K × M × N) | O(M × N) |  |
-| 🔴 生疏 | 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | 🟡 M | Union Find | [C++](problems/0323.md) | O(E × α(N)) | O(N) |  |
-| 🔴 生疏 | 444 | [Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/) | 🟡 M | Topological Sort | [C++](problems/0444.md) | O(N + S) | O(N + S) |  |
-| 🔴 生疏 | 490 | [The Maze](https://leetcode.com/problems/the-maze/) | 🟡 M | Graph Bfs | [C++](problems/0490.md) | O(M × N × (M + N)) | O(M × N) |  |
-| 🔴 生疏 | 499 | [The Maze III](https://leetcode.com/problems/the-maze-iii/) | 🔴 H | Graph Shortest Path | [C++](problems/0499.md) | O(M × N × (M + N) × log(M × N)) | O(M × N) |  |
-| 🔴 生疏 | 505 | [The Maze II](https://leetcode.com/problems/the-maze-ii/) | 🟡 M | Graph Shortest Path | [C++](problems/0505.md) | O(M × N × (M + N) × log(M × N)) | O(M × N) |  |
+| 🔴 生疏 | 261 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | 🟡 M | Union Find | [C++](problems/0261.md) | O(E × α(N)) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 269 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | 🔴 H | Topological Sort | [C++](problems/0269.md) | O(C) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 286 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | 🟡 M | Graph Bfs | [C++](problems/0286.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 305 | [Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/) | 🔴 H | Union Find | [C++](problems/0305.md) | O(K × α(M × N)) | O(M × N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 317 | [Shortest Distance from All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | 🔴 H | Graph Bfs | [C++](problems/0317.md) | O(K × M × N) | O(M × N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | 🟡 M | Union Find | [C++](problems/0323.md) | O(E × α(N)) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 444 | [Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/) | 🟡 M | Topological Sort | [C++](problems/0444.md) | O(N + S) | O(N + S) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 490 | [The Maze](https://leetcode.com/problems/the-maze/) | 🟡 M | Graph Bfs | [C++](problems/0490.md) | O(M × N × (M + N)) | O(M × N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 499 | [The Maze III](https://leetcode.com/problems/the-maze-iii/) | 🔴 H | Graph Shortest Path | [C++](problems/0499.md) | O(M × N × (M + N) × log(M × N)) | O(M × N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 505 | [The Maze II](https://leetcode.com/problems/the-maze-ii/) | 🟡 M | Graph Shortest Path | [C++](problems/0505.md) | O(M × N × (M + N) × log(M × N)) | O(M × N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | 🟡 M | Union Find | [C++](problems/0547.md) | O(N²·α(N)) | O(N) |  |
-| 🔴 生疏 | 582 | [Kill Process](https://leetcode.com/problems/kill-process/) | 🟡 M | Graph Bfs | [C++](problems/0582.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 694 | [Number of Distinct Islands](https://leetcode.com/problems/number-of-distinct-islands/) | 🟡 M | Graph Dfs | [C++](problems/0694.md) | O(M × N) | O(M × N) |  |
-| 🔴 生疏 | 711 | [Number of Distinct Islands II](https://leetcode.com/problems/number-of-distinct-islands-ii/) | 🔴 H | Graph Dfs | [C++](problems/0711.md) | O(M × N × log(M × N)) | O(M × N) |  |
-| 🔴 生疏 | 737 | [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/) | 🟡 M | Union Find | [C++](problems/0737.md) | O(P + L) | O(P) |  |
+| 🔴 生疏 | 582 | [Kill Process](https://leetcode.com/problems/kill-process/) | 🟡 M | Graph Bfs | [C++](problems/0582.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 694 | [Number of Distinct Islands](https://leetcode.com/problems/number-of-distinct-islands/) | 🟡 M | Graph Dfs | [C++](problems/0694.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 711 | [Number of Distinct Islands II](https://leetcode.com/problems/number-of-distinct-islands-ii/) | 🔴 H | Graph Dfs | [C++](problems/0711.md) | O(M × N × log(M × N)) | O(M × N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 737 | [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/) | 🟡 M | Union Find | [C++](problems/0737.md) | O(P + L) | O(P) | ⏳ 尚未同步 |
 | 🔴 生疏 | 743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | 🟡 M | Graph Shortest Path | [C++](problems/0743.md) | O(E·logV) | O(V+E) |  |
-| 🔴 生疏 | 1059 | [All Paths from Source Lead to Destination](https://leetcode.com/problems/all-paths-from-source-lead-to-destination/) | 🟡 M | Graph Dfs | [C++](problems/1059.md) | O(N + E) | O(N + E) |  |
-| 🔴 生疏 | 1101 | [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) | 🟡 M | Union Find | [C++](problems/1101.md) | O(L × log L) | O(N) |  |
-| 🔴 生疏 | 1102 | [Path With Maximum Minimum Value](https://leetcode.com/problems/path-with-maximum-minimum-value/) | 🟡 M | Graph Shortest Path | [C++](problems/1102.md) | O(M × N × log(M × N)) | O(M × N) |  |
-| 🔴 生疏 | 1135 | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | 🟡 M | Union Find | [C++](problems/1135.md) | O(E × log E) | O(N) |  |
-| 🔴 生疏 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | 🟡 M | Topological Sort | [C++](problems/1136.md) | O(N + E) | O(N + E) |  |
-| 🔴 生疏 | 1168 | [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | 🔴 H | Union Find | [C++](problems/1168.md) | O((N + P) × log(N + P)) | O(N + P) |  |
-| 🔴 生疏 | 1197 | [Minimum Knight Moves](https://leetcode.com/problems/minimum-knight-moves/) | 🟡 M | Graph Bfs | [C++](problems/1197.md) | O(X × Y) | O(X × Y) |  |
-| 🔴 生疏 | 1236 | [Web Crawler](https://leetcode.com/problems/web-crawler/) | 🟡 M | Graph Bfs | [C++](problems/1236.md) | O(V + E) | O(V) |  |
-| 🔴 生疏 | 1242 | [Web Crawler Multithreaded](https://leetcode.com/problems/web-crawler-multithreaded/) | 🟡 M | Graph Bfs | [C++](problems/1242.md) | O(V + E) | O(V) |  |
-| 🔴 生疏 | 1245 | [Tree Diameter](https://leetcode.com/problems/tree-diameter/) | 🟡 M | Graph Bfs | [C++](problems/1245.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 1258 | [Synonymous Sentences](https://leetcode.com/problems/synonymous-sentences/) | 🟡 M | Union Find | [C++](problems/1258.md) | O(K^W × W) | O(W) |  |
+| 🔴 生疏 | 1059 | [All Paths from Source Lead to Destination](https://leetcode.com/problems/all-paths-from-source-lead-to-destination/) | 🟡 M | Graph Dfs | [C++](problems/1059.md) | O(N + E) | O(N + E) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1101 | [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) | 🟡 M | Union Find | [C++](problems/1101.md) | O(L × log L) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1102 | [Path With Maximum Minimum Value](https://leetcode.com/problems/path-with-maximum-minimum-value/) | 🟡 M | Graph Shortest Path | [C++](problems/1102.md) | O(M × N × log(M × N)) | O(M × N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1135 | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | 🟡 M | Union Find | [C++](problems/1135.md) | O(E × log E) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | 🟡 M | Topological Sort | [C++](problems/1136.md) | O(N + E) | O(N + E) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1168 | [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | 🔴 H | Union Find | [C++](problems/1168.md) | O((N + P) × log(N + P)) | O(N + P) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1197 | [Minimum Knight Moves](https://leetcode.com/problems/minimum-knight-moves/) | 🟡 M | Graph Bfs | [C++](problems/1197.md) | O(X × Y) | O(X × Y) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1236 | [Web Crawler](https://leetcode.com/problems/web-crawler/) | 🟡 M | Graph Bfs | [C++](problems/1236.md) | O(V + E) | O(V) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1242 | [Web Crawler Multithreaded](https://leetcode.com/problems/web-crawler-multithreaded/) | 🟡 M | Graph Bfs | [C++](problems/1242.md) | O(V + E) | O(V) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1245 | [Tree Diameter](https://leetcode.com/problems/tree-diameter/) | 🟡 M | Graph Bfs | [C++](problems/1245.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1258 | [Synonymous Sentences](https://leetcode.com/problems/synonymous-sentences/) | 🟡 M | Union Find | [C++](problems/1258.md) | O(K^W × W) | O(W) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1306 | [Jump Game III](https://leetcode.com/problems/jump-game-iii/) | 🟡 M | Graph Bfs | [C++](problems/1306.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 1306 | [Jump Game III](https://leetcode.com/problems/jump-game-iii/) | 🟡 M | Graph Dfs | [C++](problems/1306.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 1584 | [Minimum Cost to Connect All Points](https://leetcode.com/problems/minimum-cost-to-connect-all-points/) | 🟡 M | Graph Mst | [C++](problems/1584.md) | O(N²) | O(N) |  |
-| 🔴 生疏 | 1724 | [Checking Existence of Edge Length Limited Paths II](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths-ii/) | 🔴 H | Union Find | [C++](problems/1724.md) | O(E × log E + (N + Q) × log N) | O(N × log N) |  |
-| 🔴 生疏 | 1730 | [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) | 🟡 M | Graph Bfs | [C++](problems/1730.md) | O(M × N) | O(M × N) |  |
-| 🔴 生疏 | 1778 | [Shortest Path in a Hidden Grid](https://leetcode.com/problems/shortest-path-in-a-hidden-grid/) | 🟡 M | Graph Dfs | [C++](problems/1778.md) | O(M × N) | O(M × N) |  |
-| 🔴 生疏 | 1810 | [Minimum Path Cost in a Hidden Grid](https://leetcode.com/problems/minimum-path-cost-in-a-hidden-grid/) | 🟡 M | Graph Shortest Path | [C++](problems/1810.md) | O(M × N × log(M × N)) | O(M × N) |  |
-| 🔴 生疏 | 1820 | [Maximum Number of Accepted Invitations](https://leetcode.com/problems/maximum-number-of-accepted-invitations/) | 🟡 M | Graph Dfs | [C++](problems/1820.md) | O(M × M × N) | O(N) |  |
-| 🔴 生疏 | 2077 | [Paths in Maze That Lead to Same Room](https://leetcode.com/problems/paths-in-maze-that-lead-to-same-room/) | 🟡 M | Graph Dfs | [C++](problems/2077.md) | O(E × N / 64) | O(N × N / 64) |  |
-| 🔴 生疏 | 2093 | [Minimum Cost to Reach City With Discounts](https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/) | 🟡 M | Graph Shortest Path | [C++](problems/2093.md) | O((N × D + E × D) × log(N × D)) | O(N × D) |  |
-| 🔴 生疏 | 2123 | [Minimum Operations to Remove Adjacent Ones in Matrix](https://leetcode.com/problems/minimum-operations-to-remove-adjacent-ones-in-matrix/) | 🔴 H | Graph Dfs | [C++](problems/2123.md) | O(E × sqrt(V)) | O(V + E) |  |
-| 🔴 生疏 | 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H | Union Find | [C++](problems/2158.md) | O((U + N) × α) | O(U) |  |
-| 🔴 生疏 | 2204 | [Distance to a Cycle in Undirected Graph](https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/) | 🔴 H | Graph Bfs | [C++](problems/2204.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 2307 | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | 🔴 H | Union Find | [C++](problems/2307.md) | O(N + E) | O(N + E) |  |
+| 🔴 生疏 | 1724 | [Checking Existence of Edge Length Limited Paths II](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths-ii/) | 🔴 H | Union Find | [C++](problems/1724.md) | O(E × log E + (N + Q) × log N) | O(N × log N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1730 | [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) | 🟡 M | Graph Bfs | [C++](problems/1730.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1778 | [Shortest Path in a Hidden Grid](https://leetcode.com/problems/shortest-path-in-a-hidden-grid/) | 🟡 M | Graph Dfs | [C++](problems/1778.md) | O(M × N) | O(M × N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1810 | [Minimum Path Cost in a Hidden Grid](https://leetcode.com/problems/minimum-path-cost-in-a-hidden-grid/) | 🟡 M | Graph Shortest Path | [C++](problems/1810.md) | O(M × N × log(M × N)) | O(M × N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1820 | [Maximum Number of Accepted Invitations](https://leetcode.com/problems/maximum-number-of-accepted-invitations/) | 🟡 M | Graph Dfs | [C++](problems/1820.md) | O(M × M × N) | O(N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2077 | [Paths in Maze That Lead to Same Room](https://leetcode.com/problems/paths-in-maze-that-lead-to-same-room/) | 🟡 M | Graph Dfs | [C++](problems/2077.md) | O(E × N / 64) | O(N × N / 64) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2093 | [Minimum Cost to Reach City With Discounts](https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/) | 🟡 M | Graph Shortest Path | [C++](problems/2093.md) | O((N × D + E × D) × log(N × D)) | O(N × D) | ⏳ 尚未同步 |
+| 🔴 生疏 | 2123 | [Minimum Operations to Remove Adjacent Ones in Matrix](https://leetcode.com/problems/minimum-operations-to-remove-adjacent-ones-in-matrix/) | 🔴 H | Graph Dfs | [C++](problems/2123.md) | O(E × sqrt(V)) | O(V + E) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H | Union Find | [C++](problems/2158.md) | O((U + N) × α) | O(U) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2204 | [Distance to a Cycle in Undirected Graph](https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/) | 🔴 H | Graph Bfs | [C++](problems/2204.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 2307 | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | 🔴 H | Union Find | [C++](problems/2307.md) | O(N + E) | O(N + E) | ❌ 官方沒有解答 |
 
 <a id="review-sorting"></a>
 #### 📊 Sorting（41）
@@ -823,14 +823,14 @@
 | 🔴 生疏 | 765 | [Couples Holding Hands](https://leetcode.com/problems/couples-holding-hands/) | 🔴 H | Sorting Cycle Decomposition | [C++](problems/0765.md) | O(N α(N)) | O(N) |  |
 | 🔴 生疏 | 912 | [Sort an Array](https://leetcode.com/problems/sort-an-array) | 🟡 M | Sorting Implementation, Divide and Conquer, Sorting | [C++](problems/0912.md) | O(NlogN) | O(logN) |  |
 | 🔴 生疏 | 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | 🟢 E | Sorting Counting Sort | [C++](problems/1051.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1057 | [Campus Bikes](https://leetcode.com/problems/campus-bikes/) | 🟡 M | Sorting Bucket Sort | [C++](problems/1057.md) | O(N × M) | O(N × M) |  |
+| 🔴 生疏 | 1057 | [Campus Bikes](https://leetcode.com/problems/campus-bikes/) | 🟡 M | Sorting Bucket Sort | [C++](problems/1057.md) | O(N × M) | O(N × M) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1122 | [Relative Sort Array](https://leetcode.com/problems/relative-sort-array/) | 🟢 E | Sorting Counting Sort, Counting Sort | [C++](problems/1122.md) | O(N+M) | O(1) |  |
 | 🔴 生疏 | 1200 | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/) | 🟢 E | Sorting, Sorting | [C++](problems/1200.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 1356 | [Sort Integers by The Number of 1 Bits](https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits) | 🟢 E | Sorting Custom Comparator, Sorting | [C++](problems/1356.md) | O(NlogN) | O(1) |  |
 | 🔴 生疏 | 1408 | [String Matching in an Array](https://leetcode.com/problems/string-matching-in-an-array/) | 🟢 E | Sorting, Sorting | [C++](problems/1408.md) | O(N²\*K) | O(N) |  |
 | 🔴 生疏 | 1481 | [Least Number of Unique Integers after K Removals](https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/) | 🟡 M | Sorting Custom Comparator | [C++](problems/1481.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 1636 | [Sort Array by Increasing Frequency](https://leetcode.com/problems/sort-array-by-increasing-frequency) | 🟢 E | Sorting Custom Comparator, Hash Table, Sorting | [C++](problems/1636.md) | O(NlogN) | O(1) |  |
-| 🔴 生疏 | 1772 | [Sort Features by Popularity](https://leetcode.com/problems/sort-features-by-popularity/) | 🟡 M | Sorting Custom Comparator | [C++](problems/1772.md) | O(R × W + F log F) | O(F) |  |
+| 🔴 生疏 | 1772 | [Sort Features by Popularity](https://leetcode.com/problems/sort-features-by-popularity/) | 🟡 M | Sorting Custom Comparator | [C++](problems/1772.md) | O(R × W + F log F) | O(F) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1877 | [Minimize Maximum Pair Sum in Array](https://leetcode.com/problems/minimize-maximum-pair-sum-in-array/) | 🟡 M | Sorting | [C++](problems/1877.md) | O(NlogN) | O(1) |  |
 | 🔴 生疏 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | 🟢 E | Sorting, Sliding Window | [C++](problems/1984.md) | O(NlogN) | O(1) |  |
 | 🔴 生疏 | 2164 | [Sort Even and Odd Indices Independently](https://leetcode.com/problems/sort-even-and-odd-indices-independently/) | 🟢 E | Sorting Custom Comparator | [C++](problems/2164.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
@@ -883,10 +883,10 @@
 | 🔴 生疏 | 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | 🟡 M | Dp Fibonacci | [C++](problems/0213.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 221 | [Maximal Square](https://leetcode.com/problems/maximal-square/) | 🟡 M | Dp Grid Path | [C++](problems/0221.md) | O(M\*N) | O(M\*N) |  |
 | 🔴 生疏 | 233 | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one/) | 🔴 H | Dp Digit | [C++](problems/0233.md) | O(log N) | O(1) |  |
-| 🔴 生疏 | 256 | [Paint House](https://leetcode.com/problems/paint-house/) | 🟡 M | Dp State Machine | [C++](problems/0256.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 256 | [Paint House](https://leetcode.com/problems/paint-house/) | 🟡 M | Dp State Machine | [C++](problems/0256.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | 🟡 M | Dp Greedy Pointer | [C++](problems/0264.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 265 | [Paint House II](https://leetcode.com/problems/paint-house-ii/) | 🔴 H | Dp State Machine | [C++](problems/0265.md) | O(N × K) | O(1) |  |
-| 🔴 生疏 | 276 | [Paint Fence](https://leetcode.com/problems/paint-fence/) | 🟡 M | Dp Fibonacci | [C++](problems/0276.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 265 | [Paint House II](https://leetcode.com/problems/paint-house-ii/) | 🔴 H | Dp State Machine | [C++](problems/0265.md) | O(N × K) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 276 | [Paint Fence](https://leetcode.com/problems/paint-fence/) | 🟡 M | Dp Fibonacci | [C++](problems/0276.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 279 | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](problems/0279.md) | O(N\*√N) | O(N) |  |
 | 🔴 生疏 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | 🟡 M | Dp Lis | [C++](problems/0300.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 🟡 M | Dp State Machine | [C++](problems/0309.md) | O(N) | O(1) |  |
@@ -901,7 +901,7 @@
 | 🔴 生疏 | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | 🟡 M | Dp Knapsack, 0-1 Knapsack | [C++](problems/0416.md) | O(N\*S) | O(NS) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 446 | [Arithmetic Slices II - Subsequence](https://leetcode.com/problems/arithmetic-slices-ii-subsequence/) | 🔴 H | Dp Subsequences | [C++](problems/0446.md) | O(N²) | O(N²) |  |
 | 🔴 生疏 | 464 | [Can I Win](https://leetcode.com/problems/can-i-win/) | 🟡 M | Dp Game Theory | [C++](problems/0464.md) | O(2^N \* N) | O(2^N) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 471 | [Encode String with Shortest Length](https://leetcode.com/problems/encode-string-with-shortest-length/) | 🔴 H | Dp Interval | [C++](problems/0471.md) | O(N^3) | O(N^2) |  |
+| 🔴 生疏 | 471 | [Encode String with Shortest Length](https://leetcode.com/problems/encode-string-with-shortest-length/) | 🔴 H | Dp Interval | [C++](problems/0471.md) | O(N^3) | O(N^2) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeros/) | 🟡 M | Dp Knapsack, 0-1 Knapsack | [C++](problems/0474.md) | O(LM\*N) | O(M\*N) |  |
 | 🔴 生疏 | 486 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner/) | 🟡 M | Dp Game Theory | [C++](problems/0486.md) | O(N²) | O(N²) |  |
 | 🔴 生疏 | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | 🟡 M | Dp Knapsack, 0-1 Knapsack | [C++](problems/0494.md) | O(N\*S) | O(S) |  |
@@ -909,13 +909,13 @@
 | 🔴 生疏 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | 🟢 E | Dynamic Programming Fibonacci | [C++](problems/0509.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 516 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | 🟡 M | Dp Lis, Dynamic Programming Lcs, DP | [C++](problems/0516.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](problems/0518.md) | O(N\*A) | O(A) |  |
-| 🔴 生疏 | 562 | [Longest Line of Consecutive One in Matrix](https://leetcode.com/problems/longest-line-of-consecutive-one-in-matrix/) | 🟡 M | Dp Grid Path | [C++](problems/0562.md) | O(M × N) | O(M × N) |  |
-| 🔴 生疏 | 568 | [Maximum Vacation Days](https://leetcode.com/problems/maximum-vacation-days/) | 🔴 H | Dynamic Programming | [C++](problems/0568.md) | O(K × N^2) | O(N) |  |
+| 🔴 生疏 | 562 | [Longest Line of Consecutive One in Matrix](https://leetcode.com/problems/longest-line-of-consecutive-one-in-matrix/) | 🟡 M | Dp Grid Path | [C++](problems/0562.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 568 | [Maximum Vacation Days](https://leetcode.com/problems/maximum-vacation-days/) | 🔴 H | Dynamic Programming | [C++](problems/0568.md) | O(K × N^2) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 583 | [Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings) | 🟡 M | Dp Lcs | [C++](problems/0583.md) | O(M\*N) | O(M\*N) |  |
-| 🔴 生疏 | 634 | [Find the Derangement of An Array](https://leetcode.com/problems/find-the-derangement-of-an-array/) | 🟡 M | Dp Fibonacci | [C++](problems/0634.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 634 | [Find the Derangement of An Array](https://leetcode.com/problems/find-the-derangement-of-an-array/) | 🟡 M | Dp Fibonacci | [C++](problems/0634.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 646 | [Maximum Length of Pair Chain](https://leetcode.com/problems/maximum-length-of-pair-chain/) | 🟡 M | Dp Lis | [C++](problems/0646.md) | O(N²) | O(N) |  |
-| 🔴 生疏 | 651 | [4 Keys Keyboard](https://leetcode.com/problems/4-keys-keyboard/) | 🟡 M | Dynamic Programming | [C++](problems/0651.md) | O(N^2) | O(N) |  |
-| 🔴 生疏 | 656 | [Coin Path](https://leetcode.com/problems/coin-path/) | 🔴 H | Dynamic Programming | [C++](problems/0656.md) | O(N × maxJump) | O(N) |  |
+| 🔴 生疏 | 651 | [4 Keys Keyboard](https://leetcode.com/problems/4-keys-keyboard/) | 🟡 M | Dynamic Programming | [C++](problems/0651.md) | O(N^2) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 656 | [Coin Path](https://leetcode.com/problems/coin-path/) | 🔴 H | Dynamic Programming | [C++](problems/0656.md) | O(N × maxJump) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 673 | [Number of Longest Increasing Subsequence](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) | 🟡 M | Dp Lis | [C++](problems/0673.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 674 | [Longest Continuous Increasing Subsequence](https://leetcode.com/problems/longest-continuous-increasing-subsequence/) | 🟢 E | Dp Kadane | [C++](problems/0674.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 688 | [Knight Probability in Chessboard](https://leetcode.com/problems/knight-probability-in-chessboard/) | 🟡 M | Dp Probability | [C++](problems/0688.md) | O(K | O(N²) |  |
@@ -923,7 +923,7 @@
 | 🔴 生疏 | 712 | [Minimum ASCII Delete Sum for Two Strings](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/) | 🟡 M | Dp Lcs | [C++](problems/0712.md) | O(M×N) | O(M×N) |  |
 | 🔴 生疏 | 714 | [Best Time to Buy and Sell Stock with Transaction Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | 🟡 M | Dp State Machine | [C++](problems/0714.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 718 | [Maximum Length of Repeated Subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/) | 🟡 M | Dp Lcs | [C++](problems/0718.md) | O(N\*M) | O(M) |  |
-| 🔴 生疏 | 727 | [Minimum Window Subsequence](https://leetcode.com/problems/minimum-window-subsequence/) | 🔴 H | Dp Subsequences | [C++](problems/0727.md) | O(N × M) | O(M) |  |
+| 🔴 生疏 | 727 | [Minimum Window Subsequence](https://leetcode.com/problems/minimum-window-subsequence/) | 🔴 H | Dp Subsequences | [C++](problems/0727.md) | O(N × M) | O(M) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 🟢 E | Dp Fibonacci | [C++](problems/0746.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 🟢 E | Dp Fibonacci | [C++](problems/0746.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 808 | [Soup Servings](https://leetcode.com/problems/soup-servings/) | 🟡 M | Dp Probability | [C++](problems/0808.md) | O((N/25)²) | O((N/25)²) |  |
@@ -944,7 +944,7 @@
 | 🔴 生疏 | 1035 | [Uncrossed Lines](https://leetcode.com/problems/uncrossed-lines/) | 🟡 M | Dp Lcs | [C++](problems/1035.md) | O(N\*M) | O(M) |  |
 | 🔴 生疏 | 1039 | [Minimum Score Triangulation of Polygon](https://leetcode.com/problems/minimum-score-triangulation-of-polygon/) | 🟡 M | Dp Interval | [C++](problems/1039.md) | O(N³) | O(N²) |  |
 | 🔴 生疏 | 1049 | [Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/) | 🟡 M | 0-1 Knapsack | [C++](problems/1049.md) | O(N\*S) | O(S) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1066 | [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii/) | 🟡 M | Dp Bitmask | [C++](problems/1066.md) | O(2^M × M) | O(2^M) |  |
+| 🔴 生疏 | 1066 | [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii/) | 🟡 M | Dp Bitmask | [C++](problems/1066.md) | O(2^M × M) | O(2^M) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1092 | [Shortest Common Supersequence](https://leetcode.com/problems/shortest-common-supersequence/) | 🔴 H | Dynamic Programming Lcs | [C++](problems/1092.md) | O(N\*M) | O(N\*M) |  |
 | 🔴 生疏 | 1125 | [Smallest Sufficient Team](https://leetcode.com/problems/smallest-sufficient-team/) | 🔴 H | Dp Digit | [C++](problems/1125.md) | O(2^M \* N) | O(2^M) |  |
 | 🔴 生疏 | 1130 | [Minimum Cost Tree From Leaf Values](https://leetcode.com/problems/minimum-cost-tree-from-leaf-values/) | 🟡 M | Dp Interval | [C++](problems/1130.md) | O(N³) | O(N²) | ❌ 官方沒有解答 |
@@ -952,10 +952,10 @@
 | 🔴 生疏 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | 🟢 E | Dp Fibonacci, Dynamic Programming Fibonacci | [C++](problems/1137.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 1140 | [Stone Game II](https://leetcode.com/problems/stone-game-ii/) | 🟡 M | Dp Game Theory | [C++](problems/1140.md) | O(N³) | O(N²) |  |
 | 🔴 生疏 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence) | 🟡 M | Dp Lcs | [C++](problems/1143.md) | O(M\*N) | O(M\*N) |  |
-| 🔴 生疏 | 1216 | [Valid Palindrome III](https://leetcode.com/problems/valid-palindrome-iii/) | 🔴 H | Dp Interval | [C++](problems/1216.md) | O(N^2) | O(N^2) |  |
-| 🔴 生疏 | 1230 | [Toss Strange Coins](https://leetcode.com/problems/toss-strange-coins/) | 🟡 M | Dp Probability | [C++](problems/1230.md) | O(N × target) | O(target) |  |
-| 🔴 生疏 | 1246 | [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) | 🔴 H | Dp Interval | [C++](problems/1246.md) | O(N^3) | O(N^2) |  |
-| 🔴 生疏 | 1259 | [Handshakes That Don't Cross](https://leetcode.com/problems/handshakes-that-dont-cross/) | 🔴 H | Dynamic Programming | [C++](problems/1259.md) | O(N^2) | O(N) |  |
+| 🔴 生疏 | 1216 | [Valid Palindrome III](https://leetcode.com/problems/valid-palindrome-iii/) | 🔴 H | Dp Interval | [C++](problems/1216.md) | O(N^2) | O(N^2) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1230 | [Toss Strange Coins](https://leetcode.com/problems/toss-strange-coins/) | 🟡 M | Dp Probability | [C++](problems/1230.md) | O(N × target) | O(target) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1246 | [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) | 🔴 H | Dp Interval | [C++](problems/1246.md) | O(N^3) | O(N^2) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1259 | [Handshakes That Don't Cross](https://leetcode.com/problems/handshakes-that-dont-cross/) | 🔴 H | Dynamic Programming | [C++](problems/1259.md) | O(N^2) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1277 | [Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones/) | 🟡 M | Dynamic Programming Grid Path, Matrix | [C++](problems/1277.md) | O(M\*N) | O(1) |  |
 | 🔴 生疏 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/) | 🔴 H | Dynamic Programming Lcs | [C++](problems/1312.md) | O(N²) | O(N²) |  |
 | 🔴 生疏 | 1373 | [Maximum Sum BST in Binary Tree](https://leetcode.com/problems/maximum-sum-bst-in-binary-tree/) | 🔴 H | Dp Tree | [C++](problems/1373.md) | O(N) | O(H) | ❌ 官方沒有解答 |
@@ -964,30 +964,30 @@
 | 🔴 生疏 | 1434 | [Number of Ways to Wear Different Hats to Each Other](https://leetcode.com/problems/number-of-ways-to-wear-different-hats-to-each-other/) | 🔴 H | Dp Digit | [C++](problems/1434.md) | O(40 \* 2^N \* 平均每頂帽子對應的人數) | O(40 \* 2^N) |  |
 | 🔴 生疏 | 1467 | [Probability of a Two Boxes Having The Same Number of Distinct Balls](https://leetcode.com/problems/probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/) | 🔴 H | Dp Probability | [C++](problems/1467.md) | O(∏(balls[i]+1)) | O(K) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1510 | [Stone Game IV](https://leetcode.com/problems/stone-game-iv/) | 🔴 H | Dp Game Theory | [C++](problems/1510.md) | O(N \* √N) | O(N) |  |
-| 🔴 生疏 | 1548 | [The Most Similar Path in a Graph](https://leetcode.com/problems/the-most-similar-path-in-a-graph/) | 🔴 H | Dynamic Programming | [C++](problems/1548.md) | O(M × E) | O(M × N) |  |
+| 🔴 生疏 | 1548 | [The Most Similar Path in a Graph](https://leetcode.com/problems/the-most-similar-path-in-a-graph/) | 🔴 H | Dynamic Programming | [C++](problems/1548.md) | O(M × E) | O(M × N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1567 | [Maximum Length of Subarray With Positive Product](https://leetcode.com/problems/maximum-length-of-subarray-with-positive-product/) | 🟡 M | Dp Kadane | [C++](problems/1567.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1641 | [Count Sorted Vowel Strings](https://leetcode.com/problems/count-sorted-vowel-strings/) | 🟡 M | Math, Dynamic Programming | [C++](problems/1641.md) | O(1) | O(1) |  |
 | 🔴 生疏 | 1653 | [Minimum Deletions to Make String Balanced](https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/) | 🟡 M | Dp State Machine | [C++](problems/1653.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1668 | [Maximum Repeating Substring](https://leetcode.com/problems/maximum-repeating-substring/) | 🟢 E | String | [C++](problems/1668.md) | O(N\*M²) | O(M) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1682 | [Longest Palindromic Subsequence II](https://leetcode.com/problems/longest-palindromic-subsequence-ii/) | 🟡 M | Dp Subsequences | [C++](problems/1682.md) | O(26 × N^2) | O(26 × N^2) |  |
-| 🔴 生疏 | 1692 | [Count Ways to Distribute Candies](https://leetcode.com/problems/count-ways-to-distribute-candies/) | 🔴 H | Dynamic Programming | [C++](problems/1692.md) | O(N × K) | O(K) |  |
-| 🔴 生疏 | 1746 | [Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/) | 🟡 M | Dp Kadane | [C++](problems/1746.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1908 | [Game of Nim](https://leetcode.com/problems/game-of-nim/) | 🟡 M | Dp Game Theory | [C++](problems/1908.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 1682 | [Longest Palindromic Subsequence II](https://leetcode.com/problems/longest-palindromic-subsequence-ii/) | 🟡 M | Dp Subsequences | [C++](problems/1682.md) | O(26 × N^2) | O(26 × N^2) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1692 | [Count Ways to Distribute Candies](https://leetcode.com/problems/count-ways-to-distribute-candies/) | 🔴 H | Dynamic Programming | [C++](problems/1692.md) | O(N × K) | O(K) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1746 | [Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/) | 🟡 M | Dp Kadane | [C++](problems/1746.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1908 | [Game of Nim](https://leetcode.com/problems/game-of-nim/) | 🟡 M | Dp Game Theory | [C++](problems/1908.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1964 | [Find the Longest Valid Obstacle Course at Each Position](https://leetcode.com/problems/find-the-longest-valid-obstacle-course-at-each-position/) | 🔴 H | Dp Lis | [C++](problems/1964.md) | O(N log N) | O(N) |  |
 | 🔴 生疏 | 1986 | [Minimum Number of Work Sessions to Finish the Tasks](https://leetcode.com/problems/minimum-number-of-work-sessions-to-finish-the-tasks/) | 🟡 M | Dp Bitmask | [C++](problems/1986.md) | O(3^N) | O(2^N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1987 | [Number of Unique Good Subsequences](https://leetcode.com/problems/number-of-unique-good-subsequences/) | 🔴 H | Dp Subsequences | [C++](problems/1987.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2035 | [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) | 🔴 H | Dp Knapsack, 0-1 Knapsack | [C++](problems/2035.md) | O(N \* 2^(N/2)) | O(2^(N/2)) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2036 | [Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/) | 🟡 M | Dp Kadane | [C++](problems/2036.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 2052 | [Minimum Cost to Separate Sentence Into Rows](https://leetcode.com/problems/minimum-cost-to-separate-sentence-into-rows/) | 🟡 M | Dynamic Programming | [C++](problems/2052.md) | O(W^2) | O(W) |  |
-| 🔴 生疏 | 2143 | [Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/) | 🔴 H | Dp Knapsack | [C++](problems/2143.md) | O(N × S) | O(S) |  |
-| 🔴 生疏 | 2184 | [Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/) | 🟡 M | Dp Bitmask | [C++](problems/2184.md) | O(R^2 × H) | O(R^2) |  |
-| 🔴 生疏 | 2189 | [Number of Ways to Build House of Cards](https://leetcode.com/problems/number-of-ways-to-build-house-of-cards/) | 🟡 M | Dp Knapsack | [C++](problems/2189.md) | O(N^2) | O(N) |  |
+| 🔴 生疏 | 2036 | [Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/) | 🟡 M | Dp Kadane | [C++](problems/2036.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2052 | [Minimum Cost to Separate Sentence Into Rows](https://leetcode.com/problems/minimum-cost-to-separate-sentence-into-rows/) | 🟡 M | Dynamic Programming | [C++](problems/2052.md) | O(W^2) | O(W) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2143 | [Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/) | 🔴 H | Dp Knapsack | [C++](problems/2143.md) | O(N × S) | O(S) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2184 | [Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/) | 🟡 M | Dp Bitmask | [C++](problems/2184.md) | O(R^2 × H) | O(R^2) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2189 | [Number of Ways to Build House of Cards](https://leetcode.com/problems/number-of-ways-to-build-house-of-cards/) | 🟡 M | Dp Knapsack | [C++](problems/2189.md) | O(N^2) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2246 | [Difference Between Maximum and Minimum Price Sum](https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum/) | 🔴 H | Dp Tree | [C++](problems/2246.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 2247 | [Maximum Cost of Trip With K Highways](https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/) | 🔴 H | Dp Bitmask | [C++](problems/2247.md) | O(2^N × N^2) | O(2^N × N) |  |
-| 🔴 生疏 | 2263 | [Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) | 🔴 H | Dynamic Programming | [C++](problems/2263.md) | O(N log N) | O(N) |  |
+| 🔴 生疏 | 2247 | [Maximum Cost of Trip With K Highways](https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/) | 🔴 H | Dp Bitmask | [C++](problems/2247.md) | O(2^N × N^2) | O(2^N × N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2263 | [Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) | 🔴 H | Dynamic Programming | [C++](problems/2263.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2266 | [Count Number of Texts](https://leetcode.com/problems/count-number-of-texts/) | 🟡 M | Dp Fibonacci | [C++](problems/2266.md) | O(N) | O(最長連續按鍵長度) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2291 | [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) | 🟡 M | Dp Knapsack | [C++](problems/2291.md) | O(N × budget) | O(budget) |  |
-| 🔴 生疏 | 2297 | [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) | 🟡 M | Dynamic Programming | [C++](problems/2297.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 2291 | [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) | 🟡 M | Dp Knapsack | [C++](problems/2291.md) | O(N × budget) | O(budget) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2297 | [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) | 🟡 M | Dynamic Programming | [C++](problems/2297.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2376 | [Count Special Integers](https://leetcode.com/problems/count-special-integers/) | 🔴 H | Dp Digit | [C++](problems/2376.md) | O(D²) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2707 | [Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](problems/2707.md) | O(N³) | O(N+D) |  |
 | 🔴 生疏 | 2826 | [Sorting Three Groups](https://leetcode.com/problems/sorting-three-groups/) | 🟡 M | Dp Lis, Dynamic Programming Lis, Longest Non-Decreasing Subsequence | [C++](problems/2826.md) | O(N) | O(1) | ❌ 官方沒有解答 |
@@ -1012,7 +1012,7 @@
 | 🔴 生疏 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 M | Greedy | [C++](problems/0055.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | 🟡 M | Greedy Prefix Suffix | [C++](problems/0134.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 135 | [Candy](https://leetcode.com/problems/candy/) | 🔴 H | Greedy Fractional Knapsack | [C++](problems/0135.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 358 | [Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/) | 🔴 H | Greedy Priority Queue | [C++](problems/0358.md) | O(N log 26) | O(1) |  |
+| 🔴 生疏 | 358 | [Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/) | 🔴 H | Greedy Priority Queue | [C++](problems/0358.md) | O(N log 26) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 397 | [Integer Replacement](https://leetcode.com/problems/integer-replacement/) | 🟡 M | Greedy, Bit Manipulation | [C++](problems/0397.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 402 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | 🟡 M | Greedy Digit Construction | [C++](problems/0402.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 406 | [Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/) | 🟡 M | Greedy Sorting Decision | [C++](problems/0406.md) | O(N²) | O(N) |  |
@@ -1020,7 +1020,7 @@
 | 🔴 生疏 | 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | 🟡 M | Greedy Interval Scheduling | [C++](problems/0452.md) | O(N log N) | O(1) |  |
 | 🔴 生疏 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | 🟢 E | Greedy Fractional Knapsack | [C++](problems/0455.md) | O(N log N) | O(1) |  |
 | 🔴 生疏 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | 🟡 M | Greedy Sorting Decision | [C++](problems/0462.md) | O(N log N) | O(1) |  |
-| 🔴 生疏 | 484 | [Find Permutation](https://leetcode.com/problems/find-permutation/) | 🟡 M | Greedy String Construction | [C++](problems/0484.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 484 | [Find Permutation](https://leetcode.com/problems/find-permutation/) | 🟡 M | Greedy String Construction | [C++](problems/0484.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 502 | [IPO](https://leetcode.com/problems/ipo/) | 🔴 H | Greedy Job Sequencing | [C++](problems/0502.md) | O(N log N) | O(N) |  |
 | 🔴 生疏 | 556 | [Next Greater Element III](https://leetcode.com/problems/next-greater-element-iii/) | 🟡 M | Greedy Digit Construction | [C++](problems/0556.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | 🟡 M | Greedy Sorting Decision | [C++](problems/0621.md) | O(N) | O(1) |  |
@@ -1036,12 +1036,12 @@
 | 🔴 生疏 | 871 | [Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/) | 🔴 H | Greedy Fractional Knapsack | [C++](problems/0871.md) | O(N log N) | O(N) |  |
 | 🔴 生疏 | 899 | [Orderly Queue](https://leetcode.com/problems/orderly-queue/) | 🔴 H | Greedy String Construction | [C++](problems/0899.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 1029 | [Two City Scheduling](https://leetcode.com/problems/two-city-scheduling/) | 🟡 M | Greedy Sorting Decision | [C++](problems/1029.md) | O(NlogN) | O(1) |  |
-| 🔴 生疏 | 1055 | [Shortest Way to Form String](https://leetcode.com/problems/shortest-way-to-form-string/) | 🟡 M | Greedy | [C++](problems/1055.md) | O(S × T) | O(1) |  |
-| 🔴 生疏 | 1058 | [Minimize Rounding Error to Meet Target](https://leetcode.com/problems/minimize-rounding-error-to-meet-target/) | 🟡 M | Greedy Sorting Decision | [C++](problems/1058.md) | O(N log N) | O(N) |  |
+| 🔴 生疏 | 1055 | [Shortest Way to Form String](https://leetcode.com/problems/shortest-way-to-form-string/) | 🟡 M | Greedy | [C++](problems/1055.md) | O(S × T) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1058 | [Minimize Rounding Error to Meet Target](https://leetcode.com/problems/minimize-rounding-error-to-meet-target/) | 🟡 M | Greedy Sorting Decision | [C++](problems/1058.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1061 | [Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | 🟡 M | Greedy String Construction | [C++](problems/1061.md) | O(N + M \* α(26)) | O(26) |  |
-| 🔴 生疏 | 1183 | [Maximum Number of Ones](https://leetcode.com/problems/maximum-number-of-ones/) | 🔴 H | Greedy Sorting Decision | [C++](problems/1183.md) | O(L^2 log L) | O(L^2) |  |
-| 🔴 生疏 | 1196 | [How Many Apples Can You Put into the Basket](https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket/) | 🟢 E | Greedy Sorting Decision | [C++](problems/1196.md) | O(N log N) | O(1) |  |
-| 🔴 生疏 | 1199 | [Minimum Time to Build Blocks](https://leetcode.com/problems/minimum-time-to-build-blocks/) | 🔴 H | Greedy Priority Queue | [C++](problems/1199.md) | O(N log N) | O(N) |  |
+| 🔴 生疏 | 1183 | [Maximum Number of Ones](https://leetcode.com/problems/maximum-number-of-ones/) | 🔴 H | Greedy Sorting Decision | [C++](problems/1183.md) | O(L^2 log L) | O(L^2) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1196 | [How Many Apples Can You Put into the Basket](https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket/) | 🟢 E | Greedy Sorting Decision | [C++](problems/1196.md) | O(N log N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1199 | [Minimum Time to Build Blocks](https://leetcode.com/problems/minimum-time-to-build-blocks/) | 🔴 H | Greedy Priority Queue | [C++](problems/1199.md) | O(N log N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1210 | [Minimum Moves to Reach Target With Rotations](https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations/) | 🔴 H | Greedy Coin Change | [C++](problems/1210.md) | O(N²) | O(N²) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1247 | [Minimum Swaps to Make Strings Equal](https://leetcode.com/problems/minimum-swaps-to-make-strings-equal/) | 🟡 M | Greedy Parity Contribution, Math, String | [C++](problems/1247.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1296 | [Divide Array in Sets of K Consecutive Numbers](https://leetcode.com/problems/divide-array-in-sets-of-k-consecutive-numbers/) | 🟡 M | Greedy Frequency Merging | [C++](problems/1296.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
@@ -1049,8 +1049,8 @@
 | 🔴 生疏 | 1405 | [Longest Happy String](https://leetcode.com/problems/longest-happy-string/) | 🟡 M | Greedy Priority Queue | [C++](problems/1405.md) | O((a+b+c) log 3) | O(1) |  |
 | 🔴 生疏 | 1529 | [Minimum Suffix Flips](https://leetcode.com/problems/minimum-suffix-flips/) | 🟡 M | Greedy Prefix Suffix | [C++](problems/1529.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1531 | [String Compression II](https://leetcode.com/problems/string-compression-ii/) | 🔴 H | Greedy Optimal Partitioning | [C++](problems/1531.md) | O(N² \* K) | O(N \* K) |  |
-| 🔴 生疏 | 1564 | [Put Boxes Into the Warehouse I](https://leetcode.com/problems/put-boxes-into-the-warehouse-i/) | 🟡 M | Greedy Sorting Decision | [C++](problems/1564.md) | O(N log N + M log M) | O(N) |  |
-| 🔴 生疏 | 1580 | [Put Boxes Into the Warehouse II](https://leetcode.com/problems/put-boxes-into-the-warehouse-ii/) | 🟡 M | Greedy Sorting Decision | [C++](problems/1580.md) | O(N log N + M log M) | O(N) |  |
+| 🔴 生疏 | 1564 | [Put Boxes Into the Warehouse I](https://leetcode.com/problems/put-boxes-into-the-warehouse-i/) | 🟡 M | Greedy Sorting Decision | [C++](problems/1564.md) | O(N log N + M log M) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1580 | [Put Boxes Into the Warehouse II](https://leetcode.com/problems/put-boxes-into-the-warehouse-ii/) | 🟡 M | Greedy Sorting Decision | [C++](problems/1580.md) | O(N log N + M log M) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1624 | [Largest Substring Between Two Equal Characters](https://leetcode.com/problems/largest-substring-between-two-equal-characters/) | 🟢 E | Greedy | [C++](problems/1624.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1631 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | 🟡 M | Greedy Graph | [C++](problems/1631.md) | O(M\*N log(M\*N)) | O(M\*N) |  |
 | 🔴 生疏 | 1696 | [Jump Game VI](https://leetcode.com/problems/jump-game-vi/) | 🟡 M | Greedy Selection Constraints | [C++](problems/1696.md) | O(N) | O(N) |  |
@@ -1058,22 +1058,22 @@
 | 🔴 生疏 | 1770 | [Maximum Score From Performing Multiplication Operations](https://leetcode.com/problems/maximum-score-from-performing-multiplication-operations/) | 🔴 H | Greedy Selection Constraints | [C++](problems/1770.md) | O(M²) | O(M²) |  |
 | 🔴 生疏 | 1785 | [Minimum Elements to Add to Form a Given Sum](https://leetcode.com/problems/minimum-elements-to-add-to-form-a-given-sum/) | 🟡 M | Greedy | [C++](problems/1785.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1851 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | 🔴 H | Greedy Priority Queue | [C++](problems/1851.md) | O((N+Q) log N) | O(N) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1874 | [Minimize Product Sum of Two Arrays](https://leetcode.com/problems/minimize-product-sum-of-two-arrays/) | 🟡 M | Greedy Exchange Argument | [C++](problems/1874.md) | O(N log N) | O(1) |  |
+| 🔴 生疏 | 1874 | [Minimize Product Sum of Two Arrays](https://leetcode.com/problems/minimize-product-sum-of-two-arrays/) | 🟡 M | Greedy Exchange Argument | [C++](problems/1874.md) | O(N log N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1881 | [Maximum Value after Insertion](https://leetcode.com/problems/maximum-value-after-insertion/) | 🟡 M | Greedy Digit Construction | [C++](problems/1881.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1936 | [Add Minimum Number of Rungs](https://leetcode.com/problems/add-minimum-number-of-rungs/) | 🟡 M | Greedy | [C++](problems/1936.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1989 | [Maximum Number of People That Can Be Caught in Tag](https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/) | 🟡 M | Greedy Selection Constraints | [C++](problems/1989.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 1989 | [Maximum Number of People That Can Be Caught in Tag](https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/) | 🟡 M | Greedy Selection Constraints | [C++](problems/1989.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2027 | [Minimum Moves to Convert String](https://leetcode.com/problems/minimum-moves-to-convert-string/) | 🟢 E | Greedy | [C++](problems/2027.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2064 | [Minimized Maximum of Products Distributed to Any Store](https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/) | 🟡 M | Greedy Fractional Knapsack | [C++](problems/2064.md) | O(Q log M) | O(1) |  |
-| 🔴 生疏 | 2098 | [Subsequence of Size K With the Largest Even Sum](https://leetcode.com/problems/subsequence-of-size-k-with-the-largest-even-sum/) | 🟡 M | Greedy Selection Constraints | [C++](problems/2098.md) | O(N log N) | O(1) |  |
+| 🔴 生疏 | 2098 | [Subsequence of Size K With the Largest Even Sum](https://leetcode.com/problems/subsequence-of-size-k-with-the-largest-even-sum/) | 🟡 M | Greedy Selection Constraints | [C++](problems/2098.md) | O(N log N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2111 | [Minimum Operations to Make the Array K-Increasing](https://leetcode.com/problems/minimum-operations-to-make-the-array-k-increasing/) | 🔴 H | Greedy Optimal Partitioning | [C++](problems/2111.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2116 | [Check if a Parentheses String Can Be Valid](https://leetcode.com/problems/check-if-a-parentheses-string-can-be-valid/) | 🟡 M | Greedy Validity Repair | [C++](problems/2116.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2178 | [Maximum Split of Positive Even Integers](https://leetcode.com/problems/maximum-split-of-positive-even-integers/) | 🟡 M | Greedy | [C++](problems/2178.md) | O(√N) | O(√N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2182 | [Construct String With Repeat Limit](https://leetcode.com/problems/construct-string-with-repeat-limit/) | 🟡 M | Greedy String Construction | [C++](problems/2182.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2208 | [Minimum Operations to Halve Array Sum](https://leetcode.com/problems/minimum-operations-to-halve-array-sum/) | 🟡 M | Greedy Priority Queue | [C++](problems/2208.md) | O(N + K log N) | O(N) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2214 | [Minimum Health to Beat Game](https://leetcode.com/problems/minimum-health-to-beat-game/) | 🟡 M | Greedy | [C++](problems/2214.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 2214 | [Minimum Health to Beat Game](https://leetcode.com/problems/minimum-health-to-beat-game/) | 🟡 M | Greedy | [C++](problems/2214.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 2231 | [Largest Number After Digit Swaps by Parity](https://leetcode.com/problems/largest-number-after-digit-swaps-by-parity/) | 🟢 E | Greedy Sorting Decision | [C++](problems/2231.md) | O(DlogD) | O(D) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2259 | [Remove Digit From Number to Maximize Result](https://leetcode.com/problems/remove-digit-from-number-to-maximize-result/) | 🟢 E | Greedy Digit Construction | [C++](problems/2259.md) | O(N) | O(N) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2268 | [Minimum Number of Keypresses](https://leetcode.com/problems/minimum-number-of-keypresses/) | 🟡 M | Greedy Sorting Decision | [C++](problems/2268.md) | O(N + 26 log 26) | O(1) |  |
+| 🔴 生疏 | 2268 | [Minimum Number of Keypresses](https://leetcode.com/problems/minimum-number-of-keypresses/) | 🟡 M | Greedy Sorting Decision | [C++](problems/2268.md) | O(N + 26 log 26) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2279 | [Maximum Bags With Full Capacity of Rocks](https://leetcode.com/problems/maximum-bags-with-full-capacity-of-rocks/) | 🟡 M | Greedy Sorting Decision | [C++](problems/2279.md) | O(N log N) | O(N) |  |
 | 🔴 生疏 | 2554 | [Maximum Number of Integers to Choose From a Range I](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/) | 🟡 M | Greedy Selection Constraints | [C++](problems/2554.md) | O(N+M) | O(M) |  |
 | 🔴 生疏 | 2571 | [Minimum Operations to Reduce an Integer to 0](https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/) | 🟡 M | Greedy | [C++](problems/2571.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
@@ -1107,25 +1107,25 @@
 | 🔴 生疏 | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | 🟡 M | Backtracking Combination | [C++](problems/0090.md) | O(n\*S) | O(n) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | 🟡 M | Backtracking Combination | [C++](problems/0131.md) | O(N × 2^N) | O(N) |  |
 | 🔴 生疏 | 216 | [Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | 🟡 M | Backtracking | [C++](problems/0216.md) | O(C(9,K)) | O(K) |  |
-| 🔴 生疏 | 247 | [Strobogrammatic Number II](https://leetcode.com/problems/strobogrammatic-number-ii/) | 🟡 M | Backtracking Constraint | [C++](problems/0247.md) | O(5^(N/2)) | O(N) |  |
-| 🔴 生疏 | 248 | [Strobogrammatic Number III](https://leetcode.com/problems/strobogrammatic-number-iii/) | 🔴 H | Backtracking Constraint | [C++](problems/0248.md) | O(5^(D/2)) | O(D) |  |
-| 🔴 生疏 | 254 | [Factor Combinations](https://leetcode.com/problems/factor-combinations/) | 🟡 M | Backtracking Combination | [C++](problems/0254.md) | O(N^(1/2) 至指數級) | O(log N) |  |
-| 🔴 生疏 | 267 | [Palindrome Permutation II](https://leetcode.com/problems/palindrome-permutation-ii/) | 🟡 M | Backtracking Permutation | [C++](problems/0267.md) | O((N/2)!) | O(N) |  |
-| 🔴 生疏 | 291 | [Word Pattern II](https://leetcode.com/problems/word-pattern-ii/) | 🟡 M | Backtracking Constraint | [C++](problems/0291.md) | O(C(N, P)) | O(N) |  |
-| 🔴 生疏 | 294 | [Flip Game II](https://leetcode.com/problems/flip-game-ii/) | 🟡 M | Backtracking Constraint | [C++](problems/0294.md) | O(N × 2^N) | O(2^N) |  |
-| 🔴 生疏 | 320 | [Generalized Abbreviation](https://leetcode.com/problems/generalized-abbreviation/) | 🟡 M | Backtracking Combination | [C++](problems/0320.md) | O(N × 2^N) | O(N) |  |
-| 🔴 生疏 | 351 | [Android Unlock Patterns](https://leetcode.com/problems/android-unlock-patterns/) | 🟡 M | Backtracking Constraint | [C++](problems/0351.md) | O(9!) | O(1) |  |
-| 🔴 生疏 | 411 | [Minimum Unique Word Abbreviation](https://leetcode.com/problems/minimum-unique-word-abbreviation/) | 🔴 H | Backtracking Combination | [C++](problems/0411.md) | O(2^M × W) | O(W) |  |
-| 🔴 生疏 | 425 | [Word Squares](https://leetcode.com/problems/word-squares/) | 🔴 H | Backtracking Constraint | [C++](problems/0425.md) | O(N × 26^L) | O(N × L) |  |
-| 🔴 生疏 | 465 | [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/) | 🔴 H | Backtracking Combination | [C++](problems/0465.md) | O(N!) | O(N) |  |
-| 🔴 生疏 | 489 | [Robot Room Cleaner](https://leetcode.com/problems/robot-room-cleaner/) | 🔴 H | Backtracking Grid | [C++](problems/0489.md) | O(N - M) | O(N - M) |  |
+| 🔴 生疏 | 247 | [Strobogrammatic Number II](https://leetcode.com/problems/strobogrammatic-number-ii/) | 🟡 M | Backtracking Constraint | [C++](problems/0247.md) | O(5^(N/2)) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 248 | [Strobogrammatic Number III](https://leetcode.com/problems/strobogrammatic-number-iii/) | 🔴 H | Backtracking Constraint | [C++](problems/0248.md) | O(5^(D/2)) | O(D) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 254 | [Factor Combinations](https://leetcode.com/problems/factor-combinations/) | 🟡 M | Backtracking Combination | [C++](problems/0254.md) | O(N^(1/2) 至指數級) | O(log N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 267 | [Palindrome Permutation II](https://leetcode.com/problems/palindrome-permutation-ii/) | 🟡 M | Backtracking Permutation | [C++](problems/0267.md) | O((N/2)!) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 291 | [Word Pattern II](https://leetcode.com/problems/word-pattern-ii/) | 🟡 M | Backtracking Constraint | [C++](problems/0291.md) | O(C(N, P)) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 294 | [Flip Game II](https://leetcode.com/problems/flip-game-ii/) | 🟡 M | Backtracking Constraint | [C++](problems/0294.md) | O(N × 2^N) | O(2^N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 320 | [Generalized Abbreviation](https://leetcode.com/problems/generalized-abbreviation/) | 🟡 M | Backtracking Combination | [C++](problems/0320.md) | O(N × 2^N) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 351 | [Android Unlock Patterns](https://leetcode.com/problems/android-unlock-patterns/) | 🟡 M | Backtracking Constraint | [C++](problems/0351.md) | O(9!) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 411 | [Minimum Unique Word Abbreviation](https://leetcode.com/problems/minimum-unique-word-abbreviation/) | 🔴 H | Backtracking Combination | [C++](problems/0411.md) | O(2^M × W) | O(W) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 425 | [Word Squares](https://leetcode.com/problems/word-squares/) | 🔴 H | Backtracking Constraint | [C++](problems/0425.md) | O(N × 26^L) | O(N × L) | ⏳ 尚未同步 |
+| 🔴 生疏 | 465 | [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/) | 🔴 H | Backtracking Combination | [C++](problems/0465.md) | O(N!) | O(N) | ⏳ 尚未同步 |
+| 🔴 生疏 | 489 | [Robot Room Cleaner](https://leetcode.com/problems/robot-room-cleaner/) | 🔴 H | Backtracking Grid | [C++](problems/0489.md) | O(N - M) | O(N - M) | ⏳ 尚未同步 |
 | 🔴 生疏 | 526 | [Beautiful Arrangement](https://leetcode.com/problems/beautiful-arrangement/) | 🟡 M | Backtracking Permutation | [C++](problems/0526.md) | O(K) | O(N) |  |
 | 🔴 生疏 | 638 | [Shopping Offers](https://leetcode.com/problems/shopping-offers/) | 🟡 M | Backtracking Combination | [C++](problems/0638.md) | O(∏(needs[i]+1)) | O(∏(needs[i]+1)) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 784 | [Letter Case Permutation](https://leetcode.com/problems/letter-case-permutation/) | 🟡 M | Backtracking | [C++](problems/0784.md) | O(2ᴺ) | O(N) |  |
 | 🔴 生疏 | 980 | [Unique Paths III](https://leetcode.com/problems/unique-paths-iii/) | 🔴 H | Backtracking Grid | [C++](problems/0980.md) | O(4^(可走格數)) | O(M × N) |  |
-| 🔴 生疏 | 1087 | [Brace Expansion](https://leetcode.com/problems/brace-expansion/) | 🟡 M | Backtracking Combination | [C++](problems/1087.md) | O(K^G × G) | O(G) |  |
-| 🔴 生疏 | 1088 | [Confusing Number II](https://leetcode.com/problems/confusing-number-ii/) | 🔴 H | Backtracking Constraint | [C++](problems/1088.md) | O(5^D) | O(D) |  |
-| 🔴 生疏 | 1215 | [Stepping Numbers](https://leetcode.com/problems/stepping-numbers/) | 🟡 M | Backtracking Constraint | [C++](problems/1215.md) | O(2^D) | O(2^D) |  |
+| 🔴 生疏 | 1087 | [Brace Expansion](https://leetcode.com/problems/brace-expansion/) | 🟡 M | Backtracking Combination | [C++](problems/1087.md) | O(K^G × G) | O(G) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1088 | [Confusing Number II](https://leetcode.com/problems/confusing-number-ii/) | 🔴 H | Backtracking Constraint | [C++](problems/1088.md) | O(5^D) | O(D) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 1215 | [Stepping Numbers](https://leetcode.com/problems/stepping-numbers/) | 🟡 M | Backtracking Constraint | [C++](problems/1215.md) | O(2^D) | O(2^D) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1219 | [Path with Maximum Gold](https://leetcode.com/problems/path-with-maximum-gold/) | 🟡 M | Backtracking Grid | [C++](problems/1219.md) | O(4^(有金子的格數)) | O(M × N) |  |
 | 🔴 生疏 | 1238 | [Circular Permutation in Binary Representation](https://leetcode.com/problems/circular-permutation-in-binary-representation/) | 🟡 M | Backtracking Permutation | [C++](problems/1238.md) | O(2^N) | O(2^N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1239 | [Maximum Length of a Concatenated String with Unique Characters](https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/) | 🟡 M | Backtracking Combination | [C++](problems/1239.md) | O(2ᴺ) | O(n) | ✅ 已同步官方解答 |
@@ -1136,8 +1136,8 @@
 | 🔴 生疏 | 1947 | [Maximum Compatibility Score Sum](https://leetcode.com/problems/maximum-compatibility-score-sum/) | 🟡 M | Backtracking Permutation | [C++](problems/1947.md) | O(M!) | O(M) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2044 | [Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/) | 🟡 M | Backtracking Combination | [C++](problems/2044.md) | O(2^n) | O(n) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 2094 | [Finding 3-Digit Even Numbers](https://leetcode.com/problems/finding-3-digit-even-numbers/) | 🟢 E | Backtracking Combination, Hash Table | [C++](problems/2094.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 2152 | [Minimum Number of Lines to Cover Points](https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/) | 🟡 M | Backtracking Combination | [C++](problems/2152.md) | O(2^N × N) | O(2^N) |  |
-| 🔴 生疏 | 2174 | [Remove All Ones With Row and Column Flips II](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/) | 🟡 M | Backtracking Grid | [C++](problems/2174.md) | O(2^(M × N) × M × N) | O(2^(M × N)) |  |
+| 🔴 生疏 | 2152 | [Minimum Number of Lines to Cover Points](https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/) | 🟡 M | Backtracking Combination | [C++](problems/2152.md) | O(2^N × N) | O(2^N) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2174 | [Remove All Ones With Row and Column Flips II](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/) | 🟡 M | Backtracking Grid | [C++](problems/2174.md) | O(2^(M × N) × M × N) | O(2^(M × N)) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2305 | [Fair Distribution of Cookies](https://leetcode.com/problems/fair-distribution-of-cookies/) | 🟡 M | Backtracking Constraint | [C++](problems/2305.md) | O(K^N) | O(N) |  |
 
 <a id="review-sliding-window"></a>
@@ -1146,19 +1146,19 @@
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🔴 生疏 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 M | Sliding Window, Hash Table | [C++](problems/0003.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 159 | [Longest Substring with At Most Two Distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/) | 🟡 M | Variable Size Sliding Window | [C++](problems/0159.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 159 | [Longest Substring with At Most Two Distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/) | 🟡 M | Variable Size Sliding Window | [C++](problems/0159.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum) | 🟡 M | Array, Sliding Window, Binary Search | [C++](problems/0209.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 340 | [Longest Substring with At Most K Distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/) | 🟡 M | Variable Size Sliding Window | [C++](problems/0340.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 340 | [Longest Substring with At Most K Distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/) | 🟡 M | Variable Size Sliding Window | [C++](problems/0340.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement) | 🟡 M | Sliding Window, Hash Table | [C++](problems/0424.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 487 | [Max Consecutive Ones II](https://leetcode.com/problems/max-consecutive-ones-ii/) | 🟡 M | Variable Size Sliding Window | [C++](problems/0487.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 487 | [Max Consecutive Ones II](https://leetcode.com/problems/max-consecutive-ones-ii/) | 🟡 M | Variable Size Sliding Window | [C++](problems/0487.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | 🟡 M | Sliding Window, Frequency Array | [C++](problems/0567.md) | O(L1+L2) | O(1) |  |
 | 🔴 生疏 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i) | 🟢 E | Array, Sliding Window | [C++](problems/0643.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 683 | [K Empty Slots](https://leetcode.com/problems/k-empty-slots/) | 🔴 H | Fixed Size Sliding Window | [C++](problems/0683.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 683 | [K Empty Slots](https://leetcode.com/problems/k-empty-slots/) | 🔴 H | Fixed Size Sliding Window | [C++](problems/0683.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 930 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | 🟡 M | Variable Size Sliding Window | [C++](problems/0930.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii) | 🟡 M | Sliding Window | [C++](problems/1004.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1100 | [Find K-Length Substrings With No Repeated Characters](https://leetcode.com/problems/find-k-length-substrings-with-no-repeated-characters/) | 🟡 M | Fixed Size Sliding Window | [C++](problems/1100.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1151 | [Minimum Swaps to Group All 1's Together](https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/) | 🟡 M | Fixed Size Sliding Window | [C++](problems/1151.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 1176 | [Diet Plan Performance](https://leetcode.com/problems/diet-plan-performance/) | 🟢 E | Fixed Size Sliding Window | [C++](problems/1176.md) | O(N) | O(1) |  |
+| 🔴 生疏 | 1100 | [Find K-Length Substrings With No Repeated Characters](https://leetcode.com/problems/find-k-length-substrings-with-no-repeated-characters/) | 🟡 M | Fixed Size Sliding Window | [C++](problems/1100.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1151 | [Minimum Swaps to Group All 1's Together](https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/) | 🟡 M | Fixed Size Sliding Window | [C++](problems/1151.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🔴 生疏 | 1176 | [Diet Plan Performance](https://leetcode.com/problems/diet-plan-performance/) | 🟢 E | Fixed Size Sliding Window | [C++](problems/1176.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1248 | [Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) | 🟡 M | Array, Two Pointers, Sliding Window | [C++](problems/1248.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1287 | [Element Appearing More Than 25% In Sorted Array](https://leetcode.com/problems/element-appearing-more-than-25-in-sorted-array/) | 🟢 E | Array, Sliding Window | [C++](problems/1287.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | 🟡 M | Sliding Window | [C++](problems/1358.md) | O(N) | O(1) |  |
@@ -1166,11 +1166,11 @@
 | 🔴 生疏 | 1461 | [Check If a String Contains All Binary Codes of Size K](https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k/) | 🟡 M | Sliding Window, Hash Set, Bit Manipulation | [C++](problems/1461.md) | O(N\*K) | O(2^K) |  |
 | 🔴 生疏 | 1493 | [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | 🟡 M | Sliding Window, Two Pointers | [C++](problems/1493.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1839 | [Longest Substring Of All Vowels in Order](https://leetcode.com/problems/longest-substring-of-all-vowels-in-order/) | 🟡 M | Variable Size Sliding Window, Sliding Window, Two Pointers | [C++](problems/1839.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1852 | [Distinct Numbers in Each Subarray](https://leetcode.com/problems/distinct-numbers-in-each-subarray/) | 🟡 M | Fixed Size Sliding Window | [C++](problems/1852.md) | O(N) | O(K) |  |
+| 🔴 生疏 | 1852 | [Distinct Numbers in Each Subarray](https://leetcode.com/problems/distinct-numbers-in-each-subarray/) | 🟡 M | Fixed Size Sliding Window | [C++](problems/1852.md) | O(N) | O(K) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters) | 🟢 E | String, Sliding Window | [C++](problems/1876.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2062 | [Count Vowel Substrings](https://leetcode.com/problems/count-vowel-substrings-of-a-string/) | 🟢 E | Math, Sliding Window | [C++](problems/2062.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 2067 | [Number of Equal Count Substrings](https://leetcode.com/problems/number-of-equal-count-substrings/) | 🟡 M | Fixed Size Sliding Window | [C++](problems/2067.md) | O(26 × N) | O(1) |  |
-| 🔴 生疏 | 2107 | [Number of Unique Flavors After Sharing K Candies](https://leetcode.com/problems/number-of-unique-flavors-after-sharing-k-candies/) | 🟡 M | Fixed Size Sliding Window | [C++](problems/2107.md) | O(N) | O(N) |  |
+| 🔴 生疏 | 2067 | [Number of Equal Count Substrings](https://leetcode.com/problems/number-of-equal-count-substrings/) | 🟡 M | Fixed Size Sliding Window | [C++](problems/2067.md) | O(26 × N) | O(1) | ❌ 官方沒有解答 |
+| 🔴 生疏 | 2107 | [Number of Unique Flavors After Sharing K Candies](https://leetcode.com/problems/number-of-unique-flavors-after-sharing-k-candies/) | 🟡 M | Fixed Size Sliding Window | [C++](problems/2107.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 3090 | [Maximum Length Substring](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | 🟢 E | Sliding Window | [C++](problems/3090.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 3306 | [Count of Substrings Containing Every Vowel and K Consonants II](https://leetcode.com/problems/count-of-substrings-containing-every-vowel-and-k-consonants-ii/) | 🟡 M | Sliding Window, Two Pointers, Difference Technique | [C++](problems/3306.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 3325 | [Count Substrings With K-Frequency Characters I](https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i/) | 🟡 M | Sliding Window, Two Pointers | [C++](problems/3325.md) | O(N) | O(1) | ❌ 官方沒有解答 |

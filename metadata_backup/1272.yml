@@ -1,0 +1,18 @@
+number: 1272
+title: Remove Interval
+url: https://leetcode.com/problems/remove-interval/
+solutions:
+- file: Solution_1272.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Array Interval
+  topics:
+  - array-interval
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 每個區間跟要移除的 [a, b) 比較：完全不重疊就整個保留；有重疊時，區間左邊超出 a 的部分 [l, a) 要留、右邊超出 b 的部分 [b,
+    r) 要留；因為輸入已排序且不重疊，輸出也會自然保持排序。
+  tricks:
+  - 區間切割
+  - 一次掃描

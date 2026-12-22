@@ -1,0 +1,17 @@
+number: 1243
+title: Array Transformation
+url: https://leetcode.com/problems/array-transformation/
+solutions:
+- file: Solution_1243.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Array
+  topics:
+  - array
+  time: O(N × V)
+  space: O(N)
+  familiarity: 生疏
+  note: 每一天的判斷必須用「前一天」的陣列，不能邊改邊用新值，所以每輪開一個新陣列；直到某一輪完全沒有變化就停（V 是數值範圍，每個位置最多被調整 V 次）。
+  tricks:
+  - 模擬
+  - 雙陣列

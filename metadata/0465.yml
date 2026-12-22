@@ -11,6 +11,7 @@ solutions:
   time: O(N!)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 先算出每個人的淨額（付出的減收到的），淨額為 0 的人完全不用管；回溯時固定處理第一個還有債務的人，嘗試和後面每個「符號相反」的人抵銷（把他的債務加到對方身上，一筆轉帳），若剛好能完全抵銷就是最佳選擇，不必再試其他人。
   tricks:
   - 只保留非零淨額

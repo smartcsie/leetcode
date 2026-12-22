@@ -11,6 +11,7 @@ solutions:
   time: O(H)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 有右子樹時，後繼是右子樹中最左邊的節點；沒有右子樹時，往上爬到「第一個是從左邊爬上來」的祖先，那個祖先就是後繼，一路都從右邊爬上來直到根就代表沒有後繼。
   tricks:
   - 有 parent 指標

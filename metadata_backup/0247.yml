@@ -1,0 +1,17 @@
+number: 247
+title: Strobogrammatic Number II
+url: https://leetcode.com/problems/strobogrammatic-number-ii/
+solutions:
+- file: Solution_0247.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Backtracking Constraint
+  topics:
+  - backtracking-constraint
+  time: O(5^(N/2))
+  space: O(N)
+  familiarity: 生疏
+  note: 中心對稱數由內往外長：長度 n 的數就是在長度 n-2 的數兩側加上一對 (0,0)、(1,1)、(6,9)、(8,8)、(9,6)，其中最外層不能加
+    (0,0) 以免出現前導零；長度 0 的基底是空字串，長度 1 的基底是 0、1、8。
+  tricks:
+  - 由內往外一層一層加上對稱的一對數字

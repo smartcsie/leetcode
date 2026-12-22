@@ -1,0 +1,18 @@
+number: 2052
+title: Minimum Cost to Separate Sentence Into Rows
+url: https://leetcode.com/problems/minimum-cost-to-separate-sentence-into-rows/
+solutions:
+- file: Solution_2052.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Dynamic Programming
+  topics:
+  - dynamic-programming
+  time: O(W^2)
+  space: O(W)
+  familiarity: 生疏
+  note: f[i] 是從第 i 個單字到結尾的最小成本；如果剩下的單字一列放得下，成本就是 0（最後一列不算）；否則枚舉這一列放到第 j 個單字（長度不超過
+    k），成本加上 (k - 列長)^2 與 f[j+1]；W 是單字個數。
+  tricks:
+  - 由後往前
+  - 最後一列免費

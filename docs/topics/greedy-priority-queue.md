@@ -4,8 +4,8 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 358 | [Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/) | 🔴 H | Greedy Priority Queue | [C++](../problems/0358.md) | O(N log 26) | O(1) |  |
-| 1199 | [Minimum Time to Build Blocks](https://leetcode.com/problems/minimum-time-to-build-blocks/) | 🔴 H | Greedy Priority Queue | [C++](../problems/1199.md) | O(N log N) | O(N) |  |
+| 358 | [Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/) | 🔴 H | Greedy Priority Queue | [C++](../problems/0358.md) | O(N log 26) | O(1) | ⏳ 尚未同步 |
+| 1199 | [Minimum Time to Build Blocks](https://leetcode.com/problems/minimum-time-to-build-blocks/) | 🔴 H | Greedy Priority Queue | [C++](../problems/1199.md) | O(N log N) | O(N) | ⏳ 尚未同步 |
 | 1405 | [Longest Happy String](https://leetcode.com/problems/longest-happy-string/) | 🟡 M | Greedy Priority Queue | [C++](../problems/1405.md) | O((a+b+c) log 3) | O(1) |  |
 | 1851 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | 🔴 H | Greedy Priority Queue | [C++](../problems/1851.md) | O((N+Q) log N) | O(N) | ❌ 官方沒有解答 |
 | 2208 | [Minimum Operations to Halve Array Sum](https://leetcode.com/problems/minimum-operations-to-halve-array-sum/) | 🟡 M | Greedy Priority Queue | [C++](../problems/2208.md) | O(N + K log N) | O(N) | ❌ 官方沒有解答 |

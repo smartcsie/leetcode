@@ -11,6 +11,7 @@ solutions:
   time: O(A + B)
   space: O(A)
   familiarity: 生疏
+  official_solution: pending
   note: 稀疏向量大部分是 0，所以只存非零的 (索引, 值) 配對（索引天然遞增）；計算內積時用雙指針走過兩邊的非零清單，索引相同才相乘累加，索引較小的那一邊往前移，時間只與非零項數量有關。
   tricks:
   - 只儲存非零項的 (索引

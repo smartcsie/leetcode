@@ -1,0 +1,18 @@
+number: 1586
+title: Binary Search Tree Iterator II
+url: https://leetcode.com/problems/binary-search-tree-iterator-ii/
+solutions:
+- file: Solution_1586.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Binary Search Tree
+  topics:
+  - binary-search-tree
+  time: O(1)
+  space: O(H + 已走訪個數)
+  familiarity: 生疏
+  note: 用堆疊做延遲的中序走訪，往前走（next）時才真的展開下一個節點並把值存進陣列，往回走（prev）就直接用陣列索引移動，不需要再碰樹；索引 idx
+    指向目前「最後被回傳的值」，起始是 -1。
+  tricks:
+  - 堆疊延遲中序走訪
+  - 已走訪值存成陣列

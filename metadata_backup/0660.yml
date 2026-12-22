@@ -1,0 +1,17 @@
+number: 660
+title: Remove 9
+url: https://leetcode.com/problems/remove-9/
+solutions:
+- file: Solution_0660.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Math
+  topics:
+  - math
+  time: O(log N)
+  space: O(1)
+  familiarity: 生疏
+  note: 不含數字 9 的正整數，每一位只會使用 0 到 8 這九個數字，所以排序後的第 n 個這樣的數字，就是把 n 轉成九進位後，把每一位當作十進位數字讀出來的結果（例如
+    n = 9 的九進位是 10，所以第 9 個數字是 10）。
+  tricks:
+  - 不含 9 的數字等價於 9 進位數字

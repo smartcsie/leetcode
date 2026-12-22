@@ -11,6 +11,7 @@ solutions:
   time: O(C(N, P))
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 依序處理 pattern 的每個字母：若已經綁定某個字串，就檢查 s 目前位置是否剛好以那個字串開頭；若還沒綁定，就嘗試 s 目前位置起的每一種長度，但這個字串不能已被別的字母用掉（保證是一對一），遞迴失敗要把綁定拆掉再試下一種。
   tricks:
   - 雙向對應（字母對字串

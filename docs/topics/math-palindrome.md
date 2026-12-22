@@ -5,7 +5,7 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | 🟢 E | Math Palindrome | [C++](../problems/0009.md) | O(logN) | O(1) |  |
-| 1842 | [Next Palindrome Using Same Digits](https://leetcode.com/problems/next-palindrome-using-same-digits/) | 🔴 H | Math Palindrome | [C++](../problems/1842.md) | O(N) | O(N) |  |
+| 1842 | [Next Palindrome Using Same Digits](https://leetcode.com/problems/next-palindrome-using-same-digits/) | 🔴 H | Math Palindrome | [C++](../problems/1842.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 2396 | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | 🟡 M | Math Palindrome | [C++](../problems/2396.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（0）

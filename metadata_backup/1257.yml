@@ -1,0 +1,18 @@
+number: 1257
+title: Smallest Common Region
+url: https://leetcode.com/problems/smallest-common-region/
+solutions:
+- file: Solution_1257.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Dfs Path
+  topics:
+  - tree-dfs-path
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 每一列的第一個區域是其餘區域的父節點，所以先建立「子 -> 父」對應表；把 region1 往上到根的所有祖先（包含它自己）放進集合，再從 region2
+    往上爬，第一個在集合裡的區域就是最近的共同祖先。
+  tricks:
+  - 父節點對應表
+  - 兩條祖先鏈找第一個交會點

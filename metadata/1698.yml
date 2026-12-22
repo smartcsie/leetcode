@@ -11,6 +11,7 @@ solutions:
   time: O(N^2 × log N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 每個子字串都是某個後綴的前綴，把所有後綴排序後，每個後綴貢獻的「新」前綴數量是它的長度減去它與前一個後綴的最長公共前綴（LCP），因為那些共同前綴先前已經被算過了；所以不同子字串數
     = 所有後綴長度總和 − 相鄰排序後綴的 LCP 總和；字串長度最多 500，直接用字串比較排序即可。
   tricks:

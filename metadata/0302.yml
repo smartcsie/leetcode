@@ -11,6 +11,7 @@ solutions:
   time: O(M × log N + N × log M)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 黑色像素全部連通且 (x, y) 一定是黑的，所以「含有黑色像素的列」會形成一段連續的區間並包含第 x 列，行也一樣；對上邊界，在 [0, x] 內二分搜尋第一個含黑色的列；對下邊界，在
     [x, m-1] 內找最後一個含黑色的列，左右邊界同理對行二分；每次判斷一列或一行是否含黑色要掃一遍，所以是 O(M log N + N log M)，最後面積就是長乘寬。
   tricks:

@@ -11,6 +11,7 @@ solutions:
   time: O(H)
   space: O(H)
   familiarity: 生疏
+  official_solution: pending
   note: 目前節點 <= target 時，它和左子樹整個都留在較小的那棵，只需要繼續切右子樹，把切出的較小部分接回 root->right；大於 target
     時對稱處理；每層只往一邊遞迴，所以是 O(H)。
   tricks:

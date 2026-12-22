@@ -1,0 +1,17 @@
+number: 2093
+title: Minimum Cost to Reach City With Discounts
+url: https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/
+solutions:
+- file: Solution_2093.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Shortest Path
+  topics:
+  - graph-shortest-path
+  time: O((N × D + E × D) × log(N × D))
+  space: O(N × D)
+  familiarity: 生疏
+  note: 折扣最多可用 discounts 次，每次讓一條公路的過路費減半（無條件捨去）；把節點狀態擴充成 (城市, 已用折扣數)，走一條公路時可以選擇原價（折扣數不變）或半價（折扣數加
+    1，且不能超過上限），跑 Dijkstra，第一次從堆裡取出終點城市的任何狀態就是最小成本。
+  tricks:
+  - Dijkstra 的狀態加上「已使用的折扣數」

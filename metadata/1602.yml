@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(W)
   familiarity: 生疏
+  official_solution: pending
   note: 用一般的層序 BFS，一層一層處理；遇到目標節點 u 時，如果它不是這一層的最後一個，佇列最前面就是同一層緊接在它右邊的節點（下一層的節點都排在後面），否則就沒有右邊的節點，W
     是樹的最大寬度。
   tricks:

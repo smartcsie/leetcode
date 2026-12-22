@@ -11,6 +11,7 @@ solutions:
   time: O(K × M × N)
   space: O(M × N)
   familiarity: 生疏
+  official_solution: pending
   note: 對每一棟建築（值 1）做一次 BFS 走遍空地（值 0），把每個空地到這棟建築的距離累加到 dist 裡，同時記錄這個空地被幾棟建築走到；最後只有「被所有建築都走到」的空地才合法，取累加距離最小的那個，找不到就回傳
     -1；K 是建築數。
   tricks:

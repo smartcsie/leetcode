@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: pending
   note: 二元樹的 left 指向「第一個子節點」，right 指向「下一個兄弟」，這樣 N 元樹的每個節點都能唯一對應到一個二元樹節點；解碼時沿著 left
     走到第一個子節點，再沿著 right 一路走完所有兄弟。
   tricks:

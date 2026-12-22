@@ -15,9 +15,9 @@
 | 983 | [Minimum Cost For Tickets](https://leetcode.com/problems/minimum-cost-for-tickets/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](../problems/0983.md) | O(D log D) | O(D) |  |
 | 1049 | [Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/) | 🟡 M | 0-1 Knapsack | [C++](../problems/1049.md) | O(N\*S) | O(S) | ❌ 官方沒有解答 |
 | 2035 | [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) | 🔴 H | Dp Knapsack, 0-1 Knapsack | [C++](../problems/2035.md) | O(N \* 2^(N/2)) | O(2^(N/2)) | ❌ 官方沒有解答 |
-| 2143 | [Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/) | 🔴 H | Dp Knapsack | [C++](../problems/2143.md) | O(N × S) | O(S) |  |
-| 2189 | [Number of Ways to Build House of Cards](https://leetcode.com/problems/number-of-ways-to-build-house-of-cards/) | 🟡 M | Dp Knapsack | [C++](../problems/2189.md) | O(N^2) | O(N) |  |
-| 2291 | [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) | 🟡 M | Dp Knapsack | [C++](../problems/2291.md) | O(N × budget) | O(budget) |  |
+| 2143 | [Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/) | 🔴 H | Dp Knapsack | [C++](../problems/2143.md) | O(N × S) | O(S) | ❌ 官方沒有解答 |
+| 2189 | [Number of Ways to Build House of Cards](https://leetcode.com/problems/number-of-ways-to-build-house-of-cards/) | 🟡 M | Dp Knapsack | [C++](../problems/2189.md) | O(N^2) | O(N) | ❌ 官方沒有解答 |
+| 2291 | [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) | 🟡 M | Dp Knapsack | [C++](../problems/2291.md) | O(N × budget) | O(budget) | ❌ 官方沒有解答 |
 | 2707 | [Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](../problems/2707.md) | O(N³) | O(N+D) |  |
 
 ## 🟠 再練習（0）

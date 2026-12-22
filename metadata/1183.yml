@@ -11,6 +11,7 @@ solutions:
   time: O(L^2 log L)
   space: O(L^2)
   familiarity: 生疏
+  official_solution: no-solution
   note: 每個 L × L 子矩陣最多 maxOnes 個 1，等於整個矩陣可以用 L × L 的樣式重複鋪滿；樣式中的每一格 (i, j) 在整個矩陣裡會出現
     ⌈(高 - i) / L⌉ × ⌈(寬 - j) / L⌉ 次，所以選出現次數最多的 maxOnes 格放 1 就是最佳。
   tricks:

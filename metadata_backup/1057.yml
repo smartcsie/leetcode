@@ -1,0 +1,17 @@
+number: 1057
+title: Campus Bikes
+url: https://leetcode.com/problems/campus-bikes/
+solutions:
+- file: Solution_1057.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Sorting Bucket Sort
+  topics:
+  - sorting-bucket-sort
+  time: O(N × M)
+  space: O(N × M)
+  familiarity: 生疏
+  note: 題目要求每次挑「距離最小，距離相同則工人編號最小，再相同則腳踏車編號最小」的配對；距離的範圍很小（最多 1998），所以把所有配對依距離放進桶子，由於產生配對時就是先工人後腳踏車的順序，桶內天然已排好序，依序掃描桶子，遇到工人與腳踏車都還沒被分配就配對。
+  tricks:
+  - 曼哈頓距離最大只有 1998
+  - 用桶排序按距離分組

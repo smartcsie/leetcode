@@ -11,6 +11,7 @@ solutions:
   time: O(N log N)
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 先取最大的 K 個數，總和是偶數就完成；是奇數就要換一個數字改變奇偶，有兩種換法——把選中的最小奇數換成沒選的最大偶數，或把選中的最小偶數換成沒選的最大奇數——兩種都試取總和較大的，兩種都不可能就回傳
     -1。
   tricks:

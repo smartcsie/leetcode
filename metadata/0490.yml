@@ -11,6 +11,7 @@ solutions:
   time: O(M × N × (M + N))
   space: O(M × N)
   familiarity: 生疏
+  official_solution: pending
   note: 球一旦滾動就會一直滾到撞牆才停，所以圖上的節點是「球可能停下來的位置」，邊是往某個方向滾到底；從起點 BFS，每個位置往四個方向各滾到底，得到的新停點若沒訪問過就加入佇列，只有「停在終點」才算到達（滾過終點不算）。
   tricks:
   - 把「停下來的位置」當作節點做 BFS

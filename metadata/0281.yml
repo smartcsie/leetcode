@@ -11,6 +11,7 @@ solutions:
   time: O(1)
   space: O(K)
   familiarity: 生疏
+  official_solution: pending
   note: 把每個非空清單的 (目前位置, 結尾) 放進佇列，每次 next 取出佇列最前面的清單回傳一個元素，若該清單還有剩就放回佇列尾端，如此自然輪流，也能直接推廣到
     k 個清單。
   tricks:

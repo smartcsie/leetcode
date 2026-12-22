@@ -1,0 +1,18 @@
+number: 251
+title: Flatten 2D Vector
+url: https://leetcode.com/problems/flatten-2d-vector/
+solutions:
+- file: Solution_0251.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Design
+  topics:
+  - design
+  time: O(1)
+  space: O(1)
+  familiarity: 生疏
+  note: 保存目前所在的列與行的指標，每次 next 或 hasNext 前先把指標往前推到下一個真正有元素的位置（跳過空列），這樣 hasNext 只要判斷列指標是否已經走完。
+  tricks:
+  - 雙指標 (列
+  - 行)
+  - 每次先跳過空列

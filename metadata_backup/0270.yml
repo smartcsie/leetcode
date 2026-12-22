@@ -1,0 +1,17 @@
+number: 270
+title: Closest Binary Search Tree Value
+url: https://leetcode.com/problems/closest-binary-search-tree-value/
+solutions:
+- file: Solution_0270.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Binary Search Tree
+  topics:
+  - binary-search-tree
+  time: O(H)
+  space: O(1)
+  familiarity: 生疏
+  note: 沿著「搜尋 target 的路徑」往下走，最接近的前驅和後繼一定都在這條路徑上，所以邊走邊更新答案就好；距離相同時題目要求取較小的值。
+  tricks:
+  - BST 搜尋路徑
+  - 浮點距離比較

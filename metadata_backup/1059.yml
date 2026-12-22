@@ -1,0 +1,18 @@
+number: 1059
+title: All Paths from Source Lead to Destination
+url: https://leetcode.com/problems/all-paths-from-source-lead-to-destination/
+solutions:
+- file: Solution_1059.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Dfs
+  topics:
+  - graph-dfs
+  time: O(N + E)
+  space: O(N + E)
+  familiarity: 生疏
+  note: 要保證從 source 出發的「所有」路徑都剛好結束在 destination，必須同時滿足：路徑上不能出現環（否則可以無限繞）、所有沒有出邊的節點都必須是
+    destination；DFS 時用 0 未訪問、1 訪問中、2 已確認安全三種狀態，走到訪問中的節點就代表有環，走到沒有出邊的節點就檢查它是不是 destination，已確認安全的節點不必重算。
+  tricks:
+  - 三色 DFS 偵測環
+  - 終點必須是唯一的出度為 0 節點

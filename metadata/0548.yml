@@ -11,6 +11,7 @@ solutions:
   time: O(N^2)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 固定中間那一刀 j，左半部枚舉 i 找出「第一段 = 第二段」的和存進集合；右半部枚舉 k，若「第三段 = 第四段」且這個和在集合裡就成功；每個 j
     枚舉左右各 O(N)，總共 O(N^2)。
   tricks:

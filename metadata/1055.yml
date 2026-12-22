@@ -11,6 +11,7 @@ solutions:
   time: O(S × T)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 每一輪從 source 開頭往右掃，盡可能多匹配 target 接下來的字元（貪心：能配就配一定不會比較差）；掃到 source 結尾還沒配完就開下一輪；如果某個字元在
     source 裡根本不存在就不可能，回傳 -1。
   tricks:

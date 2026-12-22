@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 810 | [Chalkboard XOR Game](https://leetcode.com/problems/chalkboard-xor-game/) | 🔴 H | Math Game Theory | [C++](../problems/0810.md) | O(N) | O(1) |  |
 | 1927 | [Sum Game](https://leetcode.com/problems/sum-game/) | 🟡 M | Math Game Theory, Game Theory | [C++](../problems/1927.md) | O(N) | O(1) |  |
-| 2005 | [Subtree Removal Game with Fibonacci Tree](https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree/) | 🔴 H | Math Game Theory | [C++](../problems/2005.md) | O(N) | O(N) |  |
+| 2005 | [Subtree Removal Game with Fibonacci Tree](https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree/) | 🔴 H | Math Game Theory | [C++](../problems/2005.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 3232 | [Find if Digit Game Can Be Won](https://leetcode.com/problems/find-if-digit-game-can-be-won/) | 🟢 E | Math Game Theory | [C++](../problems/3232.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（0）

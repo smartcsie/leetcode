@@ -11,6 +11,7 @@ solutions:
   time: O(K × α(M × N))
   space: O(M × N)
   familiarity: 生疏
+  official_solution: pending
   note: 每次新增一塊陸地，先把島嶼數加 1，再和上下左右已經是陸地的鄰居合併，每成功合併一次（兩邊原本不在同一個集合）島嶼數就減 1；同一個位置重複出現時要直接沿用上一次的答案，不能重複計算。
   tricks:
   - 並查集動態加點

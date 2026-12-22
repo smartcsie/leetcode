@@ -1,0 +1,19 @@
+number: 1999
+title: Smallest Greater Multiple Made of Two Digits
+url: https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/
+solutions:
+- file: Solution_1999.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Math
+  topics:
+  - math
+  time: O(2^10)
+  space: O(2^10)
+  familiarity: 生疏
+  note: 結果必須不超過 2^31 - 1（最多 10 位數），而且只由兩個數字組成，所以符合條件的候選數字最多只有 2^10 個左右，直接枚舉；用 BFS
+    從較小的數字開始，每次在尾端接上較小的、再接上較大的數字，這樣取出的順序就是遞增順序，第一個「大於 k 且是 k 的倍數」的就是答案；兩個數字都是 0 時不可能組成正整數，回傳
+    -1。
+  tricks:
+  - BFS 由小到大產生只含兩個數字的整數
+  - 超過 int 範圍就停

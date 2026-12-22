@@ -11,6 +11,7 @@ solutions:
   time: O(M × N)
   space: O(M × N)
   familiarity: 生疏
+  official_solution: pending
   note: 機器人一直往前走，撞到牆或障礙就順時針轉 90 度；當「同一格、同一方向」第二次出現時，之後的路徑會完全重複，就可以停止；狀態總數最多 4 × M
     × N，所以一定會停。
   tricks:

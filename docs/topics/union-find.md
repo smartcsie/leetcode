@@ -4,18 +4,18 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 261 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | 🟡 M | Union Find | [C++](../problems/0261.md) | O(E × α(N)) | O(N) |  |
-| 305 | [Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/) | 🔴 H | Union Find | [C++](../problems/0305.md) | O(K × α(M × N)) | O(M × N) |  |
-| 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | 🟡 M | Union Find | [C++](../problems/0323.md) | O(E × α(N)) | O(N) |  |
+| 261 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | 🟡 M | Union Find | [C++](../problems/0261.md) | O(E × α(N)) | O(N) | ⏳ 尚未同步 |
+| 305 | [Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/) | 🔴 H | Union Find | [C++](../problems/0305.md) | O(K × α(M × N)) | O(M × N) | ⏳ 尚未同步 |
+| 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | 🟡 M | Union Find | [C++](../problems/0323.md) | O(E × α(N)) | O(N) | ⏳ 尚未同步 |
 | 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | 🟡 M | Union Find | [C++](../problems/0547.md) | O(N²·α(N)) | O(N) |  |
-| 737 | [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/) | 🟡 M | Union Find | [C++](../problems/0737.md) | O(P + L) | O(P) |  |
-| 1101 | [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) | 🟡 M | Union Find | [C++](../problems/1101.md) | O(L × log L) | O(N) |  |
-| 1135 | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | 🟡 M | Union Find | [C++](../problems/1135.md) | O(E × log E) | O(N) |  |
-| 1168 | [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | 🔴 H | Union Find | [C++](../problems/1168.md) | O((N + P) × log(N + P)) | O(N + P) |  |
-| 1258 | [Synonymous Sentences](https://leetcode.com/problems/synonymous-sentences/) | 🟡 M | Union Find | [C++](../problems/1258.md) | O(K^W × W) | O(W) |  |
-| 1724 | [Checking Existence of Edge Length Limited Paths II](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths-ii/) | 🔴 H | Union Find | [C++](../problems/1724.md) | O(E × log E + (N + Q) × log N) | O(N × log N) |  |
-| 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H | Union Find | [C++](../problems/2158.md) | O((U + N) × α) | O(U) |  |
-| 2307 | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | 🔴 H | Union Find | [C++](../problems/2307.md) | O(N + E) | O(N + E) |  |
+| 737 | [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/) | 🟡 M | Union Find | [C++](../problems/0737.md) | O(P + L) | O(P) | ⏳ 尚未同步 |
+| 1101 | [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) | 🟡 M | Union Find | [C++](../problems/1101.md) | O(L × log L) | O(N) | ⏳ 尚未同步 |
+| 1135 | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | 🟡 M | Union Find | [C++](../problems/1135.md) | O(E × log E) | O(N) | ⏳ 尚未同步 |
+| 1168 | [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | 🔴 H | Union Find | [C++](../problems/1168.md) | O((N + P) × log(N + P)) | O(N + P) | ⏳ 尚未同步 |
+| 1258 | [Synonymous Sentences](https://leetcode.com/problems/synonymous-sentences/) | 🟡 M | Union Find | [C++](../problems/1258.md) | O(K^W × W) | O(W) | ❌ 官方沒有解答 |
+| 1724 | [Checking Existence of Edge Length Limited Paths II](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths-ii/) | 🔴 H | Union Find | [C++](../problems/1724.md) | O(E × log E + (N + Q) × log N) | O(N × log N) | ❌ 官方沒有解答 |
+| 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | 🔴 H | Union Find | [C++](../problems/2158.md) | O((U + N) × α) | O(U) | ❌ 官方沒有解答 |
+| 2307 | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | 🔴 H | Union Find | [C++](../problems/2307.md) | O(N + E) | O(N + E) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（0）
 

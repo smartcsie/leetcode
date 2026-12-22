@@ -1,0 +1,17 @@
+number: 1966
+title: Binary Searchable Numbers in an Unsorted Array
+url: https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/
+solutions:
+- file: Solution_1966.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Array Min Max
+  topics:
+  - array-min-max
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 不管 pivot 怎麼選都一定找得到某個數 x，必須「左邊全部比 x 小、右邊全部比 x 大」；用左邊的最大值和右邊的最小值夾住 x 即可判斷（數值互不相同）。
+  tricks:
+  - 左邊最大值
+  - 右邊最小值

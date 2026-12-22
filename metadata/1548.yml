@@ -11,6 +11,7 @@ solutions:
   time: O(M × E)
   space: O(M × N)
   familiarity: 生疏
+  official_solution: pending
   note: dp[i][v] 是目標路徑前 i+1 個名字對應到「第 i 步走到城市 v」的最小編輯距離，從相鄰城市轉移並在名字不同時加 1；最後挑最小的終點並用前驅陣列倒推整條路徑，M
     是目標路徑長度，E 是道路數。
   tricks:

@@ -11,6 +11,7 @@ solutions:
   time: O(N × 2^N)
   space: O(2^N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 輪到你時，只要存在某一種翻法（把 "++" 變成 "--"）會讓對手面對「必敗盤面」，你就必勝；對手必敗等於對手沒有任何能讓自己必勝的翻法，因此遞迴搜尋即可，把每個盤面的結果記起來避免重複計算。
   tricks:
   - 遊戲樹搜尋

@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 每個非根節點都會被它的父節點「提到」一次，所以把所有節點的值與所有子節點的值全部 XOR 起來，成對的值互相抵消，剩下的就是根節點的值（節點值互不相同）；最後再掃一次找出那個節點，額外空間
     O(1)。
   tricks:

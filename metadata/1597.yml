@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 用遞迴下降法依優先順序分三層：expr 處理加減、term 處理乘除、factor 處理單一數字或括號；每一層用 while 迴圈從左到右累積，每遇到一個運算子就把「目前的左子樹」和「新讀到的右子樹」包成一個運算子節點，這樣同優先順序的運算子自然是左結合；括號只影響分組，不會產生節點。
   tricks:
   - 遞迴下降解析

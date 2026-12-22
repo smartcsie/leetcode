@@ -1,0 +1,18 @@
+number: 1429
+title: First Unique Number
+url: https://leetcode.com/problems/first-unique-number/
+solutions:
+- file: Solution_1429.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Queue
+  topics:
+  - queue
+  time: O(1)
+  space: O(N)
+  familiarity: 生疏
+  note: 用計數表記錄每個數字的出現次數，數字第一次出現時才放進佇列，查詢第一個不重複數字時，把佇列前端已經出現超過一次的數字惰性彈出，剩下的第一個就是答案，沒有則回傳
+    -1。
+  tricks:
+  - 佇列 + 計數表
+  - 惰性刪除重複元素

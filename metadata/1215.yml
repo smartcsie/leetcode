@@ -11,6 +11,7 @@ solutions:
   time: O(2^D)
   space: O(2^D)
   familiarity: 生疏
+  official_solution: no-solution
   note: 不要逐一檢查範圍內的每個數字；從 1 到 9 開始，每次在尾端接上「最後一位 ± 1」的數字，只產生合法的步進數，超過 high 就不用再往下長（更長只會更大）；0
     另外特別處理，D 是 high 的位數。
   tricks:

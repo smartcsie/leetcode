@@ -1,0 +1,18 @@
+number: 1826
+title: Faulty Sensor
+url: https://leetcode.com/problems/faulty-sensor/
+solutions:
+- file: Solution_1826.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Array Linear Scan
+  topics:
+  - array-linear-scan
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 壞掉的感測器會少一筆、後面整串往左位移；找到第一個不同的位置 i 之後，檢查「sensor1 從 i 起是否等於 sensor2 往左位移一格」以及相反方向；只有一個成立就是它壞了，兩個都成立（無法判斷）回傳
+    -1。
+  tricks:
+  - 找第一個不同
+  - 位移比對

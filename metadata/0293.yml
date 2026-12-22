@@ -11,6 +11,7 @@ solutions:
   time: O(N^2)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 找出每一組相鄰的 "++"，翻成 "--" 存進答案後立刻還原，避免每次都重新複製字串；時間 O(N^2) 是因為每個答案本身長度就是 N（空間不計輸出）。
   tricks:
   - 原地修改再還原

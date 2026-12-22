@@ -11,6 +11,7 @@ solutions:
   time: O(M × N × (M + N) × log(M × N))
   space: O(M × N)
   familiarity: 生疏
+  official_solution: pending
   note: 和 The Maze II 一樣把停點當節點、滾動格數當邊權跑 Dijkstra，但球滾過洞口時會掉進去而停在洞口，所以滾動過程遇到洞口就要停；要求距離最短且路徑字典序最小，所以每個節點記錄
     (距離, 路徑) 這個 pair，用字串比較決定誰更好（距離相同的兩條路徑不可能互為前綴，所以字典序可以安全地逐段比較）。
   tricks:

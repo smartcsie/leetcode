@@ -1,0 +1,18 @@
+number: 1183
+title: Maximum Number of Ones
+url: https://leetcode.com/problems/maximum-number-of-ones/
+solutions:
+- file: Solution_1183.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Greedy Sorting Decision
+  topics:
+  - greedy-sorting-decision
+  time: O(L^2 log L)
+  space: O(L^2)
+  familiarity: 生疏
+  note: 每個 L × L 子矩陣最多 maxOnes 個 1，等於整個矩陣可以用 L × L 的樣式重複鋪滿；樣式中的每一格 (i, j) 在整個矩陣裡會出現
+    ⌈(高 - i) / L⌉ × ⌈(寬 - j) / L⌉ 次，所以選出現次數最多的 maxOnes 格放 1 就是最佳。
+  tricks:
+  - 週期性限制
+  - 統計每個格子類別的出現次數

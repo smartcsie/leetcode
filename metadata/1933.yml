@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 要把字串切成長度為 3 的相同字元子字串，且恰好有一個長度為 2 的子字串；相同字元的連續段彼此獨立：段長除以 3 的餘數必須是 0 或 2（餘 1
     無法由 3 與唯一一個 2 湊出——例如 4 需要兩個 2）；餘 2 的段需要用掉那唯一的一個 2，所以餘數為 2 的段恰好要有一個。
   tricks:

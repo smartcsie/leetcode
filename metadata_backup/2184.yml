@@ -1,0 +1,18 @@
+number: 2184
+title: Number of Ways to Build Sturdy Brick Wall
+url: https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/
+solutions:
+- file: Solution_2184.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Dp Bitmask
+  topics:
+  - dp-bitmask
+  time: O(R^2 × H)
+  space: O(R^2)
+  familiarity: 生疏
+  note: 先用 DFS 列出一列所有可能的鋪法，並用 mask 記下磚塊之間的接縫位置（不含兩端）；相鄰兩列的 mask 互相 AND 必須為 0 才算牢固，再一層一層做
+    DP 累加方法數；R 是一列的鋪法數，寬度最多 10 所以最多 512 種。
+  tricks:
+  - 每列用接縫位置的 mask 表示
+  - 相鄰列接縫不可重疊

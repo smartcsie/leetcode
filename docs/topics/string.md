@@ -5,24 +5,24 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | 🟡 M | String, String | [C++](../problems/0043.md) | O(M\*N) | O(M+N) |  |
-| 157 | [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4/) | 🟢 E | String | [C++](../problems/0157.md) | O(N) | O(1) |  |
-| 158 | [Read N Characters Given read4 II - Call Multiple Times](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/) | 🔴 H | String | [C++](../problems/0158.md) | O(N) | O(1) |  |
-| 161 | [One Edit Distance](https://leetcode.com/problems/one-edit-distance/) | 🟡 M | String | [C++](../problems/0161.md) | O(N) | O(1) |  |
-| 293 | [Flip Game](https://leetcode.com/problems/flip-game/) | 🟢 E | String | [C++](../problems/0293.md) | O(N^2) | O(1) |  |
-| 418 | [Sentence Screen Fitting](https://leetcode.com/problems/sentence-screen-fitting/) | 🟡 M | String | [C++](../problems/0418.md) | O(R) | O(L) |  |
+| 157 | [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4/) | 🟢 E | String | [C++](../problems/0157.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 158 | [Read N Characters Given read4 II - Call Multiple Times](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/) | 🔴 H | String | [C++](../problems/0158.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 161 | [One Edit Distance](https://leetcode.com/problems/one-edit-distance/) | 🟡 M | String | [C++](../problems/0161.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 293 | [Flip Game](https://leetcode.com/problems/flip-game/) | 🟢 E | String | [C++](../problems/0293.md) | O(N^2) | O(1) | ⏳ 尚未同步 |
+| 418 | [Sentence Screen Fitting](https://leetcode.com/problems/sentence-screen-fitting/) | 🟡 M | String | [C++](../problems/0418.md) | O(R) | O(L) | ❌ 官方沒有解答 |
 | 524 | [Longest Word in Dictionary through Deleting](https://leetcode.com/problems/longest-word-in-dictionary-through-deleting/) | 🟡 M | String, Two Pointers | [C++](../problems/0524.md) | O(DlogD+D\*M) | O(1) |  |
-| 527 | [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | 🔴 H | String | [C++](../problems/0527.md) | O(N × L × K) | O(N × L) |  |
-| 544 | [Output Contest Matches](https://leetcode.com/problems/output-contest-matches/) | 🟡 M | String | [C++](../problems/0544.md) | O(N) | O(N) |  |
-| 555 | [Split Concatenated Strings](https://leetcode.com/problems/split-concatenated-strings/) | 🟡 M | String | [C++](../problems/0555.md) | O(L^2) | O(L) |  |
-| 604 | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) | 🟢 E | String | [C++](../problems/0604.md) | O(1) | O(1) |  |
-| 616 | [Add Bold Tag in String](https://leetcode.com/problems/add-bold-tag-in-string/) | 🟡 M | String | [C++](../problems/0616.md) | O(N × M × L) | O(N) |  |
-| 635 | [Design Log Storage System](https://leetcode.com/problems/design-log-storage-system/) | 🟡 M | String | [C++](../problems/0635.md) | O(1) | O(N) |  |
-| 681 | [Next Closest Time](https://leetcode.com/problems/next-closest-time/) | 🟡 M | String | [C++](../problems/0681.md) | O(1) | O(1) |  |
-| 758 | [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | 🟡 M | String | [C++](../problems/0758.md) | O(N × M × L) | O(N) |  |
+| 527 | [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | 🔴 H | String | [C++](../problems/0527.md) | O(N × L × K) | O(N × L) | ⏳ 尚未同步 |
+| 544 | [Output Contest Matches](https://leetcode.com/problems/output-contest-matches/) | 🟡 M | String | [C++](../problems/0544.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 555 | [Split Concatenated Strings](https://leetcode.com/problems/split-concatenated-strings/) | 🟡 M | String | [C++](../problems/0555.md) | O(L^2) | O(L) | ❌ 官方沒有解答 |
+| 604 | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) | 🟢 E | String | [C++](../problems/0604.md) | O(1) | O(1) | ⏳ 尚未同步 |
+| 616 | [Add Bold Tag in String](https://leetcode.com/problems/add-bold-tag-in-string/) | 🟡 M | String | [C++](../problems/0616.md) | O(N × M × L) | O(N) | ⏳ 尚未同步 |
+| 635 | [Design Log Storage System](https://leetcode.com/problems/design-log-storage-system/) | 🟡 M | String | [C++](../problems/0635.md) | O(1) | O(N) | ⏳ 尚未同步 |
+| 681 | [Next Closest Time](https://leetcode.com/problems/next-closest-time/) | 🟡 M | String | [C++](../problems/0681.md) | O(1) | O(1) | ⏳ 尚未同步 |
+| 758 | [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | 🟡 M | String | [C++](../problems/0758.md) | O(N × M × L) | O(N) | ⏳ 尚未同步 |
 | 791 | [Custom Sort String](https://leetcode.com/problems/custom-sort-string/) | 🟡 M | String, Counting Sort | [C++](../problems/0791.md) | O(N+M) | O(1) |  |
 | 1016 | [Binary String With Substrings Representing 1 To N](https://leetcode.com/problems/binary-string-with-substrings-representing-1-to-n/) | 🟡 M | String | [C++](../problems/1016.md) | O(N\*LEN) | O(1) | ❌ 官方沒有解答 |
 | 1016 | [Binary String With Substrings Representing 1 To N](https://leetcode.com/problems/binary-string-with-substrings-representing-1-to-n/) | 🟡 M | String | [C++](../problems/1016.md) | O(L^2 log L) | O(logn) | ❌ 官方沒有解答 |
-| 1933 | [Check if String Is Decomposable Into Value-Equal Substrings](https://leetcode.com/problems/check-if-string-is-decomposable-into-value-equal-substrings/) | 🟢 E | String | [C++](../problems/1933.md) | O(N) | O(1) |  |
+| 1933 | [Check if String Is Decomposable Into Value-Equal Substrings](https://leetcode.com/problems/check-if-string-is-decomposable-into-value-equal-substrings/) | 🟢 E | String | [C++](../problems/1933.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2138 | [Divide a String Into Groups of Size k](https://leetcode.com/problems/divide-a-string-into-groups-of-size-k/) | 🟢 E | String | [C++](../problems/2138.md) | O(N) | O(N) |  |
 | 3304 | [Find the K-th Character in String Game I](https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/) | 🟢 E | Simulation, Recursion | [C++](../problems/3304.md) | O(K) | O(K) |  |
 | 3407 | [Substring Matching Pattern](https://leetcode.com/problems/substring-matching-pattern/) | 🟢 E | String, Pattern Matching | [C++](../problems/3407.md) | O(N+M) | O(M) | ❌ 官方沒有解答 |

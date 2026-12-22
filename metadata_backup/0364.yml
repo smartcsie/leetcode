@@ -1,0 +1,17 @@
+number: 364
+title: Nested List Weight Sum II
+url: https://leetcode.com/problems/nested-list-weight-sum-ii/
+solutions:
+- file: Solution_0364.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Dfs Global
+  topics:
+  - tree-dfs-global
+  time: O(N)
+  space: O(D)
+  familiarity: 生疏
+  note: 整數的權重是「最大深度 - 深度 + 1」，展開後等於 (最大深度 + 1) × 所有整數的和 - Σ(整數 × 深度)；所以 DFS 一遍同時記錄整數總和、整數乘深度的總和、以及有整數出現的最大深度，最後套公式即可（空清單不算深度，所以最大深度只由整數決定）。
+  tricks:
+  - 權重公式展開
+  - 只要一遍 DFS

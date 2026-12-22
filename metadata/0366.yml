@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 節點被移除的輪數就是它的高度（葉子是 0）；後序算出高度後直接放進第 h 組，一次 DFS 完成，不用真的刪除節點；空間 O(N) 是輸出，遞迴堆疊為
     O(H)。
   tricks:

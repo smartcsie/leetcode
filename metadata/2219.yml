@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 第 i 個位置的分數是 max(前 i+1 個的和, 後 n-i 個的和)；後綴和不用另外開陣列，用 總和 - 前綴和 + nums[i] 即可；數值會超過
     int，全部用 long long。
   tricks:

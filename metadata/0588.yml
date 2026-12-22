@@ -11,6 +11,7 @@ solutions:
   time: O(路徑長度 + 目錄項目數)
   space: O(總內容長度)
   familiarity: 生疏
+  official_solution: pending
   note: 把檔案系統建成樹，每個節點是目錄或檔案，目錄的子節點用有序 map 保存（天然依字典序），所有操作都先把路徑以斜線拆成名稱序列再逐層往下走；ls 遇到檔案只回傳檔名本身，mkdir
     會建立缺少的中間目錄，addContentToFile 若檔案不存在就先建立，內容則附加在尾端。
   tricks:

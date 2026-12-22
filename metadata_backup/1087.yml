@@ -1,0 +1,18 @@
+number: 1087
+title: Brace Expansion
+url: https://leetcode.com/problems/brace-expansion/
+solutions:
+- file: Solution_1087.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Backtracking Combination
+  topics:
+  - backtracking-combination
+  time: O(K^G × G)
+  space: O(G)
+  familiarity: 生疏
+  note: 把字串切成若干「群組」，大括號內是可選的字母、其餘字母是只有一個選擇的群組；每個群組內先排序，再依序從每個群組挑一個字母做深度優先組合，產生的結果自然就是字典序由小到大；G
+    是群組數、K 是每個群組的選項數。
+  tricks:
+  - 先切成群組
+  - 每群組排序後做笛卡兒積

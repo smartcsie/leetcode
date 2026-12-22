@@ -7,17 +7,17 @@
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 M | Sliding Window, Hash Table | [C++](../problems/0003.md) | O(N) | O(1) |  |
 | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | 🟡 M | Sliding Window, Frequency Array | [C++](../problems/0567.md) | O(L1+L2) | O(1) |  |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i) | 🟢 E | Array, Sliding Window | [C++](../problems/0643.md) | O(N) | O(1) |  |
-| 683 | [K Empty Slots](https://leetcode.com/problems/k-empty-slots/) | 🔴 H | Fixed Size Sliding Window | [C++](../problems/0683.md) | O(N) | O(N) |  |
-| 1100 | [Find K-Length Substrings With No Repeated Characters](https://leetcode.com/problems/find-k-length-substrings-with-no-repeated-characters/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/1100.md) | O(N) | O(1) |  |
-| 1151 | [Minimum Swaps to Group All 1's Together](https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/1151.md) | O(N) | O(1) |  |
-| 1176 | [Diet Plan Performance](https://leetcode.com/problems/diet-plan-performance/) | 🟢 E | Fixed Size Sliding Window | [C++](../problems/1176.md) | O(N) | O(1) |  |
+| 683 | [K Empty Slots](https://leetcode.com/problems/k-empty-slots/) | 🔴 H | Fixed Size Sliding Window | [C++](../problems/0683.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 1100 | [Find K-Length Substrings With No Repeated Characters](https://leetcode.com/problems/find-k-length-substrings-with-no-repeated-characters/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/1100.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 1151 | [Minimum Swaps to Group All 1's Together](https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/1151.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 1176 | [Diet Plan Performance](https://leetcode.com/problems/diet-plan-performance/) | 🟢 E | Fixed Size Sliding Window | [C++](../problems/1176.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 1287 | [Element Appearing More Than 25% In Sorted Array](https://leetcode.com/problems/element-appearing-more-than-25-in-sorted-array/) | 🟢 E | Array, Sliding Window | [C++](../problems/1287.md) | O(N) | O(1) |  |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length) | 🟡 M | String, Sliding Window | [C++](../problems/1456.md) | O(N) | O(1) |  |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | 🟡 M | Sliding Window, Two Pointers | [C++](../problems/1493.md) | O(N) | O(1) |  |
-| 1852 | [Distinct Numbers in Each Subarray](https://leetcode.com/problems/distinct-numbers-in-each-subarray/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/1852.md) | O(N) | O(K) |  |
+| 1852 | [Distinct Numbers in Each Subarray](https://leetcode.com/problems/distinct-numbers-in-each-subarray/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/1852.md) | O(N) | O(K) | ⏳ 尚未同步 |
 | 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters) | 🟢 E | String, Sliding Window | [C++](../problems/1876.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 2067 | [Number of Equal Count Substrings](https://leetcode.com/problems/number-of-equal-count-substrings/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/2067.md) | O(26 × N) | O(1) |  |
-| 2107 | [Number of Unique Flavors After Sharing K Candies](https://leetcode.com/problems/number-of-unique-flavors-after-sharing-k-candies/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/2107.md) | O(N) | O(N) |  |
+| 2067 | [Number of Equal Count Substrings](https://leetcode.com/problems/number-of-equal-count-substrings/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/2067.md) | O(26 × N) | O(1) | ❌ 官方沒有解答 |
+| 2107 | [Number of Unique Flavors After Sharing K Candies](https://leetcode.com/problems/number-of-unique-flavors-after-sharing-k-candies/) | 🟡 M | Fixed Size Sliding Window | [C++](../problems/2107.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 3090 | [Maximum Length Substring](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | 🟢 E | Sliding Window | [C++](../problems/3090.md) | O(N) | O(1) |  |
 | 3392 | [Count Subarrays of Length Three With a Condition](https://leetcode.com/problems/count-subarrays-of-length-three-with-a-condition/) | 🟢 E | Array, Sliding Window, Simulation | [C++](../problems/3392.md) | O(N) | O(1) |  |
 | 3456 | [Find Special Substring of Length K](https://leetcode.com/problems/find-special-substring-of-length-k/description/) | 🟢 E | Fixed Size Sliding Window, Block-Skipping | [C++](../problems/3456.md) | O(N) | O(1) | ❌ 官方沒有解答 |

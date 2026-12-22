@@ -1,0 +1,16 @@
+number: 1650
+title: Lowest Common Ancestor of a Binary Tree III
+url: https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/
+solutions:
+- file: Solution_1650.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Dfs Path
+  topics:
+  - tree-dfs-path
+  time: O(H)
+  space: O(1)
+  familiarity: 生疏
+  note: 把 p 到根、q 到根看成兩條在 LCA 之後合併的鏈表；兩個指標各自往上走，走到根的盡頭（空指標）就換到對方的起點繼續走，兩個指標走過的總長度相同，所以一定會在交點（LCA）相遇，不需要額外的集合。
+  tricks:
+  - 兩個指標走到頭後換到對方起點（等同兩條鏈表找交點）

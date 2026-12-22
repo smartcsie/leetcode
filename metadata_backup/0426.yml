@@ -1,0 +1,18 @@
+number: 426
+title: Convert Binary Search Tree to Sorted Doubly Linked List
+url: https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/
+solutions:
+- file: Solution_0426.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Binary Search Tree
+  topics:
+  - binary-search-tree
+  time: O(N)
+  space: O(H)
+  familiarity: 生疏
+  note: 中序走訪剛好依序拜訪由小到大的節點，用 prev 記住上一個拜訪的節點，把 prev->right 指向目前節點、目前節點的 left 指向 prev；走完之後再把最小的節點和最大的節點互相連起來形成環狀，left
+    當 prev、right 當 next。
+  tricks:
+  - 中序走訪時串接前一個節點
+  - 最後頭尾相接

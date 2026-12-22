@@ -11,6 +11,7 @@ solutions:
   time: O(N log N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 要放最多顆蘋果，就從最輕的開始放，放不下就停（貪心）；weight 的值域不大，也可以改用計數排序降到 O(N + 值域)。
   tricks:
   - 排序

@@ -1,0 +1,22 @@
+number: 2174
+title: Remove All Ones With Row and Column Flips II
+url: https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/
+solutions:
+- file: Solution_2174.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Backtracking Grid
+  topics:
+  - backtracking-grid
+  time: O(2^(M × N) × M × N)
+  space: O(2^(M × N))
+  familiarity: 生疏
+  note: 格子數最多 15，整個棋盤可以壓成一個 15 位元的整數當作狀態；每次操作選一個值為 1 的格子，把它所在的整列與整欄清成 0，用 BFS 找最少操作次數到全
+    0 狀態，每個狀態只會被拜訪一次。
+  official_solution: null
+  tricks:
+  - 整個棋盤壓成 bitmask 做 BFS
+  attempts:
+  - date: '2026-12-21'
+    result: 對
+    reason: null

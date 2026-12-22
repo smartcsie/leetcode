@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: read4 一次最多讀 4 個字元（檔案剩下不足 4 個就讀到結束）；用一個長度 4 的暫存陣列反覆呼叫 read4，把讀到的字元逐個複製到 buf，直到已經湊滿
     n 個，或 read4 回傳 0 代表檔案已讀完；最後一次可能讀了超過需要的字元，只複製到 n 個為止。
   tricks:

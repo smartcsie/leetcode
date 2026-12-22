@@ -11,6 +11,7 @@ solutions:
   time: O(M × N)
   space: O(M × N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 地圖是隱藏的，機器人只能問能不能走、實際走、問是不是目標，所以分兩階段：先用 DFS 以起點為 (0, 0) 的相對座標探索所有可達的格子（走過去、遞迴、再走回來，維持機器人位置與遞迴位置一致），順便記下目標座標；探索完再對收集到的格子做
     BFS 求起點到目標的最短步數，找不到目標回傳 -1。
   tricks:

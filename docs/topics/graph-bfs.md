@@ -5,17 +5,17 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 127 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | 🔴 H | Graph Bfs | [C++](../problems/0127.md) | O(N·L·26) | O(N·L) |  |
-| 286 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | 🟡 M | Graph Bfs | [C++](../problems/0286.md) | O(M × N) | O(M × N) |  |
-| 317 | [Shortest Distance from All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | 🔴 H | Graph Bfs | [C++](../problems/0317.md) | O(K × M × N) | O(M × N) |  |
-| 490 | [The Maze](https://leetcode.com/problems/the-maze/) | 🟡 M | Graph Bfs | [C++](../problems/0490.md) | O(M × N × (M + N)) | O(M × N) |  |
-| 582 | [Kill Process](https://leetcode.com/problems/kill-process/) | 🟡 M | Graph Bfs | [C++](../problems/0582.md) | O(N) | O(N) |  |
-| 1197 | [Minimum Knight Moves](https://leetcode.com/problems/minimum-knight-moves/) | 🟡 M | Graph Bfs | [C++](../problems/1197.md) | O(X × Y) | O(X × Y) |  |
-| 1236 | [Web Crawler](https://leetcode.com/problems/web-crawler/) | 🟡 M | Graph Bfs | [C++](../problems/1236.md) | O(V + E) | O(V) |  |
-| 1242 | [Web Crawler Multithreaded](https://leetcode.com/problems/web-crawler-multithreaded/) | 🟡 M | Graph Bfs | [C++](../problems/1242.md) | O(V + E) | O(V) |  |
-| 1245 | [Tree Diameter](https://leetcode.com/problems/tree-diameter/) | 🟡 M | Graph Bfs | [C++](../problems/1245.md) | O(N) | O(N) |  |
+| 286 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | 🟡 M | Graph Bfs | [C++](../problems/0286.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
+| 317 | [Shortest Distance from All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | 🔴 H | Graph Bfs | [C++](../problems/0317.md) | O(K × M × N) | O(M × N) | ⏳ 尚未同步 |
+| 490 | [The Maze](https://leetcode.com/problems/the-maze/) | 🟡 M | Graph Bfs | [C++](../problems/0490.md) | O(M × N × (M + N)) | O(M × N) | ⏳ 尚未同步 |
+| 582 | [Kill Process](https://leetcode.com/problems/kill-process/) | 🟡 M | Graph Bfs | [C++](../problems/0582.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 1197 | [Minimum Knight Moves](https://leetcode.com/problems/minimum-knight-moves/) | 🟡 M | Graph Bfs | [C++](../problems/1197.md) | O(X × Y) | O(X × Y) | ⏳ 尚未同步 |
+| 1236 | [Web Crawler](https://leetcode.com/problems/web-crawler/) | 🟡 M | Graph Bfs | [C++](../problems/1236.md) | O(V + E) | O(V) | ⏳ 尚未同步 |
+| 1242 | [Web Crawler Multithreaded](https://leetcode.com/problems/web-crawler-multithreaded/) | 🟡 M | Graph Bfs | [C++](../problems/1242.md) | O(V + E) | O(V) | ❌ 官方沒有解答 |
+| 1245 | [Tree Diameter](https://leetcode.com/problems/tree-diameter/) | 🟡 M | Graph Bfs | [C++](../problems/1245.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 1306 | [Jump Game III](https://leetcode.com/problems/jump-game-iii/) | 🟡 M | Graph Bfs | [C++](../problems/1306.md) | O(N) | O(N) |  |
-| 1730 | [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) | 🟡 M | Graph Bfs | [C++](../problems/1730.md) | O(M × N) | O(M × N) |  |
-| 2204 | [Distance to a Cycle in Undirected Graph](https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/) | 🔴 H | Graph Bfs | [C++](../problems/2204.md) | O(N) | O(N) |  |
+| 1730 | [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) | 🟡 M | Graph Bfs | [C++](../problems/1730.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
+| 2204 | [Distance to a Cycle in Undirected Graph](https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/) | 🔴 H | Graph Bfs | [C++](../problems/2204.md) | O(N) | O(N) | ⏳ 尚未同步 |
 
 ## 🟠 再練習（0）
 

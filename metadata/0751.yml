@@ -11,6 +11,7 @@ solutions:
   time: O(log N × 32)
   space: O(log N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 把 IP 當成 32 位元整數，一個 CIDR 區塊必須從「對齊」的位址開始（位址是區塊大小的倍數）；從目前位址 x 開始，lowbit = x &
     -x 就是最大能對齊的區塊大小，再把區塊大小減半到不超過剩餘需要涵蓋的 n，這個區塊的前綴長度就是 32 - log2(大小)；產生一個區塊後 x 往後移、n
     減少，重複直到涵蓋完，貪心取最大區塊就能得到最少的區塊數。

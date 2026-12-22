@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: pending
   note: 以某個節點為「轉折點」的最長路徑，是它最深的兩棵子樹高度相加；DFS 回傳這個節點往下的最大高度，同時用全域變數記錄最長的兩段相加，單純的直徑問題從二元樹推廣到
     N 元樹。
   tricks:

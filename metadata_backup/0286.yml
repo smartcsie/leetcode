@@ -1,0 +1,18 @@
+number: 286
+title: Walls and Gates
+url: https://leetcode.com/problems/walls-and-gates/
+solutions:
+- file: Solution_0286.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Bfs
+  topics:
+  - graph-bfs
+  time: O(M × N)
+  space: O(M × N)
+  familiarity: 生疏
+  note: 與其對每個空房間找最近的門，不如把所有門（值為 0）同時放進佇列做多源 BFS，每個空房間第一次被擴散到時的層數就是它到最近門的距離；INF 的房間就是還沒被填過的，用它當作「未訪問」標記，所以不需要額外的
+    visited 陣列。
+  tricks:
+  - 多源 BFS
+  - 從所有門同時出發

@@ -1,0 +1,18 @@
+number: 248
+title: Strobogrammatic Number III
+url: https://leetcode.com/problems/strobogrammatic-number-iii/
+solutions:
+- file: Solution_0248.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Backtracking Constraint
+  topics:
+  - backtracking-constraint
+  time: O(5^(D/2))
+  space: O(D)
+  familiarity: 生疏
+  note: 對每個介於 low 與 high 位數之間的長度，從頭尾往中間同時填入一對對稱的數字；相同位數的字串可以直接用字典序比大小，所以只有「長度等於 low
+    或 high 的位數」才需要和 low、high 比較，其他長度的合法數字全部算進答案，D 是 high 的位數。
+  tricks:
+  - 依長度生成
+  - 只在邊界長度比較大小

@@ -11,6 +11,7 @@ solutions:
   time: O(2^N × N)
   space: O(2^N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 先預處理每兩點連成的直線能一次覆蓋哪些點（用叉積判斷共線並記成 bitmask）；DP 狀態是「已經覆蓋的點集合」，每次只處理編號最小的未覆蓋點，它要嘛自己單獨一條線，要嘛和另一個點連線一起蓋掉共線的點，這樣每個狀態只需要枚舉
     N 種選擇。
   tricks:

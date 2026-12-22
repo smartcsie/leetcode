@@ -1,0 +1,23 @@
+number: 774
+title: Minimize Max Distance to Gas Station
+url: https://leetcode.com/problems/minimize-max-distance-to-gas-station/
+solutions:
+- file: Solution_0774.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Binary Search On Answer
+  topics:
+  - binary-search-on-answer
+  time: O(N × log(Max / ε))
+  space: O(1)
+  familiarity: 生疏
+  note: 猜一個最大相鄰間距 D，每一段原本長度 gap 的路段，最少需要 floor(gap / D) 個新加油站才能讓每個小段不超過 D；把所有路段需要的新加油站數加總，若不超過
+    k 代表 D 可行，往小的方向找，否則往大的方向找；答案是實數，二分到誤差小於 1e-6 即可（題目接受 1e-6 以內）。
+  official_solution: null
+  tricks:
+  - 二分搜尋最大間距 D
+  - 計算每段需要的加油站數
+  attempts:
+  - date: '2026-12-21'
+    result: 對
+    reason: null

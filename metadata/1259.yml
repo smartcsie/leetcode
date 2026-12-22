@@ -11,6 +11,7 @@ solutions:
   time: O(N^2)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 固定第 1 個人和第 2j+2 個人握手，圓圈會被切成內側 2j 個人與外側剩下的人兩個互不干擾的子問題，所以 dp[i] = Σ dp[j] ×
     dp[i-1-j]（i 是握手對數），這就是卡特蘭數的遞迴式。
   tricks:

@@ -11,6 +11,7 @@ solutions:
   time: O(N log N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: BFS 本來就是由上到下、同一層由左到右，所以每個欄位依 BFS 的順序放進去就符合題目要求；欄位編號用 map 自動由小到大排序（左走 -1、右走
     +1）。
   tricks:

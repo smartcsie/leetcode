@@ -11,6 +11,7 @@ solutions:
   time: O(N log N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 每個價格只能無條件捨去或進位，所以總和一定落在「全部捨去」到「全部（非整數）進位」之間，超出就無解；需要進位的個數是 target 減去捨去總和，而進位一個價格的誤差從
     f 變成 1 - f，所以小數部分最大的那些最划算；全程用「千分之一」的整數運算避免浮點誤差。
   tricks:

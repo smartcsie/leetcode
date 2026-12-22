@@ -11,6 +11,7 @@ solutions:
   time: O(M × N × log(M × N))
   space: O(M × N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 這題島嶼經過旋轉或翻轉也算相同，所以對每座島的格子座標做 8 種變換（交換 x y、x 取負、y 取負的所有組合），每種變換後都平移到最小座標為 (0,0)
     並排序，再從 8 個結果中選字典序最小的作為這座島的「正規形」，丟進 set 去重。
   tricks:

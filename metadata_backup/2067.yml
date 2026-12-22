@@ -1,0 +1,18 @@
+number: 2067
+title: Number of Equal Count Substrings
+url: https://leetcode.com/problems/number-of-equal-count-substrings/
+solutions:
+- file: Solution_2067.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Fixed Size Sliding Window
+  topics:
+  - fixed-size-sliding-window
+  time: O(26 × N)
+  space: O(1)
+  familiarity: 生疏
+  note: 子字串裡每個出現的字母都剛好出現 count 次，所以只要它有 t 種不同字母，長度就一定是 t × count；因此對 t = 1 到 26 各做一次固定長度的滑動視窗，維護視窗內「不同字母數」與「出現次數剛好等於
+    count 的字母數」，兩者都等於 t 就代表這個視窗是合法子字串。
+  tricks:
+  - 枚舉不同字母個數 t
+  - 視窗長度固定為 t × count

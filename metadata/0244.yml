@@ -11,6 +11,7 @@ solutions:
   time: O(A + B)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 建構時用雜湊表把每個單字出現的所有索引（天然由小到大）存起來；查詢兩個單字時，這兩份索引清單都是有序的，用雙指針從頭走，每次計算目前兩個索引的差距，並移動較小的那個指針（因為移動較大的只會讓差距變大），A、B
     分別是兩個清單的長度。
   tricks:

@@ -6,18 +6,18 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | 🟡 M | Tree, DFS | [C++](../problems/0114.md) | O(N) | O(H) |  |
 | 116 | [Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) | 🟡 M | Tree Dfs Path | [C++](../problems/0116.md) | O(N) | O(1) |  |
-| 298 | [Binary Tree Longest Consecutive Sequence](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/) | 🟡 M | Tree Dfs Path | [C++](../problems/0298.md) | O(N) | O(H) |  |
+| 298 | [Binary Tree Longest Consecutive Sequence](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/) | 🟡 M | Tree Dfs Path | [C++](../problems/0298.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree) | 🟢 E | Tree Dfs Path | [C++](../problems/0572.md) | O(N\*M) | O(H) |  |
 | 606 | [Construct String from Binary Tree](https://leetcode.com/problems/construct-string-from-binary-tree/) | 🟢 E | Tree Dfs Path | [C++](../problems/0606.md) | O(N) | O(H) |  |
-| 666 | [Path Sum IV](https://leetcode.com/problems/path-sum-iv/) | 🟡 M | Tree Dfs Path | [C++](../problems/0666.md) | O(N) | O(N) |  |
+| 666 | [Path Sum IV](https://leetcode.com/problems/path-sum-iv/) | 🟡 M | Tree Dfs Path | [C++](../problems/0666.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 863 | [All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/) | 🟡 M | Tree Dfs Path, DFS, Hash Table | [C++](../problems/0863.md) | O(N) | O(N) |  |
 | 897 | [Increasing Order Search Tree](https://leetcode.com/problems/increasing-order-search-tree/) | 🟢 E | Tree Dfs Path, DFS, In-order | [C++](../problems/0897.md) | O(N) | O(H) |  |
-| 1257 | [Smallest Common Region](https://leetcode.com/problems/smallest-common-region/) | 🟡 M | Tree Dfs Path | [C++](../problems/1257.md) | O(N) | O(N) |  |
-| 1430 | [Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree](https://leetcode.com/problems/check-if-a-string-is-a-valid-sequence-from-root-to-leaves-path-in-a-binary-tree/) | 🟡 M | Tree Dfs Path | [C++](../problems/1430.md) | O(N) | O(H) |  |
-| 1650 | [Lowest Common Ancestor of a Binary Tree III](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/) | 🟡 M | Tree Dfs Path | [C++](../problems/1650.md) | O(H) | O(1) |  |
-| 1676 | [Lowest Common Ancestor of a Binary Tree IV](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iv/) | 🟡 M | Tree Dfs Path | [C++](../problems/1676.md) | O(N) | O(H) |  |
-| 1740 | [Find Distance in a Binary Tree](https://leetcode.com/problems/find-distance-in-a-binary-tree/) | 🟡 M | Tree Dfs Path | [C++](../problems/1740.md) | O(N) | O(H) |  |
-| 2277 | [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) | 🔴 H | Tree Dfs Path | [C++](../problems/2277.md) | O(Q × N) | O(N) |  |
+| 1257 | [Smallest Common Region](https://leetcode.com/problems/smallest-common-region/) | 🟡 M | Tree Dfs Path | [C++](../problems/1257.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 1430 | [Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree](https://leetcode.com/problems/check-if-a-string-is-a-valid-sequence-from-root-to-leaves-path-in-a-binary-tree/) | 🟡 M | Tree Dfs Path | [C++](../problems/1430.md) | O(N) | O(H) | ❌ 官方沒有解答 |
+| 1650 | [Lowest Common Ancestor of a Binary Tree III](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/) | 🟡 M | Tree Dfs Path | [C++](../problems/1650.md) | O(H) | O(1) | ❌ 官方沒有解答 |
+| 1676 | [Lowest Common Ancestor of a Binary Tree IV](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iv/) | 🟡 M | Tree Dfs Path | [C++](../problems/1676.md) | O(N) | O(H) | ❌ 官方沒有解答 |
+| 1740 | [Find Distance in a Binary Tree](https://leetcode.com/problems/find-distance-in-a-binary-tree/) | 🟡 M | Tree Dfs Path | [C++](../problems/1740.md) | O(N) | O(H) | ⏳ 尚未同步 |
+| 2277 | [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) | 🔴 H | Tree Dfs Path | [C++](../problems/2277.md) | O(Q × N) | O(N) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（8）
 

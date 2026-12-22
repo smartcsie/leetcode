@@ -1,0 +1,18 @@
+number: 471
+title: Encode String with Shortest Length
+url: https://leetcode.com/problems/encode-string-with-shortest-length/
+solutions:
+- file: Solution_0471.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Dp Interval
+  topics:
+  - dp-interval
+  time: O(N^3)
+  space: O(N^2)
+  familiarity: 生疏
+  note: dp[i][j] 是 s[i..j] 的最短編碼；可以切成兩段分別編碼再相接，也可以在整段由某個週期重複時編成「次數[週期的最短編碼]」；用 (sub
+    + sub).find(sub, 1) 找出最小週期，長度小於 5 的字串編碼後一定不會更短，直接保留原樣。
+  tricks:
+  - 區間 DP
+  - 最小週期判斷重複

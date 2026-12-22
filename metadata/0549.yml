@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: pending
   note: 每個節點回傳「往下遞增」與「往下遞減」的最長長度；經過這個節點的最長路徑是 inc + dec - 1（一邊遞增、另一邊遞減接起來）；同一個子節點不可能既是
     +1 又是 -1，所以不會重複使用。
   tricks:

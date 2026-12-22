@@ -11,6 +11,7 @@ solutions:
   time: O(R × W + F log F)
   space: O(F)
   familiarity: 生疏
+  official_solution: no-solution
   note: 先建立「功能名稱 → 出現的回覆數」的計數表，每則回覆把單字拆開後用集合去重（同一回覆中重複提到只算一次），只對屬於功能清單的單字計數；最後用穩定排序依受歡迎程度由高到低排列，受歡迎程度相同的功能保留原本在清單中的順序。
   tricks:
   - 每則回覆用集合去重計數 + 穩定排序

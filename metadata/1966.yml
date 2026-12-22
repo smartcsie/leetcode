@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 不管 pivot 怎麼選都一定找得到某個數 x，必須「左邊全部比 x 小、右邊全部比 x 大」；用左邊的最大值和右邊的最小值夾住 x 即可判斷（數值互不相同）。
   tricks:
   - 左邊最大值

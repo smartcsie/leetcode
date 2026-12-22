@@ -1,0 +1,19 @@
+number: 1063
+title: Number of Valid Subarrays
+url: https://leetcode.com/problems/number-of-valid-subarrays/
+solutions:
+- file: Solution_1063.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Monotonic Stack
+  topics:
+  - monotonic-stack
+  time: O(N)
+  space: O(N)
+  familiarity: 生疏
+  note: 子陣列合法的條件是「第一個元素不大於其他所有元素」；對每個起點 i，找右邊第一個比 nums[i] 小的位置 r，以 i 為起點的合法子陣列就有 r
+    - i 個（結尾可以是 i 到 r-1）；用單調遞增堆疊，當 nums[j] 比堆疊頂端小時，頂端的右邊界就確定是 j，一次結算並彈出，結束後堆疊裡剩下的右邊界都是
+    n。
+  tricks:
+  - 單調遞增堆疊
+  - 找右邊第一個更小的位置

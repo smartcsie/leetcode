@@ -6,14 +6,14 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 37 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | 🔴 H | Backtracking Constraint | [C++](../problems/0037.md) | O(9^M) | O(1) |  |
 | 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | 🔴 H | Backtracking Constraint | [C++](../problems/0051.md) | O(N!) | O(N) |  |
-| 247 | [Strobogrammatic Number II](https://leetcode.com/problems/strobogrammatic-number-ii/) | 🟡 M | Backtracking Constraint | [C++](../problems/0247.md) | O(5^(N/2)) | O(N) |  |
-| 248 | [Strobogrammatic Number III](https://leetcode.com/problems/strobogrammatic-number-iii/) | 🔴 H | Backtracking Constraint | [C++](../problems/0248.md) | O(5^(D/2)) | O(D) |  |
-| 291 | [Word Pattern II](https://leetcode.com/problems/word-pattern-ii/) | 🟡 M | Backtracking Constraint | [C++](../problems/0291.md) | O(C(N, P)) | O(N) |  |
-| 294 | [Flip Game II](https://leetcode.com/problems/flip-game-ii/) | 🟡 M | Backtracking Constraint | [C++](../problems/0294.md) | O(N × 2^N) | O(2^N) |  |
-| 351 | [Android Unlock Patterns](https://leetcode.com/problems/android-unlock-patterns/) | 🟡 M | Backtracking Constraint | [C++](../problems/0351.md) | O(9!) | O(1) |  |
-| 425 | [Word Squares](https://leetcode.com/problems/word-squares/) | 🔴 H | Backtracking Constraint | [C++](../problems/0425.md) | O(N × 26^L) | O(N × L) |  |
-| 1088 | [Confusing Number II](https://leetcode.com/problems/confusing-number-ii/) | 🔴 H | Backtracking Constraint | [C++](../problems/1088.md) | O(5^D) | O(D) |  |
-| 1215 | [Stepping Numbers](https://leetcode.com/problems/stepping-numbers/) | 🟡 M | Backtracking Constraint | [C++](../problems/1215.md) | O(2^D) | O(2^D) |  |
+| 247 | [Strobogrammatic Number II](https://leetcode.com/problems/strobogrammatic-number-ii/) | 🟡 M | Backtracking Constraint | [C++](../problems/0247.md) | O(5^(N/2)) | O(N) | ⏳ 尚未同步 |
+| 248 | [Strobogrammatic Number III](https://leetcode.com/problems/strobogrammatic-number-iii/) | 🔴 H | Backtracking Constraint | [C++](../problems/0248.md) | O(5^(D/2)) | O(D) | ❌ 官方沒有解答 |
+| 291 | [Word Pattern II](https://leetcode.com/problems/word-pattern-ii/) | 🟡 M | Backtracking Constraint | [C++](../problems/0291.md) | O(C(N, P)) | O(N) | ⏳ 尚未同步 |
+| 294 | [Flip Game II](https://leetcode.com/problems/flip-game-ii/) | 🟡 M | Backtracking Constraint | [C++](../problems/0294.md) | O(N × 2^N) | O(2^N) | ❌ 官方沒有解答 |
+| 351 | [Android Unlock Patterns](https://leetcode.com/problems/android-unlock-patterns/) | 🟡 M | Backtracking Constraint | [C++](../problems/0351.md) | O(9!) | O(1) | ⏳ 尚未同步 |
+| 425 | [Word Squares](https://leetcode.com/problems/word-squares/) | 🔴 H | Backtracking Constraint | [C++](../problems/0425.md) | O(N × 26^L) | O(N × L) | ⏳ 尚未同步 |
+| 1088 | [Confusing Number II](https://leetcode.com/problems/confusing-number-ii/) | 🔴 H | Backtracking Constraint | [C++](../problems/1088.md) | O(5^D) | O(D) | ❌ 官方沒有解答 |
+| 1215 | [Stepping Numbers](https://leetcode.com/problems/stepping-numbers/) | 🟡 M | Backtracking Constraint | [C++](../problems/1215.md) | O(2^D) | O(2^D) | ❌ 官方沒有解答 |
 | 2305 | [Fair Distribution of Cookies](https://leetcode.com/problems/fair-distribution-of-cookies/) | 🟡 M | Backtracking Constraint | [C++](../problems/2305.md) | O(K^N) | O(N) |  |
 
 ## 🟠 再練習（0）

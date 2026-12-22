@@ -11,6 +11,7 @@ solutions:
   time: O(N × M)
   space: O(M)
   familiarity: 生疏
+  official_solution: no-solution
   note: dp[j] 是「讓 s2 的前 j+1 個字元成為子序列」的視窗中，起點最晚的那一個；s1[i] 剛好等於 s2[j] 時 dp[j] 繼承 dp[j-1]（j
     = 0 時起點就是 i），j 要由大到小更新才不會用到同一輪新值，每當 dp[m-1] 有效就得到一個以 i 結尾的視窗。
   tricks:

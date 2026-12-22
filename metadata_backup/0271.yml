@@ -1,0 +1,17 @@
+number: 271
+title: Encode and Decode Strings
+url: https://leetcode.com/problems/encode-and-decode-strings/
+solutions:
+- file: Solution_0271.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Design
+  topics:
+  - design
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 不能用特定字元當分隔符號，因為字串內容可能包含任何字元；改成「先寫長度、再寫一個固定的分隔符 '#'、再寫字串本身」，解碼時先讀到 '#' 之前的數字得到長度，再直接取出接下來長度個字元，內容裡就算有
+    '#' 或數字也不會被誤判；空字串編碼成 "0#"。
+  tricks:
+  - 長度前綴編碼 (長度 + 分隔符 + 內容)

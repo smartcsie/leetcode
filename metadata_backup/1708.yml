@@ -1,0 +1,16 @@
+number: 1708
+title: Largest Subarray Length K
+url: https://leetcode.com/problems/largest-subarray-length-k/
+solutions:
+- file: Solution_1708.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Array Min Max
+  topics:
+  - array-min-max
+  time: O(N)
+  space: O(K)
+  familiarity: 生疏
+  note: 元素互不相同，所以兩個長度 k 的子陣列只要比第一個元素就能分出大小；只需要在前 n - k + 1 個起點中挑出最大的元素，空間 O(K) 是回傳的子陣列。
+  tricks:
+  - 只比第一個元素

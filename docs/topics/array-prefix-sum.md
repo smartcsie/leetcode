@@ -7,7 +7,7 @@
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](../problems/0238.md) | O(N) | O(1) |  |
 | 304 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable) | 🟡 M | Array Prefix Sum, Matrix, Prefix Sum | [C++](../problems/0304.md) | O(M\*N) | O(M\*N) |  |
 | 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | 🟡 M | Prefix Sum, Hash Map | [C++](../problems/0523.md) | O(N) | O(min(N,K)) |  |
-| 548 | [Split Array with Equal Sum](https://leetcode.com/problems/split-array-with-equal-sum/) | 🔴 H | Array Prefix Sum | [C++](../problems/0548.md) | O(N^2) | O(N) |  |
+| 548 | [Split Array with Equal Sum](https://leetcode.com/problems/split-array-with-equal-sum/) | 🔴 H | Array Prefix Sum | [C++](../problems/0548.md) | O(N^2) | O(N) | ⏳ 尚未同步 |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) | 🟡 M | Array Prefix Sum, Hash Table, Prefix Sum | [C++](../problems/0560.md) | O(N) | O(N) |  |
 | 930 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](../problems/0930.md) | O(N) | O(N) |  |
 | 930 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | 🟡 M | Array Prefix Sum | [C++](../problems/0930.md) | O(N^2) | O(N) |  |
@@ -16,9 +16,9 @@
 | 1685 | [Sum of Absolute Differences in a Sorted Array](https://leetcode.com/problems/sum-of-absolute-differences-in-a-sorted-array/) | 🟡 M | Array, Prefix Sum, Math | [C++](../problems/1685.md) | O(N) | O(N) |  |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | 🟢 E | Array Prefix Sum, Prefix Sum | [C++](../problems/1732.md) | O(N) | O(1) |  |
 | 1738 | [Find Kth Largest XOR Coordinate Value](https://leetcode.com/problems/find-kth-largest-xor-coordinate-value/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](../problems/1738.md) | O(M\*N) | O(M\*N) | ❌ 官方沒有解答 |
-| 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | 🔴 H | Array Prefix Sum | [C++](../problems/1788.md) | O(N) | O(N) |  |
-| 2031 | [Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/) | 🟡 M | Array Prefix Sum | [C++](../problems/2031.md) | O(N) | O(N) |  |
-| 2219 | [Maximum Sum Score of Array](https://leetcode.com/problems/maximum-sum-score-of-array/) | 🟡 M | Array Prefix Sum | [C++](../problems/2219.md) | O(N) | O(1) |  |
+| 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | 🔴 H | Array Prefix Sum | [C++](../problems/1788.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 2031 | [Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/) | 🟡 M | Array Prefix Sum | [C++](../problems/2031.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 2219 | [Maximum Sum Score of Array](https://leetcode.com/problems/maximum-sum-score-of-array/) | 🟡 M | Array Prefix Sum | [C++](../problems/2219.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](../problems/2256.md) | O(N) | O(1) |  |
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | 🟢 E | Prefix Sum, Sliding Window, Multiset | [C++](../problems/3364.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
 | 3432 | [Count Partitions with Even Sum Difference](https://leetcode.com/problems/count-partitions-with-even-sum-difference/) | 🟢 E | Array Prefix Sum, Prefix Sum | [C++](../problems/3432.md) | O(N) | O(1) |  |

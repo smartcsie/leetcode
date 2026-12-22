@@ -1,0 +1,19 @@
+number: 1714
+title: Sum Of Special Evenly-Spaced Elements In Array
+url: https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/
+solutions:
+- file: Solution_1714.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Array
+  topics:
+  - array
+  time: O((N + Q) × √N)
+  space: O(N + Q)
+  familiarity: 生疏
+  note: y 大於 √N 時，每次查詢最多只走 N / y 步，直接硬算；y 小時把同一個 y 的查詢集中，一次 O(N) 預先算出 dp[i] = nums[i]
+    + dp[i+y]，每個查詢直接查表；兩種情況加起來都是 O(√N) 攤平。
+  tricks:
+  - 根號分塊
+  - 離線查詢
+  - 隔 y 格的後綴和

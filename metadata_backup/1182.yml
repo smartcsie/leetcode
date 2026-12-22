@@ -1,0 +1,17 @@
+number: 1182
+title: Shortest Distance to Target Color
+url: https://leetcode.com/problems/shortest-distance-to-target-color/
+solutions:
+- file: Solution_1182.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Array Linear Scan
+  topics:
+  - array-linear-scan
+  time: O(N + Q)
+  space: O(N)
+  familiarity: 生疏
+  note: 顏色只有 1、2、3 三種，所以對每種顏色各預處理一次：由左往右掃，記錄「左邊最近的該顏色位置」；由右往左掃，記錄「右邊最近的位置」；每次查詢 (i,
+    c) 就取兩邊距離較小者，兩邊都沒有就回傳 -1（也可以對每種顏色的位置做二分搜尋，但預處理更簡單）。
+  tricks:
+  - 預先掃描每種顏色最近的左右位置

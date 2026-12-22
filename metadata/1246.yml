@@ -11,6 +11,7 @@ solutions:
   time: O(N^3)
   space: O(N^2)
   familiarity: 生疏
+  official_solution: no-solution
   note: dp[i][j] 是清空 arr[i..j] 的最少次數；arr[i] 可以自己單獨刪（1 + dp[i+1][j]）、與緊鄰的相同元素一起刪，或和某個相同的
     arr[k] 當回文的兩端——先把中間 i+1..k-1 清空，arr[i] 與 arr[k] 就會變成相鄰而一起被刪掉，所以成本是 dp[i+1][k-1]
     + dp[k+1][j]。

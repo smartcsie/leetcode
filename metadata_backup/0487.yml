@@ -1,0 +1,16 @@
+number: 487
+title: Max Consecutive Ones II
+url: https://leetcode.com/problems/max-consecutive-ones-ii/
+solutions:
+- file: Solution_0487.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Variable Size Sliding Window
+  topics:
+  - variable-size-sliding-window
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 最多可以把一個 0 翻成 1，等於找「最多包含一個 0 的最長連續區間」；視窗內 0 的個數超過 1 就從左邊收縮。
+  tricks:
+  - 視窗內最多一個 0

@@ -11,6 +11,7 @@ solutions:
   time: O(H)
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 從 leaf 沿著 parent 往上，每一步把目前節點的原本左孩子移到右邊（騰出 left），讓原本的父節點變成它的 left，並把父節點的 parent
     設成它、同時把它從父節點的孩子欄位拿掉；走到原本的根就停（原本的根不需要翻轉，它剩下的孩子留在原位），leaf 的 parent 設為空，leaf 就是新的根。
   tricks:

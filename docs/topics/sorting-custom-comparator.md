@@ -9,7 +9,7 @@
 | 1356 | [Sort Integers by The Number of 1 Bits](https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits) | 🟢 E | Sorting Custom Comparator, Sorting | [C++](../problems/1356.md) | O(NlogN) | O(1) |  |
 | 1481 | [Least Number of Unique Integers after K Removals](https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/) | 🟡 M | Sorting Custom Comparator | [C++](../problems/1481.md) | O(NlogN) | O(N) |  |
 | 1636 | [Sort Array by Increasing Frequency](https://leetcode.com/problems/sort-array-by-increasing-frequency) | 🟢 E | Sorting Custom Comparator, Hash Table, Sorting | [C++](../problems/1636.md) | O(NlogN) | O(1) |  |
-| 1772 | [Sort Features by Popularity](https://leetcode.com/problems/sort-features-by-popularity/) | 🟡 M | Sorting Custom Comparator | [C++](../problems/1772.md) | O(R × W + F log F) | O(F) |  |
+| 1772 | [Sort Features by Popularity](https://leetcode.com/problems/sort-features-by-popularity/) | 🟡 M | Sorting Custom Comparator | [C++](../problems/1772.md) | O(R × W + F log F) | O(F) | ❌ 官方沒有解答 |
 | 2164 | [Sort Even and Odd Indices Independently](https://leetcode.com/problems/sort-even-and-odd-indices-independently/) | 🟢 E | Sorting Custom Comparator | [C++](../problems/2164.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
 | 2191 | [Sort the Jumbled Numbers](https://leetcode.com/problems/sort-the-jumbled-numbers/) | 🟡 M | Sorting Custom Comparator | [C++](../problems/2191.md) | O(NlogN) | O(N) |  |
 | 2418 | [Sort the People](https://leetcode.com/problems/sort-the-people) | 🟢 E | Sorting Custom Comparator | [C++](../problems/2418.md) | O(NlogN) | O(N) |  |

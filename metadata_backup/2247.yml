@@ -1,0 +1,18 @@
+number: 2247
+title: Maximum Cost of Trip With K Highways
+url: https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/
+solutions:
+- file: Solution_2247.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Dp Bitmask
+  topics:
+  - dp-bitmask
+  time: O(2^N × N^2)
+  space: O(2^N × N)
+  familiarity: 生疏
+  note: 每個城市最多去一次，所以用 mask 記錄走過哪些城市、最後停在哪個城市，dp[mask][v] 是最大過路費；mask 中 1 的個數達到 k+1
+    就是走了 k 條公路，取最大值，若沒有任何合法行程就回傳 -1。
+  tricks:
+  - 狀態壓縮
+  - 起點任選

@@ -11,6 +11,7 @@ solutions:
   time: O(E × log E)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 要把所有城市連通且總成本最小，就是求最小生成樹：把邊依成本由小到大排序，用並查集逐條加入（兩端已連通就跳過），總共成功加入 n-1 條邊就完成；邊不夠
     n-1 條代表圖不連通，回傳 -1。城市編號從 1 開始。
   tricks:

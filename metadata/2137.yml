@@ -11,6 +11,7 @@ solutions:
   time: O(N × log(Max / ε))
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 猜一個最終水位 L：水位低於 L 的桶子總共需要補水 need = Σ(L - b)；水位高於 L 的桶子可以倒出 Σ(b - L)，但每倒一加侖會損失
     loss%，所以實際能用的水是 give = Σ(b - L) × (100 - loss) / 100；give ≥ need 代表 L 可達成，往高的方向找，否則往低的方向找；答案允許
     1e-5 的誤差，迭代 100 次就足夠。

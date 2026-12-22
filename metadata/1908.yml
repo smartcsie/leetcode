@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 標準 Nim 遊戲（拿走最後一顆的人贏）的必勝條件是所有堆石頭數的 XOR 不等於 0，先手只要每次把 XOR 變成 0 就能一路贏下去；若 XOR
     本來就是 0，先手無論怎麼拿都會把局面交給對方必勝。
   tricks:

@@ -1,0 +1,17 @@
+number: 2015
+title: Average Height of Buildings in Each Segment
+url: https://leetcode.com/problems/average-height-of-buildings-in-each-segment/
+solutions:
+- file: Solution_2015.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Array Difference Array
+  topics:
+  - array-difference-array
+  time: O(N log N)
+  space: O(N)
+  familiarity: 生疏
+  note: 用事件記錄每個位置「高度總和與棟數」的變化，依序掃描；兩個事件之間若有建築，平均高度是 總和 除以 棟數（整數除法）；和前一段相接而且平均值相同就合併，中間有空隙（沒有建築）則不合併。
+  tricks:
+  - 掃描線
+  - 合併相鄰相同平均值

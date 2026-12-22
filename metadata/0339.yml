@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(D)
   familiarity: 生疏
+  official_solution: pending
   note: 把巢狀清單當成樹，整數是葉子；DFS 時帶著目前深度，遇到整數就加上「數值 × 深度」，遇到清單就用深度加 1 往裡面遞迴；N 是所有整數與清單的總數，D
     是最大深度。
   tricks:

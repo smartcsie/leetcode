@@ -11,6 +11,7 @@ solutions:
   time: O(H)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 從 root 往下找 p：p 比目前節點小就往左，並把目前節點記成候選後繼；否則往右；不需要真的走到 p，也不需要 parent 指標。
   tricks:
   - 記錄最後一次往左走的節點

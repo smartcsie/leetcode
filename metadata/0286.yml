@@ -11,6 +11,7 @@ solutions:
   time: O(M × N)
   space: O(M × N)
   familiarity: 生疏
+  official_solution: pending
   note: 與其對每個空房間找最近的門，不如把所有門（值為 0）同時放進佇列做多源 BFS，每個空房間第一次被擴散到時的層數就是它到最近門的距離；INF 的房間就是還沒被填過的，用它當作「未訪問」標記，所以不需要額外的
     visited 陣列。
   tricks:

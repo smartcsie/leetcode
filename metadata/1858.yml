@@ -11,6 +11,7 @@ solutions:
   time: O(L)
   space: O(L)
   familiarity: 生疏
+  official_solution: pending
   note: 把所有單字放進 Trie 並標記結尾，只沿著「結尾標記為真」的節點往下 DFS，走得到的單字就保證所有前綴都在字典裡；DFS 時依 a 到 z 的順序走，並且只在嚴格更長時才更新答案，同樣長度時自然留下字典序最小的，L
     是所有單字的總長度。
   tricks:

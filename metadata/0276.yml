@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 最後兩根柱子同色的方法數只能由「前兩根不同色」接過來（不能連三根同色），最後兩根不同色的方法數則是前面所有方法各乘上 k-1 種不同顏色；兩個狀態滾動更新即可。
   tricks:
   - 同色或異色兩種狀態

@@ -1,0 +1,17 @@
+number: 425
+title: Word Squares
+url: https://leetcode.com/problems/word-squares/
+solutions:
+- file: Solution_0425.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Backtracking Constraint
+  topics:
+  - backtracking-constraint
+  time: O(N × 26^L)
+  space: O(N × L)
+  familiarity: 生疏
+  note: 字詞方陣是對稱的，所以第 k 列的前 k 個字元已經由前面 k 列決定（等於前面每一列的第 k 個字元）；預先建立「前綴 -> 單字清單」的表，回溯時用這個前綴快速找出所有可以放在下一列的單字。
+  tricks:
+  - 前綴表
+  - 第 k 列必須以前面各列第 k 個字元開頭

@@ -1,0 +1,17 @@
+number: 308
+title: Range Sum Query 2D - Mutable
+url: https://leetcode.com/problems/range-sum-query-2d-mutable/
+solutions:
+- file: Solution_0308.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Design
+  topics:
+  - design
+  time: O(log M × log N)
+  space: O(M × N)
+  familiarity: 生疏
+  note: 用二維樹狀陣列保存區塊和，update 時算出新舊值的差再沿著兩個維度的 lowbit 向上更新，sumRegion 則用四個前綴和做容斥（右下 −
+    上方 − 左方 + 左上）。
+  tricks:
+  - 二維樹狀陣列 (2D Fenwick Tree)

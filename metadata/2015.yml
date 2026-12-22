@@ -11,6 +11,7 @@ solutions:
   time: O(N log N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 用事件記錄每個位置「高度總和與棟數」的變化，依序掃描；兩個事件之間若有建築，平均高度是 總和 除以 棟數（整數除法）；和前一段相接而且平均值相同就合併，中間有空隙（沒有建築）則不合併。
   tricks:
   - 掃描線

@@ -11,6 +11,7 @@ solutions:
   time: O(E × sqrt(V))
   space: O(V + E)
   familiarity: 生疏
+  official_solution: no-solution
   note: 把每個 1 當作節點、相鄰的 1 之間連邊，要讓任何兩個 1 都不相鄰，就是挑最少的節點（把它們翻成 0）使每條邊至少有一個端點被選，也就是最小點覆蓋；格子依
     (i + j) 的奇偶可以分成兩邊，圖是二分圖，由 König 定理最小點覆蓋等於最大匹配數，這裡用 Hopcroft-Karp 演算法求最大匹配。
   tricks:

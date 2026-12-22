@@ -7,12 +7,12 @@
 | 95 | [Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/) | 🟡 M | Dp Interval | [C++](../problems/0095.md) | O(Catalan(N) \* N) | O(Catalan(N) \* N) |  |
 | 312 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | 🔴 H | Dp Interval | [C++](../problems/0312.md) | O(N³) | O(N²) |  |
 | 375 | [Guess Number Higher or Lower II](https://leetcode.com/problems/guess-number-higher-or-lower-ii/) | 🟡 M | Dp Interval | [C++](../problems/0375.md) | O(N³) | O(N²) |  |
-| 471 | [Encode String with Shortest Length](https://leetcode.com/problems/encode-string-with-shortest-length/) | 🔴 H | Dp Interval | [C++](../problems/0471.md) | O(N^3) | O(N^2) |  |
+| 471 | [Encode String with Shortest Length](https://leetcode.com/problems/encode-string-with-shortest-length/) | 🔴 H | Dp Interval | [C++](../problems/0471.md) | O(N^3) | O(N^2) | ❌ 官方沒有解答 |
 | 1000 | [Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/) | 🔴 H | Dp Interval | [C++](../problems/1000.md) | O(N³ / K) | O(N²) | ❌ 官方沒有解答 |
 | 1039 | [Minimum Score Triangulation of Polygon](https://leetcode.com/problems/minimum-score-triangulation-of-polygon/) | 🟡 M | Dp Interval | [C++](../problems/1039.md) | O(N³) | O(N²) |  |
 | 1130 | [Minimum Cost Tree From Leaf Values](https://leetcode.com/problems/minimum-cost-tree-from-leaf-values/) | 🟡 M | Dp Interval | [C++](../problems/1130.md) | O(N³) | O(N²) | ❌ 官方沒有解答 |
-| 1216 | [Valid Palindrome III](https://leetcode.com/problems/valid-palindrome-iii/) | 🔴 H | Dp Interval | [C++](../problems/1216.md) | O(N^2) | O(N^2) |  |
-| 1246 | [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) | 🔴 H | Dp Interval | [C++](../problems/1246.md) | O(N^3) | O(N^2) |  |
+| 1216 | [Valid Palindrome III](https://leetcode.com/problems/valid-palindrome-iii/) | 🔴 H | Dp Interval | [C++](../problems/1216.md) | O(N^2) | O(N^2) | ⏳ 尚未同步 |
+| 1246 | [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) | 🔴 H | Dp Interval | [C++](../problems/1246.md) | O(N^3) | O(N^2) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（0）
 

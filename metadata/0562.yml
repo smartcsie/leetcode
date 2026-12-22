@@ -11,6 +11,7 @@ solutions:
   time: O(M × N)
   space: O(M × N)
   familiarity: 生疏
+  official_solution: pending
   note: 每一格記錄四個方向（橫、直、對角線、反對角線）以這格結尾的連續 1 的長度，遇到 1 就從左、上、左上、右上的對應方向加 1，遇到 0 全部歸零，答案取全部格子的最大值。
   tricks:
   - 四個方向各一個 DP

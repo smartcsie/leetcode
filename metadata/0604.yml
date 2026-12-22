@@ -11,6 +11,7 @@ solutions:
   time: O(1)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 重複次數可能非常大，不能真的展開字串，所以只保存「目前字元」和「剩餘次數」，需要時再從壓縮字串往後解析下一組「字元＋數字」，次數用 long long
     避免溢位。
   tricks:

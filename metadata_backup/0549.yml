@@ -1,0 +1,18 @@
+number: 549
+title: Binary Tree Longest Consecutive Sequence II
+url: https://leetcode.com/problems/binary-tree-longest-consecutive-sequence-ii/
+solutions:
+- file: Solution_0549.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Dfs Global
+  topics:
+  - tree-dfs-global
+  time: O(N)
+  space: O(H)
+  familiarity: 生疏
+  note: 每個節點回傳「往下遞增」與「往下遞減」的最長長度；經過這個節點的最長路徑是 inc + dec - 1（一邊遞增、另一邊遞減接起來）；同一個子節點不可能既是
+    +1 又是 -1，所以不會重複使用。
+  tricks:
+  - 後序遍歷
+  - inc 與 dec 兩個長度

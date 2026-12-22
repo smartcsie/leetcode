@@ -11,6 +11,7 @@ solutions:
   time: O(R)
   space: O(L)
   familiarity: 生疏
+  official_solution: no-solution
   note: 把句子加上空格連成一個字串 s（每個單字後面都帶一個空格），想像它無限重複；用 pos 表示目前已經輸出到這個無限字串的第幾個字元，每一列先往前推
     cols 個字元：若落在空格上，這一列剛好結束，pos 再加 1 跳過空格；否則落在單字中間，要往回退到前一個空格之後（把整個單字留給下一列）；全部列處理完後
     pos / len(s) 就是句子完整出現的次數。

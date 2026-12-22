@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 子陣列 (i, j] 的和等於 k，等價於 prefix[j] - prefix[i] = k；掃描時用雜湊表記錄每個前綴和「第一次」出現的位置（越早越能讓子陣列越長），每走到一個位置就查
     prefix - k 有沒有出現過，有的話長度就是目前位置減去它出現的位置；前綴和 0 要先放在位置 -1。
   tricks:

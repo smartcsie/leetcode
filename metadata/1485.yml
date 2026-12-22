@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: random 指標可以指到樹中的任何節點，包括還沒被複製的，所以先走一遍為每個原節點建立複本並記在雜湊表，再走第二遍用雜湊表把 left、right、random
     全部接起來。
   tricks:

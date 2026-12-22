@@ -11,6 +11,7 @@ solutions:
   time: O(S × log(Size))
   space: O(log(Size))
   familiarity: 生疏
+  official_solution: pending
   note: 用 hasShips 詢問某個矩形內有沒有船，沒有就整塊剪掉；矩形縮成單一格子且有船就是一艘船；否則把矩形沿中線切成四個小矩形遞迴處理並加總；船最多只有
     10 艘，每艘船沿著遞迴的路徑最多讓 log(邊長) 層的矩形被詢問，所以呼叫次數不會超過限制。
   tricks:

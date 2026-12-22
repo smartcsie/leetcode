@@ -6,16 +6,16 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n) | 🟡 M | Math | [C++](../problems/0050.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number) | 🟢 E | Math | [C++](../problems/0202.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
-| 296 | [Best Meeting Point](https://leetcode.com/problems/best-meeting-point/) | 🔴 H | Math | [C++](../problems/0296.md) | O(M × N) | O(M × N) |  |
+| 296 | [Best Meeting Point](https://leetcode.com/problems/best-meeting-point/) | 🔴 H | Math | [C++](../problems/0296.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
 | 396 | [Rotate Function](https://leetcode.com/problems/rotate-function/) | 🟡 M | Math, Array | [C++](../problems/0396.md) | O(N) | O(1) |  |
-| 573 | [Squirrel Simulation](https://leetcode.com/problems/squirrel-simulation/) | 🟡 M | Math | [C++](../problems/0573.md) | O(N) | O(1) |  |
-| 660 | [Remove 9](https://leetcode.com/problems/remove-9/) | 🔴 H | Math | [C++](../problems/0660.md) | O(log N) | O(1) |  |
+| 573 | [Squirrel Simulation](https://leetcode.com/problems/squirrel-simulation/) | 🟡 M | Math | [C++](../problems/0573.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 660 | [Remove 9](https://leetcode.com/problems/remove-9/) | 🔴 H | Math | [C++](../problems/0660.md) | O(log N) | O(1) | ⏳ 尚未同步 |
 | 970 | [Powerful Integers](https://leetcode.com/problems/powerful-integers/) | 🟡 M | Math, Hash Table | [C++](../problems/0970.md) | O(MN) | O(S) |  |
 | 1375 | [Number of Times Binary String Is Prefix-Aligned](https://leetcode.com/problems/number-of-times-binary-string-is-prefix-aligned/) | 🟡 M | Math, Simulation, Greedy | [C++](../problems/1375.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 1538 | [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) | 🟡 M | Math | [C++](../problems/1538.md) | O(N) | O(1) |  |
+| 1538 | [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) | 🟡 M | Math | [C++](../problems/1538.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E | Math | [C++](../problems/1925.md) | O(N²) | O(1) |  |
-| 1999 | [Smallest Greater Multiple Made of Two Digits](https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/) | 🟡 M | Math | [C++](../problems/1999.md) | O(2^10) | O(2^10) |  |
-| 2198 | [Number of Single Divisor Triplets](https://leetcode.com/problems/number-of-single-divisor-triplets/) | 🟡 M | Math | [C++](../problems/2198.md) | O(V^3) | O(V) |  |
+| 1999 | [Smallest Greater Multiple Made of Two Digits](https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/) | 🟡 M | Math | [C++](../problems/1999.md) | O(2^10) | O(2^10) | ❌ 官方沒有解答 |
+| 2198 | [Number of Single Divisor Triplets](https://leetcode.com/problems/number-of-single-divisor-triplets/) | 🟡 M | Math | [C++](../problems/2198.md) | O(V^3) | O(V) | ❌ 官方沒有解答 |
 | 2310 | [Sum of Numbers With Units Digit K](https://leetcode.com/problems/sum-of-numbers-with-units-digit-k/) | 🟡 M | Math, Enumeration | [C++](../problems/2310.md) | O(10) | O(1) | ❌ 官方沒有解答 |
 | 2745 | [Construct the Longest New String](https://leetcode.com/problems/construct-the-longest-new-string/) | 🟡 M | Math | [C++](../problems/2745.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 3084 | [Count Substrings...](https://leetcode.com/problems/count-substrings-starting-and-ending-with-given-character/) | 🟢 E | Math | [C++](../problems/3084.md) | O(N) | O(1) | ❌ 官方沒有解答 |

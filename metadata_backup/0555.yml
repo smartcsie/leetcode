@@ -1,0 +1,18 @@
+number: 555
+title: Split Concatenated Strings
+url: https://leetcode.com/problems/split-concatenated-strings/
+solutions:
+- file: Solution_0555.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - String
+  topics:
+  - string
+  time: O(L^2)
+  space: O(L)
+  familiarity: 生疏
+  note: 字串連成一個環後從某處切開並展開成一般字串，求字典序最大的結果；對沒有被切開的字串，一定選擇「原字串與反轉字串中較大的那個」；所以枚舉切在第 i 個字串的哪個版本（原本或反轉）、哪個位置
+    k，結果就是「該字串從 k 開始的後半 + 後面所有字串的最佳版本 + 前面所有字串的最佳版本 + 該字串 k 之前的前半」，取所有情況的最大值；L 是所有字串總長度。
+  tricks:
+  - 其他字串取較大的方向
+  - 枚舉在哪個字串的哪個位置切開

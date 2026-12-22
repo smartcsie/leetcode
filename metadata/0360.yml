@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 輸入已排序，套用二次函數 f(x) = ax² + bx + c 後，若 a ≥ 0 拋物線開口向上，最大值一定出現在兩端，所以用雙指針比較兩端的值，較大者填入答案的尾端並往內收；若
     a < 0 開口向下，最小值在兩端，較小者填入答案的前端；a = 0 是一次函數，用 a ≥ 0 的流程也成立。
   tricks:

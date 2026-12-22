@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 先建立 days[p] = 位置 p 的燈泡在第幾天被打開；找兩端位置 left、right = left + k + 1，兩端的開燈日都比中間所有位置早，這時兩端亮、中間
     k 個都還沒亮，答案候選是 max(days[left], days[right])；掃描位置 i 時，若 i 剛好走到 right，代表中間都比兩端晚，記錄答案並把視窗往右搬；若中途遇到某個
     days[i] 比任一端早，視窗作廢，直接從 i 重新開始。

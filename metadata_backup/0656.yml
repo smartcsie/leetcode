@@ -1,0 +1,18 @@
+number: 656
+title: Coin Path
+url: https://leetcode.com/problems/coin-path/
+solutions:
+- file: Solution_0656.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Dynamic Programming
+  topics:
+  - dynamic-programming
+  time: O(N × maxJump)
+  space: O(N)
+  familiarity: 生疏
+  note: dp[i] 是從位置 i 走到 N 的最小花費（含 i 本身的金幣）；還原路徑時從起點開始，每一步在所有能讓花費剛好吻合的下一個位置中挑編號最小的，就能得到字典序最小的路徑，因為所有路徑長度不同但都以
+    N 結尾，不會有前綴問題。
+  tricks:
+  - 由後往前 DP
+  - 由前往後挑最小索引還原路徑

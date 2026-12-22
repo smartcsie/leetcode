@@ -1,0 +1,20 @@
+number: 1885
+title: Count Pairs in Two Arrays
+url: https://leetcode.com/problems/count-pairs-in-two-arrays/
+solutions:
+- file: Solution_1885.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Two Pointers Other
+  topics:
+  - two-pointers-other
+  time: O(N × log N)
+  space: O(N)
+  familiarity: 生疏
+  note: 條件 nums1[i] + nums1[j] > nums2[i] + nums2[j] 移項後變成 (nums1[i] - nums2[i]) +
+    (nums1[j] - nums2[j]) > 0，令 d[i] = nums1[i] - nums2[i]，問題就變成「陣列中有多少對 i < j 滿足
+    d[i] + d[j] > 0」；因為只數對數、與順序無關，所以排序後用雙指針：若 d[l] + d[r] > 0，則 l 到 r-1 之間的每個數與 r
+    配對都成立，一次加上 r - l 並讓 r 左移，否則 l 右移。
+  tricks:
+  - 移項成差值陣列
+  - 排序後雙指針

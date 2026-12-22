@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 錯排數 D(n) = (n-1) × (D(n-1) + D(n-2))：第 n 個數放到前 n-1 個位置中的任何一個（n-1 種選法），被換走的那個數要嘛放回第
     n 個位置（剩 D(n-2)），要嘛不能放回（剩 D(n-1)）。
   tricks:

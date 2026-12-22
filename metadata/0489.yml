@@ -11,6 +11,7 @@ solutions:
   time: O(N - M)
   space: O(N - M)
   familiarity: 生疏
+  official_solution: pending
   note: 機器人不知道地圖也不知道自己的絕對座標，所以把起點當作 (0, 0)、起始方向當作「上」，用相對座標記錄清掃過的格子；DFS 時每個格子依序嘗試四個方向，能走就遞迴，回來之後先轉
     180 度走回原本的格子再轉回來，維持方向一致；N 是格子數，M 是障礙數。
   tricks:

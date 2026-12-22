@@ -11,6 +11,7 @@ solutions:
   time: O(L × log L)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 朋友關係具有傳遞性，所以每筆紀錄 (time, x, y) 就是把兩人所屬的朋友圈合併；先依時間由小到大排序紀錄，逐筆合併並維護圈子的數量，第一次圈子數降到
     1 的時間就是答案，全部處理完仍大於 1 就回傳 -1。
   tricks:

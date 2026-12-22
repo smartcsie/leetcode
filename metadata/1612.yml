@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: no-solution
   note: 運算式樹只有加號，加法滿足交換律與結合律，所以兩棵樹等價等於「每個變數出現的次數都相同」；各自 DFS 統計 26 個字母的出現次數再比較；若進階版有減號，只要把右子樹的符號反過來統計即可。
   tricks:
   - 只有加法時統計每個變數出現次數

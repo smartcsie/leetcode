@@ -1,0 +1,17 @@
+number: 2254
+title: Design Video Sharing Platform
+url: https://leetcode.com/problems/design-video-sharing-platform/
+solutions:
+- file: Solution_2254.cpp
+  difficulty: 🔴 Hard
+  tags:
+  - Design
+  topics:
+  - design
+  time: O(L + log N)
+  space: O(總影片長度)
+  familiarity: 生疏
+  note: 用雜湊表保存每支影片的內容、觀看數、讚數與倒讚數，影片編號要永遠取目前最小的未使用編號，所以用最小堆回收被刪除的編號（沒有回收的才用下一個新編號）；watch
+    時結束分鐘要和影片長度減一取較小值，並增加觀看數，無效的編號則一律回傳 -1 或 [-1]。
+  tricks:
+  - 最小堆回收影片編號 + 雜湊表保存影片資料

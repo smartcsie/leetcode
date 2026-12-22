@@ -11,6 +11,7 @@ solutions:
   time: O(M × N)
   space: O(1)
   familiarity: 生疏
+  official_solution: no-solution
   note: 翻轉一整列或一整欄就是對該列（欄）的每個格子 XOR 1，而且翻轉的順序不影響結果；若最後全部變成 0，代表 grid[i][j] = rowFlip[i]
     XOR colFlip[j]，所以任兩列的差異（逐格 XOR）在每一欄都相同——也就是每一列要嘛和第一列完全相同，要嘛和第一列完全相反；只要檢查這個條件即可。
   tricks:

@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H + K)
   familiarity: 生疏
+  official_solution: pending
   note: BST 中序走訪得到由小到大的序列，答案一定是這個序列中連續的 K 個；維持一個大小 K 的雙端佇列，新來的值比最前面的值更接近 target 才擠掉最前面的，否則之後只會更遠，可以直接停止走訪。
   tricks:
   - 中序走訪維持大小 K 的滑動視窗

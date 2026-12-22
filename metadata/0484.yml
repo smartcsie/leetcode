@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 要字典序最小，就從 1, 2, 3 ... n 的遞增排列開始，遇到一段連續的 D（遞減）就把對應的那一段（多包含一個元素）整段反轉，I 的地方保持遞增不動；這樣每個遞減段都用到最小的可能數字。
   tricks:
   - 從 1 開始遞增排列

@@ -11,6 +11,7 @@ solutions:
   time: O(N × L)
   space: O(N × L)
   familiarity: 生疏
+  official_solution: pending
   note: 同一組的字串彼此只差整體平移，也就是相鄰字母的差值完全相同；把每個字串整體往回平移到第一個字母變成 'a'（用 (c - first + 26) %
     26 處理環狀），得到的正規化字串就是這一組的唯一 key，用雜湊表分組即可。
   tricks:

@@ -11,6 +11,7 @@ solutions:
   time: O(L + log N)
   space: O(總影片長度)
   familiarity: 生疏
+  official_solution: no-solution
   note: 用雜湊表保存每支影片的內容、觀看數、讚數與倒讚數，影片編號要永遠取目前最小的未使用編號，所以用最小堆回收被刪除的編號（沒有回收的才用下一個新編號）；watch
     時結束分鐘要和影片長度減一取較小值，並增加觀看數，無效的編號則一律回傳 -1 或 [-1]。
   tricks:

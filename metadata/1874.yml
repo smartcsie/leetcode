@@ -11,6 +11,7 @@ solutions:
   time: O(N log N)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 要讓兩個陣列對應位置的乘積總和最小，根據重排不等式，把一個陣列由小到大、另一個由大到小排序再相乘相加；直覺是大的數字要配小的數字，交換任何一對都不會變得更小。
   tricks:
   - 重排不等式

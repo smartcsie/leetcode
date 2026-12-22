@@ -11,6 +11,7 @@ solutions:
   time: O(1)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 用雙向鏈結串列當堆疊本體，另外用有序 map 記錄「值 → 該值在串列中所有節點的迭代器」，這樣 peekMax 直接看 map 最大的 key，popMax
     則取該值最後出現（最靠近堆疊頂）的節點從串列中刪除，兩邊都保持同步。
   tricks:

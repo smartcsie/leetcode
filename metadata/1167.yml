@@ -11,6 +11,7 @@ solutions:
   time: O(N log N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 每次連接兩根木棍的成本是兩者長度之和，越早合併的木棍會被重複計算越多次，所以每次都挑目前最短的兩根合併，並把合併後的新木棍放回最小堆，直到只剩一根，累計的成本就是最小總成本（與霍夫曼編碼的原理相同）。
   tricks:
   - 貪心 + 最小堆 (霍夫曼合併)

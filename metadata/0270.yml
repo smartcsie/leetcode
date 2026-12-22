@@ -11,6 +11,7 @@ solutions:
   time: O(H)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 沿著「搜尋 target 的路徑」往下走，最接近的前驅和後繼一定都在這條路徑上，所以邊走邊更新答案就好；距離相同時題目要求取較小的值。
   tricks:
   - BST 搜尋路徑

@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 每回合選一個節點移除它與整棵子樹，被迫移除根的人輸，這是樹上的 Green Hackenbush：節點的 SG 值等於「所有子樹的 (SG + 1)
     的 XOR」，沒有子樹時 SG 為 0，空樹貢獻 0；Fibonacci 樹 order(n) 的左子樹是 order(n-2)、右子樹是 order(n-1)，所以
     g[n] = c[n-2] XOR c[n-1]，其中 c[0] = 0、c[i] = g[i] + 1；先手 Alice 必勝等價於根的 SG 值不為 0。

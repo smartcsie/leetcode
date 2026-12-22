@@ -11,6 +11,7 @@ solutions:
   time: O(26 × N^2)
   space: O(26 × N^2)
   familiarity: 生疏
+  official_solution: no-solution
   note: f(i, j, prev) 是 s[i..j] 中最長的合法回文長度，其中最外層那一對字元不能等於 prev；兩端相同且不等於 prev 就可以配成一對、再往內並把
     prev 換成這對字元，否則收縮左端或右端；最內層的那一對可以相同，因為只要求相鄰「對」之間字元不同。
   tricks:

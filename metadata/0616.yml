@@ -11,6 +11,7 @@ solutions:
   time: O(N × M × L)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 找出每個單字在字串中所有出現的位置（包含重疊的），把這些區間內的每個字元標記為「要粗體」；輸出時，一個粗體字元若前一個字元不是粗體就在前面加 <b>，若後一個字元不是粗體就在後面加
     </b>，這樣重疊或相連的區間會自動合併成同一對標籤，標籤數量最少。
   tricks:

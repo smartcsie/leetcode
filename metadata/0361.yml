@@ -11,6 +11,7 @@ solutions:
   time: O(M × N)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 每一段「牆與牆之間」的敵人數只要算一次：列的敵人數在列首或左邊是牆時重算，欄的敵人數在欄首或上方是牆時重算；每格只是把兩個快取值相加，所以整體是 O(M
     × N)。
   tricks:

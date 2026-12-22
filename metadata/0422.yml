@@ -11,6 +11,7 @@ solutions:
   time: O(L)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 第 k 列和第 k 欄要一樣，等於每個 words[i][j] 都要等於 words[j][i]；單字長度不一定相同，所以要先確認 words[j]
     存在而且夠長，L 是所有字元總數。
   tricks:

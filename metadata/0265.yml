@@ -11,6 +11,7 @@ solutions:
   time: O(N × K)
   space: O(1)
   familiarity: 生疏
+  official_solution: pending
   note: 這一間塗顏色 j 的最小花費是它的價格加上前一間「不是 j」的最小總花費，所以前一間只要記住最小與次小的總花費（以及最小值是哪個顏色），就能 O(1)
     取得，整體從 O(N × K^2) 降到 O(N × K)。
   tricks:

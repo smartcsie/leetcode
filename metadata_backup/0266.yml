@@ -1,0 +1,17 @@
+number: 266
+title: Palindrome Permutation
+url: https://leetcode.com/problems/palindrome-permutation/
+solutions:
+- file: Solution_0266.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Hash Table Counting
+  topics:
+  - hash-table-counting
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 能重排成回文的條件是「最多只有一個字元出現奇數次」；用 bitset 的 flip 記錄每個字元次數的奇偶，不用真的計數。
+  tricks:
+  - bitset
+  - flip

@@ -1,0 +1,18 @@
+number: 694
+title: Number of Distinct Islands
+url: https://leetcode.com/problems/number-of-distinct-islands/
+solutions:
+- file: Solution_0694.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Dfs
+  topics:
+  - graph-dfs
+  time: O(M × N)
+  space: O(M × N)
+  familiarity: 生疏
+  note: 兩座島嶼形狀相同（只能平移）等價於「從各自左上角第一個遇到的格子出發，用相同的 DFS 順序走訪，得到相同的移動序列」；把每次往某方向走用字元記錄，並在回溯時額外記一個標記（避免不同形狀序列碰巧相同），最後把序列丟進
+    set 計算不同形狀的數量。
+  tricks:
+  - DFS 走訪路徑序列化成字串
+  - 用 set 去重

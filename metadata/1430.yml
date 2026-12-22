@@ -12,6 +12,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: no-solution
   note: 沿著路徑逐個比對 arr[i]；必須在「葉子」剛好用完 arr 才算成功，中途用完或走到葉子時還沒用完都不行；非葉子節點就往左右兩邊試。
   tricks:
   - 索引遞增的 DFS

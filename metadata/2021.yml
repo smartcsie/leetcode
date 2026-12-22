@@ -11,6 +11,7 @@ solutions:
   time: O(N log N)
   space: O(N)
   familiarity: 生疏
+  official_solution: no-solution
   note: 每盞燈照亮 [pos - range, pos + range]，用事件表示「從左端點開始 +1、右端點之後 -1」，按位置由小到大掃描；只在亮度嚴格變大時更新答案，所以平手時自然留下最小的位置。
   tricks:
   - 掃描線

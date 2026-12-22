@@ -11,6 +11,7 @@ solutions:
   time: O(5^(D/2))
   space: O(D)
   familiarity: 生疏
+  official_solution: no-solution
   note: 對每個介於 low 與 high 位數之間的長度，從頭尾往中間同時填入一對對稱的數字；相同位數的字串可以直接用字典序比大小，所以只有「長度等於 low
     或 high 的位數」才需要和 low、high 比較，其他長度的合法數字全部算進答案，D 是 high 的位數。
   tricks:

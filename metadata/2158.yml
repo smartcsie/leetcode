@@ -11,6 +11,7 @@ solutions:
   time: O((U + N) × α)
   space: O(U)
   familiarity: 生疏
+  official_solution: no-solution
   note: nxt[x] 代表從 x 起往右第一個還沒塗的單位格；塗完一格就把它連到 x + 1，之後再碰到這一段會直接跳過；每個單位格最多被塗一次，U 是座標範圍，所以總成本接近
     O(U + N)。
   tricks:

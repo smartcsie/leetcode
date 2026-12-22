@@ -1,0 +1,18 @@
+number: 1660
+title: Correct a Binary Tree
+url: https://leetcode.com/problems/correct-a-binary-tree/
+solutions:
+- file: Solution_1660.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Tree Bfs Level Order
+  topics:
+  - tree-bfs-level-order
+  time: O(N)
+  space: O(W)
+  familiarity: 生疏
+  note: 壞節點的 right 會錯誤指向「同一層它右邊的節點」；若用「先右後左」的層序走訪，那個被指到的節點一定已經先被拜訪過，所以只要某個節點的 right
+    已經在拜訪集合裡，它就是壞節點，把它從父節點拿掉（連同它的子樹）即可。
+  tricks:
+  - 由右到左的層序走訪
+  - 記錄已拜訪的節點

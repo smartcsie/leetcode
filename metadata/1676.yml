@@ -11,6 +11,7 @@ solutions:
   time: O(N)
   space: O(H)
   familiarity: 生疏
+  official_solution: no-solution
   note: 把目標節點放進集合，DFS 遇到集合內的節點就直接回傳它（它的子樹裡就算還有目標，LCA 也不會比它更低）；左右子樹都回傳非空代表目標分在兩邊，目前節點就是
     LCA，否則把非空的那一邊往上傳。
   tricks:

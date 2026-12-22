@@ -11,6 +11,7 @@ solutions:
   time: O(X × Y)
   space: O(X × Y)
   familiarity: 生疏
+  official_solution: pending
   note: 棋盤無限大，但整個問題對 x 軸、y 軸都是對稱的，所以先把目標取絕對值，只在第一象限附近搜尋；BFS 時把範圍限制在 [-2, x+2] × [-2,
     y+2]（最短路徑不需要繞得更遠，留一點負的座標讓騎士可以往回跳）就足夠，BFS 第一次到達目標的層數就是最少步數。
   tricks:

@@ -1,0 +1,16 @@
+number: 1746
+title: Maximum Subarray Sum After One Operation
+url: https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/
+solutions:
+- file: Solution_1746.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Dp Kadane
+  topics:
+  - dp-kadane
+  time: O(N)
+  space: O(1)
+  familiarity: 生疏
+  note: 整數的平方一定不小於原值，所以最佳做法是把子陣列內某一個元素換成平方；用 Kadane 同時維護「還沒用平方」與「已經用過平方」兩種以目前元素結尾的最大和，答案取已用過平方的最大值。
+  tricks:
+  - Kadane 加上是否已平方的狀態

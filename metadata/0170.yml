@@ -11,6 +11,7 @@ solutions:
   time: O(1)
   space: O(N)
   familiarity: 生疏
+  official_solution: pending
   note: 用雜湊表存「數字 → 出現次數」，find 時枚舉每個已出現的數字 x，查是否有 value − x；若 x 恰好等於 value − x，則必須出現至少兩次才算數。
   tricks:
   - 雜湊表記錄每個數字的出現次數

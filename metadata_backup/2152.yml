@@ -1,0 +1,18 @@
+number: 2152
+title: Minimum Number of Lines to Cover Points
+url: https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/
+solutions:
+- file: Solution_2152.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Backtracking Combination
+  topics:
+  - backtracking-combination
+  time: O(2^N × N)
+  space: O(2^N)
+  familiarity: 生疏
+  note: 先預處理每兩點連成的直線能一次覆蓋哪些點（用叉積判斷共線並記成 bitmask）；DP 狀態是「已經覆蓋的點集合」，每次只處理編號最小的未覆蓋點，它要嘛自己單獨一條線，要嘛和另一個點連線一起蓋掉共線的點，這樣每個狀態只需要枚舉
+    N 種選擇。
+  tricks:
+  - 狀態壓縮
+  - 每次處理編號最小且尚未被覆蓋的點

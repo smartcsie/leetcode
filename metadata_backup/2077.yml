@@ -1,0 +1,18 @@
+number: 2077
+title: Paths in Maze That Lead to Same Room
+url: https://leetcode.com/problems/paths-in-maze-that-lead-to-same-room/
+solutions:
+- file: Solution_2077.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Dfs
+  topics:
+  - graph-dfs
+  time: O(E × N / 64)
+  space: O(N × N / 64)
+  familiarity: 生疏
+  note: 長度為 3 的環（兩個不同的房間序列視為不同當且僅當集合不同）就是圖上的三角形；對每條邊 (u, v)（u < v），共同鄰居就是兩個鄰接 bitset
+    的交集，只計算編號大於 v 的鄰居，這樣每個三角形恰好以 u < v < w 的方式被算一次。
+  tricks:
+  - 計算三角形個數
+  - 鄰接 bitset 求共同鄰居

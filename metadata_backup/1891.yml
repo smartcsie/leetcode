@@ -1,0 +1,18 @@
+number: 1891
+title: Cutting Ribbons
+url: https://leetcode.com/problems/cutting-ribbons/
+solutions:
+- file: Solution_1891.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Binary Search On Answer
+  topics:
+  - binary-search-on-answer
+  time: O(N × log Max)
+  space: O(1)
+  familiarity: 生疏
+  note: 要切出 k 段相同整數長度的緞帶，長度越長能切出的段數越少，所以對長度二分搜尋最大可行值：長度為 L 時每條緞帶能切出 ribbon / L 段，加總後至少
+    k 段就可行；找不到任何可行長度（連長度 1 都切不出 k 段）就回傳 0。
+  tricks:
+  - 二分搜尋切出的長度
+  - 計算能切出幾段

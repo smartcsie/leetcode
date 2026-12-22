@@ -1,0 +1,18 @@
+number: 1197
+title: Minimum Knight Moves
+url: https://leetcode.com/problems/minimum-knight-moves/
+solutions:
+- file: Solution_1197.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Graph Bfs
+  topics:
+  - graph-bfs
+  time: O(X × Y)
+  space: O(X × Y)
+  familiarity: 生疏
+  note: 棋盤無限大，但整個問題對 x 軸、y 軸都是對稱的，所以先把目標取絕對值，只在第一象限附近搜尋；BFS 時把範圍限制在 [-2, x+2] × [-2,
+    y+2]（最短路徑不需要繞得更遠，留一點負的座標讓騎士可以往回跳）就足夠，BFS 第一次到達目標的層數就是最少步數。
+  tricks:
+  - 利用對稱取絕對值
+  - BFS 限制在目標附近的範圍
