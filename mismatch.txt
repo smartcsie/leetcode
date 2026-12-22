@@ -1,0 +1,51 @@
+誤判（在 premium.md、不在 unsolved.txt）：48 題
+156	Binary Tree Upside Down	🟡 M
+163	Missing Ranges	🟢 E
+186	Reverse Words in a String II	🟡 M
+243	Shortest Word Distance	🟢 E
+246	Strobogrammatic Number	🟢 E
+252	Meeting Rooms	🟢 E
+253	Meeting Rooms II	🟡 M
+259	3Sum Smaller	🟡 M
+280	Wiggle Sort	🟡 M
+369	Plus One Linked List	🟡 M
+469	Convex Polygon	🟡 M
+531	Lonely Pixel I	🟡 M
+624	Maximum Distance in Arrays	🟡 M
+625	Minimum Factorization	🟡 M
+702	Search in a Sorted Array of Unknown Size	🟡 M
+708	Insert into a Sorted Circular Linked List	🟡 M
+734	Sentence Similarity	🟢 E
+760	Find Anagram Mappings	🟢 E
+800	Similar RGB Color	🟢 E
+1056	Confusing Number	🟢 E
+1060	Missing Element in Sorted Array	🟡 M
+1061	Lexicographically Smallest Equivalent String	🟡 M
+1062	Longest Repeating Substring	🟡 M
+1064	Fixed Point	🟢 E
+1085	Sum of Digits in the Minimum Number	🟢 E
+1086	High Five	🟢 E
+1099	Two Sum Less Than K	🟢 E
+1118	Number of Days in a Month	🟢 E
+1119	Remove Vowels from a String	🟢 E
+1121	Divide Array Into Increasing Sequences	🔴 H
+1134	Armstrong Number	🟢 E
+1150	Check If a Number Is Majority Element in a Sorted Array	🟢 E
+1165	Single-Row Keyboard	🟢 E
+1198	Find Smallest Common Element in All Rows	🟡 M
+1213	Intersection of Three Sorted Arrays	🟢 E
+1214	Two Sum BSTs	🟡 M
+1228	Missing Number In Arithmetic Progression	🟢 E
+1256	Encode Number	🟡 M
+1265	Print Immutable Linked List in Reverse	🟡 M
+1271	Hexspeak	🟢 E
+1426	Counting Elements	🟢 E
+1427	Perform String Shifts	🟢 E
+1428	Leftmost Column with at Least a One	🟡 M
+1490	Clone N-ary Tree	🟡 M
+1634	Add Two Polynomials Represented as Linked Lists	🟡 M
+1836	Remove Duplicates From an Unsorted Linked List	🟡 M
+1940	Longest Common Subsequence Between Sorted Arrays	🟡 M
+2046	Sort Linked List Already Sorted Using Absolute Values	🟡 M
+
+unsolved.txt 有、premium.md 沒有：0 題
