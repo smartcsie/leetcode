@@ -11,10 +11,14 @@ solutions:
   time: O(1)
   space: O(N)
   familiarity: 生疏
-  official_solution: pending
   note: 不需要保存整個棋盤，只要為每一行、每一列、主對角線與反對角線各維護一個計數器，玩家 1 下棋加 1、玩家 2 下棋減 1，某個計數器的絕對值達到 n
     就表示該玩家連成一線獲勝。
+  official_solution: pending
   tricks:
   - 每行/每列/兩條對角線維護計數
   - 玩家 1 加 1
   - 玩家 2 減 1
+  attempts:
+  - date: '2026-12-22'
+    result: 對
+    reason: null
