@@ -46,6 +46,8 @@ markdown_extensions:
 nav:
   - 首頁: index.md
   - 📝 複習清單: review.md
+  - 📅 今日題單: today.md
+  - 📉 錯誤分析: error_stats.md
   - 👑 主題索引: topic_index.md
   - 📐 著名定理: algorithms.md
   - 🧩 演算法模板: pattern.md

@@ -192,7 +192,7 @@ def main():
             title = gs.escape_cell(p['title'])
             title_cell = f"[{title}]({p['url']})" if p.get('url') else title
             status = problem_status(p)
-            cells = [str(p['number']), title_cell, _DIFF_ICON.get(item['difficulty'], item['difficulty']),
+            cells = [f"{p['number']} [🔒](https://smartcsie.github.io/leetcode/premium/)", title_cell, _DIFF_ICON.get(item['difficulty'], item['difficulty']),
                      _STATUS_BADGE.get(status, '⚪ 未標記'),
                      f"[C++](problems/{p['number']:04d}.md)",
                      joined(p, lambda sol: gs.escape_cell(sol.get('time', ''))),
