@@ -444,6 +444,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
+const ERROR_TYPES = ['邏輯錯', '邊界/off-by-one', '溢位', '未初始化', 'API用錯', '語法/編譯', 'TLE', '看錯題', '想不到解法/忘記演算法', '其他'];
 let solutionCount = 0;
 let lastYaml = '';
 let lastNumber = '';
@@ -460,7 +461,8 @@ function renderSolAttemptsHistory(block) {
   el.innerHTML = attempts.map(a => {
     const icon = a.result === '對' ? '✅' : (a.result === '錯' ? '❌' : '·');
     const reason = a.reason ? escapeHtml(a.reason) : '';
-    return `<div>${icon} ${escapeHtml(a.date || '')} ${escapeHtml(a.result || '')}　${reason}</div>`;
+    const et = a.error_type ? `【${escapeHtml(a.error_type)}】` : '';
+    return `<div>${icon} ${escapeHtml(a.date || '')} ${escapeHtml(a.result || '')}　${et}${reason}</div>`;
   }).join('');
 }
 
@@ -500,6 +502,8 @@ async function saveViaServer() {
         const reasonEl = block.querySelector('.sol-attempt-reason');
         if (resultEl) resultEl.value = '對';
         if (reasonEl) reasonEl.value = '';
+        const etEl = block.querySelector('.sol-attempt-error-type');
+        if (etEl) etEl.value = '';
       });
     }
     return true;
@@ -737,6 +741,13 @@ function addSolutionBlock(prefill) {
         <option value="錯">錯</option>
       </select>
     </div>
+    <div class="field" style="max-width: 260px;">
+      <label>錯誤類型 <span class="hint">(結果選「錯」時請選，之後會統計)</span></label>
+      <select class="sol-attempt-error-type">
+        <option value="">（未指定）</option>
+        ${ERROR_TYPES.map(t => `<option value="${t}">${t}</option>`).join('')}
+      </select>
+    </div>
     <div class="field">
       <label>這次的原因 / 心得 <span class="hint">(貼上這次的程式碼，請 AI 幫你比對生成這句話)</span></label>
       <textarea class="sol-attempt-reason" rows="14" placeholder="例如：忘記先排序，邊界條件搞錯&#10;&#10;或直接貼上這次自己寫的程式碼，請 AI 幫你比對已收錄的正確版本，生成這次錯在哪的說明"></textarea>
@@ -943,6 +954,7 @@ function collectStructuredData() {
 
   const solutions = [];
   const missingTopics = [];
+  let cancelled = false;
 
   blocks.forEach((block, idx) => {
     const file = block.querySelector('.sol-file').value.trim() || `Solution_${number}.cpp`;
@@ -996,7 +1008,15 @@ function collectStructuredData() {
       const attemptDate = new Date().toISOString().slice(0, 10);
       const attemptReasonEl = block.querySelector('.sol-attempt-reason');
       const attemptReason = attemptReasonEl ? attemptReasonEl.value.trim() : '';
-      solAttempts.push({ date: attemptDate, result: attemptResult, reason: attemptReason || null });
+      const errorTypeEl = block.querySelector('.sol-attempt-error-type');
+      const errorType = errorTypeEl ? errorTypeEl.value : '';
+      if (attemptResult === '錯' && !errorType && !confirm(`解法 #${idx + 1}（${file}）這次選了「錯」但沒有選錯誤類型，仍要存檔嗎？\n（按取消可回去補選，之後的錯誤分析才有資料）`)) {
+        cancelled = true;
+      }
+      const attemptEntry = { date: attemptDate, result: attemptResult };
+      if (attemptResult === '錯' && errorType) attemptEntry.error_type = errorType;
+      attemptEntry.reason = attemptReason || null;
+      solAttempts.push(attemptEntry);
     }
 
     const isRepresentativeEl = block.querySelector('.sol-is-representative');
@@ -1019,6 +1039,8 @@ function collectStructuredData() {
       code,
     });
   });
+
+  if (cancelled) return null;
 
   if (missingTopics.length > 0) {
     alert(`⚠️ 尚未選擇「分類主題」，無法存檔：\n\n${missingTopics.join('\n')}\n\n請至少選一個分類（例如 array、greedy、bit-manipulation...）`);
@@ -1055,6 +1077,7 @@ function buildYamlPreview(data) {
       sol.attempts.forEach(a => {
         lines.push(`  - date: ${a.date}`);
         lines.push(`    result: ${a.result}`);
+        if (a.error_type) lines.push(`    error_type: ${a.error_type}`);
         if (a.reason) lines.push(`    reason: ${a.reason}`);
       });
     }
@@ -1389,11 +1412,3 @@ if (savedCode) document.getElementById('activationCode').value = savedCode;
 
 </body>
 </html>
-
-
-
-
-
-選舉文宣投信箱這件事
-剛才了解一下 
-來龍去脈是

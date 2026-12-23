@@ -10,7 +10,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 708 | [Insert into a Sorted Circular Linked List](https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/) | 🟡 M | Linked List Circular | [C++](../problems/0708.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 708 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Insert into a Sorted Circular Linked List](https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/) | 🟡 M | Linked List Circular | [C++](../problems/0708.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（0）
 

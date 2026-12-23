@@ -19,7 +19,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1150 | [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) | 🟢 E | Binary Search Build In | [C++](../problems/1150.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
+| 1150 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) | 🟢 E | Binary Search Build In | [C++](../problems/1150.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🔵 鞏固中（5）
 

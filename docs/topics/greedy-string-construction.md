@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 484 | [Find Permutation](https://leetcode.com/problems/find-permutation/) | 🟡 M | Greedy String Construction | [C++](../problems/0484.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 484 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Find Permutation](https://leetcode.com/problems/find-permutation/) | 🟡 M | Greedy String Construction | [C++](../problems/0484.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 899 | [Orderly Queue](https://leetcode.com/problems/orderly-queue/) | 🔴 H | Greedy String Construction | [C++](../problems/0899.md) | O(N²) | O(N) |  |
 | 1061 | [Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string/) | 🟡 M | Greedy String Construction | [C++](../problems/1061.md) | O(N + M \* α(26)) | O(26) |  |
 | 2182 | [Construct String With Repeat Limit](https://leetcode.com/problems/construct-string-with-repeat-limit/) | 🟡 M | Greedy String Construction | [C++](../problems/2182.md) | O(N) | O(1) |  |

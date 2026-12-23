@@ -1,0 +1,200 @@
+#!/usr/bin/env python3
+"""daily_queue.py — 每日題單產生器（間隔重複，不需要 AI）
+
+從 repo 根目錄執行：
+    python3 tools/daily_queue.py                       # 預設：複習 6 題 + 新題 4 題
+    python3 tools/daily_queue.py --review 8 --new 3
+    python3 tools/daily_queue.py --md docs/today.md    # 同時產生網站頁面
+    python3 tools/daily_queue.py --target 0.7 --deadline 2027-06-20   # 顯示距離目標的進度
+    python3 tools/daily_queue.py --ignore tools/ignore_numbers.txt    # 這些題號不算進分母、也不排進題單（例如 premium）
+
+規則（可在下面 REVIEW_INTERVAL_DAYS 調整，這是我預設的間隔，不是你原本的升降規則）：
+  - 每個「解法」依熟悉度有一個複習間隔；距離最後一次練習（attempts 最新日期，沒有就用 mastered_date）
+    超過間隔就算到期。從沒有日期的到期題視為最優先。
+  - 到期的題依「逾期比例 × 等級權重」排序，易忘、再練習優先，熟練最後。
+  - 新題從「生疏」挑：代表題優先，其次 Easy→Hard，同一個分類盡量不重複，不足再補。
+"""
+import argparse, glob, math, os, random, sys
+from datetime import date, datetime, timedelta
+
+try:
+    import yaml
+except ImportError:
+    print("需要 PyYAML，請先執行: pip install pyyaml --break-system-packages")
+    sys.exit(1)
+
+# 複習間隔（天）。「生疏」不在這裡，因為它屬於新題。
+REVIEW_INTERVAL_DAYS = {'易忘': 2, '再練習': 3, '練習過': 5, '鞏固中': 5, '準熟練': 10, '熟練': 45}
+# 到期排序的等級權重：越容易忘的越優先
+LEVEL_WEIGHT = {'易忘': 1.5, '再練習': 1.3, '練習過': 1.1, '鞏固中': 1.2, '準熟練': 1.1, '熟練': 0.5}
+LEVEL_EMOJI = {'生疏': '🔴', '再練習': '🟠', '易忘': '🟣', '鞏固中': '🔵', '準熟練': '🟤', '熟練': '🟢', '練習過': '🟡'}
+DIFF_RANK = {'easy': 0, 'medium': 1, 'hard': 2}
+
+
+def parse_date(s):
+    if not s:
+        return None
+    if isinstance(s, date):
+        return s if not isinstance(s, datetime) else s.date()
+    try:
+        return datetime.strptime(str(s)[:10], '%Y-%m-%d').date()
+    except ValueError:
+        return None
+
+
+def diff_rank(d):
+    d = (d or '').lower()
+    for k, v in DIFF_RANK.items():
+        if k in d:
+            return v
+    return 1
+
+
+def load_items(meta_dir, ignore):
+    items = []
+    for path in sorted(glob.glob(os.path.join(meta_dir, '*.yml'))):
+        try:
+            data = yaml.safe_load(open(path, encoding='utf-8')) or {}
+        except Exception as e:
+            print(f'⚠️ 略過 {path}: {e}', file=sys.stderr)
+            continue
+        num = data.get('number')
+        if num is None or int(num) in ignore:
+            continue
+        for sol in data.get('solutions') or []:
+            attempts = sol.get('attempts') or []
+            dates = [d for d in (parse_date(a.get('date')) for a in attempts if isinstance(a, dict)) if d]
+            last = max(dates) if dates else parse_date(sol.get('mastered_date'))
+            topics = sol.get('topics') or []
+            if isinstance(topics, str):
+                topics = [topics]
+            items.append({
+                'number': int(num), 'title': data.get('title', ''), 'url': data.get('url', ''),
+                'file': sol.get('file', ''), 'level': sol.get('familiarity') or '未標記',
+                'difficulty': sol.get('difficulty', ''), 'topic': topics[0] if topics else '',
+                'last': last, 'rep': bool(sol.get('is_representative')),
+            })
+    return items
+
+
+def pick_review(items, today, n):
+    due = []
+    for it in items:
+        interval = REVIEW_INTERVAL_DAYS.get(it['level'])
+        if not interval:
+            continue
+        days = (today - it['last']).days if it['last'] else None
+        if days is not None and days < interval:
+            continue
+        ratio = (1.0 if it['level'] == '熟練' else 99.0) if days is None else days / interval   # 沒日期的熟練只算剛好到期，避免淹沒其他題
+        it = dict(it, days=days, score=ratio * LEVEL_WEIGHT[it['level']])
+        due.append(it)
+    due.sort(key=lambda x: (-x['score'], x['number']))
+    seen, out = set(), []
+    for it in due:  # 同一題的多個解法只排一次
+        if it['number'] in seen:
+            continue
+        seen.add(it['number'])
+        out.append(it)
+    return out[:n], len(out)
+
+
+def pick_new(items, exclude_numbers, n):
+    cands = [it for it in items if it['level'] == '生疏' and it['number'] not in exclude_numbers]
+    cands.sort(key=lambda x: (not x['rep'], diff_rank(x['difficulty']), x['number']))
+    out, used_topics, seen = [], set(), set()
+    for it in cands:                      # 第一輪：分類不重複
+        if len(out) >= n:
+            break
+        if it['number'] in seen or it['topic'] in used_topics:
+            continue
+        out.append(it); seen.add(it['number']); used_topics.add(it['topic'])
+    for it in cands:                      # 第二輪：不足再補
+        if len(out) >= n:
+            break
+        if it['number'] in seen:
+            continue
+        out.append(it); seen.add(it['number'])
+    return out, len(cands)
+
+
+def fmt_line(it, extra=''):
+    emoji = LEVEL_EMOJI.get(it['level'], '⚪')
+    last = it['last'].isoformat() if it['last'] else '從未記錄'
+    return f"{emoji} {it['number']:>4}  {it['title']}  [{it['difficulty']}] {it['topic']}  最後練習：{last}{extra}"
+
+
+def main():
+    ap = argparse.ArgumentParser(description='每日題單產生器')
+    ap.add_argument('--metadata', default='metadata')
+    ap.add_argument('--review', type=int, default=6, help='每天複習題數')
+    ap.add_argument('--new', type=int, default=4, help='每天新題（生疏）題數')
+    ap.add_argument('--md', help='同時輸出成 markdown（例如 docs/today.md）')
+    ap.add_argument('--target', type=float, help='熟練比例目標，例如 0.7')
+    ap.add_argument('--deadline', help='目標日期 YYYY-MM-DD')
+    ap.add_argument('--ignore', help='文字檔，每行一個題號；這些題不計入分母也不排進題單')
+    ap.add_argument('--today', help='測試用：指定今天日期 YYYY-MM-DD')
+    ap.add_argument('--seed', type=int, help='固定亂數（目前未使用，保留）')
+    a = ap.parse_args()
+
+    today = parse_date(a.today) or date.today()
+    ignore = set()
+    if a.ignore:
+        for line in open(a.ignore, encoding='utf-8'):
+            line = line.split('#')[0].strip()
+            if line.isdigit():
+                ignore.add(int(line))
+
+    items = load_items(a.metadata, ignore)
+    if not items:
+        sys.exit(f'{a.metadata}/ 裡沒有資料（請從 repo 根目錄執行）。')
+
+    review, due_total = pick_review(items, today, a.review)
+    shortfall = max(0, a.review - len(review))        # 到期題不夠，就把名額讓給新題
+    new, new_pool = pick_new(items, {r['number'] for r in review}, a.new + shortfall)
+
+    counts = {}
+    for it in items:
+        counts[it['level']] = counts.get(it['level'], 0) + 1
+    total = len(items)
+    mastered = counts.get('熟練', 0)
+
+    out = [f'📅 {today.isoformat()} 今日題單', '',
+           f'🔁 複習（到期共 {due_total} 題，今天排 {len(review)} 題）']
+    for it in review:
+        gap = '' if it['days'] is None else f"（{it['days']} 天前）"
+        out.append('  ' + fmt_line(it, gap))
+    out += ['', f'🆕 新題（生疏池 {new_pool} 題，今天排 {len(new)} 題）']
+    for it in new:
+        out.append('  ' + ('👑 ' if it['rep'] else '') + fmt_line(it))
+
+    out += ['', '📊 目前分布：' + '　'.join(f"{LEVEL_EMOJI.get(k, '⚪')}{k} {v}" for k, v in sorted(counts.items(), key=lambda kv: -kv[1]))
+            + f'　（共 {total} 個解法，熟練 {mastered / total:.1%}）']
+    if a.target and a.deadline:
+        dl = parse_date(a.deadline)
+        need = max(0, math.ceil(a.target * total) - mastered)
+        days_left = max(1, (dl - today).days)
+        out.append(f'🎯 目標 {a.target:.0%} 熟練（{math.ceil(a.target * total)} 題），截止 {dl}：'
+                   f'還差 {need} 題，剩 {days_left} 天，平均每天要新增 {need / days_left:.1f} 題（每週 {need / days_left * 7:.1f} 題）熟練。')
+    text = '\n'.join(out)
+    print(text)
+
+    if a.md:
+        md = [f'# 📅 今日題單（{today.isoformat()}）', '',
+              f'🔁 **複習**（到期共 {due_total} 題）', '']
+        for it in review:
+            md.append(f"- [ ] {LEVEL_EMOJI.get(it['level'], '')} [{it['number']}. {it['title']}](problems/{it['number']:04d}.md) "
+                      f"· {it['difficulty']} · {it['topic']} · 最後練習 {it['last'] or '從未記錄'}")
+        md += ['', f'🆕 **新題**（生疏池 {new_pool} 題）', '']
+        for it in new:
+            md.append(f"- [ ] {'👑 ' if it['rep'] else ''}[{it['number']}. {it['title']}](problems/{it['number']:04d}.md) · {it['difficulty']} · {it['topic']}")
+        md += ['', out[-2] if a.target and a.deadline else out[-1], '']
+        if a.target and a.deadline:
+            md.append(out[-1])
+        os.makedirs(os.path.dirname(os.path.abspath(a.md)), exist_ok=True)
+        open(a.md, 'w', encoding='utf-8').write('\n'.join(md) + '\n')
+        print(f'\n已寫入 {a.md}')
+
+
+if __name__ == '__main__':
+    main()

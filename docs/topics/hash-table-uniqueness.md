@@ -23,7 +23,7 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 859 | [Buddy Strings](https://leetcode.com/problems/buddy-strings/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/0859.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 2229 | [Check if an Array Is Consecutive](https://leetcode.com/problems/check-if-an-array-is-consecutive/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/2229.md) | O(N) | O(V) | ✅ 已同步官方解答 |
+| 2229 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Check if an Array Is Consecutive](https://leetcode.com/problems/check-if-an-array-is-consecutive/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/2229.md) | O(N) | O(V) | ✅ 已同步官方解答 |
 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good) | 🟢 E | Hash Table Uniqueness | [C++](../problems/2784.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
@@ -42,7 +42,7 @@
 | 575 | [Distribute Candies](https://leetcode.com/problems/distribute-candies/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/0575.md) | O(N + V) | O(V) | 🌟 優於官方解答 |
 | 575 | [Distribute Candies](https://leetcode.com/problems/distribute-candies/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/0575.md) | O(N) | O(K) |  |
 | 961 | [N-Repeated Element](https://leetcode.com/problems/n-repeated-element-in-size-2n-array/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/0961.md) | O(N) | O(1) |  |
-| 1133 | [Largest Unique Number](https://leetcode.com/problems/largest-unique-number/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/1133.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
+| 1133 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Largest Unique Number](https://leetcode.com/problems/largest-unique-number/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/1133.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences) | 🟢 E | Hash Table Uniqueness | [C++](../problems/1207.md) | O(N) | O(N) | 🌟 優於官方解答 |
 | 1496 | [Path Crossing](https://leetcode.com/problems/path-crossing/) | 🟢 E | Hash Table Uniqueness | [C++](../problems/1496.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 1748 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements) | 🟢 E | Hash Table Uniqueness | [C++](../problems/1748.md) | O(N) | O(N) | ❌ 官方沒有解答 |

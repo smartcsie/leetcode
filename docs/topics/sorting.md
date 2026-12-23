@@ -31,7 +31,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1099 | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | Sorting | [C++](../problems/1099.md) | O(NlogN) | O(1) | ✅ 已同步官方解答 |
+| 1099 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | Sorting | [C++](../problems/1099.md) | O(NlogN) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
 

@@ -6,9 +6,9 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 M | Math Digit Decomposition | [C++](../problems/0007.md) | O(logN) | O(1) |  |
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi) | 🟡 M | Math Digit Decomposition, Math | [C++](../problems/0008.md) | O(N) | O(1) |  |
-| 1056 | [Confusing Number](https://leetcode.com/problems/confusing-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1056.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
-| 1067 | [Digit Count in Range](https://leetcode.com/problems/digit-count-in-range/) | 🔴 H | Math Digit Decomposition | [C++](../problems/1067.md) | O(log N) | O(1) | ❌ 官方沒有解答 |
-| 1271 | [Hexspeak](https://leetcode.com/problems/hexspeak/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1271.md) | O(log num) | O(log num) | ✅ 已同步官方解答 |
+| 1056 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Confusing Number](https://leetcode.com/problems/confusing-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1056.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
+| 1067 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Digit Count in Range](https://leetcode.com/problems/digit-count-in-range/) | 🔴 H | Math Digit Decomposition | [C++](../problems/1067.md) | O(log N) | O(1) | ❌ 官方沒有解答 |
+| 1271 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Hexspeak](https://leetcode.com/problems/hexspeak/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1271.md) | O(log num) | O(log num) | ✅ 已同步官方解答 |
 | 1399 | [Count Largest Group](https://leetcode.com/problems/count-largest-group/) | 🟢 E | Math Digit Decomposition, Digit Manipulation, Counting | [C++](../problems/1399.md) | O(N \* D) | O(1) |  |
 | 2843 | [Count Symmetric Integers](https://leetcode.com/problems/count-symmetric-integers/) | 🟢 E | Math Digit Decomposition, Simulation | [C++](../problems/2843.md) | O(N\*D) | O(1) |  |
 | 3982 | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | 🟢 E | Math Digit Decomposition, Array | [C++](../problems/3982.md) | O(N\*D) | O(N) | ❌ 官方沒有解答 |
@@ -17,7 +17,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 625 | [Minimum Factorization](https://leetcode.com/problems/minimum-factorization/) | 🟡 M | Math Digit Decomposition | [C++](../problems/0625.md) | O(log num) | O(1) | ✅ 已同步官方解答 |
+| 625 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimum Factorization](https://leetcode.com/problems/minimum-factorization/) | 🟡 M | Math Digit Decomposition | [C++](../problems/0625.md) | O(log num) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（4）
 
@@ -48,8 +48,8 @@
 | 504 | [Base 7](https://leetcode.com/problems/base-7) | 🟢 E | Math Digit Decomposition | [C++](../problems/0504.md) | O(log₇N) | O(1) | ❌ 官方沒有解答 |
 | 728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0728.md) | O(N\*D) | O(1) | ✅ 已同步官方解答 |
 | 868 | [Binary Gap](https://leetcode.com/problems/binary-gap/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0868.md) | O(logN) | O(1) | 🌟 優於官方解答 |
-| 1085 | [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1085.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 1134 | [Armstrong Number](https://leetcode.com/problems/armstrong-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1134.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
+| 1085 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1085.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1134 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Armstrong Number](https://leetcode.com/problems/armstrong-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1134.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1281.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits) | 🟢 E | Math Digit Decomposition | [C++](../problems/1295.md) | O(n · d) | O(1) | ✅ 已同步官方解答 |
 | 1317 | [Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1317.md) | O(N\*logN) | O(1) | ✅ 已同步官方解答 |

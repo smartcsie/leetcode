@@ -18,7 +18,7 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku) | 🟡 M | Hash Table Existence | [C++](../problems/0036.md) | O(1) | O(1) | ✅ 已同步官方解答 |
-| 734 | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) | 🟢 E | Hash Table Existence | [C++](../problems/0734.md) | O(P + N) | O(P + N) | ⏳ 尚未同步 |
+| 734 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) | 🟢 E | Hash Table Existence | [C++](../problems/0734.md) | O(P + N) | O(P + N) | ⏳ 尚未同步 |
 | 1346 | [Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist) | 🟢 E | Hash Table Existence | [C++](../problems/1346.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 1640 | [Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) | 🟢 E | Hash Table Existence | [C++](../problems/1640.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 3678 | [Smallest Absent Positive Greater Than Average](https://leetcode.com/problems/smallest-absent-positive-greater-than-average/) | 🟢 E | Hash Table Existence | [C++](../problems/3678.md) | O(n + V) | O(1) | ❌ 官方沒有解答 |
@@ -42,7 +42,7 @@
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 E | Hash Table Existence | [C++](../problems/0001.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Hash Table Existence | [C++](../problems/0160.md) | O(M + N) | O(M) | ✅ 已同步官方解答 |
 | 888 | [Fair Candy Swap](https://leetcode.com/problems/fair-candy-swap/) | 🟢 E | Hash Table Existence | [C++](../problems/0888.md) | O(A+B) | O(B) | ✅ 已同步官方解答 |
-| 1214 | [Two Sum BSTs](https://leetcode.com/problems/two-sum-bsts/) | 🟡 M | Hash Table Existence | [C++](../problems/1214.md) | O(N1 + N2) | O(N1 + H1 + H2) | ✅ 已同步官方解答 |
+| 1214 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Two Sum BSTs](https://leetcode.com/problems/two-sum-bsts/) | 🟡 M | Hash Table Existence | [C++](../problems/1214.md) | O(N1 + N2) | O(N1 + H1 + H2) | ✅ 已同步官方解答 |
 | 2150 | [Find All Lonely Numbers in the Array](https://leetcode.com/problems/find-all-lonely-numbers-in-the-array) | 🟡 M | Hash Table Existence | [C++](../problems/2150.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 2154 | [Keep Multiplying Found Values by Two](https://leetcode.com/problems/keep-multiplying-found-values-by-two) | 🟢 E | Hash Table Existence | [C++](../problems/2154.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 2441 | [Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative) | 🟢 E | Hash Table Existence | [C++](../problems/2441.md) | O(N) | O(1) | 🌟 優於官方解答 |

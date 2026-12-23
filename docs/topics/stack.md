@@ -5,11 +5,11 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 32 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses) | 🔴 H | String, Stack, DP | [C++](../problems/0032.md) | O(N) | O(N) |  |
-| 439 | [Ternary Expression Parser](https://leetcode.com/problems/ternary-expression-parser/) | 🟡 M | Stack | [C++](../problems/0439.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 439 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Ternary Expression Parser](https://leetcode.com/problems/ternary-expression-parser/) | 🟡 M | Stack | [C++](../problems/0439.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 445 | [Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii) | 🟡 M | Stack | [C++](../problems/0445.md) | O(N+M) | O(N+M) |  |
-| 772 | [Basic Calculator III](https://leetcode.com/problems/basic-calculator-iii/) | 🔴 H | Stack | [C++](../problems/0772.md) | O(N) | O(N) | ⏳ 尚未同步 |
-| 1597 | [Build Binary Expression Tree From Infix Expression](https://leetcode.com/problems/build-binary-expression-tree-from-infix-expression/) | 🔴 H | Stack | [C++](../problems/1597.md) | O(N) | O(N) | ❌ 官方沒有解答 |
-| 1628 | [Design an Expression Tree With Evaluate Function](https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/) | 🟡 M | Stack | [C++](../problems/1628.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 772 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Basic Calculator III](https://leetcode.com/problems/basic-calculator-iii/) | 🔴 H | Stack | [C++](../problems/0772.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 1597 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Build Binary Expression Tree From Infix Expression](https://leetcode.com/problems/build-binary-expression-tree-from-infix-expression/) | 🔴 H | Stack | [C++](../problems/1597.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 1628 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Design an Expression Tree With Evaluate Function](https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/) | 🟡 M | Stack | [C++](../problems/1628.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 1963 | [Minimum Number of Swaps to Make the String Balanced](https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced) | 🟡 M | Stack, Greedy | [C++](../problems/1963.md) | O(N) | O(1) |  |
 
 ## 🟠 再練習（2）

@@ -40,6 +40,16 @@ else
   echo "（找不到 tools/generate_premium_page.py 或 tools/premium_list.txt，跳過 Premium 題目頁）"
 fi
 
+# 錯誤分析頁（docs/error_stats.md）與今日題單頁（docs/today.md）：腳本存在才產生，失敗不影響發佈
+if [ -f "tools/generate_error_stats.py" ]; then
+  step "重新產生錯誤分析頁 (generate_error_stats.py)"
+  python3 tools/generate_error_stats.py metadata docs && ok "錯誤分析頁已更新" || echo "（錯誤分析頁產生失敗，已略過）"
+fi
+if [ -f "tools/daily_queue.py" ]; then
+  step "重新產生今日題單頁 (daily_queue.py)"
+  python3 tools/daily_queue.py --md docs/today.md > /dev/null && ok "今日題單頁已更新" || echo "（今日題單頁產生失敗，已略過）"
+fi
+
 step "Git add + commit"
 git add .
 if git diff --cached --quiet; then

@@ -29,7 +29,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 186 | [Reverse Words in a String II](https://leetcode.com/problems/reverse-words-in-a-string-ii/) | 🟡 M | Two Pointers Swap | [C++](../problems/0186.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 186 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Reverse Words in a String II](https://leetcode.com/problems/reverse-words-in-a-string-ii/) | 🟡 M | Two Pointers Swap | [C++](../problems/0186.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string) | 🟢 E | Two Pointers Swap | [C++](../problems/0344.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string) | 🟢 E | Two Pointers Swap | [C++](../problems/0345.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity) | 🟢 E | Two Pointers Swap | [C++](../problems/0905.md) | O(N) | O(1) | ✅ 已同步官方解答 |

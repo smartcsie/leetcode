@@ -16,7 +16,7 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water) | 🟡 M | Two Pointers Opposite | [C++](../problems/0011.md) | O(N) | O(1) |  |
-| 259 | [3Sum Smaller](https://leetcode.com/problems/3sum-smaller/) | 🟡 M | Two Pointers Opposite | [C++](../problems/0259.md) | O(N^2) | O(1) | ✅ 已同步官方解答 |
+| 259 [🔒](https://smartcsie.github.io/leetcode/premium/) | [3Sum Smaller](https://leetcode.com/problems/3sum-smaller/) | 🟡 M | Two Pointers Opposite | [C++](../problems/0259.md) | O(N^2) | O(1) | ✅ 已同步官方解答 |
 | 1750 | [Minimum Length of String After Deleting Similar Ends](https://leetcode.com/problems/minimum-length-of-string-after-deleting-similar-ends) | 🟡 M | Two Pointers Opposite | [C++](../problems/1750.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（0）

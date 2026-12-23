@@ -4,23 +4,23 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 170 | [Two Sum III - Data structure design](https://leetcode.com/problems/two-sum-iii-data-structure-design/) | 🟢 E | Hash Table Counting | [C++](../problems/0170.md) | O(1) | O(N) | ⏳ 尚未同步 |
-| 244 | [Shortest Word Distance II](https://leetcode.com/problems/shortest-word-distance-ii/) | 🟡 M | Hash Table Counting | [C++](../problems/0244.md) | O(A + B) | O(N) | ⏳ 尚未同步 |
-| 249 | [Group Shifted Strings](https://leetcode.com/problems/group-shifted-strings/) | 🟡 M | Hash Table Counting | [C++](../problems/0249.md) | O(N × L) | O(N × L) | ⏳ 尚未同步 |
-| 266 | [Palindrome Permutation](https://leetcode.com/problems/palindrome-permutation/) | 🟢 E | Hash Table Counting | [C++](../problems/0266.md) | O(N) | O(1) | ⏳ 尚未同步 |
-| 288 | [Unique Word Abbreviation](https://leetcode.com/problems/unique-word-abbreviation/) | 🟡 M | Hash Table Counting | [C++](../problems/0288.md) | O(1) | O(N) | ⏳ 尚未同步 |
-| 325 | [Maximum Size Subarray Sum Equals k](https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/) | 🟡 M | Hash Table Counting | [C++](../problems/0325.md) | O(N) | O(N) | ⏳ 尚未同步 |
-| 356 | [Line Reflection](https://leetcode.com/problems/line-reflection/) | 🟡 M | Hash Table Counting | [C++](../problems/0356.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 170 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Two Sum III - Data structure design](https://leetcode.com/problems/two-sum-iii-data-structure-design/) | 🟢 E | Hash Table Counting | [C++](../problems/0170.md) | O(1) | O(N) | ⏳ 尚未同步 |
+| 244 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Shortest Word Distance II](https://leetcode.com/problems/shortest-word-distance-ii/) | 🟡 M | Hash Table Counting | [C++](../problems/0244.md) | O(A + B) | O(N) | ⏳ 尚未同步 |
+| 249 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Group Shifted Strings](https://leetcode.com/problems/group-shifted-strings/) | 🟡 M | Hash Table Counting | [C++](../problems/0249.md) | O(N × L) | O(N × L) | ⏳ 尚未同步 |
+| 266 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Palindrome Permutation](https://leetcode.com/problems/palindrome-permutation/) | 🟢 E | Hash Table Counting | [C++](../problems/0266.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 288 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Unique Word Abbreviation](https://leetcode.com/problems/unique-word-abbreviation/) | 🟡 M | Hash Table Counting | [C++](../problems/0288.md) | O(1) | O(N) | ⏳ 尚未同步 |
+| 325 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Maximum Size Subarray Sum Equals k](https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/) | 🟡 M | Hash Table Counting | [C++](../problems/0325.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 356 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Line Reflection](https://leetcode.com/problems/line-reflection/) | 🟡 M | Hash Table Counting | [C++](../problems/0356.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 916 | [Word Subsets](https://leetcode.com/problems/word-subsets/) | 🟡 M | Hash Table Counting, Hash Table, Counting | [C++](../problems/0916.md) | O(N \* L) | O(1) |  |
-| 1121 | [Divide Array Into Increasing Sequences](https://leetcode.com/problems/divide-array-into-increasing-sequences/) | 🔴 H | Hash Table Counting | [C++](../problems/1121.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 1152 | [Analyze User Website Visit Pattern](https://leetcode.com/problems/analyze-user-website-visit-pattern/) | 🟡 M | Hash Table Counting | [C++](../problems/1152.md) | O(N × log N + U × V^3) | O(N + P) | ⏳ 尚未同步 |
-| 1153 | [String Transforms Into Another String](https://leetcode.com/problems/string-transforms-into-another-string/) | 🔴 H | Hash Table Counting | [C++](../problems/1153.md) | O(N) | O(1) | ⏳ 尚未同步 |
-| 1181 | [Before and After Puzzle](https://leetcode.com/problems/before-and-after-puzzle/) | 🟡 M | Hash Table Counting | [C++](../problems/1181.md) | O(N^2 × L) | O(N^2 × L) | ⏳ 尚未同步 |
-| 1554 | [Strings Differ by One Character](https://leetcode.com/problems/strings-differ-by-one-character/) | 🟡 M | Hash Table Counting | [C++](../problems/1554.md) | O(N × L) | O(N × L) | ❌ 官方沒有解答 |
-| 1570 | [Dot Product of Two Sparse Vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/) | 🟡 M | Hash Table Counting | [C++](../problems/1570.md) | O(A + B) | O(A) | ⏳ 尚未同步 |
-| 1983 | [Widest Pair of Indices With Equal Range Sum](https://leetcode.com/problems/widest-pair-of-indices-with-equal-range-sum/) | 🟡 M | Hash Table Counting | [C++](../problems/1983.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 1121 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Divide Array Into Increasing Sequences](https://leetcode.com/problems/divide-array-into-increasing-sequences/) | 🔴 H | Hash Table Counting | [C++](../problems/1121.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1152 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Analyze User Website Visit Pattern](https://leetcode.com/problems/analyze-user-website-visit-pattern/) | 🟡 M | Hash Table Counting | [C++](../problems/1152.md) | O(N × log N + U × V^3) | O(N + P) | ⏳ 尚未同步 |
+| 1153 [🔒](https://smartcsie.github.io/leetcode/premium/) | [String Transforms Into Another String](https://leetcode.com/problems/string-transforms-into-another-string/) | 🔴 H | Hash Table Counting | [C++](../problems/1153.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 1181 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Before and After Puzzle](https://leetcode.com/problems/before-and-after-puzzle/) | 🟡 M | Hash Table Counting | [C++](../problems/1181.md) | O(N^2 × L) | O(N^2 × L) | ⏳ 尚未同步 |
+| 1554 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Strings Differ by One Character](https://leetcode.com/problems/strings-differ-by-one-character/) | 🟡 M | Hash Table Counting | [C++](../problems/1554.md) | O(N × L) | O(N × L) | ❌ 官方沒有解答 |
+| 1570 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Dot Product of Two Sparse Vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/) | 🟡 M | Hash Table Counting | [C++](../problems/1570.md) | O(A + B) | O(A) | ⏳ 尚未同步 |
+| 1983 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Widest Pair of Indices With Equal Range Sum](https://leetcode.com/problems/widest-pair-of-indices-with-equal-range-sum/) | 🟡 M | Hash Table Counting | [C++](../problems/1983.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 2023 | [Number of Pairs of Strings With Concatenation Equal to Target](https://leetcode.com/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target/) | 🟡 M | Hash Table, String, Single-Pass | [C++](../problems/2023.md) | O(N\*L) | O(N) | ❌ 官方沒有解答 |
-| 2168 | [Unique Substrings With Equal Digit Frequency](https://leetcode.com/problems/unique-substrings-with-equal-digit-frequency/) | 🟡 M | Hash Table Counting | [C++](../problems/2168.md) | O(N^2 × 10) | O(N^2) | ⏳ 尚未同步 |
+| 2168 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Unique Substrings With Equal Digit Frequency](https://leetcode.com/problems/unique-substrings-with-equal-digit-frequency/) | 🟡 M | Hash Table Counting | [C++](../problems/2168.md) | O(N^2 × 10) | O(N^2) | ⏳ 尚未同步 |
 | 2491 | [Divide Players Into Teams of Equal Skill](https://leetcode.com/problems/divide-players-into-teams-of-equal-skill/) | 🟡 M | Hash Table Counting | [C++](../problems/2491.md) | O(NlogN) | O(1) |  |
 | 3438 | [Find Valid Pair of Adjacent Digits in String](https://leetcode.com/problems/find-valid-pair-of-adjacent-digits-in-string/) | 🟢 E | Hash Table Counting, Hash Map | [C++](../problems/3438.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 3926 | [Count Valid Word Occurrences](https://leetcode.com/problems/count-valid-word-occurrences/) | 🟡 M | String, Hash Map | [C++](../problems/3926.md) | O(N+M) | O(N) | ❌ 官方沒有解答 |
@@ -60,7 +60,7 @@
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | 🟢 E | Hash Table Counting | [C++](../problems/0771.md) | O(J+S) | O(J) | 🌟 優於官方解答 |
 | 1002 | [Find Common Characters](https://leetcode.com/problems/find-common-characters) | 🟢 E | Hash Table Counting | [C++](../problems/1002.md) | O(N\*K) | O(1) | ✅ 已同步官方解答 |
 | 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array) | 🟢 E | Hash Table Counting | [C++](../problems/1394.md) | O(N) | O(1) | 🌟 優於官方解答 |
-| 1426 | [Counting Elements](https://leetcode.com/problems/counting-elements/) | 🟢 E | Hash Table Counting | [C++](../problems/1426.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
+| 1426 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Counting Elements](https://leetcode.com/problems/counting-elements/) | 🟢 E | Hash Table Counting | [C++](../problems/1426.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs) | 🟢 E | Hash Table Counting | [C++](../problems/1512.md) | O(n + V) | O(1) | 🌟 優於官方解答 |
 | 1897 | [Redistribute Characters to Make All Strings Equal](https://leetcode.com/problems/redistribute-characters-to-make-all-strings-equal/) | 🟢 E | Hash Table Counting | [C++](../problems/1897.md) | O(N\*M) | O(1) | ✅ 已同步官方解答 |
 | 2085 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence/) | 🟢 E | Hash Table Counting | [C++](../problems/2085.md) | O(N+M) | O(N+M) | ❌ 官方沒有解答 |

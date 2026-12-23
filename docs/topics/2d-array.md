@@ -4,14 +4,14 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 311 | [Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/) | 🟡 M | 2d Array | [C++](../problems/0311.md) | O(M × K × N) | O(1) | ⏳ 尚未同步 |
-| 361 | [Bomb Enemy](https://leetcode.com/problems/bomb-enemy/) | 🟡 M | 2d Array | [C++](../problems/0361.md) | O(M × N) | O(N) | ⏳ 尚未同步 |
-| 422 | [Valid Word Square](https://leetcode.com/problems/valid-word-square/) | 🟢 E | 2d Array | [C++](../problems/0422.md) | O(L) | O(1) | ⏳ 尚未同步 |
-| 533 | [Lonely Pixel II](https://leetcode.com/problems/lonely-pixel-ii/) | 🟡 M | 2d Array | [C++](../problems/0533.md) | O(M × N) | O(M × N) | ❌ 官方沒有解答 |
-| 723 | [Candy Crush](https://leetcode.com/problems/candy-crush/) | 🟡 M | 2d Array | [C++](../problems/0723.md) | O((M × N)^2) | O(1) | ⏳ 尚未同步 |
-| 750 | [Number Of Corner Rectangles](https://leetcode.com/problems/number-of-corner-rectangles/) | 🟡 M | 2d Array | [C++](../problems/0750.md) | O(R^2 × C / 64) | O(R × C / 64) | ⏳ 尚未同步 |
-| 1428 | [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) | 🟡 M | 2d Array | [C++](../problems/1428.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
-| 2061 | [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) | 🟡 M | 2d Array | [C++](../problems/2061.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
+| 311 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/) | 🟡 M | 2d Array | [C++](../problems/0311.md) | O(M × K × N) | O(1) | ⏳ 尚未同步 |
+| 361 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Bomb Enemy](https://leetcode.com/problems/bomb-enemy/) | 🟡 M | 2d Array | [C++](../problems/0361.md) | O(M × N) | O(N) | ⏳ 尚未同步 |
+| 422 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Valid Word Square](https://leetcode.com/problems/valid-word-square/) | 🟢 E | 2d Array | [C++](../problems/0422.md) | O(L) | O(1) | ⏳ 尚未同步 |
+| 533 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Lonely Pixel II](https://leetcode.com/problems/lonely-pixel-ii/) | 🟡 M | 2d Array | [C++](../problems/0533.md) | O(M × N) | O(M × N) | ❌ 官方沒有解答 |
+| 723 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Candy Crush](https://leetcode.com/problems/candy-crush/) | 🟡 M | 2d Array | [C++](../problems/0723.md) | O((M × N)^2) | O(1) | ⏳ 尚未同步 |
+| 750 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Number Of Corner Rectangles](https://leetcode.com/problems/number-of-corner-rectangles/) | 🟡 M | 2d Array | [C++](../problems/0750.md) | O(R^2 × C / 64) | O(R × C / 64) | ⏳ 尚未同步 |
+| 1428 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) | 🟡 M | 2d Array | [C++](../problems/1428.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
+| 2061 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) | 🟡 M | 2d Array | [C++](../problems/2061.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
 
 ## 🟠 再練習（3）
 
@@ -32,7 +32,7 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | 🟡 M | 2d Array | [C++](../problems/0073.md) | O(M\*N) | O(1) | ✅ 已同步官方解答 |
-| 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 2d Array | [C++](../problems/0531.md) | O(M \* N) | O(M + N) | ✅ 已同步官方解答 |
+| 531 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 2d Array | [C++](../problems/0531.md) | O(M \* N) | O(M + N) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
 

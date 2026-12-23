@@ -20,7 +20,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1490 | [Clone N-ary Tree](https://leetcode.com/problems/clone-n-ary-tree/) | 🟡 M | Tree Construction | [C++](../problems/1490.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| 1490 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Clone N-ary Tree](https://leetcode.com/problems/clone-n-ary-tree/) | 🟡 M | Tree Construction | [C++](../problems/1490.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
 

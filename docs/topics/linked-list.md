@@ -16,7 +16,7 @@
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list) | 🟢 E | Linked List | [C++](../problems/0234.md) |  |  |  |
 | 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list) | 🟢 E | Linked List | [C++](../problems/0237.md) | O(1) | O(1) |  |
 | 1290 | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | 🟢 E | Linked List, Bit Manipulation | [C++](../problems/1290.md) | O(N) | O(1) |  |
-| 1474 | [Delete N Nodes After M Nodes of a Linked List](https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/) | 🟢 E | Linked List | [C++](../problems/1474.md) | O(L) | O(1) | ⏳ 尚未同步 |
+| 1474 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Delete N Nodes After M Nodes of a Linked List](https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/) | 🟢 E | Linked List | [C++](../problems/1474.md) | O(L) | O(1) | ⏳ 尚未同步 |
 | 1721 | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list) | 🟡 M | Linked List | [C++](../problems/1721.md) | O(N) | O(1) |  |
 | 1721 | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list) | 🟡 M | Linked List | [C++](../problems/1721.md) | O(N) | O(1) |  |
 | 2487 | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | 🟡 M | Linked List, Monotonic Stack, Recursion | [C++](../problems/2487.md) | O(N) | O(N) |  |
@@ -28,7 +28,7 @@
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs) | 🟡 M | Linked List | [C++](../problems/0024.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list) | 🟢 E | Linked List | [C++](../problems/0083.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E | Linked List | [C++](../problems/0160.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
-| 369 | [Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/) | 🟡 M | Linked List | [C++](../problems/0369.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 369 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/) | 🟡 M | Linked List | [C++](../problems/0369.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2181 | [Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | 🟡 M | Linked List | [C++](../problems/2181.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（3）
@@ -36,14 +36,14 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs) | 🟡 M | Linked List | [C++](../problems/0024.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 1634 | [Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M | Linked List | [C++](../problems/1634.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
-| 2046 | [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M | Linked List | [C++](../problems/2046.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 1634 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M | Linked List | [C++](../problems/1634.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
+| 2046 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M | Linked List | [C++](../problems/2046.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
 ## 🔵 鞏固中（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1265 | [Print Immutable Linked List in Reverse](https://leetcode.com/problems/print-immutable-linked-list-in-reverse/) | 🟡 M | Linked List | [C++](../problems/1265.md) | O(N) | O(N) | ✅ 已同步官方解答 |
+| 1265 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Print Immutable Linked List in Reverse](https://leetcode.com/problems/print-immutable-linked-list-in-reverse/) | 🟡 M | Linked List | [C++](../problems/1265.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（1）
 
@@ -55,4 +55,4 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1836 | [Remove Duplicates From an Unsorted Linked List](https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/) | 🟡 M | Linked List | [C++](../problems/1836.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
+| 1836 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Remove Duplicates From an Unsorted Linked List](https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list/) | 🟡 M | Linked List | [C++](../problems/1836.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |

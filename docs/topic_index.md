@@ -180,7 +180,7 @@
 | 876 | 👑 **List Fast Slow Pointer**<br>[Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list) | 🟢 E | Fast Slow Pointers | [C++](problems/0876.md) | O(N) | O(1) |
 | 917 | 👑 **Two Pointers Swap**<br>[Reverse Only Letters](https://leetcode.com/problems/reverse-only-letters/) | 🟢 E | Two Pointers Swap | [C++](problems/0917.md) | O(N) | O(1) |
 | 977 | 👑 **Iterator**<br>[Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | 🟢 E | Two Pointers Swap | [C++](problems/0977.md) | O(N) | O(N) |
-| 1119 | 👑 **remove_if**<br>[Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | Two Pointers Same | [C++](problems/1119.md) | O(N) | O(1) |
+| 1119 [🔒](https://smartcsie.github.io/leetcode/premium/) | 👑 **remove_if**<br>[Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | Two Pointers Same | [C++](problems/1119.md) | O(N) | O(1) |
 | 3823 | 👑 **char ispunct**<br>[Reverse Letters Then Special Characters](leetcode.com/problems/reverse-letters-then-special-characters-in-a-string) | 🟢 E | Two Pointers Swap | [C++](problems/3823.md) | O(N) | O(1) |
 
 ---
@@ -190,7 +190,7 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 | 👑 **Linked List Number Addition**<br>[Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | 🟡 M | Linked List, Math | [C++](problems/0002.md) | O(max(N,M)) | O(max(N,M)) |
-| 1634 | 👑<br>[Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M | Linked List | [C++](problems/1634.md) | O(M + N) | O(1) |
+| 1634 [🔒](https://smartcsie.github.io/leetcode/premium/) | 👑<br>[Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M | Linked List | [C++](problems/1634.md) | O(M + N) | O(1) |
 
 ---
 

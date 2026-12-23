@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1874 | [Minimize Product Sum of Two Arrays](https://leetcode.com/problems/minimize-product-sum-of-two-arrays/) | 🟡 M | Greedy Exchange Argument | [C++](../problems/1874.md) | O(N log N) | O(1) | ⏳ 尚未同步 |
+| 1874 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimize Product Sum of Two Arrays](https://leetcode.com/problems/minimize-product-sum-of-two-arrays/) | 🟡 M | Greedy Exchange Argument | [C++](../problems/1874.md) | O(N log N) | O(1) | ⏳ 尚未同步 |
 
 ## 🟠 再練習（0）
 

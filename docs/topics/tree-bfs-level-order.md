@@ -7,10 +7,10 @@
 | 103 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-zigzag-level-order-traversal/) | 🟡 M | Tree Bfs Level Order, BFS | [C++](../problems/0103.md) | O(N) | O(W) |  |
 | 103 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-zigzag-level-order-traversal/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0103.md) | O(N) | O(N) |  |
 | 117 | [Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | 🟡 M | Tree Bfs Level Order, BFS, Queue | [C++](../problems/0117.md) | O(N) | O(N) |  |
-| 314 | [Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0314.md) | O(N log N) | O(N) | ⏳ 尚未同步 |
-| 742 | [Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0742.md) | O(N) | O(N) | ⏳ 尚未同步 |
-| 1602 | [Find Nearest Right Node in Binary Tree](https://leetcode.com/problems/find-nearest-right-node-in-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/1602.md) | O(N) | O(W) | ⏳ 尚未同步 |
-| 1660 | [Correct a Binary Tree](https://leetcode.com/problems/correct-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/1660.md) | O(N) | O(W) | ⏳ 尚未同步 |
+| 314 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0314.md) | O(N log N) | O(N) | ⏳ 尚未同步 |
+| 742 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0742.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 1602 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Find Nearest Right Node in Binary Tree](https://leetcode.com/problems/find-nearest-right-node-in-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/1602.md) | O(N) | O(W) | ⏳ 尚未同步 |
+| 1660 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Correct a Binary Tree](https://leetcode.com/problems/correct-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/1660.md) | O(N) | O(W) | ⏳ 尚未同步 |
 
 ## 🟠 再練習（2）
 

@@ -5,24 +5,24 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | 🟡 M | String, String | [C++](../problems/0043.md) | O(M\*N) | O(M+N) |  |
-| 157 | [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4/) | 🟢 E | String | [C++](../problems/0157.md) | O(N) | O(1) | ⏳ 尚未同步 |
-| 158 | [Read N Characters Given read4 II - Call Multiple Times](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/) | 🔴 H | String | [C++](../problems/0158.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 161 | [One Edit Distance](https://leetcode.com/problems/one-edit-distance/) | 🟡 M | String | [C++](../problems/0161.md) | O(N) | O(1) | ⏳ 尚未同步 |
-| 293 | [Flip Game](https://leetcode.com/problems/flip-game/) | 🟢 E | String | [C++](../problems/0293.md) | O(N^2) | O(1) | ⏳ 尚未同步 |
-| 418 | [Sentence Screen Fitting](https://leetcode.com/problems/sentence-screen-fitting/) | 🟡 M | String | [C++](../problems/0418.md) | O(R) | O(L) | ❌ 官方沒有解答 |
+| 157 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4/) | 🟢 E | String | [C++](../problems/0157.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 158 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Read N Characters Given read4 II - Call Multiple Times](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/) | 🔴 H | String | [C++](../problems/0158.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 161 [🔒](https://smartcsie.github.io/leetcode/premium/) | [One Edit Distance](https://leetcode.com/problems/one-edit-distance/) | 🟡 M | String | [C++](../problems/0161.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 293 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Flip Game](https://leetcode.com/problems/flip-game/) | 🟢 E | String | [C++](../problems/0293.md) | O(N^2) | O(1) | ⏳ 尚未同步 |
+| 418 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sentence Screen Fitting](https://leetcode.com/problems/sentence-screen-fitting/) | 🟡 M | String | [C++](../problems/0418.md) | O(R) | O(L) | ❌ 官方沒有解答 |
 | 524 | [Longest Word in Dictionary through Deleting](https://leetcode.com/problems/longest-word-in-dictionary-through-deleting/) | 🟡 M | String, Two Pointers | [C++](../problems/0524.md) | O(DlogD+D\*M) | O(1) |  |
-| 527 | [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | 🔴 H | String | [C++](../problems/0527.md) | O(N × L × K) | O(N × L) | ⏳ 尚未同步 |
-| 544 | [Output Contest Matches](https://leetcode.com/problems/output-contest-matches/) | 🟡 M | String | [C++](../problems/0544.md) | O(N) | O(N) | ⏳ 尚未同步 |
-| 555 | [Split Concatenated Strings](https://leetcode.com/problems/split-concatenated-strings/) | 🟡 M | String | [C++](../problems/0555.md) | O(L^2) | O(L) | ❌ 官方沒有解答 |
-| 604 | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) | 🟢 E | String | [C++](../problems/0604.md) | O(1) | O(1) | ⏳ 尚未同步 |
-| 616 | [Add Bold Tag in String](https://leetcode.com/problems/add-bold-tag-in-string/) | 🟡 M | String | [C++](../problems/0616.md) | O(N × M × L) | O(N) | ⏳ 尚未同步 |
-| 635 | [Design Log Storage System](https://leetcode.com/problems/design-log-storage-system/) | 🟡 M | String | [C++](../problems/0635.md) | O(1) | O(N) | ⏳ 尚未同步 |
-| 681 | [Next Closest Time](https://leetcode.com/problems/next-closest-time/) | 🟡 M | String | [C++](../problems/0681.md) | O(1) | O(1) | ⏳ 尚未同步 |
-| 758 | [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | 🟡 M | String | [C++](../problems/0758.md) | O(N × M × L) | O(N) | ⏳ 尚未同步 |
+| 527 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | 🔴 H | String | [C++](../problems/0527.md) | O(N × L × K) | O(N × L) | ⏳ 尚未同步 |
+| 544 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Output Contest Matches](https://leetcode.com/problems/output-contest-matches/) | 🟡 M | String | [C++](../problems/0544.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 555 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Split Concatenated Strings](https://leetcode.com/problems/split-concatenated-strings/) | 🟡 M | String | [C++](../problems/0555.md) | O(L^2) | O(L) | ❌ 官方沒有解答 |
+| 604 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) | 🟢 E | String | [C++](../problems/0604.md) | O(1) | O(1) | ⏳ 尚未同步 |
+| 616 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Add Bold Tag in String](https://leetcode.com/problems/add-bold-tag-in-string/) | 🟡 M | String | [C++](../problems/0616.md) | O(N × M × L) | O(N) | ⏳ 尚未同步 |
+| 635 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Design Log Storage System](https://leetcode.com/problems/design-log-storage-system/) | 🟡 M | String | [C++](../problems/0635.md) | O(1) | O(N) | ⏳ 尚未同步 |
+| 681 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Next Closest Time](https://leetcode.com/problems/next-closest-time/) | 🟡 M | String | [C++](../problems/0681.md) | O(1) | O(1) | ⏳ 尚未同步 |
+| 758 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | 🟡 M | String | [C++](../problems/0758.md) | O(N × M × L) | O(N) | ⏳ 尚未同步 |
 | 791 | [Custom Sort String](https://leetcode.com/problems/custom-sort-string/) | 🟡 M | String, Counting Sort | [C++](../problems/0791.md) | O(N+M) | O(1) |  |
 | 1016 | [Binary String With Substrings Representing 1 To N](https://leetcode.com/problems/binary-string-with-substrings-representing-1-to-n/) | 🟡 M | String | [C++](../problems/1016.md) | O(N\*LEN) | O(1) | ❌ 官方沒有解答 |
 | 1016 | [Binary String With Substrings Representing 1 To N](https://leetcode.com/problems/binary-string-with-substrings-representing-1-to-n/) | 🟡 M | String | [C++](../problems/1016.md) | O(L^2 log L) | O(logn) | ❌ 官方沒有解答 |
-| 1933 | [Check if String Is Decomposable Into Value-Equal Substrings](https://leetcode.com/problems/check-if-string-is-decomposable-into-value-equal-substrings/) | 🟢 E | String | [C++](../problems/1933.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 1933 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Check if String Is Decomposable Into Value-Equal Substrings](https://leetcode.com/problems/check-if-string-is-decomposable-into-value-equal-substrings/) | 🟢 E | String | [C++](../problems/1933.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 2138 | [Divide a String Into Groups of Size k](https://leetcode.com/problems/divide-a-string-into-groups-of-size-k/) | 🟢 E | String | [C++](../problems/2138.md) | O(N) | O(N) |  |
 | 3304 | [Find the K-th Character in String Game I](https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/) | 🟢 E | Simulation, Recursion | [C++](../problems/3304.md) | O(K) | O(K) |  |
 | 3407 | [Substring Matching Pattern](https://leetcode.com/problems/substring-matching-pattern/) | 🟢 E | String, Pattern Matching | [C++](../problems/3407.md) | O(N+M) | O(M) | ❌ 官方沒有解答 |
@@ -33,7 +33,7 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix) | 🟢 E | String | [C++](../problems/0014.md) | O(S) | O(1) | ✅ 已同步官方解答 |
-| 246 | [Strobogrammatic Number](https://leetcode.com/problems/strobogrammatic-number/) | 🟢 E | String | [C++](../problems/0246.md) | O(N) | O(N) | ✅ 已同步官方解答 |
+| 246 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Strobogrammatic Number](https://leetcode.com/problems/strobogrammatic-number/) | 🟢 E | String | [C++](../problems/0246.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 884 | [Uncommon Words from Two Sentences](https://leetcode.com/problems/uncommon-words-from-two-sentences) | 🟢 E | String | [C++](../problems/0884.md) | O(N+M) | O(N+M) | 🌟 優於官方解答 |
 | 944 | [Delete Columns to Make Sorted](https://leetcode.com/problems/delete-columns-to-make-sorted/) | 🟢 E | String | [C++](../problems/0944.md) | O(N\*M) | O(M) | ✅ 已同步官方解答 |
 | 1592 | [Rearrange Spaces Between Words](https://leetcode.com/problems/rearrange-spaces-between-words/) | 🟢 E | String | [C++](../problems/1592.md) | O(N) | O(N) | ❌ 官方沒有解答 |
@@ -67,7 +67,7 @@
 | 500 | [Keyboard Row](https://leetcode.com/problems/keyboard-row/) | 🟢 E | String | [C++](../problems/0500.md) | O(L) | O(1) | ❌ 官方沒有解答 |
 | 806 | [Number of Lines To Write String](https://leetcode.com/problems/number-of-lines-to-write-string/) | 🟢 E | String | [C++](../problems/0806.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | 🟢 E | String | [C++](../problems/1108.md) | O(N) | O(N) | ❌ 官方沒有解答 |
-| 1427 | [Perform String Shifts](https://leetcode.com/problems/perform-string-shifts/) | 🟢 E | String | [C++](../problems/1427.md) | O(N + M) | O(1) | ✅ 已同步官方解答 |
+| 1427 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Perform String Shifts](https://leetcode.com/problems/perform-string-shifts/) | 🟢 E | String | [C++](../problems/1427.md) | O(N + M) | O(1) | ✅ 已同步官方解答 |
 | 1528 | [Shuffle String](https://leetcode.com/problems/shuffle-string) | 🟢 E | String | [C++](../problems/1528.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 1662 | [Check If Two String Arrays are Equivalent](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent) | 🟢 E | String | [C++](../problems/1662.md) | O(L) | O(1) |  |
 | 1662 | [Check If Two String Arrays are Equivalent](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent) | 🟢 E | String | [C++](../problems/1662.md) | 時間複雜度：O(N\*L) | 時間複雜度：O(N\*L) |  |
