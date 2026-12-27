@@ -49,6 +49,9 @@ solutions:
   - date: '2026-11-13'
     result: 對
     reason: null
+  - date: '2026-12-27'
+    result: 對
+    reason: null
 - file: Solution_0342_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -79,6 +82,9 @@ solutions:
   - date: '2026-11-13'
     result: 對
     reason: null
+  - date: '2026-12-27'
+    result: 對
+    reason: null
 - file: Solution_0342_2.cpp
   difficulty: 🟢 Easy
   tags:
@@ -87,7 +93,7 @@ solutions:
   - math
   time: O(1)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 鞏固中
   official_solution: synced
   attempts:
   - date: '2026-09-22'
@@ -111,6 +117,9 @@ solutions:
   - date: '2026-11-13'
     result: 對
     reason: null
+  - date: '2026-12-27'
+    result: 對
+    reason: null
 - file: Solution_0342_3.cpp
   difficulty: 🟢 Easy
   tags:
@@ -119,9 +128,12 @@ solutions:
   - math
   time: O(1)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 鞏固中
   official_solution: synced
   attempts:
   - date: '2026-11-13'
+    result: 對
+    reason: null
+  - date: '2026-12-27'
     result: 對
     reason: null

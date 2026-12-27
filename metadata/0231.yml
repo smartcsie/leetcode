@@ -41,6 +41,9 @@ solutions:
   - date: '2026-11-13'
     result: 對
     reason: null
+  - date: '2026-12-27'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Brian Kernighan
 - file: Solution_0231_1.cpp
@@ -51,9 +54,13 @@ solutions:
   - math
   time: O(1)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 熟練
+  mastered_date: '2026-12-27'
   official_solution: synced
   attempts:
   - date: '2026-11-13'
+    result: 對
+    reason: null
+  - date: '2026-12-27'
     result: 對
     reason: null
