@@ -5,6 +5,7 @@
     python3 tools/daily_queue.py                       # 預設：複習 6 題 + 新題 4 題
     python3 tools/daily_queue.py --review 8 --new 3
     python3 tools/daily_queue.py --md docs/today.md    # 同時產生網站頁面
+    python3 tools/daily_queue.py --md docs/today.md --archive docs/daily   # 另外保留每天的題單，可回頭看前一天
     python3 tools/daily_queue.py --target 0.7 --deadline 2027-06-20   # 顯示距離目標的進度
     python3 tools/daily_queue.py --ignore tools/ignore_numbers.txt    # 這些題號不算進分母、也不排進題單（例如 premium）
 
@@ -14,7 +15,7 @@
   - 到期的題依「逾期比例 × 等級權重」排序，易忘、再練習優先，熟練最後。
   - 新題從「生疏」挑：代表題優先，其次 Easy→Hard，同一個分類盡量不重複，不足再補。
 """
-import argparse, glob, math, os, random, sys
+import argparse, glob, math, os, random, re, sys
 from datetime import date, datetime, timedelta
 
 try:
@@ -130,6 +131,7 @@ def main():
     ap.add_argument('--review', type=int, default=6, help='每天複習題數')
     ap.add_argument('--new', type=int, default=4, help='每天新題（生疏）題數')
     ap.add_argument('--md', help='同時輸出成 markdown（例如 docs/today.md）')
+    ap.add_argument('--archive', help='另外把當天題單存成 <資料夾>/YYYY-MM-DD.md 並更新 <資料夾>/index.md（例如 docs/daily）')
     ap.add_argument('--target', type=float, help='熟練比例目標，例如 0.7')
     ap.add_argument('--deadline', help='目標日期 YYYY-MM-DD')
     ap.add_argument('--ignore', help='文字檔，每行一個題號；這些題不計入分母也不排進題單')
@@ -164,7 +166,7 @@ def main():
     for it in review:
         gap = '' if it['days'] is None else f"（{it['days']} 天前）"
         out.append('  ' + fmt_line(it, gap))
-    out += ['', f'🆕 新題（生疏池 {new_pool} 題，今天排 {len(new)} 題）']
+    out += ['', f'🆕 新題（生疏池 {new_pool} 題，今天排 {len(new)} 題；👑 = 代表題，優先安排）']
     for it in new:
         out.append('  ' + ('👑 ' if it['rep'] else '') + fmt_line(it))
 
@@ -185,7 +187,7 @@ def main():
         for it in review:
             md.append(f"- [ ] {LEVEL_EMOJI.get(it['level'], '')} [{it['number']}. {it['title']}](problems/{it['number']:04d}.md) "
                       f"· {it['difficulty']} · {it['topic']} · 最後練習 {it['last'] or '從未記錄'}")
-        md += ['', f'🆕 **新題**（生疏池 {new_pool} 題）', '']
+        md += ['', f'🆕 **新題**（生疏池 {new_pool} 題；👑 = 代表題，優先安排；🔒 Premium 另外標示在題號後）', '']
         for it in new:
             md.append(f"- [ ] {'👑 ' if it['rep'] else ''}[{it['number']}. {it['title']}](problems/{it['number']:04d}.md) · {it['difficulty']} · {it['topic']}")
         md += ['', out[-2] if a.target and a.deadline else out[-1], '']
@@ -194,6 +196,18 @@ def main():
         os.makedirs(os.path.dirname(os.path.abspath(a.md)), exist_ok=True)
         open(a.md, 'w', encoding='utf-8').write('\n'.join(md) + '\n')
         print(f'\n已寫入 {a.md}')
+
+    if a.archive:
+        os.makedirs(a.archive, exist_ok=True)
+        day_md = [l.replace('](problems/', '](../problems/') for l in md] if a.md else None
+        if day_md is None:
+            sys.exit('--archive 需要和 --md 一起使用')
+        open(os.path.join(a.archive, f'{today.isoformat()}.md'), 'w', encoding='utf-8').write('\n'.join(day_md) + '\n')
+        days = sorted((f[:-3] for f in os.listdir(a.archive) if re.fullmatch(r'\d{4}-\d{2}-\d{2}\.md', f)), reverse=True)
+        idx = ['# 🗓 歷史題單', '', '每天執行 daily_queue.py（加 --archive）時存下的當天題單，最新的在最上面。', '']
+        idx += [f'- [{d}]({d}.md)' for d in days]
+        open(os.path.join(a.archive, 'index.md'), 'w', encoding='utf-8').write('\n'.join(idx) + '\n')
+        print(f'已存檔 {a.archive}/{today.isoformat()}.md（共 {len(days)} 天）')
 
 
 if __name__ == '__main__':
