@@ -10,7 +10,7 @@ solutions:
   - fast-slow-pointers
   time: O(N)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   note: '> **Floyd''s Tortoise and Hare（快慢指標找環）**<br>
 
     > **此題有7種解法**<br>'
@@ -29,6 +29,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-18'
+    result: 對
+    reason: null
+  - date: '2026-12-27'
     result: 對
     reason: null
   - date: '2026-12-27'
@@ -62,6 +65,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-18'
+    result: 對
+    reason: null
+  - date: '2026-12-27'
     result: 對
     reason: null
   - date: '2026-12-27'
