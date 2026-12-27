@@ -31,6 +31,9 @@ solutions:
   - date: '2026-11-18'
     result: 對
     reason: null
+  - date: '2026-12-27'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Floyd's Tortoise and Hare
 - file: Solution_0287_1.cpp
@@ -59,6 +62,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-18'
+    result: 對
+    reason: null
+  - date: '2026-12-27'
     result: 對
     reason: null
   is_representative: true

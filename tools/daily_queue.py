@@ -6,6 +6,7 @@
     python3 tools/daily_queue.py --review 8 --new 3
     python3 tools/daily_queue.py --md docs/today.md    # 同時產生網站頁面
     python3 tools/daily_queue.py --md docs/today.md --archive docs/daily   # 另外保留每天的題單，可回頭看前一天
+    python3 tools/daily_queue.py --md docs/today.md --archive docs/daily --freeze   # 當天第一次產生後固定題單，之後重跑不換題，只更新完成打勾
     python3 tools/daily_queue.py --target 0.7 --deadline 2027-06-20   # 顯示距離目標的進度
     python3 tools/daily_queue.py --ignore tools/ignore_numbers.txt    # 這些題號不算進分母、也不排進題單（例如 premium）
 
@@ -119,6 +120,48 @@ def pick_new(items, exclude_numbers, n):
     return out, len(cands)
 
 
+def load_frozen(paths, today):
+    """從今天已產生的題單（archive 或 today.md）讀回題號；找不到或日期不是今天就回傳 None。"""
+    for path in paths:
+        if not path or not os.path.isfile(path):
+            continue
+        lines = open(path, encoding='utf-8').read().splitlines()
+        if not lines or today.isoformat() not in lines[0]:
+            continue
+        rev, new, section, due_total, pool = [], [], None, None, None
+        for line in lines:
+            if line.startswith('🔁'):
+                section = 'review'
+                m = re.search(r'到期共 (\d+) 題', line)
+                due_total = int(m.group(1)) if m else None
+            elif line.startswith('🆕'):
+                section = 'new'
+                m = re.search(r'生疏池 (\d+) 題', line)
+                pool = int(m.group(1)) if m else None
+            elif line.startswith('- [') and section:
+                m = re.search(r'\[(\d+)\. ', line)
+                if m:
+                    (rev if section == 'review' else new).append(int(m.group(1)))
+        if rev or new:
+            return rev, new, due_total, pool
+    return None
+
+
+def pick_by_numbers(items, numbers, today):
+    """依題號找回最新資料（同題多解法取最近練習的）。已不存在的題號略過。"""
+    by_num = {}
+    for it in items:
+        cur = by_num.get(it['number'])
+        if cur is None or (it['last'] or date.min) > (cur['last'] or date.min):
+            by_num[it['number']] = it
+    out = []
+    for n in numbers:
+        it = by_num.get(n)
+        if it:
+            out.append(dict(it, days=(today - it['last']).days if it['last'] else None))
+    return out
+
+
 def fmt_line(it, extra=''):
     emoji = LEVEL_EMOJI.get(it['level'], '⚪')
     last = it['last'].isoformat() if it['last'] else '從未記錄'
@@ -132,6 +175,7 @@ def main():
     ap.add_argument('--new', type=int, default=4, help='每天新題（生疏）題數')
     ap.add_argument('--md', help='同時輸出成 markdown（例如 docs/today.md）')
     ap.add_argument('--archive', help='另外把當天題單存成 <資料夾>/YYYY-MM-DD.md 並更新 <資料夾>/index.md（例如 docs/daily）')
+    ap.add_argument('--freeze', action='store_true', help='今天已產生過題單就沿用（不重新挑題），只更新完成打勾；需搭配 --md 或 --archive')
     ap.add_argument('--target', type=float, help='熟練比例目標，例如 0.7')
     ap.add_argument('--deadline', help='目標日期 YYYY-MM-DD')
     ap.add_argument('--ignore', help='文字檔，每行一個題號；這些題不計入分母也不排進題單')
@@ -151,9 +195,24 @@ def main():
     if not items:
         sys.exit(f'{a.metadata}/ 裡沒有資料（請從 repo 根目錄執行）。')
 
-    review, due_total = pick_review(items, today, a.review)
-    shortfall = max(0, a.review - len(review))        # 到期題不夠，就把名額讓給新題
-    new, new_pool = pick_new(items, {r['number'] for r in review}, a.new + shortfall)
+    frozen = None
+    if a.freeze:
+        if not (a.md or a.archive):
+            sys.exit('--freeze 需要搭配 --md 或 --archive（要有地方讀回今天的題單）')
+        frozen = load_frozen([os.path.join(a.archive, f'{today.isoformat()}.md') if a.archive else None, a.md], today)
+    if frozen:
+        f_rev, f_new, f_due, f_pool = frozen
+        review = pick_by_numbers(items, f_rev, today)
+        new = pick_by_numbers(items, f_new, today)
+        due_total = f_due if f_due is not None else len(review)
+        new_pool = f_pool if f_pool is not None else len(new)
+    else:
+        review, due_total = pick_review(items, today, a.review)
+        shortfall = max(0, a.review - len(review))        # 到期題不夠，就把名額讓給新題
+        new, new_pool = pick_new(items, {r['number'] for r in review}, a.new + shortfall)
+    done = {it['number'] for it in review + new if it['last'] == today}   # 今天已有練習記錄 = 完成
+    n_all = len(review) + len(new)
+    freeze_line = f'🧊 題單已固定（完成 {len(done)}/{n_all}）' if frozen else None
 
     counts = {}
     for it in items:
@@ -161,14 +220,16 @@ def main():
     total = len(items)
     mastered = counts.get('熟練', 0)
 
-    out = [f'📅 {today.isoformat()} 今日題單', '',
-           f'🔁 複習（到期共 {due_total} 題，今天排 {len(review)} 題）']
+    out = [f'📅 {today.isoformat()} 今日題單', '']
+    if freeze_line:
+        out += [freeze_line, '']
+    out += [f'🔁 複習（到期共 {due_total} 題，今天排 {len(review)} 題）']
     for it in review:
         gap = '' if it['days'] is None else f"（{it['days']} 天前）"
-        out.append('  ' + fmt_line(it, gap))
+        out.append('  ' + ('✅ ' if it['number'] in done else '') + fmt_line(it, gap))
     out += ['', f'🆕 新題（生疏池 {new_pool} 題，今天排 {len(new)} 題；👑 = 代表題，優先安排）']
     for it in new:
-        out.append('  ' + ('👑 ' if it['rep'] else '') + fmt_line(it))
+        out.append('  ' + ('✅ ' if it['number'] in done else '') + ('👑 ' if it['rep'] else '') + fmt_line(it))
 
     out += ['', '📊 目前分布：' + '　'.join(f"{LEVEL_EMOJI.get(k, '⚪')}{k} {v}" for k, v in sorted(counts.items(), key=lambda kv: -kv[1]))
             + f'　（共 {total} 個解法，熟練 {mastered / total:.1%}）']
@@ -182,14 +243,16 @@ def main():
     print(text)
 
     if a.md:
-        md = [f'# 📅 今日題單（{today.isoformat()}）', '',
-              f'🔁 **複習**（到期共 {due_total} 題）', '']
+        md = [f'# 📅 今日題單（{today.isoformat()}）', '']
+        if freeze_line:
+            md += [freeze_line, '']
+        md += [f'🔁 **複習**（到期共 {due_total} 題）', '']
         for it in review:
-            md.append(f"- [ ] {LEVEL_EMOJI.get(it['level'], '')} [{it['number']}. {it['title']}](problems/{it['number']:04d}.md) "
+            md.append(f"- [{'x' if it['number'] in done else ' '}] {LEVEL_EMOJI.get(it['level'], '')} [{it['number']}. {it['title']}](problems/{it['number']:04d}.md) "
                       f"· {it['difficulty']} · {it['topic']} · 最後練習 {it['last'] or '從未記錄'}")
         md += ['', f'🆕 **新題**（生疏池 {new_pool} 題；👑 = 代表題，優先安排；🔒 Premium 另外標示在題號後）', '']
         for it in new:
-            md.append(f"- [ ] {'👑 ' if it['rep'] else ''}[{it['number']}. {it['title']}](problems/{it['number']:04d}.md) · {it['difficulty']} · {it['topic']}")
+            md.append(f"- [{'x' if it['number'] in done else ' '}] {'👑 ' if it['rep'] else ''}[{it['number']}. {it['title']}](problems/{it['number']:04d}.md) · {it['difficulty']} · {it['topic']}")
         md += ['', out[-2] if a.target and a.deadline else out[-1], '']
         if a.target and a.deadline:
             md.append(out[-1])
