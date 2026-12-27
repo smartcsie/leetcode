@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：744 題　🟠 再練習：101 題　🟣 易忘：67 題　🔵 鞏固中：58 題　🟤 準熟練：2 題　🟢 熟練：348 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：744 題　🟠 再練習：101 題　🟣 易忘：66 題　🔵 鞏固中：59 題　🟤 準熟練：2 題　🟢 熟練：348 題　⚪ 未標記：0 題
 
 ---
 
@@ -169,7 +169,6 @@
 | 🔴 生疏 | 3513 | [Number of Unique XOR Triplets I](https://leetcode.com/problems/number-of-unique-xor-triplets-i/) | 🟡 M | Bit Manipulation | [C++](problems/3513.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 3514 | [Number of Unique XOR Triplets II](https://leetcode.com/problems/number-of-unique-xor-triplets-ii/) | 🔴 H | Bit Manipulation Xor | [C++](problems/3514.md) | O(MlogM) | O(M) |  |
 | 🟣 易忘 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | 🟡 M | Bit Manipulation | [C++](problems/0137.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 🟣 易忘 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits) | 🟢 E | Bit Manipulation | [C++](problems/0190.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 201 | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range) | 🟡 M | Bit Manipulation | [C++](problems/0201.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 260 | [Single Number III](https://leetcode.com/problems/single-number-iii) | 🟡 M | Bit Manipulation | [C++](problems/0260.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 318 | [Maximum Product of Word Lengths](https://leetcode.com/problems/maximum-product-of-word-lengths/) | 🟡 M | Bit Manipulation | [C++](problems/0318.md) | O(N\*L+N^2) | O(N) |  |
@@ -187,6 +186,7 @@
 | 🟣 易忘 | 2317 | [Maximum XOR After Operations](https://leetcode.com/problems/maximum-xor-after-operations) | 🟡 M | Bit Manipulation Or | [C++](problems/2317.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 3226 | [Number of Bit Changes to Make Two Integers Equal](https://leetcode.com/problems/number-of-bit-changes-to-make-two-integers-equal/) | 🟢 E | Hamming Distance | [C++](problems/3226.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E | Bit Manipulation | [C++](problems/3370.md) |  |  | 🌟 優於官方解答 |
+| 🔵 鞏固中 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits) | 🟢 E | Bit Manipulation | [C++](problems/0190.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 268 | [Missing Number](https://leetcode.com/problems/missing-number) | 🟢 E | Bit Manipulation Xor | [C++](problems/0268.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 477 | [Total Hamming Distance](https://leetcode.com/problems/total-hamming-distance/) | 🟡 M | Bit Manipulation | [C++](problems/0477.md) | O(31\*N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2275 | [Largest Combination With Bitwise AND Greater Than Zero](https://leetcode.com/problems/largest-combination-with-bitwise-and-greater-than-zero/) | 🟡 M | Bit Manipulation And | [C++](problems/2275.md) | O(32\*N) | O(1) |  |
@@ -1209,7 +1209,7 @@
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 10 | 1 | 0 | 0 | 0 | 1 | 0 | 12 |
 | [binary-search-tree](topics/binary-search-tree.md) | 12 | 3 | 1 | 3 | 0 | 5 | 0 | 24 |
 | [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [bit-manipulation](topics/bit-manipulation.md) | 7 | 5 | 13 | 1 | 0 | 12 | 0 | 38 |
+| [bit-manipulation](topics/bit-manipulation.md) | 7 | 5 | 12 | 2 | 0 | 12 | 0 | 38 |
 | [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 1 | 1 | 1 | 0 | 2 | 0 | 7 |
 | [bit-manipulation-mask](topics/bit-manipulation-mask.md) | 0 | 0 | 2 | 0 | 0 | 1 | 0 | 3 |
 | [bit-manipulation-or](topics/bit-manipulation-or.md) | 2 | 0 | 3 | 0 | 0 | 4 | 0 | 9 |

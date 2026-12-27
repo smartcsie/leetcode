@@ -22,6 +22,9 @@ solutions:
   - date: '2026-11-17'
     result: 對
     reason: null
+  - date: '2026-12-27'
+    result: 對
+    reason: null
 - file: Solution_0190_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -30,9 +33,12 @@ solutions:
   - bit-manipulation
   time: O(1)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 鞏固中
   official_solution: synced
   attempts:
   - date: '2026-11-17'
+    result: 對
+    reason: null
+  - date: '2026-12-27'
     result: 對
     reason: null
