@@ -6,8 +6,12 @@
     python3 tools/generate_error_stats.py metadata docs --days 30    # 「近期」的天數，預設 30
 
 統計對象是 attempts 裡 result == 錯 的紀錄；沒有 error_type 的舊紀錄歸在「（未分類）」。
+
+另外，如果存在 leetcode_submissions.json（由 tools/fetch_leetcode_submissions.py 抓回來的 LeetCode 提交紀錄），
+會自動多產生一個「LeetCode 提交紀錄」區塊（不用手動記錄）：
+    python3 tools/generate_error_stats.py metadata docs --submissions leetcode_submissions.json --lang C++
 """
-import argparse, glob, os, sys
+import argparse, glob, json, os, re, sys
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 
@@ -31,12 +35,92 @@ def esc(s):
     return str(s).replace('\\', '\\\\').replace('|', '\\|').replace('*', '\\*')
 
 
+def norm(t):
+    return re.sub(r'[^a-z0-9]+', '', str(t).lower())
+
+
+def build_submission_section(sub_path, meta_index, days, today, lang):
+    """meta_index: norm(title) -> (number, topic)。回傳 markdown 行列表。"""
+    data = json.load(open(sub_path, encoding='utf-8'))
+    subs = data.get('submissions', [])
+    if lang:
+        subs = [x for x in subs if x.get('lang', '').lower() == lang.lower()]
+    since_ts = datetime.combine(today - timedelta(days=days), datetime.min.time()).timestamp()
+    by_slug = defaultdict(list)
+    for x in subs:
+        by_slug[x.get('slug') or x.get('title')].append(x)
+    for v in by_slug.values():
+        v.sort(key=lambda x: (x.get('ts') or 0, x['id']))
+
+    total = len(subs)
+    status_all, status_recent = Counter(x['status'] for x in subs), Counter(x['status'] for x in subs if (x.get('ts') or 0) >= since_ts)
+    solved = [v for v in by_slug.values() if any(x['status'] == 'Accepted' for x in v)]
+    first_try = sum(1 for v in solved if v[0]['status'] == 'Accepted')
+    never = [v for v in by_slug.values() if not any(x['status'] == 'Accepted' for x in v)]
+
+    def fails_before_ac(v):
+        out = []
+        for x in v:
+            if x['status'] == 'Accepted':
+                break
+            out.append(x)
+        return out
+
+    L = ['---', '', '# 📬 LeetCode 提交紀錄（自動統計）', '',
+         f"資料：{data.get('fetched_at', '?')} 抓取，{total} 筆提交" + (f"（僅 {lang}）" if lang else '') +
+         f"，涵蓋 {len(by_slug)} 題；其中 {len(solved)} 題有 AC。", '']
+    if solved:
+        L += [f'- **一次就 AC 的比例：** {first_try} / {len(solved)} 題（{first_try / len(solved):.0%}）',
+              f'- **平均 AC 前的失敗次數：** {sum(len(fails_before_ac(v)) for v in solved) / len(solved):.2f} 次/題', '']
+
+    L += ['## 提交結果分布', '', f'| 結果 | 全部 | 近 {days} 天 | 占比 |', '| --- | --- | --- | --- |']
+    for st, c in status_all.most_common():
+        L.append(f'| {esc(st)} | {c} | {status_recent.get(st, 0)} | {c / total:.0%} |')
+    L.append('')
+
+    rows = []
+    for v in solved:
+        f = fails_before_ac(v)
+        if f:
+            rows.append((len(f), v, Counter(x['status'] for x in f)))
+    rows.sort(key=lambda r: -r[0])
+    L += ['## 最多次才 AC 的題目（前 20）', '', '| # | 題目 | AC 前失敗次數 | 失敗類型 | 分類 |', '| --- | --- | --- | --- | --- |']
+    for n, v, cnt in rows[:20]:
+        num, topic = meta_index.get(norm(v[0]['title']), ('', ''))
+        title = esc(v[0]['title'])
+        title_cell = f'[{title}](problems/{int(num):04d}.md)' if num != '' else title
+        L.append(f"| {num} | {title_cell} | {n} | {esc('、'.join(f'{k}×{c}' for k, c in cnt.most_common()))} | {esc(topic)} |")
+    L.append('')
+
+    topic_fail = defaultdict(Counter)
+    for n, v, cnt in rows:
+        topic = meta_index.get(norm(v[0]['title']), ('', ''))[1]
+        if topic:
+            topic_fail[topic].update(cnt)
+    L += ['## 各分類的 AC 前失敗（只含已收錄的題目，前 15）', '', '| 分類 | 失敗次數 | 最常見失敗 |', '| --- | --- | --- |']
+    for topic, cnt in sorted(topic_fail.items(), key=lambda kv: -sum(kv[1].values()))[:15]:
+        k, c = cnt.most_common(1)[0]
+        L.append(f'| [{esc(topic)}](topics/{topic}.md) | {sum(cnt.values())} | {esc(k)}（{c}） |')
+    L.append('')
+
+    if never:
+        never.sort(key=lambda v: -len(v))
+        L += [f'## 提交過但還沒 AC（{len(never)} 題，列前 10）', '', '| 題目 | 提交次數 | 結果 |', '| --- | --- | --- |']
+        for v in never[:10]:
+            cnt = Counter(x['status'] for x in v)
+            L.append(f"| {esc(v[0]['title'])} | {len(v)} | {esc('、'.join(f'{k}×{c}' for k, c in cnt.most_common()))} |")
+        L.append('')
+    return L
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('metadata', nargs='?', default='metadata')
     ap.add_argument('docs', nargs='?', default='docs')
     ap.add_argument('--days', type=int, default=30)
     ap.add_argument('--today')
+    ap.add_argument('--submissions', help='LeetCode 提交紀錄 JSON；沒指定時會自動找 ./leetcode_submissions.json 與 tools/ 底下')
+    ap.add_argument('--lang', default='', help='只統計某個語言，例如 C++（預設全部）')
     a = ap.parse_args()
     today = parse_date(a.today) or date.today()
     since = today - timedelta(days=a.days)
@@ -46,9 +130,12 @@ def main():
     by_topic = defaultdict(Counter)
     by_problem = defaultdict(lambda: [0, '', Counter()])
     classified = 0
+    meta_index = {}
 
     for path in sorted(glob.glob(os.path.join(a.metadata, '*.yml'))):
         data = yaml.safe_load(open(path, encoding='utf-8')) or {}
+        _t0 = (data.get('solutions') or [{}])[0].get('topics') or ['']
+        meta_index[norm(data.get('title', ''))] = (data.get('number', ''), _t0[0] if isinstance(_t0, list) else _t0)
         for sol in data.get('solutions') or []:
             topics = sol.get('topics') or []
             topic = topics[0] if isinstance(topics, list) and topics else (topics if isinstance(topics, str) else '')
@@ -92,6 +179,16 @@ def main():
         dist = '、'.join(f'{k}×{v}' for k, v in cnt.most_common())
         L.append(f'| {num} | [{esc(title)}](problems/{int(num):04d}.md) | {n} | {esc(dist)} |')
     L.append('')
+
+    sub_path = a.submissions
+    if not sub_path:
+        for cand in ('leetcode_submissions.json', os.path.join('tools', 'leetcode_submissions.json')):
+            if os.path.exists(cand):
+                sub_path = cand
+                break
+    if sub_path and os.path.exists(sub_path):
+        L += build_submission_section(sub_path, meta_index, a.days, today, a.lang)
+        print(f'已加入 LeetCode 提交紀錄統計：{sub_path}')
 
     out = os.path.join(a.docs, 'error_stats.md')
     os.makedirs(a.docs, exist_ok=True)

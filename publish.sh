@@ -40,6 +40,12 @@ else
   echo "（找不到 tools/generate_premium_page.py 或 tools/premium_list.txt，跳過 Premium 題目頁）"
 fi
 
+# LeetCode 提交紀錄（增量更新）：需要 leetcode_session.txt 或環境變數 LEETCODE_SESSION；失敗不影響發佈
+if [ -f "tools/fetch_leetcode_submissions.py" ] && { [ -n "${LEETCODE_SESSION:-}" ] || [ -f "leetcode_session.txt" ] || [ -f "tools/leetcode_session.txt" ]; }; then
+  step "更新 LeetCode 提交紀錄 (fetch_leetcode_submissions.py)"
+  python3 tools/fetch_leetcode_submissions.py && ok "提交紀錄已更新" || echo "（提交紀錄更新失敗，沿用上次的資料）"
+fi
+
 # 錯誤分析頁（docs/error_stats.md）與今日題單頁（docs/today.md）：腳本存在才產生，失敗不影響發佈
 if [ -f "tools/generate_error_stats.py" ]; then
   step "重新產生錯誤分析頁 (generate_error_stats.py)"
