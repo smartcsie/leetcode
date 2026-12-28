@@ -25,6 +25,8 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（0）
+## 🟢 熟悉（1）
 
-目前沒有標記為熟悉的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | 🟢 E | Sorting Counting Sort | [C++](../problems/0561.md) |  |  | ⏳ 尚未同步 |

@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：740 題　🟠 再練習：101 題　🟣 易忘：54 題　🔵 鞏固中：63 題　🟤 準熟練：6 題　🟢 熟練：352 題　⚪ 未標記：4 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：739 題　🟠 再練習：101 題　🟣 易忘：54 題　🔵 鞏固中：63 題　🟤 準熟練：6 題　🟢 熟練：353 題　⚪ 未標記：4 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1035 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 1034 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（87）](#review-math)　[📊 Bit Manipulation（50）](#review-bit-manipulation)　[🔗 String（50）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（135）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（87）](#review-math)　[📊 Bit Manipulation（50）](#review-bit-manipulation)　[🔗 String（50）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（40）](#review-sorting)　[🧩 Dynamic Programming（135）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -797,7 +797,7 @@
 | 🔴 生疏 | 2307 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | 🔴 H | Union Find | [C++](problems/2307.md) | O(N + E) | O(N + E) | ❌ 官方沒有解答 |
 
 <a id="review-sorting"></a>
-#### 📊 Sorting（41）
+#### 📊 Sorting（40）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -809,7 +809,6 @@
 | 🔴 生疏 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency) | 🟡 M | Sorting Bucket Sort, Hash Table, Bucket Sort | [C++](problems/0451.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 506 | [Relative Ranks](https://leetcode.com/problems/relative-ranks/) | 🟢 E | Sorting Custom Comparator | [C++](problems/0506.md) | O(N log N) | O(N) |  |
 | 🔴 生疏 | 539 | [Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference/) | 🟡 M | Sorting | [C++](problems/0539.md) | O(NlogN) | O(N) |  |
-| 🔴 生疏 | 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | 🟢 E | Sorting, Greedy, Sorting | [C++](problems/0561.md) | O(NlogN) | O(1) |  |
 | 🔴 生疏 | 581 | [Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) | 🟡 M | Sorting, Sorting, Two Pointers | [C++](problems/0581.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 648 | [Replace Words](https://leetcode.com/problems/replace-words/) | 🟡 M | Sorting, Trie | [C++](problems/0648.md) | O(N\*L) | O(M\*L) |  |
 | 🔴 生疏 | 765 | [Couples Holding Hands](https://leetcode.com/problems/couples-holding-hands/) | 🔴 H | Sorting Cycle Decomposition | [C++](problems/0765.md) | O(N α(N)) | O(N) |  |
@@ -1273,9 +1272,9 @@
 | [priority-queue](topics/priority-queue.md) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
 | [queue](topics/queue.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
 | [quick-select](topics/quick-select.md) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
-| [sorting](topics/sorting.md) | 14 | 0 | 0 | 1 | 0 | 0 | 0 | 15 |
+| [sorting](topics/sorting.md) | 13 | 0 | 0 | 1 | 0 | 1 | 0 | 15 |
 | [sorting-bucket-sort](topics/sorting-bucket-sort.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [sorting-counting-sort](topics/sorting-counting-sort.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| [sorting-counting-sort](topics/sorting-counting-sort.md) | 4 | 0 | 0 | 0 | 0 | 1 | 0 | 5 |
 | [sorting-custom-comparator](topics/sorting-custom-comparator.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
 | [sorting-cycle-decomposition](topics/sorting-cycle-decomposition.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [sorting-implementation](topics/sorting-implementation.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |

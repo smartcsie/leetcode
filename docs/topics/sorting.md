@@ -1,12 +1,11 @@
 # sorting
 
-## 🔴 生疏（14）
+## 🔴 生疏（13）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 147 | [Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) | 🟡 M | Sorting, Insertion Sort | [C++](../problems/0147.md) | O(N²) | O(1) |  |
 | 539 | [Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference/) | 🟡 M | Sorting | [C++](../problems/0539.md) | O(NlogN) | O(N) |  |
-| 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | 🟢 E | Sorting, Greedy, Sorting | [C++](../problems/0561.md) | O(NlogN) | O(1) |  |
 | 581 | [Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) | 🟡 M | Sorting, Sorting, Two Pointers | [C++](../problems/0581.md) | O(NlogN) | O(N) |  |
 | 648 | [Replace Words](https://leetcode.com/problems/replace-words/) | 🟡 M | Sorting, Trie | [C++](../problems/0648.md) | O(N\*L) | O(M\*L) |  |
 | 1200 | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/) | 🟢 E | Sorting, Sorting | [C++](../problems/1200.md) | O(NlogN) | O(N) |  |
@@ -37,6 +36,8 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（0）
+## 🟢 熟悉（1）
 
-目前沒有標記為熟悉的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | 🟢 E | Sorting | [C++](../problems/0561.md) | O(NlogN) | O(1) |  |

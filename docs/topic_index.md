@@ -280,6 +280,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 561 | 👑 **Sorting**<br>[Array Partition](https://leetcode.com/problems/array-partition/) | 🟢 E | Sorting | [C++](problems/0561.md) | O(NlogN) | O(1) |
 | 3769 | 👑 **Sorting Index**<br>[Sort Integers by Binary Reflection](https://leetcode.com/problems/sort-integers-by-binary-reflection/) | 🟡 M | Sorting Custom Comparator | [C++](problems/3769.md) | O(NlogN) | O(N) |
 
 ---

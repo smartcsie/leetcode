@@ -6,12 +6,34 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Sorting
-  - Greedy
-  - Sorting
   topics:
   - sorting
   time: O(NlogN)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-28'
+  official_solution: null
+  attempts:
+  - date: '2026-12-28'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Sorting
+- file: Solution_0561_1.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Sorting Counting Sort
+  topics:
+  - sorting-counting-sort
+  time: ''
+  space: ''
+  familiarity: 背誦
+  is_best: true
+  official_solution: pending
+  attempts:
+  - date: '2026-12-28'
+    result: 對
+    reason: null
