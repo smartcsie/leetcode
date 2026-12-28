@@ -47,6 +47,9 @@ solutions:
   - date: '2026-12-28'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
 - file: Solution_0476_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -65,6 +68,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-20'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null
   - date: '2026-12-28'
@@ -98,6 +104,9 @@ solutions:
   - date: '2026-12-28'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: __builtin_clz
 - file: Solution_0476_3.cpp
@@ -109,9 +118,25 @@ solutions:
   time: O(1)
   space: O(1)
   familiarity: 鞏固中
+  note: '取得位元長度 bits 的幾種寫法（num >= 1）：
+
+    1. static_cast<int>(log2(num)) + 1      浮點數；int 範圍內沒問題，64 位元大數可能不準（目前使用）
+
+    2. bit_width(static_cast<unsigned>(num))  C++20 <bit>；參數必須是無號型別；0 回傳 0
+
+    3. 32 - __builtin_clz(num)              GCC/Clang；num = 0 未定義；64 位元用 64 - __builtin_clzll
+
+    4. 32 - countl_zero(static_cast<unsigned>(num))  C++20 <bit>；num = 0 有定義（回傳 32）
+
+    5. __lg(num) + 1                        GCC 專有，非標準
+
+    6. 迴圈：int bits = 0; for (int t = num; t; t >>= 1) ++bits;   最直觀，O(log n)'
   is_best: true
   official_solution: pending
   attempts:
+  - date: '2026-12-28'
+    result: 對
+    reason: null
   - date: '2026-12-28'
     result: 對
     reason: null
