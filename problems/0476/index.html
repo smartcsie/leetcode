@@ -5188,6 +5188,7 @@
 <li>✅ <strong>2026-11-20</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
+<li>✅ <strong>2026-12-28</strong> 對</li>
 </ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// 題目：476. Number Complement</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="c1">// 難度：Easy</span>
@@ -5215,6 +5216,7 @@
 <li>✅ <strong>2026-11-20</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
+<li>✅ <strong>2026-12-28</strong> 對</li>
 </ul>
 <p><strong>技巧:</strong> __builtin_clz</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// 題目：476. Number Complement</span>
@@ -5238,6 +5240,7 @@
 <p><strong>難度:</strong> 🟢 E　<strong>標籤:</strong> Bit Manipulation　<strong>時間:</strong> O(1)　<strong>空間:</strong> O(1)　<strong>熟悉度:</strong> 🔵 鞏固中　🏆 <strong>最佳解</strong>　👑 <strong>代表題（generate mask）</strong>　<strong>官方解答:</strong> ⏳ 尚未同步</p>
 <p><strong>📅 練習歷程:</strong></p>
 <ul>
+<li>✅ <strong>2026-12-28</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
 </ul>
@@ -5264,6 +5267,13 @@
 <a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a><span class="p">};</span>
 </code></pre></div>
+<p>取得位元長度 bits 的幾種寫法（num &gt;= 1）：
+1. static_cast<int>(log2(num)) + 1      浮點數；int 範圍內沒問題，64 位元大數可能不準（目前使用）
+2. bit_width(static_cast<unsigned>(num))  C++20 <bit>；參數必須是無號型別；0 回傳 0
+3. 32 - __builtin_clz(num)              GCC/Clang；num = 0 未定義；64 位元用 64 - __builtin_clzll
+4. 32 - countl_zero(static_cast<unsigned>(num))  C++20 <bit>；num = 0 有定義（回傳 32）
+5. __lg(num) + 1                        GCC 專有，非標準
+6. 迴圈：int bits = 0; for (int t = num; t; t &gt;&gt;= 1) ++bits;   最直觀，O(log n)</p>
 <hr />
 <h2 id="bit-manipulation_3">解法：bit-manipulation<a class="headerlink" href="#bit-manipulation_3" title="Permanent link">&para;</a></h2>
 <p><strong>難度:</strong> 🟢 E　<strong>標籤:</strong> Bit Manipulation　<strong>時間:</strong> O(logN)　<strong>空間:</strong> O(1)　<strong>熟悉度:</strong> 🟢 熟練　<strong>官方解答:</strong> ✅ 已同步官方解答</p>
@@ -5276,6 +5286,7 @@
 <li>✅ <strong>2026-11-17</strong> 對</li>
 <li>✅ <strong>2026-11-17</strong> 對</li>
 <li>✅ <strong>2026-11-20</strong> 對</li>
+<li>✅ <strong>2026-12-28</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
 </ul>
