@@ -73,7 +73,7 @@ else
 fi
 
 step "部署到 GitHub Pages (mkdocs gh-deploy)"
-if mkdocs gh-deploy; then
+if mkdocs gh-deploy --force; then
   ok "部署完成！"
 else
   fail "部署失敗，請檢查上方錯誤訊息（常見原因：token 過期）"
