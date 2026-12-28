@@ -33,7 +33,7 @@ except ImportError:
 METADATA_DIR = "metadata"
 SOLUTION_DIR = "solution"
 PUBLISH_SCRIPT = "publish.sh"
-PUBLISH_TIMEOUT_SEC = 180
+PUBLISH_TIMEOUT_SEC = 600
 
 
 def load_activation_code():
