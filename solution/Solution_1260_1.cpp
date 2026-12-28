@@ -15,19 +15,14 @@
 class Solution {
 public:
     vector<vector<int>> shiftGrid(vector<vector<int>>& grid, int k) {
-        int r = grid.size();       // 列數
-        int c = grid[0].size();    // 欄數
-        int n = r * c;             // 總格數（攤平後的一維長度）
-        k %= n;                    // 位移 n 次等於沒動，k 縮到 [0, n)
-
-        vector<vector<int>> ans(r, vector<int>(c));  // 結果矩陣
-        for(int i = 0; i < r; i++) {
-            for(int j = 0; j < c; j++) {
-                // (i, j) 的一維索引是 i × c + j，位移 k 格後繞回，得到目的索引
-                int idx = (i * c + j + k) % n;
-                // 目的索引還原成二維座標，把原值放進去
-                ans[idx / c][idx % c] = grid[i][j];
-            }
+        int r = grid.size();
+        int c = grid[0].size();
+        int n = r * c;
+        vector<vector<int>> ans(r, vector<int>(c));
+        k %= n;
+        for(int i = 0; i < n; i++) {
+            int j = (i + k) % n;
+            ans[j / c][j % c] = grid[i / c][i % c];
         }
         return ans;
     }

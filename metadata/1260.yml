@@ -8,9 +8,10 @@ solutions:
   - 2d Array
   topics:
   - 2d-array
-  time: O(M*N)
-  space: O(K)
-  familiarity: 易忘
+  time: O(m × n)
+  space: O(1)
+  familiarity: 背誦
+  is_best: true
   official_solution: better
   tricks:
   - 1D 2D transform
@@ -25,6 +26,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-19'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null
   is_representative: true
@@ -42,5 +46,8 @@ solutions:
   official_solution: pending
   attempts:
   - date: '2026-11-19'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null

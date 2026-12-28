@@ -21,11 +21,9 @@
 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | 🟢 E | 2d Array | [C++](../problems/0832.md) | O(N\*M) | O(1) | ✅ 已同步官方解答 |
 | 3417 | [Zigzag Grid Traversal With Skip](https://leetcode.com/problems/zigzag-grid-traversal-with-skip/) | 🟢 E | 2d Array | [C++](../problems/3417.md) | O(M\*N) | O(M\*N) | ❌ 官方沒有解答 |
 
-## 🟣 易忘（1）
+## 🟣 易忘（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E | 2d Array | [C++](../problems/1260.md) | O(M\*N) | O(K) | 🌟 優於官方解答 |
+目前沒有標記為易忘的解法。
 
 ## 🔵 鞏固中（2）
 
@@ -38,12 +36,13 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（14）
+## 🟢 熟悉（15）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 566 | [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/) | 🟢 E | 2d Array | [C++](../problems/0566.md) | O(m \* n) | O(r \* c) |  |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | 🟢 E | 2d Array | [C++](../problems/0867.md) | O(M\*N) | O(M\*N) | ✅ 已同步官方解答 |
+| 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E | 2d Array | [C++](../problems/1260.md) | O(m × n) | O(1) | 🌟 優於官方解答 |
 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E | 2d Array | [C++](../problems/1260.md) | O(m × n) | O(m × n) | ⏳ 尚未同步 |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum) | 🟢 E | 2d Array | [C++](../problems/1572.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 1582 | [Special Positions in a Binary Matrix](https://leetcode.com/problems/special-positions-in-a-binary-matrix/) | 🟢 E | 2d Array | [C++](../problems/1582.md) | O(M\*N) | O(M+N) | ✅ 已同步官方解答 |

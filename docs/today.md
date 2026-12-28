@@ -1,12 +1,12 @@
 # 📅 今日題單（2026-12-28）
 
-🧊 題單已固定（完成 18/33）
+🧊 題單已固定（完成 19/33）
 
 🔁 **複習**（到期共 241 題）
 
 - [x] ⚫ [1318. Minimum Flips to Make a OR b Equal to c](problems/1318.md) · 🟡 Medium · bit-manipulation-or · 最後練習 2026-12-28
 - [x] ⚫ [49. Group Anagrams](problems/0049.md) · 🟡 Medium · hash-table-counting · 最後練習 2026-12-28
-- [ ] 🟣 [1260. Shift 2D Grid](problems/1260.md) · 🟢 Easy · 2d-array · 最後練習 2026-11-19
+- [x] ⚫ [1260. Shift 2D Grid](problems/1260.md) · 🟢 Easy · 2d-array · 最後練習 2026-12-28
 - [x] 🟤 [201. Bitwise AND of Numbers Range](problems/0201.md) · 🟡 Medium · bit-manipulation-and · 最後練習 2026-12-28
 - [x] 🟤 [318. Maximum Product of Word Lengths](problems/0318.md) · 🟡 Medium · bit-manipulation-mask · 最後練習 2026-12-28
 - [x] 🟢 [476. Number Complement](problems/0476.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-12-28
@@ -41,6 +41,6 @@
 - [ ] 👑 [1925. Count Square Sum Triples](problems/1925.md) · 🟢 Easy · math
 - [ ] 👑 [2206. Divide Array Into Equal Pairs](problems/2206.md) · 🟢 Easy · bit-manipulation
 
-📊 目前分布：🔴生疏 773　🟢熟練 419　🟠再練習 109　🔵鞏固中 76　🟣易忘 59　⚫背誦 16　🟤準熟練 12　（共 1464 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 773　🟢熟練 419　🟠再練習 109　🔵鞏固中 76　🟣易忘 58　⚫背誦 17　🟤準熟練 12　（共 1464 個解法，熟練 28.6%）
 
 🎯 目標 75% 熟練（1098 題），截止 2027-06-27：還差 679 題，剩 181 天，平均每天要新增 3.8 題（每週 26.3 題）熟練。
