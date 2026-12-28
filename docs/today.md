@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-28）
 
-🧊 題單已固定（完成 15/33）
+🧊 題單已固定（完成 16/33）
 
 🔁 **複習**（到期共 241 題）
 
@@ -20,7 +20,7 @@
 - [ ] 🟣 [292. Nim Game](problems/0292.md) · 🟢 Easy · math-game-theory · 最後練習 2026-11-23
 - [ ] 🟢 [513. Find Bottom Left Tree Value](problems/0513.md) · 🟡 Medium · tree-bfs-level-order · 最後練習 2026-11-23
 - [ ] 🟣 [989. Add to Array-Form of Integer](problems/0989.md) · 🟢 Easy · math-digit-decomposition · 最後練習 2026-11-24
-- [ ] 🟣 [1017. Convert to Base -2](problems/1017.md) · 🟡 Medium · math-digit-decomposition · 最後練習 2026-11-24
+- [x] 🟤 [1017. Convert to Base -2](problems/1017.md) · 🟡 Medium · math-digit-decomposition · 最後練習 2026-12-28
 - [ ] 🟣 [796. Rotate String](problems/0796.md) · 🟢 Easy · string-substring · 最後練習 2026-11-25
 
 🆕 **新題**（生疏池 780 題；👑 = 代表題，優先安排；🔒 Premium 另外標示在題號後）
@@ -41,6 +41,6 @@
 - [ ] 👑 [1925. Count Square Sum Triples](problems/1925.md) · 🟢 Easy · math
 - [ ] 👑 [2206. Divide Array Into Equal Pairs](problems/2206.md) · 🟢 Easy · bit-manipulation
 
-📊 目前分布：🔴生疏 773　🟢熟練 419　🟠再練習 109　🔵鞏固中 76　🟣易忘 64　⚫背誦 13　🟤準熟練 10　（共 1464 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 773　🟢熟練 419　🟠再練習 109　🔵鞏固中 76　🟣易忘 63　⚫背誦 13　🟤準熟練 11　（共 1464 個解法，熟練 28.6%）
 
 🎯 目標 75% 熟練（1098 題），截止 2027-06-27：還差 679 題，剩 181 天，平均每天要新增 3.8 題（每週 26.3 題）熟練。

@@ -19,12 +19,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 625 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimum Factorization](https://leetcode.com/problems/minimum-factorization/) | 🟡 M | Math Digit Decomposition | [C++](../problems/0625.md) | O(log num) | O(1) | ✅ 已同步官方解答 |
 
-## 🟣 易忘（4）
+## 🟣 易忘（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0989.md) | O(max(n, d)) | O(1) | ✅ 已同步官方解答 |
-| 1017 | [Convert to Base -2](https://leetcode.com/problems/convert-to-base-2) | 🟡 M | Math Digit Decomposition | [C++](../problems/1017.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 1404 | [Number of Steps to Reduce a Number in Binary Representation to One](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one/) | 🟡 M | Bit Manipulation | [C++](../problems/1404.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2180 | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | 🟢 E | Math Digit Decomposition | [C++](../problems/2180.md) | O(D) | O(1) | ❌ 官方沒有解答 |
 
@@ -34,9 +33,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0168.md) | O(log26N) | O(1) | ✅ 已同步官方解答 |
 
-## 🟤 準熟練（0）
+## 🟤 準熟練（1）
 
-目前沒有標記為準熟練的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1017 | [Convert to Base -2](https://leetcode.com/problems/convert-to-base-2) | 🟡 M | Math Digit Decomposition | [C++](../problems/1017.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟢 熟悉（37）
 
