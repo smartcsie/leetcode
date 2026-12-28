@@ -23,14 +23,13 @@
 | 2956 | [Find Common Elements Between Two Arrays](https://leetcode.com/problems/find-common-elements-between-two-arrays/) | 🟢 E | Bit Manipulation | [C++](../problems/2956.md) | O(N+M) | O(1) | ❌ 官方沒有解答 |
 | 3083 | [Existence of a Substring in a String and Its Reverse](https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse/) | 🟢 E | Bit Manipulation | [C++](../problems/3083.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
-## 🟣 易忘（10）
+## 🟣 易忘（9）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 260 | [Single Number III](https://leetcode.com/problems/single-number-iii) | 🟡 M | Bit Manipulation | [C++](../problems/0260.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers) | 🟡 M | Bit Manipulation | [C++](../problems/0371.md) | O(1) | O(1) |  |
 | 401 | [Binary Watch](https://leetcode.com/problems/binary-watch/) | 🟢 E | Bit Manipulation | [C++](../problems/0401.md) | O(1) | O(1) | ✅ 已同步官方解答 |
-| 476 | [Number Complement](https://leetcode.com/problems/number-complement) | 🟢 E | Bit Manipulation | [C++](../problems/0476.md) | O(1) | O(1) | ⏳ 尚未同步 |
 | 1009 | [Complement of Base 10 Integer](https://leetcode.com/problems/complement-of-base-10-integer) | 🟢 E | Bit Manipulation | [C++](../problems/1009.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1256 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M | Bit Manipulation | [C++](../problems/1256.md) | O(log N) | O(log N) | ❌ 官方沒有解答 |
 | 1545 | [Find Kth Bit in Nth Binary String](https://leetcode.com/problems/find-kth-bit-in-nth-binary-string/) | 🟡 M | Backtracking Permutation | [C++](../problems/1545.md) | O(1) | O(1) | ✅ 已同步官方解答 |
@@ -38,18 +37,21 @@
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers) | 🟢 E | Bit Manipulation | [C++](../problems/2235.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E | Bit Manipulation | [C++](../problems/3370.md) |  |  | 🌟 優於官方解答 |
 
-## 🔵 鞏固中（2）
+## 🔵 鞏固中（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits) | 🟢 E | Bit Manipulation | [C++](../problems/0190.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| 476 | [Number Complement](https://leetcode.com/problems/number-complement) | 🟢 E | Bit Manipulation | [C++](../problems/0476.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| 476 | [Number Complement](https://leetcode.com/problems/number-complement) | 🟢 E | Bit Manipulation | [C++](../problems/0476.md) | O(1) | O(1) | ⏳ 尚未同步 |
+| 476 | [Number Complement](https://leetcode.com/problems/number-complement) | 🟢 E | Bit Manipulation | [C++](../problems/0476.md) | O(1) | O(1) | ⏳ 尚未同步 |
 | 477 | [Total Hamming Distance](https://leetcode.com/problems/total-hamming-distance/) | 🟡 M | Bit Manipulation | [C++](../problems/0477.md) | O(31\*N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（29）
+## 🟢 熟悉（28）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -58,7 +60,6 @@
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | 🟢 E | Bit Manipulation | [C++](../problems/0349.md) | O(N+M) | O(N) | 🌟 優於官方解答 |
 | 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | 🟢 E | Bit Manipulation | [C++](../problems/0389.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 476 | [Number Complement](https://leetcode.com/problems/number-complement) | 🟢 E | Bit Manipulation | [C++](../problems/0476.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
-| 476 | [Number Complement](https://leetcode.com/problems/number-complement) | 🟢 E | Bit Manipulation | [C++](../problems/0476.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 693 | [Binary Number with Alternating Bits](https://leetcode.com/problems/binary-number-with-alternating-bits/) | 🟢 E | Bit Manipulation | [C++](../problems/0693.md) | O(1) | O(1) | 🌟 優於官方解答 |
 | 693 | [Binary Number with Alternating Bits](https://leetcode.com/problems/binary-number-with-alternating-bits/) | 🟢 E | Bit Manipulation | [C++](../problems/0693.md) | O(logn) | O(1) |  |
 | 1009 | [Complement of Base 10 Integer](https://leetcode.com/problems/complement-of-base-10-integer) | 🟢 E | Bit Manipulation | [C++](../problems/1009.md) | O(logN) | O(1) | ✅ 已同步官方解答 |

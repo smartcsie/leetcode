@@ -10,7 +10,7 @@ class Solution {
 public:
     int findComplement(int num) {
         int bits = bit_width(static_cast<unsigned int>(num));
-        long mask = (1u << bits) - 1;
-        return static_cast<int>(mask - num);
+        unsigned mask = (1u << bits) - 1;
+        return mask ^ num;
     }
 };

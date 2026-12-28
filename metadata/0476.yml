@@ -41,6 +41,9 @@ solutions:
   - date: '2026-11-20'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
 - file: Solution_0476_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -49,8 +52,7 @@ solutions:
   - bit-manipulation
   time: O(1)
   space: O(1)
-  familiarity: 熟練
-  mastered_date: '2026-11-17'
+  familiarity: 鞏固中
   official_solution: synced
   attempts:
   - date: '2026-11-17'
@@ -62,6 +64,9 @@ solutions:
   - date: '2026-11-20'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
 - file: Solution_0476_2.cpp
   difficulty: 🟢 Easy
   tags:
@@ -70,7 +75,7 @@ solutions:
   - bit-manipulation
   time: O(1)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 鞏固中
   official_solution: pending
   tricks:
   - __builtin_clz
@@ -81,5 +86,23 @@ solutions:
   - date: '2026-11-20'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: __builtin_clz
+- file: Solution_0476_3.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Bit Manipulation
+  topics:
+  - bit-manipulation
+  time: O(1)
+  space: O(1)
+  familiarity: 鞏固中
+  is_best: true
+  official_solution: pending
+  attempts:
+  - date: '2026-12-28'
+    result: 對
+    reason: null
