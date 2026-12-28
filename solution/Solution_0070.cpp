@@ -30,13 +30,14 @@
 class Solution {
 public:
     int climbStairs(int n) {
-        if(n <= 2) return n;
-        int n1 = 1, n2 = 2, n3;
-        for(int i = 3; i <= n; i++) {
-            n3 = n1 + n2;
-            n1 = n2;
-            n2 = n3;
+        if(n == 1) return 1;
+        if(n == 2) return 2;
+        int f1 = 1, f2 = 2, fn;
+        for(int i = 3; i <=n; i++) {
+            fn = f1 + f2;
+            f1= f2;
+            f2 = fn;
         }
-        return n3;
+        return fn;
     }
 };

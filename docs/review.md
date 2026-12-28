@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：744 題　🟠 再練習：101 題　🟣 易忘：57 題　🔵 鞏固中：62 題　🟤 準熟練：5 題　🟢 熟練：350 題　⚪ 未標記：1 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：743 題　🟠 再練習：101 題　🟣 易忘：57 題　🔵 鞏固中：62 題　🟤 準熟練：5 題　🟢 熟練：351 題　⚪ 未標記：1 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1041 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 1039 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（89）](#review-math)　[📊 Bit Manipulation（49）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（110）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（89）](#review-math)　[📊 Bit Manipulation（49）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（110）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（135）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -848,7 +848,7 @@
 | 🔵 鞏固中 | 1099 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | Sorting | [C++](problems/1099.md) | O(NlogN) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-dynamic-programming"></a>
-#### 🧩 Dynamic Programming（137）
+#### 🧩 Dynamic Programming（135）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -857,8 +857,6 @@
 | 🔴 生疏 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) | 🟡 M | Dp Kadane | [C++](problems/0053.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii) | 🟡 M | Dp Grid Path, Dynamic Programming Grid Path, DP | [C++](problems/0063.md) | O(M\*N) | O(N) |  |
 | 🔴 生疏 | 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | 🟡 M | Dp Grid Path | [C++](problems/0064.md) | O(M\*N) | O(1) |  |
-| 🔴 生疏 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E | Dp Fibonacci | [C++](problems/0070.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E | Dp Fibonacci, Dynamic Programming Fibonacci | [C++](problems/0070.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | 🟡 M | Dp Lcs | [C++](problems/0072.md) | O(N\*M) | O(N\*M) |  |
 | 🔴 生疏 | 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | 🟡 M | Dp Fibonacci | [C++](problems/0091.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 95 | [Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/) | 🟡 M | Dp Interval | [C++](problems/0095.md) | O(Catalan(N) \* N) | O(Catalan(N) \* N) |  |
@@ -1216,7 +1214,7 @@
 | [design](topics/design.md) | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 23 |
 | [dp-bitmask](topics/dp-bitmask.md) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
 | [dp-digit](topics/dp-digit.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [dp-fibonacci](topics/dp-fibonacci.md) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
+| [dp-fibonacci](topics/dp-fibonacci.md) | 9 | 0 | 0 | 0 | 0 | 1 | 0 | 10 |
 | [dp-game-theory](topics/dp-game-theory.md) | 7 | 0 | 1 | 0 | 0 | 0 | 0 | 8 |
 | [dp-greedy-pointer](topics/dp-greedy-pointer.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [dp-grid-path](topics/dp-grid-path.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |

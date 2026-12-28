@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-28）
 
-🧊 題單已固定（完成 5/13）
+🧊 題單已固定（完成 6/13）
 
 🔁 **複習**（到期共 241 題）
 
@@ -16,11 +16,11 @@
 🆕 **新題**（生疏池 780 題；👑 = 代表題，優先安排；🔒 Premium 另外標示在題號後）
 
 - [ ] 👑 [28. Find the Index of the First Occurrence in a String](problems/0028.md) · 🟢 Easy · string-kmp
-- [ ] 👑 [70. Climbing Stairs](problems/0070.md) · 🟢 Easy · dp-fibonacci
+- [x] 👑 [70. Climbing Stairs](problems/0070.md) · 🟢 Easy · dp-fibonacci
 - [ ] 👑 [94. Binary Tree Inorder Traversal](problems/0094.md) · 🟢 Easy · tree-traversal
 - [ ] 👑 [118. Pascal's Triangle](problems/0118.md) · 🟢 Easy · dynamic-programming
 - [ ] 👑 [119. Pascal's Triangle II](problems/0119.md) · 🟢 Easy · math-combination
 
-📊 目前分布：🔴生疏 780　🟢熟練 416　🟠再練習 109　🔵鞏固中 75　🟣易忘 70　🟤準熟練 7　⚫背誦 4　（共 1461 個解法，熟練 28.5%）
+📊 目前分布：🔴生疏 778　🟢熟練 418　🟠再練習 109　🔵鞏固中 75　🟣易忘 70　🟤準熟練 7　⚫背誦 5　（共 1462 個解法，熟練 28.6%）
 
-🎯 目標 75% 熟練（1096 題），截止 2027-06-27：還差 680 題，剩 181 天，平均每天要新增 3.8 題（每週 26.3 題）熟練。
+🎯 目標 75% 熟練（1097 題），截止 2027-06-27：還差 679 題，剩 181 天，平均每天要新增 3.8 題（每週 26.3 題）熟練。

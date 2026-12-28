@@ -10,7 +10,8 @@ solutions:
   - dp-fibonacci
   time: O(N)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-28'
   official_solution: null
   related:
   - 509
@@ -22,23 +23,43 @@ solutions:
   - date: '2026-11-10'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Fibonacci
 - file: Solution_0070_1.cpp
   difficulty: 🟢 Easy
   tags:
   - Dp Fibonacci
-  - Dynamic Programming Fibonacci
   topics:
   - dp-fibonacci
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-28'
   official_solution: null
   attempts:
   - date: '2026-09-25'
     result: 對
     reason: null
   - date: '2026-11-10'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
+- file: Solution_0070_2.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Dp Fibonacci
+  topics:
+  - dp-fibonacci
+  time: ''
+  space: ''
+  familiarity: 背誦
+  official_solution: synced
+  attempts:
+  - date: '2026-12-28'
     result: 對
     reason: null
