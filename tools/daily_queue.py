@@ -7,6 +7,7 @@
     python3 tools/daily_queue.py --md docs/today.md    # 同時產生網站頁面
     python3 tools/daily_queue.py --md docs/today.md --archive docs/daily   # 另外保留每天的題單，可回頭看前一天
     python3 tools/daily_queue.py --md docs/today.md --archive docs/daily --freeze   # 當天第一次產生後固定題單，之後重跑不換題，只更新完成打勾
+    python3 tools/daily_queue.py --md docs/today.md --archive docs/daily --freeze --add-review 3 --add-new 3   # 練習完還想多做：在已固定的題單後面再追加題目
     python3 tools/daily_queue.py --target 0.7 --deadline 2027-06-20   # 顯示距離目標的進度
     python3 tools/daily_queue.py --ignore tools/ignore_numbers.txt    # 這些題號不算進分母、也不排進題單（例如 premium）
 
@@ -177,6 +178,8 @@ def main():
     ap.add_argument('--md', help='同時輸出成 markdown（例如 docs/today.md）')
     ap.add_argument('--archive', help='另外把當天題單存成 <資料夾>/YYYY-MM-DD.md 並更新 <資料夾>/index.md（例如 docs/daily）')
     ap.add_argument('--freeze', action='store_true', help='今天已產生過題單就沿用（不重新挑題），只更新完成打勾；需搭配 --md 或 --archive')
+    ap.add_argument('--add-review', type=int, default=0, help='今天再追加幾題複習題（接在已固定的題單後面，追加後會寫回檔案並一起固定）')
+    ap.add_argument('--add-new', type=int, default=0, help='今天再追加幾題新題（同上）')
     ap.add_argument('--target', type=float, help='熟練比例目標，例如 0.7')
     ap.add_argument('--deadline', help='目標日期 YYYY-MM-DD')
     ap.add_argument('--ignore', help='文字檔，每行一個題號；這些題不計入分母也不排進題單')
@@ -203,14 +206,24 @@ def main():
         frozen = load_frozen([os.path.join(a.archive, f'{today.isoformat()}.md') if a.archive else None, a.md], today)
     if frozen:
         f_rev, f_new, f_due, f_pool = frozen
+        if a.add_review or a.add_new:
+            taken = set(f_rev) | set(f_new)             # 已在今天題單裡的題號，追加時不重複
+            extra_rev, _ = pick_review([it for it in items if it['number'] not in taken], today, a.add_review)
+            taken |= {it['number'] for it in extra_rev}
+            shortfall = max(0, a.add_review - len(extra_rev))   # 到期題不夠，名額讓給新題
+            extra_new, _ = pick_new(items, taken, a.add_new + shortfall)
+            f_rev = f_rev + [it['number'] for it in extra_rev]
+            f_new = f_new + [it['number'] for it in extra_new]
+            print(f'➕ 在今天的題單後面追加 {len(extra_rev)} 題複習、{len(extra_new)} 題新題')
         review = pick_by_numbers(items, f_rev, today)
         new = pick_by_numbers(items, f_new, today)
         due_total = f_due if f_due is not None else len(review)
         new_pool = f_pool if f_pool is not None else len(new)
     else:
-        review, due_total = pick_review(items, today, a.review)
-        shortfall = max(0, a.review - len(review))        # 到期題不夠，就把名額讓給新題
-        new, new_pool = pick_new(items, {r['number'] for r in review}, a.new + shortfall)
+        n_rev, n_new = a.review + a.add_review, a.new + a.add_new   # 今天第一次產生時，--add-* 直接加進名額
+        review, due_total = pick_review(items, today, n_rev)
+        shortfall = max(0, n_rev - len(review))           # 到期題不夠，就把名額讓給新題
+        new, new_pool = pick_new(items, {r['number'] for r in review}, n_new + shortfall)
     done = {it['number'] for it in review + new if it['last'] == today}   # 今天已有練習記錄 = 完成
     n_all = len(review) + len(new)
     freeze_line = f'🧊 題單已固定（完成 {len(done)}/{n_all}）' if frozen else None

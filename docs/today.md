@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-28）
 
-🧊 題單已固定（完成 7/13）
+🧊 題單已固定（完成 7/23）
 
 🔁 **複習**（到期共 241 題）
 
@@ -12,6 +12,11 @@
 - [x] 🟢 [476. Number Complement](problems/0476.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-12-28
 - [x] 🟢 [1009. Complement of Base 10 Integer](problems/1009.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-12-28
 - [x] 🟤 [3226. Number of Bit Changes to Make Two Integers Equal](problems/3226.md) · 🟢 Easy · hamming-distance · 最後練習 2026-12-28
+- [ ] 🟢 [3370. Smallest Number With All Set Bits](problems/3370.md) · 🟢 Easy · bit-manipulation-mask · 最後練習 2026-11-20
+- [ ] 🟣 [3827. Count Monobit Integers](problems/3827.md) · 🟢 Easy · math · 最後練習 2026-11-20
+- [ ] 🟢 [1551. Minimum Operations to Make Array Equal](problems/1551.md) · 🟡 Medium · greedy · 最後練習 2026-11-22
+- [ ] 🟣 [172. Factorial Trailing Zeroes](problems/0172.md) · 🟡 Medium · math-formula · 最後練習 2026-11-23
+- [ ] 🟣 [258. Add Digits](problems/0258.md) · 🟢 Easy · math-formula · 最後練習 2026-11-23
 
 🆕 **新題**（生疏池 780 題；👑 = 代表題，優先安排；🔒 Premium 另外標示在題號後）
 
@@ -20,6 +25,11 @@
 - [x] 👑 [94. Binary Tree Inorder Traversal](problems/0094.md) · 🟢 Easy · tree-traversal
 - [ ] 👑 [118. Pascal's Triangle](problems/0118.md) · 🟢 Easy · dynamic-programming
 - [ ] 👑 [119. Pascal's Triangle II](problems/0119.md) · 🟢 Easy · math-combination
+- [ ] 👑 [121. Best Time to Buy and Sell Stock](problems/0121.md) · 🟢 Easy · dp-state-machine
+- [ ] 👑 [169. Majority Element](problems/0169.md) · 🟢 Easy · array-boyer-moore
+- [ ] 👑 [202. Happy Number](problems/0202.md) · 🟢 Easy · hash-table-existence
+- [ ] 👑 [455. Assign Cookies](problems/0455.md) · 🟢 Easy · greedy-fractional-knapsack
+- [ ] 👑 [561. Array Partition](problems/0561.md) · 🟢 Easy · sorting
 
 📊 目前分布：🔴生疏 776　🟢熟練 419　🟠再練習 109　🔵鞏固中 75　🟣易忘 70　🟤準熟練 7　⚫背誦 6　（共 1462 個解法，熟練 28.7%）
 
