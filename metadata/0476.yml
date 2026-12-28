@@ -44,6 +44,9 @@ solutions:
   - date: '2026-12-28'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
 - file: Solution_0476_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -62,6 +65,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-20'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null
   - date: '2026-12-28'
@@ -89,6 +95,9 @@ solutions:
   - date: '2026-12-28'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: __builtin_clz
 - file: Solution_0476_3.cpp
@@ -106,3 +115,8 @@ solutions:
   - date: '2026-12-28'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
+  is_representative: true
+  representative_tag: generate mask

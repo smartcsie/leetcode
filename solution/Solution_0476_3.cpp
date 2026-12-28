@@ -16,7 +16,7 @@
 class Solution {
 public:
     int findComplement(int num) {
-        unsigned mask = ~0u >> __builtin_clz(num);   // 32 個 1 右移 clz 位，只留下覆蓋 num 有效位元的 1
-        return mask ^ num;                           // 遮罩內的位元翻轉，前導零維持 0
+        unsigned mask = ~0u >> __builtin_clz(num);   
+        return mask ^ num;                           
     }
 };
