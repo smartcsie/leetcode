@@ -10,7 +10,8 @@ solutions:
   - tree-traversal
   time: O(N)
   space: O(H)
-  familiarity: 生疏
+  familiarity: 熟練
+  mastered_date: '2026-12-28'
   official_solution: synced
   attempts:
   - date: '2026-09-15'
@@ -23,6 +24,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-11'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null
   is_representative: true
@@ -35,7 +39,7 @@ solutions:
   - tree-traversal
   time: O(N)
   space: O(H)
-  familiarity: 生疏
+  familiarity: 背誦
   official_solution: synced
   attempts:
   - date: '2026-10-04'
@@ -45,5 +49,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-11'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null

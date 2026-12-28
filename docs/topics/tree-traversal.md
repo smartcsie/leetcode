@@ -1,11 +1,9 @@
 # tree-traversal
 
-## 🔴 生疏（10）
+## 🔴 生疏（8）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
-| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 428 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Serialize and Deserialize N-ary Tree](https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/) | 🔴 H | Tree Traversal | [C++](../problems/0428.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 431 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Encode N-ary Tree to Binary Tree](https://leetcode.com/problems/encode-n-ary-tree-to-binary-tree/) | 🔴 H | Tree Traversal | [C++](../problems/0431.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 536 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Construct Binary Tree from String](https://leetcode.com/problems/construct-binary-tree-from-string/) | 🟡 M | Tree Traversal | [C++](../problems/0536.md) | O(N) | O(H) | ⏳ 尚未同步 |
@@ -35,10 +33,12 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（5）
+## 🟢 熟悉（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0144.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0145.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 429 | [N-ary Tree Level Order Traversal](https://leetcode.com/problems/n-ary-tree-level-order-traversal) | 🟡 M | Tree Traversal | [C++](../problems/0429.md) | O(N) | O(W) | ✅ 已同步官方解答 |
