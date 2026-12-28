@@ -18,32 +18,25 @@
  * - 預先計算好所有字串的 `masks` 後，透過巢狀迴圈兩兩配對，若符合無交集條件，則更新最大長度乘積。
  */
 
-
+class Solution {
 public:
     int maxProduct(vector<string>& words) {
-        const size_t n = words.size();
-        std::vector<uint32_t> masks(n, 0);
-        std::vector<uint32_t> lens(n);
-
-        for (size_t i = 0; i < n; ++i) {
-            uint32_t m = 0;
-            for (char c : words[i]) {
-                m |= 1U << (c - 'a');
-            }
-            masks[i] = m;
-            lens[i] = static_cast<uint32_t>(words[i].size());
+        int maxLen = 0;
+        int n = words.size();
+        vector<int> chs(n, 0);
+        vector<int> len(n, 0);
+        for(int i = 0; i < n; i++) {
+            for(char& c : words[i]) chs[i] |= 1 << (c - 'a');
+            len[i] = words[i].size();
         }
-
-        uint32_t ans = 0;
-        for (size_t i = 0; i < n; ++i) {
-            const uint32_t mi = masks[i];
-            const uint32_t li = lens[i];
-            for (size_t j = i + 1; j < n; ++j) {
-                if ((mi & masks[j]) == 0) {
-                    ans = std::max(ans, li * lens[j]);
+        for(int i = 0; i < n - 1; i++) {
+            for(int j = i + 1; j < n; j++) {
+                if((chs[i] & chs[j]) == 0) {
+                    maxLen = max(maxLen, len[i] * len[j]);
                 }
             }
         }
-        return static_cast<int>(ans);
+        return maxLen;
     }
 };
+
