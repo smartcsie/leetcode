@@ -1,6 +1,6 @@
 number: 3823
 title: Reverse Letters Then Special Characters
-url: leetcode.com/problems/reverse-letters-then-special-characters-in-a-string
+url: https://leetcode.com/problems/reverse-letters-then-special-characters-in-a-string
 solutions:
 - file: Solution_3823.cpp
   difficulty: 🟢 Easy

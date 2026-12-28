@@ -36,4 +36,4 @@
 | 2413 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | 🟢 E | Math Gcd | [C++](../problems/2413.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 2807 | [Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/) | 🟡 M | Math Gcd | [C++](../problems/2807.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 3658 | [GCD of Odd and Even Sums](https://leetcode.com/problems/gcd-of-odd-and-even-sums) | 🟢 E | Math Gcd | [C++](../problems/3658.md) | O(1) | O(1) | ✅ 已同步官方解答 |
-| 3867 | [Sum of GCD of Formed Pairs](leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | 🟡 M | Math Gcd | [C++](../problems/3867.md) | O(NlogN) | O(N) | ✅ 已同步官方解答 |
+| 3867 | [Sum of GCD of Formed Pairs](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | 🟡 M | Math Gcd | [C++](../problems/3867.md) | O(NlogN) | O(N) | ✅ 已同步官方解答 |

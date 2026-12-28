@@ -945,7 +945,8 @@ function escapeYamlScalar(s) {
 function collectStructuredData() {
   const number = pad4(document.getElementById('number').value);
   const title = document.getElementById('title').value.trim();
-  const url = document.getElementById('url').value.trim();
+  const url = document.getElementById('url').value.trim()
+                .replace(/^(?!https?:\/\/)/, 'https://');
 
   if (!number) { alert('請填題號'); return null; }
   if (!title) { alert('請填標題'); return null; }
