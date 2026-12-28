@@ -14,7 +14,8 @@
 規則（可在下面 REVIEW_INTERVAL_DAYS 調整，這是我預設的間隔，不是你原本的升降規則）：
   - 每個「解法」依熟悉度有一個複習間隔；距離最後一次練習（attempts 最新日期，沒有就用 mastered_date）
     超過間隔就算到期。從沒有日期的到期題視為最優先。
-  - 到期的題依「逾期比例 × 等級權重」排序，易忘、再練習優先，熟練最後。
+  - 到期的題依「逾期比例 × 等級權重」排序，易忘、再練習優先。
+  - 熟練目前不排進每日題單（MASTERED_REVIEW_DAYS = None）；之後想抽查，把它改成天數（例如 90）。
   - 「背誦」（特殊解法，要找時間背）不排進每日題單，也不算進熟練；只會顯示在分布統計裡。
   - 新題從「生疏」挑：代表題優先，其次 Easy→Hard，同一個分類盡量不重複，不足再補。
 """
@@ -27,8 +28,14 @@ except ImportError:
     print("需要 PyYAML，請先執行: pip install pyyaml --break-system-packages")
     sys.exit(1)
 
+# 熟練題要不要排進每日複習：
+#   None = 完全不排（目前設定）
+#   填天數（例如 90）= 超過這麼多天沒練的熟練題才抽查；沒有任何日期紀錄的熟練題不算到期
+MASTERED_REVIEW_DAYS = None
 # 複習間隔（天）。「生疏」不在這裡，因為它屬於新題。
-REVIEW_INTERVAL_DAYS = {'易忘': 2, '再練習': 3, '練習過': 5, '鞏固中': 5, '準熟練': 10, '熟練': 45}
+REVIEW_INTERVAL_DAYS = {'易忘': 2, '再練習': 3, '練習過': 5, '鞏固中': 5, '準熟練': 10}
+if MASTERED_REVIEW_DAYS:
+    REVIEW_INTERVAL_DAYS['熟練'] = MASTERED_REVIEW_DAYS
 # 到期排序的等級權重：越容易忘的越優先
 LEVEL_WEIGHT = {'易忘': 1.5, '再練習': 1.3, '練習過': 1.1, '鞏固中': 1.2, '準熟練': 1.1, '熟練': 0.5}
 LEVEL_EMOJI = {'生疏': '🔴', '再練習': '🟠', '易忘': '🟣', '鞏固中': '🔵', '準熟練': '🟤', '熟練': '🟢', '練習過': '🟡', '背誦': '⚫'}
@@ -88,9 +95,11 @@ def pick_review(items, today, n):
         if not interval:
             continue
         days = (today - it['last']).days if it['last'] else None
+        if days is None and it['level'] == '熟練':   # 沒有日期紀錄的熟練題不算到期，避免淹沒其他題
+            continue
         if days is not None and days < interval:
             continue
-        ratio = (1.0 if it['level'] == '熟練' else 99.0) if days is None else days / interval   # 沒日期的熟練只算剛好到期，避免淹沒其他題
+        ratio = 99.0 if days is None else days / interval   # 從沒有日期的到期題視為最優先
         it = dict(it, days=days, score=ratio * LEVEL_WEIGHT[it['level']])
         due.append(it)
     due.sort(key=lambda x: (-x['score'], x['number']))

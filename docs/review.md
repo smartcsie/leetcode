@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：741 題　🟠 再練習：101 題　🟣 易忘：54 題　🔵 鞏固中：62 題　🟤 準熟練：6 題　🟢 熟練：352 題　⚪ 未標記：4 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：740 題　🟠 再練習：101 題　🟣 易忘：54 題　🔵 鞏固中：63 題　🟤 準熟練：6 題　🟢 熟練：352 題　⚪ 未標記：4 題
 
 ---
 
@@ -269,7 +269,6 @@
 | 🔴 生疏 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals) | 🟡 M | Array Interval | [C++](problems/0056.md) | O(NlogN) | O(logN) |  |
 | 🔴 生疏 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval) | 🟡 M | Array Interval | [C++](problems/0057.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | 🟡 M | Array, Simulation | [C++](problems/0059.md) | O(N²) | O(1) |  |
-| 🔴 生疏 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 E | Array Boyer Moore | [C++](problems/0169.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | 🟡 M | Array, Voting Algorithm | [C++](problems/0229.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 🟡 M | Array Prefix Sum, Prefix Sum | [C++](problems/0238.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 245 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Shortest Word Distance III](https://leetcode.com/problems/shortest-word-distance-iii/) | 🟡 M | Array Linear Scan | [C++](problems/0245.md) | O(N × L) | O(1) | ⏳ 尚未同步 |
@@ -338,6 +337,7 @@
 | 🟣 易忘 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E | 2d Array | [C++](problems/1260.md) | O(M\*N) | O(K) | 🌟 優於官方解答 |
 | 🟣 易忘 | 2133 | [Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers) | 🟢 E | Array Negative Marking | [C++](problems/2133.md) | O(N²) | O(1) | ❌ 官方沒有解答 |
 | 🔵 鞏固中 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | 🟡 M | 2d Array | [C++](problems/0073.md) | O(M\*N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 E | Array Boyer Moore | [C++](problems/0169.md) | O(N) | O(1) |  |
 | 🔵 鞏固中 | 243 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Shortest Word Distance](https://leetcode.com/problems/shortest-word-distance/) | 🟢 E | Array | [C++](problems/0243.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 252 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) | 🟢 E | Array Interval | [C++](problems/0252.md) | O(N log N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 531 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 2d Array | [C++](problems/0531.md) | O(M \* N) | O(M + N) | ✅ 已同步官方解答 |
@@ -1182,7 +1182,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [2d-array](topics/2d-array.md) | 8 | 3 | 1 | 2 | 0 | 13 | 0 | 27 |
 | [array](topics/array.md) | 11 | 2 | 0 | 3 | 0 | 15 | 0 | 31 |
-| [array-boyer-moore](topics/array-boyer-moore.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [array-boyer-moore](topics/array-boyer-moore.md) | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 2 |
 | [array-continuous-counting](topics/array-continuous-counting.md) | 6 | 1 | 0 | 0 | 0 | 8 | 0 | 15 |
 | [array-difference-array](topics/array-difference-array.md) | 4 | 0 | 0 | 0 | 0 | 3 | 0 | 7 |
 | [array-interval](topics/array-interval.md) | 7 | 0 | 2 | 1 | 0 | 0 | 0 | 10 |

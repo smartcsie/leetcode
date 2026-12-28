@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-28）
 
-🧊 題單已固定（完成 11/23）
+🧊 題單已固定（完成 12/23）
 
 🔁 **複習**（到期共 241 題）
 
@@ -26,11 +26,11 @@
 - [ ] 👑 [118. Pascal's Triangle](problems/0118.md) · 🟢 Easy · dynamic-programming
 - [ ] 👑 [119. Pascal's Triangle II](problems/0119.md) · 🟢 Easy · math-combination
 - [ ] 👑 [121. Best Time to Buy and Sell Stock](problems/0121.md) · 🟢 Easy · dp-state-machine
-- [ ] 👑 [169. Majority Element](problems/0169.md) · 🟢 Easy · array-boyer-moore
+- [x] 👑 [169. Majority Element](problems/0169.md) · 🟢 Easy · array-boyer-moore
 - [ ] 👑 [202. Happy Number](problems/0202.md) · 🟢 Easy · hash-table-existence
 - [ ] 👑 [455. Assign Cookies](problems/0455.md) · 🟢 Easy · greedy-fractional-knapsack
 - [ ] 👑 [561. Array Partition](problems/0561.md) · 🟢 Easy · sorting
 
-📊 目前分布：🔴生疏 775　🟢熟練 419　🟠再練習 109　🔵鞏固中 75　🟣易忘 67　⚫背誦 9　🟤準熟練 9　（共 1463 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 774　🟢熟練 419　🟠再練習 109　🔵鞏固中 76　🟣易忘 67　⚫背誦 9　🟤準熟練 9　（共 1463 個解法，熟練 28.6%）
 
 🎯 目標 75% 熟練（1098 題），截止 2027-06-27：還差 679 題，剩 181 天，平均每天要新增 3.8 題（每週 26.3 題）熟練。
