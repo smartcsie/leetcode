@@ -10,7 +10,7 @@ solutions:
   - math
   time: O(1)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   note: '> **0->1，1->2，2->2，3->3...，6->3，7->4，**等於算(n+1)的bit數目**<br>
 
     > **return bit_width(static_cast<uint32_t>(n + 1));** <br>
@@ -31,5 +31,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-20'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null

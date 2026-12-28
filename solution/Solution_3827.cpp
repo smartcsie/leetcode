@@ -14,6 +14,6 @@ class Solution {
 public:
     int countMonobit(int n) {
         // std::bit_width 返回整數二進位表示中，從最高位 1 到最後一位的總長度
-        return std::bit_width(static_cast<uint32_t>(n + 1));
+        return std::bit_width(static_cast<unsigned int>(n + 1));
     }
 };
