@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-28）
 
-🧊 題單已固定（完成 17/33）
+🧊 題單已固定（完成 18/33）
 
 🔁 **複習**（到期共 241 題）
 
@@ -16,7 +16,7 @@
 - [x] ⚫ [3827. Count Monobit Integers](problems/3827.md) · 🟢 Easy · math · 最後練習 2026-12-28
 - [ ] 🟢 [1551. Minimum Operations to Make Array Equal](problems/1551.md) · 🟡 Medium · greedy · 最後練習 2026-11-22
 - [x] ⚫ [172. Factorial Trailing Zeroes](problems/0172.md) · 🟡 Medium · math-formula · 最後練習 2026-12-28
-- [ ] 🟣 [258. Add Digits](problems/0258.md) · 🟢 Easy · math-formula · 最後練習 2026-11-23
+- [x] ⚫ [258. Add Digits](problems/0258.md) · 🟢 Easy · math-formula · 最後練習 2026-12-28
 - [ ] 🟣 [292. Nim Game](problems/0292.md) · 🟢 Easy · math-game-theory · 最後練習 2026-11-23
 - [ ] 🟢 [513. Find Bottom Left Tree Value](problems/0513.md) · 🟡 Medium · tree-bfs-level-order · 最後練習 2026-11-23
 - [ ] 🟣 [989. Add to Array-Form of Integer](problems/0989.md) · 🟢 Easy · math-digit-decomposition · 最後練習 2026-11-24
@@ -41,6 +41,6 @@
 - [ ] 👑 [1925. Count Square Sum Triples](problems/1925.md) · 🟢 Easy · math
 - [ ] 👑 [2206. Divide Array Into Equal Pairs](problems/2206.md) · 🟢 Easy · bit-manipulation
 
-📊 目前分布：🔴生疏 773　🟢熟練 419　🟠再練習 109　🔵鞏固中 76　🟣易忘 61　⚫背誦 14　🟤準熟練 12　（共 1464 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 773　🟢熟練 419　🟠再練習 109　🔵鞏固中 76　🟣易忘 59　⚫背誦 16　🟤準熟練 12　（共 1464 個解法，熟練 28.6%）
 
 🎯 目標 75% 熟練（1098 題），截止 2027-06-27：還差 679 題，剩 181 天，平均每天要新增 3.8 題（每週 26.3 題）熟練。

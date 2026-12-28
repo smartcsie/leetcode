@@ -10,7 +10,7 @@ solutions:
   - math-formula
   time: O(1)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   note: '> **(num - 1) % 9 + 1** <br>'
   official_solution: synced
   tricks:
@@ -37,6 +37,9 @@ solutions:
   - date: '2026-11-23'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
 - file: Solution_0258_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -45,7 +48,7 @@ solutions:
   - math
   time: O(logn)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   official_solution: synced
   attempts:
   - date: '2026-10-08'
@@ -61,5 +64,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-23'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null
