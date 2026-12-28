@@ -10,7 +10,7 @@ solutions:
   - string-substring
   time: O(N)
   space: O(N)
-  familiarity: 易忘
+  familiarity: 準熟練
   note: '> **s.size() == goal.size() && (s + s).find(goal) != string::npos;** <br>'
   official_solution: synced
   attempts:
@@ -23,6 +23,9 @@ solutions:
   - date: '2026-11-25'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
 - file: Solution_0796_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -31,9 +34,12 @@ solutions:
   - string-kmp
   time: O(n)
   space: O(n)
-  familiarity: 易忘
+  familiarity: 背誦
   official_solution: synced
   attempts:
   - date: '2026-11-25'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null
