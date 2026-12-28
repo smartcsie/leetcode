@@ -10,7 +10,7 @@ solutions:
   - math-formula
   time: O(log₅N)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   note: '> **勒讓德定理 (Legendre''s Formula)**<br>
 
     > **在n!的所有因數中，總共有幾個質因數5**<br>'
@@ -26,5 +26,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-23'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null

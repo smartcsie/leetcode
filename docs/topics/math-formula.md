@@ -13,11 +13,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 800 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Similar RGB Color](https://leetcode.com/problems/similar-rgb-color/) | 🟢 E | Math Formula | [C++](../problems/0800.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 
-## 🟣 易忘（5）
+## 🟣 易忘（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes) | 🟡 M | Math Formula | [C++](../problems/0172.md) | O(log₅N) | O(1) |  |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E | Math Formula | [C++](../problems/0258.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | 🟢 E | Math Formula | [C++](../problems/0367.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 1551 | [Minimum Operations to Make Array Equal](https://leetcode.com/problems/minimum-operations-to-make-array-equal/) | 🟡 M | Math Formula | [C++](../problems/1551.md) | O(1) | O(1) | ✅ 已同步官方解答 |
@@ -34,8 +33,9 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（1）
+## 🟢 熟悉（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes) | 🟡 M | Math Formula | [C++](../problems/0172.md) | O(log₅N) | O(1) |  |
 | 1523 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | 🟢 E | Math Formula | [C++](../problems/1523.md) | O(1) | O(1) | ✅ 已同步官方解答 |

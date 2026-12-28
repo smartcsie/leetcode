@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：742 題　🟠 再練習：101 題　🟣 易忘：57 題　🔵 鞏固中：62 題　🟤 準熟練：5 題　🟢 熟練：352 題　⚪ 未標記：1 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：741 題　🟠 再練習：101 題　🟣 易忘：56 題　🔵 鞏固中：62 題　🟤 準熟練：5 題　🟢 熟練：352 題　⚪ 未標記：3 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1037 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 1035 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（89）](#review-math)　[📊 Bit Manipulation（49）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（135）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（88）](#review-math)　[📊 Bit Manipulation（49）](#review-bit-manipulation)　[🔗 String（50）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（135）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -43,7 +43,7 @@
 | 🔴 生疏 | 2667 | [Create Hello World Function](https://leetcode.com/problems/create-hello-world-function/) | 🟢 E | Greedy, Closure, Function Design | [C++](problems/2667.md) | O(1) | O(1) |  |
 
 <a id="review-math"></a>
-#### 🔢 Math（89）
+#### 🔢 Math（88）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -98,7 +98,6 @@
 | 🔴 生疏 | 3084 | [Count Substrings...](https://leetcode.com/problems/count-substrings-starting-and-ending-with-given-character/) | 🟢 E | Math | [C++](problems/3084.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 3232 | [Find if Digit Game Can Be Won](https://leetcode.com/problems/find-if-digit-game-can-be-won/) | 🟢 E | Math Game Theory | [C++](problems/3232.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 3982 | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | 🟢 E | Math Digit Decomposition, Array | [C++](problems/3982.md) | O(N\*D) | O(N) | ❌ 官方沒有解答 |
-| 🟣 易忘 | 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes) | 🟡 M | Math Formula | [C++](problems/0172.md) | O(log₅N) | O(1) |  |
 | 🟣 易忘 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E | Math Formula | [C++](problems/0258.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E | Math | [C++](problems/0258.md) | O(logn) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | 🟢 E | Math Game Theory | [C++](problems/0292.md) | O(1) | O(1) | ✅ 已同步官方解答 |
@@ -193,7 +192,7 @@
 | 🟤 準熟練 | 3226 | [Number of Bit Changes to Make Two Integers Equal](https://leetcode.com/problems/number-of-bit-changes-to-make-two-integers-equal/) | 🟢 E | Hamming Distance | [C++](problems/3226.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-string"></a>
-#### 🔗 String（51）
+#### 🔗 String（50）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -207,7 +206,6 @@
 | 🟠 再練習 | 1957 | [Delete Characters...](https://leetcode.com/problems/delete-characters-to-make-fancy-string/) | 🟢 E | String Character Classification | [C++](problems/1957.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 3121 | [Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | 🟡 M | String Character Classification | [C++](problems/3121.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 3280 | [Convert Date to Binary](https://leetcode.com/problems/convert-date-to-binary/) | 🟢 E | String | [C++](problems/3280.md) | O(1) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string) | 🟢 E | String Kmp | [C++](problems/0028.md) | O(N\*M) | O(1) |  |
 | 🔴 生疏 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | 🟡 M | String, String | [C++](problems/0043.md) | O(M\*N) | O(M+N) |  |
 | 🔴 生疏 | 65 | [Valid Number](https://leetcode.com/problems/valid-number/) | 🔴 H | String State Machine, State Machine | [C++](problems/0065.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 157 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4/) | 🟢 E | String | [C++](problems/0157.md) | O(N) | O(1) | ⏳ 尚未同步 |
@@ -1262,7 +1260,7 @@
 | [math-combination](topics/math-combination.md) | 2 | 0 | 3 | 0 | 0 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 8 | 1 | 4 | 1 | 0 | 36 | 0 | 50 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 0 | 4 |
-| [math-formula](topics/math-formula.md) | 2 | 2 | 4 | 2 | 0 | 1 | 0 | 11 |
+| [math-formula](topics/math-formula.md) | 2 | 2 | 3 | 2 | 0 | 1 | 1 | 11 |
 | [math-game-theory](topics/math-game-theory.md) | 4 | 0 | 2 | 0 | 0 | 1 | 0 | 7 |
 | [math-gcd](topics/math-gcd.md) | 1 | 0 | 3 | 1 | 0 | 5 | 0 | 10 |
 | [math-geometry](topics/math-geometry.md) | 3 | 0 | 0 | 0 | 0 | 2 | 0 | 5 |
@@ -1288,7 +1286,7 @@
 | [stack-parentheses](topics/stack-parentheses.md) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [string](topics/string.md) | 22 | 7 | 0 | 2 | 1 | 22 | 0 | 54 |
 | [string-character-classification](topics/string-character-classification.md) | 1 | 3 | 1 | 1 | 0 | 24 | 0 | 30 |
-| [string-kmp](topics/string-kmp.md) | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 3 |
+| [string-kmp](topics/string-kmp.md) | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 3 |
 | [string-state-machine](topics/string-state-machine.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [string-substring](topics/string-substring.md) | 6 | 0 | 1 | 0 | 0 | 0 | 0 | 7 |
 | [string-substring-enumeration](topics/string-substring-enumeration.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |

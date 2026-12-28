@@ -10,12 +10,16 @@ solutions:
   - string-kmp
   time: O(N*M)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 背誦
+  official_solution: null
   attempts:
   - date: '2026-10-04'
     result: 錯
     reason: 批次補紀錄：目前標記為「易忘」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-11-04'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null
   is_representative: true
