@@ -5187,6 +5187,7 @@
 <li>✅ <strong>2026-11-17</strong> 對</li>
 <li>✅ <strong>2026-11-20</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
+<li>✅ <strong>2026-12-28</strong> 對</li>
 </ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// 題目：476. Number Complement</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="c1">// 難度：Easy</span>
@@ -5213,6 +5214,7 @@
 <li>✅ <strong>2026-11-17</strong> 對</li>
 <li>✅ <strong>2026-11-20</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
+<li>✅ <strong>2026-12-28</strong> 對</li>
 </ul>
 <p><strong>技巧:</strong> __builtin_clz</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// 題目：476. Number Complement</span>
@@ -5233,9 +5235,10 @@
 </code></pre></div>
 <hr />
 <h2 id="bit-manipulation_2">解法：bit-manipulation<a class="headerlink" href="#bit-manipulation_2" title="Permanent link">&para;</a></h2>
-<p><strong>難度:</strong> 🟢 E　<strong>標籤:</strong> Bit Manipulation　<strong>時間:</strong> O(1)　<strong>空間:</strong> O(1)　<strong>熟悉度:</strong> 🔵 鞏固中　🏆 <strong>最佳解</strong>　<strong>官方解答:</strong> ⏳ 尚未同步</p>
+<p><strong>難度:</strong> 🟢 E　<strong>標籤:</strong> Bit Manipulation　<strong>時間:</strong> O(1)　<strong>空間:</strong> O(1)　<strong>熟悉度:</strong> 🔵 鞏固中　🏆 <strong>最佳解</strong>　👑 <strong>代表題（generate mask）</strong>　<strong>官方解答:</strong> ⏳ 尚未同步</p>
 <p><strong>📅 練習歷程:</strong></p>
 <ul>
+<li>✅ <strong>2026-12-28</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
 </ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="cm">/*</span>
@@ -5256,8 +5259,8 @@
 <a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="k">class</span><span class="w"> </span><span class="nc">Solution</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="k">public</span><span class="o">:</span>
 <a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">findComplement</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">num</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="w">        </span><span class="kt">unsigned</span><span class="w"> </span><span class="n">mask</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">~</span><span class="mi">0u</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">__builtin_clz</span><span class="p">(</span><span class="n">num</span><span class="p">);</span><span class="w">   </span><span class="c1">// 32 個 1 右移 clz 位，只留下覆蓋 num 有效位元的 1</span>
-<a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">mask</span><span class="w"> </span><span class="o">^</span><span class="w"> </span><span class="n">num</span><span class="p">;</span><span class="w">                           </span><span class="c1">// 遮罩內的位元翻轉，前導零維持 0</span>
+<a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="w">        </span><span class="kt">unsigned</span><span class="w"> </span><span class="n">mask</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">~</span><span class="mi">0u</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">__builtin_clz</span><span class="p">(</span><span class="n">num</span><span class="p">);</span><span class="w">   </span>
+<a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">mask</span><span class="w"> </span><span class="o">^</span><span class="w"> </span><span class="n">num</span><span class="p">;</span><span class="w">                           </span>
 <a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a><span class="p">};</span>
 </code></pre></div>
@@ -5273,6 +5276,7 @@
 <li>✅ <strong>2026-11-17</strong> 對</li>
 <li>✅ <strong>2026-11-17</strong> 對</li>
 <li>✅ <strong>2026-11-20</strong> 對</li>
+<li>✅ <strong>2026-12-28</strong> 對</li>
 <li>✅ <strong>2026-12-28</strong> 對</li>
 </ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="cm">/**</span>
