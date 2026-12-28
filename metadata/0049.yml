@@ -10,7 +10,8 @@ solutions:
   - hash-table-counting
   time: O(N*K)
   space: O(N*K)
-  familiarity: 易忘
+  familiarity: 背誦
+  is_best: true
   official_solution: better
   tricks:
   - important technology
@@ -27,6 +28,9 @@ solutions:
   - date: '2026-11-19'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
 - file: Solution_0049_1.cpp
   difficulty: 🟡 Medium
   tags:
@@ -35,7 +39,7 @@ solutions:
   - hash-table-mapping
   time: O(N*logK)
   space: O(N*K)
-  familiarity: 易忘
+  familiarity: 背誦
   is_best: true
   official_solution: null
   attempts:
@@ -49,5 +53,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-19'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null

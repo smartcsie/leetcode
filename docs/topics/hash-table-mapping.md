@@ -19,11 +19,9 @@
 | 1165 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Single-Row Keyboard](https://leetcode.com/problems/single-row-keyboard/) | 🟢 E | Hash Table Mapping | [C++](../problems/1165.md) | O(26 + W) | O(1) | ✅ 已同步官方解答 |
 | 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | 🟢 E | Hash Table Mapping | [C++](../problems/3838.md) | O(N\*L) | O(1) | ✅ 已同步官方解答 |
 
-## 🟣 易忘（1）
+## 🟣 易忘（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M | Hash Table Mapping | [C++](../problems/0049.md) | O(N\*logK) | O(N\*K) |  |
+目前沒有標記為易忘的解法。
 
 ## 🔵 鞏固中（0）
 
@@ -33,10 +31,11 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（4）
+## 🟢 熟悉（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M | Hash Table Mapping | [C++](../problems/0049.md) | O(N\*logK) | O(N\*K) |  |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings) | 🟢 E | Hash Table Mapping | [C++](../problems/0205.md) | O(N) | O(1) |  |
 | 760 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) | 🟢 E | Hash Table Mapping | [C++](../problems/0760.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
 | 804 | [Unique Morse Code Words](https://leetcode.com/problems/unique-morse-code-words/) | 🟢 E | Hash Table Mapping | [C++](../problems/0804.md) | O(S) | O(S) | ✅ 已同步官方解答 |
