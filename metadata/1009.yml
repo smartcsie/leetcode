@@ -26,6 +26,9 @@ solutions:
   - date: '2026-11-20'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
 - file: Solution_1009_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -34,8 +37,7 @@ solutions:
   - bit-manipulation
   time: O(1)
   space: O(1)
-  familiarity: 熟練
-  mastered_date: '2026-11-17'
+  familiarity: 鞏固中
   official_solution: synced
   related:
   - 476
@@ -46,6 +48,9 @@ solutions:
   - date: '2026-11-20'
     result: 對
     reason: null
+  - date: '2026-12-28'
+    result: 對
+    reason: null
 - file: Solution_1009_2.cpp
   difficulty: 🟢 Easy
   tags:
@@ -54,12 +59,16 @@ solutions:
   - bit-manipulation
   time: O(1)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 鞏固中
+  is_best: true
   official_solution: synced
   attempts:
   - date: '2026-11-17'
     result: 對
     reason: null
   - date: '2026-11-20'
+    result: 對
+    reason: null
+  - date: '2026-12-28'
     result: 對
     reason: null
