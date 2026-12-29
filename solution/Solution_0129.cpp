@@ -25,21 +25,20 @@
 
 class Solution {
 private:
-    void dfs(TreeNode* root, long cur, long& sum) {
+    void dfs(TreeNode* root, int cur, int& sum) {
         if(!root) return;
-        cur = 10 * cur + root->val;
+        cur = cur * 10 + root->val;
         if(!root->left && !root->right) {
             sum += cur;
             return;
         }
-        if(root->left) dfs(root->left, cur, sum);
-        if(root->right) dfs(root->right, cur, sum);
-
+        dfs(root->left, cur, sum);
+        dfs(root->right, cur, sum);
     }
 public:
     int sumNumbers(TreeNode* root) {
-        long sum = 0;
+        int sum = 0;
         dfs(root, 0, sum);
-        return static_cast<int>(sum);
+        return sum;
     }
 };

@@ -10,7 +10,7 @@ solutions:
   - bit-manipulation-or
   time: O(N)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   note: '> 所有元素之間AND，再把所有結果XOR，等於所有元素直接OR'
   official_solution: no-solution
   related:
@@ -22,6 +22,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-26'
+    result: 對
+    reason: null
+  - date: '2026-12-29'
     result: 對
     reason: null
   is_representative: true
