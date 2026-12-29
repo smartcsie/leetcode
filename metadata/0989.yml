@@ -10,7 +10,7 @@ solutions:
   - math-digit-decomposition
   time: O(max(n, d))
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   official_solution: synced
   related:
   - 2
@@ -29,5 +29,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-24'
+    result: 對
+    reason: null
+  - date: '2026-12-29'
     result: 對
     reason: null

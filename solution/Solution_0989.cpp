@@ -17,13 +17,18 @@
 class Solution {
 public:
     vector<int> addToArrayForm(vector<int>& num, int k) {
-        for(int i = num.size() - 1, carry = 0; i >= 0 || k > 0 || carry > 0; i--) {
-            if(i >= 0) carry += num[i];          // num 這一位
-            if(k > 0) { carry += k % 10; k /= 10; }  // k 這一位
-            if(i >= 0) num[i] = carry % 10;      // 還在 num 範圍內：原地覆蓋
-            else num.insert(num.begin(), carry % 10);  // 超出範圍：補在最前面
-            carry /= 10;
+        for (int i = (int)num.size() - 1; i >= 0 && k > 0; --i) {
+            k += num[i];            // k 同時扮演「要加的數」和「進位」
+            num[i] = k % 10;        // 這一位的結果
+            k /= 10;                // 剩下的部分繼續往高位傳
         }
+        vector<int> head;           // 走完 num 後 k 還有剩，表示結果比 num 多出幾位
+        while (k > 0) {
+            head.push_back(k % 10);
+            k /= 10;
+        }
+        reverse(head.begin(), head.end());
+        num.insert(num.begin(), head.begin(), head.end());   // 補在最前面，一次插入
         return num;
     }
 };
