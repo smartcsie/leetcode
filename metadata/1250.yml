@@ -10,7 +10,7 @@ solutions:
   - math-gcd
   time: O(N log M)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   note: '> **貝祖定理的應用 (Bézout''s Identity)**<br>'
   official_solution: no-solution
   related:
@@ -25,5 +25,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-25'
+    result: 對
+    reason: null
+  - date: '2026-12-29'
     result: 對
     reason: null
