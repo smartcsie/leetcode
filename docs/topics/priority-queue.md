@@ -1,6 +1,6 @@
 # priority-queue
 
-## 🔴 生疏（9）
+## 🔴 生疏（8）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,13 +10,14 @@
 | 692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words) | 🟡 M | Priority Queue | [C++](../problems/0692.md) | O(NlogK) | O(N) |  |
 | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream) | 🟢 E | Priority Queue | [C++](../problems/0703.md) | O(NlogK) | O(K) |  |
 | 786 | [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) | 🟡 M | Priority Queue, Binary Search | [C++](../problems/0786.md) | O(NlogN) | O(N) |  |
-| 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | 🟢 E | Priority Queue, Heap (Priority Queue) | [C++](../problems/1046.md) | O(NlogN) | O(N) |  |
 | 1167 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimum Cost to Connect Sticks](https://leetcode.com/problems/minimum-cost-to-connect-sticks/) | 🟡 M | Priority Queue | [C++](../problems/1167.md) | O(N log N) | O(N) | ⏳ 尚未同步 |
 | 1244 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Design A Leaderboard](https://leetcode.com/problems/design-a-leaderboard/) | 🟡 M | Priority Queue | [C++](../problems/1244.md) | O(1) | O(N) | ⏳ 尚未同步 |
 
-## 🟠 再練習（0）
+## 🟠 再練習（1）
 
-目前沒有標記為再練習的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | 🟢 E | Priority Queue | [C++](../problems/1046.md) | O(NlogN) | O(N) |  |
 
 ## 🟣 易忘（0）
 

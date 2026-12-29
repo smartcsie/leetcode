@@ -290,7 +290,7 @@
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 692 | 👑 **Priority Queue Lemma**<br>[Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words) | 🟡 M | Priority Queue | [C++](problems/0692.md) | O(NlogK) | O(N) |
-| 1046 | 👑 **Priority Queue**<br>[Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | 🟢 E | Priority Queue, Heap (Priority Queue) | [C++](problems/1046.md) | O(NlogN) | O(N) |
+| 1046 | 👑 **Priority Queue**<br>[Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | 🟢 E | Priority Queue | [C++](problems/1046.md) | O(NlogN) | O(N) |
 
 ---
 

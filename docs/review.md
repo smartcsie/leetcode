@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：738 題　🟠 再練習：101 題　🟣 易忘：39 題　🔵 鞏固中：64 題　🟤 準熟練：10 題　🟢 熟練：356 題　⚪ 未標記：12 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：737 題　🟠 再練習：102 題　🟣 易忘：39 題　🔵 鞏固中：64 題　🟤 準熟練：10 題　🟢 熟練：356 題　⚪ 未標記：12 題
 
 ---
 
@@ -695,13 +695,13 @@
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟠 再練習 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | 🟢 E | Priority Queue | [C++](problems/1046.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists) | 🔴 H | Heap, Linked List | [C++](problems/0023.md) | O(NlogK) | O(K) |  |
 | 🔴 生疏 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | 🟡 M | Priority Queue | [C++](problems/0347.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 373 | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sum/) | 🟡 M | Heap, Greedy | [C++](problems/0373.md) | O(KlogK) | O(K) |  |
 | 🔴 生疏 | 692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words) | 🟡 M | Priority Queue | [C++](problems/0692.md) | O(NlogK) | O(N) |  |
 | 🔴 生疏 | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream) | 🟢 E | Priority Queue | [C++](problems/0703.md) | O(NlogK) | O(K) |  |
 | 🔴 生疏 | 786 | [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) | 🟡 M | Priority Queue, Binary Search | [C++](problems/0786.md) | O(NlogN) | O(N) |  |
-| 🔴 生疏 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | 🟢 E | Priority Queue, Heap (Priority Queue) | [C++](problems/1046.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 1167 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimum Cost to Connect Sticks](https://leetcode.com/problems/minimum-cost-to-connect-sticks/) | 🟡 M | Priority Queue | [C++](problems/1167.md) | O(N log N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1244 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Design A Leaderboard](https://leetcode.com/problems/design-a-leaderboard/) | 🟡 M | Priority Queue | [C++](problems/1244.md) | O(1) | O(N) | ⏳ 尚未同步 |
 
@@ -1253,7 +1253,7 @@
 | [math-simulation](topics/math-simulation.md) | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 2 |
 | [monotonic-queue](topics/monotonic-queue.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [monotonic-stack](topics/monotonic-stack.md) | 10 | 3 | 0 | 0 | 0 | 0 | 0 | 13 |
-| [priority-queue](topics/priority-queue.md) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
+| [priority-queue](topics/priority-queue.md) | 8 | 1 | 0 | 0 | 0 | 0 | 0 | 9 |
 | [queue](topics/queue.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
 | [quick-select](topics/quick-select.md) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
 | [sorting](topics/sorting.md) | 13 | 0 | 0 | 1 | 0 | 1 | 0 | 15 |

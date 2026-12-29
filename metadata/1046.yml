@@ -6,14 +6,17 @@ solutions:
   difficulty: 🟢 Easy
   tags:
   - Priority Queue
-  - Heap (Priority Queue)
   topics:
   - priority-queue
   time: O(NlogN)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: null
   attempts:
   - date: '2026-09-14'
+    result: 對
+    reason: null
+  - date: '2026-12-29'
     result: 對
     reason: null
   is_representative: true
