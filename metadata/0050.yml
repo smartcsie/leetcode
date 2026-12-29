@@ -10,7 +10,7 @@ solutions:
   - math
   time: O(logN)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 鞏固中
   note: '> **[overflow handle]**<br>'
   official_solution: synced
   tricks:
@@ -28,5 +28,22 @@ solutions:
   - date: '2026-11-10'
     result: 對
     reason: null
+  - date: '2026-12-29'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Fast exponentiation
+- file: Solution_0050_1.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Math
+  topics:
+  - math
+  time: O(log n)
+  space: O(1)
+  familiarity: 背誦
+  official_solution: pending
+  attempts:
+  - date: '2026-12-29'
+    result: 對
+    reason: null
