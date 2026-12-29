@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：735 題　🟠 再練習：102 題　🟣 易忘：37 題　🔵 鞏固中：64 題　🟤 準熟練：10 題　⚫ 背誦：23 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：735 題　🟠 再練習：101 題　🟣 易忘：37 題　🔵 鞏固中：65 題　🟤 準熟練：10 題　⚫ 背誦：23 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -361,7 +361,6 @@
 | 🟠 再練習 | 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | 🟢 E | Tree Dfs Path | [C++](problems/0110.md) | O(N²) | O(H) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 156 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Binary Tree Upside Down](https://leetcode.com/problems/binary-tree-upside-down/) | 🟡 M | Tree | [C++](problems/0156.md) | O(N) | O(H) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | 🟡 M | Tree Dfs Path | [C++](problems/0199.md) | O(n) | O(h) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E | Tree Dfs Path | [C++](problems/0222.md) | O(log²N) | O(logN) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | 🟢 E | Tree Dfs Path | [C++](problems/0543.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 563 | [Binary Tree Tilt](https://leetcode.com/problems/binary-tree-tilt/) | 🟢 E | Tree Dfs Global | [C++](problems/0563.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 617 | [Merge Two Binary Trees](https://leetcode.com/problems/merge-two-binary-trees) | 🟢 E | Tree Dfs Path | [C++](problems/0617.md) | O(min(N,M)) | O(min(N,M)) | ✅ 已同步官方解答 |
@@ -451,6 +450,7 @@
 | 🔵 鞏固中 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 M | Binary Search Tree | [C++](problems/0098.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](problems/0108.md) | O(N) | O(logN) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree) | 🟢 E | Tree Dfs Path | [C++](problems/0111.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E | Tree Dfs Path | [C++](problems/0222.md) | O(log²N) | O(logN) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](problems/0235.md) | O(H) | O(H) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](problems/0235.md) | O(H) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree) | 🟡 M | Tree Dfs Path | [C++](problems/0236.md) | O(N) | O(H) | ✅ 已同步官方解答 |
@@ -506,7 +506,6 @@
 | 🔴 生疏 | 2137 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Pour Water Between Buckets to Make Water Levels Equal](https://leetcode.com/problems/pour-water-between-buckets-to-make-water-levels-equal/) | 🟡 M | Binary Search On Answer | [C++](problems/2137.md) | O(N × log(Max / ε)) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2195 | [Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) | 🟡 M | Binary Search On Answer, Binary Search | [C++](problems/2195.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 2476 | [Closest Nodes Queries in a Binary Search Tree](https://leetcode.com/problems/closest-nodes-queries-in-a-binary-search-tree/) | 🟡 M | BST, Binary Search | [C++](problems/2476.md) | O(N+QlogN) | O(N) | ❌ 官方沒有解答 |
-| 🟣 易忘 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E | Binary Search | [C++](problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1150 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) | 🟢 E | Binary Search Build In | [C++](problems/1150.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1228 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) | 🟢 E | Binary Search Find Left Bound | [C++](problems/1228.md) | O(log N) | O(1) | ⏳ 尚未同步 |
 | 🟣 易忘 | 1351 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | 🟢 E | Binary Search Find Left Bound | [C++](problems/1351.md) | O(R\*logC) | O(1) | ✅ 已同步官方解答 |
@@ -522,6 +521,7 @@
 | 🔵 鞏固中 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | 🟡 M | Binary Search Find Left Bound | [C++](problems/0852.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 1351 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | 🟢 E | Binary Search Build In | [C++](problems/1351.md) | O(RlogC) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2529 | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer) | 🟢 E | Binary Search Find Left Bound | [C++](problems/2529.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E | Binary Search | [C++](problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-linked-list"></a>
 #### ⛓️ Linked List（28）
@@ -1206,7 +1206,7 @@
 | [backtracking-constraint](topics/backtracking-constraint.md) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 11 |
 | [backtracking-grid](topics/backtracking-grid.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
 | [backtracking-permutation](topics/backtracking-permutation.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| [binary-search](topics/binary-search.md) | 8 | 1 | 1 | 1 | 0 | 0 | 2 | 0 | 13 |
+| [binary-search](topics/binary-search.md) | 8 | 0 | 1 | 2 | 0 | 0 | 2 | 0 | 13 |
 | [binary-search-build-in](topics/binary-search-build-in.md) | 6 | 0 | 2 | 3 | 0 | 0 | 1 | 0 | 12 |
 | [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 4 | 2 | 2 | 5 | 0 | 0 | 0 | 0 | 13 |
 | [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
@@ -1307,7 +1307,7 @@
 | [tree-construction](topics/tree-construction.md) | 3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 4 |
 | [tree-dfs-backtracking](topics/tree-dfs-backtracking.md) | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 3 |
 | [tree-dfs-global](topics/tree-dfs-global.md) | 19 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 20 |
-| [tree-dfs-path](topics/tree-dfs-path.md) | 14 | 7 | 1 | 4 | 0 | 1 | 15 | 0 | 42 |
+| [tree-dfs-path](topics/tree-dfs-path.md) | 14 | 6 | 1 | 5 | 0 | 1 | 15 | 0 | 42 |
 | [tree-traversal](topics/tree-traversal.md) | 8 | 0 | 0 | 0 | 0 | 3 | 3 | 0 | 14 |
 | [trie](topics/trie.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | [two-pointers-center-expansion](topics/two-pointers-center-expansion.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
