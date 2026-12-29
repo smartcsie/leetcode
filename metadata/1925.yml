@@ -10,7 +10,8 @@ solutions:
   - math
   time: O(N²)
   space: O(1)
-  familiarity: 生疏
+  familiarity: 背誦
+  official_solution: null
   attempts:
   - date: '2026-10-04'
     result: 錯
@@ -22,6 +23,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-09'
+    result: 對
+    reason: null
+  - date: '2026-12-29'
     result: 對
     reason: null
   is_representative: true

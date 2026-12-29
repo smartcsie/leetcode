@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：736 題　🟠 再練習：102 題　🟣 易忘：39 題　🔵 鞏固中：64 題　🟤 準熟練：10 題　🟢 熟練：356 題　⚪ 未標記：13 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：735 題　🟠 再練習：102 題　🟣 易忘：39 題　🔵 鞏固中：64 題　🟤 準熟練：10 題　🟢 熟練：356 題　⚪ 未標記：14 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1017 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 1016 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（79）](#review-math)　[📊 Bit Manipulation（48）](#review-bit-manipulation)　[🔗 String（49）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（106）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（57）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（40）](#review-sorting)　[🧩 Dynamic Programming（134）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（78）](#review-math)　[📊 Bit Manipulation（48）](#review-bit-manipulation)　[🔗 String（49）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（106）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（57）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（40）](#review-sorting)　[🧩 Dynamic Programming（134）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -43,7 +43,7 @@
 | 🔴 生疏 | 2667 | [Create Hello World Function](https://leetcode.com/problems/create-hello-world-function/) | 🟢 E | Greedy, Closure, Function Design | [C++](problems/2667.md) | O(1) | O(1) |  |
 
 <a id="review-math"></a>
-#### 🔢 Math（79）
+#### 🔢 Math（78）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -82,7 +82,6 @@
 | 🔴 生疏 | 1538 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) | 🟡 M | Math | [C++](problems/1538.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🔴 生疏 | 1842 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Next Palindrome Using Same Digits](https://leetcode.com/problems/next-palindrome-using-same-digits/) | 🔴 H | Math Palindrome | [C++](problems/1842.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1924 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | 🔴 H | Math Geometry | [C++](problems/1924.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E | Math | [C++](problems/1925.md) | O(N²) | O(1) |  |
 | 🔴 生疏 | 1927 | [Sum Game](https://leetcode.com/problems/sum-game/) | 🟡 M | Math Game Theory, Game Theory | [C++](problems/1927.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1956 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimum Time For K Virus Variants to Spread](https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread/) | 🔴 H | Math Geometry | [C++](problems/1956.md) | O(100 × 100 × N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1999 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Smallest Greater Multiple Made of Two Digits](https://leetcode.com/problems/smallest-greater-multiple-made-of-two-digits/) | 🟡 M | Math | [C++](problems/1999.md) | O(2^10) | O(2^10) | ❌ 官方沒有解答 |
@@ -1238,7 +1237,7 @@
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 3 | 0 | 15 | 0 | 22 |
 | [linked-list](topics/linked-list.md) | 14 | 5 | 2 | 1 | 1 | 1 | 0 | 24 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [math](topics/math.md) | 15 | 2 | 4 | 5 | 0 | 17 | 3 | 46 |
+| [math](topics/math.md) | 14 | 2 | 4 | 5 | 0 | 17 | 4 | 46 |
 | [math-combination](topics/math-combination.md) | 2 | 0 | 3 | 0 | 0 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 8 | 1 | 2 | 1 | 1 | 36 | 1 | 50 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 0 | 4 |
