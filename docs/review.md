@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：739 題　🟠 再練習：101 題　🟣 易忘：39 題　🔵 鞏固中：64 題　🟤 準熟練：9 題　🟢 熟練：356 題　⚪ 未標記：12 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：738 題　🟠 再練習：101 題　🟣 易忘：39 題　🔵 鞏固中：64 題　🟤 準熟練：10 題　🟢 熟練：356 題　⚪ 未標記：12 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1019 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 1018 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（80）](#review-math)　[📊 Bit Manipulation（48）](#review-bit-manipulation)　[🔗 String（49）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（107）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（57）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（40）](#review-sorting)　[🧩 Dynamic Programming（134）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（80）](#review-math)　[📊 Bit Manipulation（48）](#review-bit-manipulation)　[🔗 String（49）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（106）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（57）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（40）](#review-sorting)　[🧩 Dynamic Programming（134）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -334,7 +334,7 @@
 | 🔵 鞏固中 | 2643 | [Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/) | 🟢 E | Array Linear Scan | [C++](problems/2643.md) | O(M\*N) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-tree"></a>
-#### 🌳 Tree（107）
+#### 🌳 Tree（106）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -392,8 +392,6 @@
 | 🔴 生疏 | 642 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Design Search Autocomplete System](https://leetcode.com/problems/design-search-autocomplete-system/) | 🔴 H | Trie | [C++](problems/0642.md) | O(符合前綴的句子數 log) | O(總字元數) | ⏳ 尚未同步 |
 | 🔴 生疏 | 648 | [Replace Words](https://leetcode.com/problems/replace-words/) | 🟡 M | Trie | [C++](problems/0648.md) | O(N\*L+M\*K) | O(D\*L) |  |
 | 🔴 生疏 | 652 | [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) | 🟡 M | Tree Dfs Global, DFS, Hash Table, Serialization | [C++](problems/0652.md) | O(N²) | O(N²) |  |
-| 🔴 生疏 | 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree, Hash Table | [C++](problems/0653.md) | O(N) | O(N) |  |
-| 🔴 生疏 | 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree | [C++](problems/0653.md) | O(n) | O(n) |  |
 | 🔴 生疏 | 663 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Equal Tree Partition](https://leetcode.com/problems/equal-tree-partition/) | 🟡 M | Tree Dfs Global | [C++](problems/0663.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 666 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Path Sum IV](https://leetcode.com/problems/path-sum-iv/) | 🟡 M | Tree Dfs Path | [C++](problems/0666.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 🔴 生疏 | 687 | [Longest Univalue Path](https://leetcode.com/problems/longest-univalue-path/) | 🟡 M | Tree Dfs Global, DFS | [C++](problems/0687.md) | O(N) | O(H) |  |
@@ -445,6 +443,7 @@
 | 🔵 鞏固中 | 1469 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Find All The Lonely Nodes](https://leetcode.com/problems/find-all-the-lonely-nodes/) | 🟢 E | Tree Dfs Path | [C++](problems/1469.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 🔵 鞏固中 | 1490 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Clone N-ary Tree](https://leetcode.com/problems/clone-n-ary-tree/) | 🟡 M | Tree Construction | [C++](problems/1490.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Bfs Level Order | [C++](problems/0404.md) | O(N) | O(W) | ✅ 已同步官方解答 |
+| 🟤 準熟練 | 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree | [C++](problems/0653.md) | O(N) | O(N) |  |
 
 <a id="review-binary-search"></a>
 #### 🔍 Binary Search（50）
@@ -1184,7 +1183,7 @@
 | [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 4 | 2 | 2 | 5 | 0 | 0 | 0 | 13 |
 | [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 10 | 1 | 0 | 0 | 0 | 1 | 0 | 12 |
-| [binary-search-tree](topics/binary-search-tree.md) | 12 | 3 | 1 | 3 | 0 | 5 | 0 | 24 |
+| [binary-search-tree](topics/binary-search-tree.md) | 11 | 3 | 1 | 3 | 1 | 5 | 0 | 24 |
 | [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [bit-manipulation](topics/bit-manipulation.md) | 7 | 5 | 6 | 4 | 1 | 13 | 2 | 38 |
 | [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 1 | 0 | 1 | 1 | 2 | 0 | 7 |

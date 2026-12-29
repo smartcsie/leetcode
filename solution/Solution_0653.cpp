@@ -24,12 +24,15 @@
 
 class Solution {
 private:
-    unordered_set<int> seen;
-public:
-    bool findTarget(TreeNode* root, int k) {
+    bool dfs(TreeNode* root, int k, unordered_set<int>& seen) {
         if(!root) return false;
         if(seen.contains(k - root->val)) return true;
         seen.insert(root->val);
-        return findTarget(root->left, k) || findTarget(root->right, k);
+        return dfs(root->left, k, seen) || dfs(root->right, k, seen);
+    }
+public:
+    bool findTarget(TreeNode* root, int k) {
+       unordered_set<int> seen;
+       return dfs(root, k, seen);
     }
 };
