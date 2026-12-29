@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/)<br>🏢G 3 | 🟡 M | Array, Voting Algorithm | [C++](../problems/0229.md) | O(N) | O(1) |  |
+| 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | 🟡 M 🏢3 | Array, Voting Algorithm | [C++](../problems/0229.md) | O(N) | O(1) |  |
 
 ## 🟠 再練習（0）
 
@@ -18,7 +18,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 169 | [Majority Element](https://leetcode.com/problems/majority-element/)<br>🏢G 8 | 🟢 E | Array Boyer Moore | [C++](../problems/0169.md) | O(N) | O(1) |  |
+| 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 E 🏢8 | Array Boyer Moore | [C++](../problems/0169.md) | O(N) | O(1) |  |
 
 ## 🟤 準熟練（0）
 

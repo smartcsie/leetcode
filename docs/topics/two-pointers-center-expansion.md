@@ -4,8 +4,8 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)<br>🏢G 16 | 🟡 M | Two Pointers Center Expansion, Expand Around Center, Two Pointers | [C++](../problems/0005.md) | O(N²) | O(1) |  |
-| 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/)<br>🏢G 17 | 🟡 M | Two Pointers Center Expansion, DP | [C++](../problems/0647.md) | O(N²) | O(N²) |  |
+| 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | 🟡 M 🏢16 | Two Pointers Center Expansion, Expand Around Center, Two Pointers | [C++](../problems/0005.md) | O(N²) | O(1) |  |
+| 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | 🟡 M 🏢17 | Two Pointers Center Expansion, DP | [C++](../problems/0647.md) | O(N²) | O(N²) |  |
 
 ## 🟠 再練習（0）
 

@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 65 | [Valid Number](https://leetcode.com/problems/valid-number/)<br>🏢G 2 | 🔴 H | String State Machine, State Machine | [C++](../problems/0065.md) | O(N) | O(1) |  |
+| 65 | [Valid Number](https://leetcode.com/problems/valid-number/) | 🔴 H 🏢2 | String State Machine, State Machine | [C++](../problems/0065.md) | O(N) | O(1) |  |
 
 ## 🟠 再練習（0）
 

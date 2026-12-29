@@ -12,7 +12,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 747 | [Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/)<br>🏢G 2 | 🟢 E | Array Min Max | [C++](../problems/0747.md) | O(N) | O(1) | 🌟 優於官方解答 |
+| 747 | [Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/) | 🟢 E 🏢2 | Array Min Max | [C++](../problems/0747.md) | O(N) | O(1) | 🌟 優於官方解答 |
 
 ## 🟣 易忘（0）
 
@@ -34,9 +34,9 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/)<br>🏢G 2 | 🟢 E | Array Min Max | [C++](../problems/0414.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers)<br>🏢G 9 | 🟢 E | Array Min Max | [C++](../problems/0628.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/)<br>🏢G 8 | 🟢 E | Array Min Max | [C++](../problems/1464.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/)<br>🏢G 2 | 🟢 E | Array Min Max | [C++](../problems/1796.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | 🟢 E 🏢2 | Array Min Max | [C++](../problems/0414.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers) | 🟢 E 🏢9 | Array Min Max | [C++](../problems/0628.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | 🟢 E 🏢8 | Array Min Max | [C++](../problems/1464.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | 🟢 E 🏢2 | Array Min Max | [C++](../problems/1796.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 1913 | [Maximum Product Difference Between Two Pairs](https://leetcode.com/problems/maximum-product-difference-between-two-pairs) | 🟢 E | Array Min Max | [C++](../problems/1913.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/)<br>🏢G 2 | 🟢 E | Array Min Max | [C++](../problems/3736.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | 🟢 E 🏢2 | Array Min Max | [C++](../problems/3736.md) | O(N) | O(1) | ✅ 已同步官方解答 |

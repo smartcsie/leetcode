@@ -4,13 +4,13 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii)<br>🏢G 3 | 🟡 M | Dp Grid Path, Dynamic Programming Grid Path, DP | [C++](../problems/0063.md) | O(M\*N) | O(N) |  |
-| 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/)<br>🏢G 5 | 🟡 M | Dp Grid Path | [C++](../problems/0064.md) | O(M\*N) | O(1) |  |
-| 120 | [Triangle](https://leetcode.com/problems/triangle/)<br>🏢G 24 | 🟡 M | Dp Grid Path | [C++](../problems/0120.md) | O(N²) | O(N) |  |
-| 221 | [Maximal Square](https://leetcode.com/problems/maximal-square/)<br>🏢G 5 | 🟡 M | Dp Grid Path | [C++](../problems/0221.md) | O(M\*N) | O(M\*N) |  |
+| 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii) | 🟡 M 🏢3 | Dp Grid Path, Dynamic Programming Grid Path, DP | [C++](../problems/0063.md) | O(M\*N) | O(N) |  |
+| 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | 🟡 M 🏢5 | Dp Grid Path | [C++](../problems/0064.md) | O(M\*N) | O(1) |  |
+| 120 | [Triangle](https://leetcode.com/problems/triangle/) | 🟡 M 🏢24 | Dp Grid Path | [C++](../problems/0120.md) | O(N²) | O(N) |  |
+| 221 | [Maximal Square](https://leetcode.com/problems/maximal-square/) | 🟡 M 🏢5 | Dp Grid Path | [C++](../problems/0221.md) | O(M\*N) | O(M\*N) |  |
 | 562 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Longest Line of Consecutive One in Matrix](https://leetcode.com/problems/longest-line-of-consecutive-one-in-matrix/) | 🟡 M | Dp Grid Path | [C++](../problems/0562.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
-| 931 | [Minimum Falling Path Sum](https://leetcode.com/problems/minimum-falling-path-sum/)<br>🏢G 2 | 🟡 M | Dp Grid Path | [C++](../problems/0931.md) | O(N²) | O(N) |  |
-| 1277 | [Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones/)<br>🏢G 20 | 🟡 M | Dynamic Programming Grid Path, Matrix | [C++](../problems/1277.md) | O(M\*N) | O(1) |  |
+| 931 | [Minimum Falling Path Sum](https://leetcode.com/problems/minimum-falling-path-sum/) | 🟡 M 🏢2 | Dp Grid Path | [C++](../problems/0931.md) | O(N²) | O(N) |  |
+| 1277 | [Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones/) | 🟡 M 🏢20 | Dynamic Programming Grid Path, Matrix | [C++](../problems/1277.md) | O(M\*N) | O(1) |  |
 
 ## 🟠 再練習（0）
 

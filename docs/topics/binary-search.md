@@ -4,11 +4,11 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/)<br>🏢G 19 | 🔴 H | Binary Search | [C++](../problems/0004.md) | O(log(min(M,N))) | O(1) |  |
-| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array)<br>🏢G 6 | 🟡 M | Binary Search, Binary Search | [C++](../problems/0033.md) | O(logN) | O(1) |  |
-| 81 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii)<br>🏢G 3 | 🟡 M | Binary Search | [C++](../problems/0081.md) | O(N) | O(1) |  |
-| 302 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Smallest Rectangle Enclosing Black Pixels](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/)<br>🏢G 3 | 🔴 H | Binary Search | [C++](../problems/0302.md) | O(M × log N + N × log M) | O(1) | ⏳ 尚未同步 |
-| 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/)<br>🏢G 2 | 🟢 E | Binary Search | [C++](../problems/0441.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H 🏢19 | Binary Search | [C++](../problems/0004.md) | O(log(min(M,N))) | O(1) |  |
+| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) | 🟡 M 🏢6 | Binary Search, Binary Search | [C++](../problems/0033.md) | O(logN) | O(1) |  |
+| 81 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii) | 🟡 M 🏢3 | Binary Search | [C++](../problems/0081.md) | O(N) | O(1) |  |
+| 302 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Smallest Rectangle Enclosing Black Pixels](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/) | 🔴 H 🏢3 | Binary Search | [C++](../problems/0302.md) | O(M × log N + N × log M) | O(1) | ⏳ 尚未同步 |
+| 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | 🟢 E 🏢2 | Binary Search | [C++](../problems/0441.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 786 | [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) | 🟡 M | Binary Search | [C++](../problems/0786.md) | O(N log(1/ε)) | O(1) |  |
 | 1274 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) | 🔴 H | Binary Search | [C++](../problems/1274.md) | O(S × log(Size)) | O(log(Size)) | ⏳ 尚未同步 |
 | 1533 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Find the Index of the Large Integer](https://leetcode.com/problems/find-the-index-of-the-large-integer/) | 🟡 M | Binary Search | [C++](../problems/1533.md) | O(log N) | O(1) | ⏳ 尚未同步 |
@@ -25,8 +25,8 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/)<br>🏢G 2 | 🟢 E | Binary Search | [C++](../problems/0367.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
-| 704 | [Binary Search](https://leetcode.com/problems/binary-search/)<br>🏢G 6 | 🟢 E | Binary Search | [C++](../problems/0704.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
+| 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | 🟢 E 🏢2 | Binary Search | [C++](../problems/0367.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 E 🏢6 | Binary Search | [C++](../problems/0704.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
 
@@ -36,15 +36,15 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes)<br>🏢G 3 | 🟢 E | Binary Search | [C++](../problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
+| 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E 🏢3 | Binary Search | [C++](../problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟢 熟悉（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix)<br>🏢G 2 | 🟡 M | Binary Search | [C++](../problems/0074.md) | O(log(MN)) | O(1) | ✅ 已同步官方解答 |
-| 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/)<br>🏢G 3 | 🟢 E | Binary Search | [C++](../problems/0374.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
-| 704 | [Binary Search](https://leetcode.com/problems/binary-search/)<br>🏢G 6 | 🟢 E | Binary Search | [C++](../problems/0704.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
+| 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix) | 🟡 M 🏢2 | Binary Search | [C++](../problems/0074.md) | O(log(MN)) | O(1) | ✅ 已同步官方解答 |
+| 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | 🟢 E 🏢3 | Binary Search | [C++](../problems/0374.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 E 🏢6 | Binary Search | [C++](../problems/0704.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 
 ---
 

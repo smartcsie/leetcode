@@ -33,6 +33,6 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/)<br>🏢G 4 | 🟡 M | Array Difference Array | [C++](../problems/1094.md) | O(N+M) | O(M) | ✅ 已同步官方解答 |
-| 1109 | [Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/)<br>🏢G 11 | 🟡 M | Array Difference Array | [C++](../problems/1109.md) | O(N+K) | O(N) | ❌ 官方沒有解答 |
-| 1854 | [Maximum Population Year](https://leetcode.com/problems/maximum-population-year/)<br>🏢G 6 | 🟢 E | Array Difference Array | [C++](../problems/1854.md) | O(N+Y) | O(Y) | ❌ 官方沒有解答 |
+| 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | 🟡 M 🏢4 | Array Difference Array | [C++](../problems/1094.md) | O(N+M) | O(M) | ✅ 已同步官方解答 |
+| 1109 | [Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | 🟡 M 🏢11 | Array Difference Array | [C++](../problems/1109.md) | O(N+K) | O(N) | ❌ 官方沒有解答 |
+| 1854 | [Maximum Population Year](https://leetcode.com/problems/maximum-population-year/) | 🟢 E 🏢6 | Array Difference Array | [C++](../problems/1854.md) | O(N+Y) | O(Y) | ❌ 官方沒有解答 |

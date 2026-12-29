@@ -28,11 +28,11 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/)<br>🏢G 10 | 🟢 E | Math Geometry | [C++](../problems/0812.md) | O(N log N + H^3) | O(N) | ⏳ 尚未同步 |
+| 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E 🏢10 | Math Geometry | [C++](../problems/0812.md) | O(N log N + H^3) | O(N) | ⏳ 尚未同步 |
 
 ## 🟢 熟悉（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 836 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/)<br>🏢G 4 | 🟡 M | Math Geometry | [C++](../problems/0836.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| 836 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | 🟡 M 🏢4 | Math Geometry | [C++](../problems/0836.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1232 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | 🟢 E | Math Geometry | [C++](../problems/1232.md) | O(N) | O(1) | ✅ 已同步官方解答 |

@@ -4,9 +4,9 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)<br>🏢G 4 | 🟡 M | Tree Construction, Recursion | [C++](../problems/0105.md) | O(N) | O(N) |  |
-| 106 | [Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/)<br>🏢G 3 | 🟡 M | Tree Construction, Recursion | [C++](../problems/0106.md) | O(N) | O(N) |  |
-| 889 | [Construct Binary Tree from Preorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/)<br>🏢G 6 | 🟡 M | Tree Construction, Recursion | [C++](../problems/0889.md) | O(N) | O(N) |  |
+| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | 🟡 M 🏢4 | Tree Construction, Recursion | [C++](../problems/0105.md) | O(N) | O(N) |  |
+| 106 | [Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | 🟡 M 🏢3 | Tree Construction, Recursion | [C++](../problems/0106.md) | O(N) | O(N) |  |
+| 889 | [Construct Binary Tree from Preorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/) | 🟡 M 🏢6 | Tree Construction, Recursion | [C++](../problems/0889.md) | O(N) | O(N) |  |
 
 ## 🟠 再練習（0）
 

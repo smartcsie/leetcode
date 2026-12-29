@@ -4,10 +4,10 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1051 | [Height Checker](https://leetcode.com/problems/height-checker/)<br>🏢G 2 | 🟢 E | Sorting Counting Sort | [C++](../problems/1051.md) | O(N) | O(1) |  |
-| 1122 | [Relative Sort Array](https://leetcode.com/problems/relative-sort-array/)<br>🏢G 7 | 🟢 E | Sorting Counting Sort, Counting Sort | [C++](../problems/1122.md) | O(N+M) | O(1) |  |
-| 2785 | [Sort Vowels in a String](https://leetcode.com/problems/sort-vowels-in-a-string/)<br>🏢G 4 | 🟡 M | Sorting Counting Sort | [C++](../problems/2785.md) | O(N) | O(1) |  |
-| 3517 | [Smallest Palindromic Rearrangement I](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/)<br>🏢G 3 | 🟡 M | Greedy, Counting Sort | [C++](../problems/3517.md) | O(N) | O(1) |  |
+| 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | 🟢 E 🏢2 | Sorting Counting Sort | [C++](../problems/1051.md) | O(N) | O(1) |  |
+| 1122 | [Relative Sort Array](https://leetcode.com/problems/relative-sort-array/) | 🟢 E 🏢7 | Sorting Counting Sort, Counting Sort | [C++](../problems/1122.md) | O(N+M) | O(1) |  |
+| 2785 | [Sort Vowels in a String](https://leetcode.com/problems/sort-vowels-in-a-string/) | 🟡 M 🏢4 | Sorting Counting Sort | [C++](../problems/2785.md) | O(N) | O(1) |  |
+| 3517 | [Smallest Palindromic Rearrangement I](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/) | 🟡 M 🏢3 | Greedy, Counting Sort | [C++](../problems/3517.md) | O(N) | O(1) |  |
 
 ## 🟠 再練習（0）
 
@@ -29,7 +29,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 561 | [Array Partition](https://leetcode.com/problems/array-partition/)<br>🏢G 9 | 🟢 E | Sorting Counting Sort | [C++](../problems/0561.md) |  |  | ⏳ 尚未同步 |
+| 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | 🟢 E 🏢9 | Sorting Counting Sort | [C++](../problems/0561.md) |  |  | ⏳ 尚未同步 |
 
 ## 🟢 熟悉（0）
 

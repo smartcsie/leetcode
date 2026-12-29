@@ -157,11 +157,10 @@ def company_line(number):
 
 
 
-COMPANY_SHORT = 'G'           # 表格裡顯示的縮寫（對應 COMPANY_TARGET）
 
 
 def company_sub(number):
-    """表格裡題目名稱下面那一行：<br>🏢G 23；沒有資料或次數為 0 回傳空字串。"""
+    """表格裡難度右邊的次數：" 🏢23"；沒有資料或次數為 0 回傳空字串。"""
     try:
         buckets = _COMPANY_BY_NUMBER.get(int(number))
     except (TypeError, ValueError):
@@ -174,7 +173,7 @@ def company_sub(number):
         for c in lst:
             if str(c.get('name', '')).lower() == target or str(c.get('slug', '')).lower() == target:
                 total += int(c.get('times') or 0)
-    return f'<br>🏢{COMPANY_SHORT} {total}' if total else ''
+    return f' 🏢{total}' if total else ''
 
 
 def md_row(cells):
@@ -468,9 +467,8 @@ def build_topic_indexes(problems, topics_out_dir):
             tags_str = escape_cell(', '.join(r['tags']))
             page_link = f"../problems/{r['number']:04d}.md"
             title_cell = f"[{escape_cell(r['title'])}]({r['url']})" if r['url'] else escape_cell(r['title'])
-            title_cell += company_sub(r['number'])
             file_cell = f"[C++]({page_link})" if r['file'] else ''
-            cells = [number_cell(r['number'], r['title']), title_cell, escape_cell(short_difficulty(r['difficulty'])),
+            cells = [number_cell(r['number'], r['title']), title_cell, escape_cell(short_difficulty(r['difficulty'])) + company_sub(r['number']),
                      tags_str, file_cell, escape_cell(r['time']), escape_cell(r['space'])]
             if SHOW_REVIEW_DATE:
                 cells.append(escape_cell(r['date']))
@@ -669,10 +667,9 @@ def _build_combined_review_section(rows, id_prefix):
         for r in group_rows:
             page_link = f"problems/{r['number']:04d}.md"
             title_cell = f"[{escape_cell(r['title'])}]({r['url']})" if r['url'] else escape_cell(r['title'])
-            title_cell += company_sub(r['number'])
             file_cell = f"[C++]({page_link})" if r['file'] else ''
             badge = _FAMILIARITY_BADGE.get(r['familiarity'], escape_cell(r['familiarity']))
-            cells = [badge, number_cell(r['number'], r['title']), title_cell, escape_cell(short_difficulty(r['difficulty'])),
+            cells = [badge, number_cell(r['number'], r['title']), title_cell, escape_cell(short_difficulty(r['difficulty'])) + company_sub(r['number']),
                      escape_cell(r['tags']), file_cell, escape_cell(r['time']), escape_cell(r['space'])]
             if SHOW_REVIEW_DATE:
                 cells.append(escape_cell(r.get('date', '')))
@@ -902,10 +899,9 @@ def build_topic_index_page(problems, docs_dir):
                 title_cell = f"{crown_line}<br>{link_part}"
             else:
                 title_cell = link_part
-            title_cell += company_sub(r['number'])
             page_link = f"problems/{r['number']:04d}.md"
             file_cell = f"[C++]({page_link})" if r['file'] else ''
-            cells = [number_cell(r['number'], r['title']), title_cell, escape_cell(short_difficulty(r['difficulty'])),
+            cells = [number_cell(r['number'], r['title']), title_cell, escape_cell(short_difficulty(r['difficulty'])) + company_sub(r['number']),
                      escape_cell(r['tags']), file_cell, escape_cell(r['time']), escape_cell(r['space'])]
             if SHOW_REVIEW_DATE:
                 cells.append(escape_cell(r['date']))

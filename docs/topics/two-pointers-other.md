@@ -4,9 +4,9 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 360 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sort Transformed Array](https://leetcode.com/problems/sort-transformed-array/)<br>🏢G 3 | 🟡 M | Two Pointers Other | [C++](../problems/0360.md) | O(N) | O(N) | ⏳ 尚未同步 |
-| 408 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Valid Word Abbreviation](https://leetcode.com/problems/valid-word-abbreviation/)<br>🏢G 6 | 🟢 E | Two Pointers Other | [C++](../problems/0408.md) | O(N + M) | O(1) | ❌ 官方沒有解答 |
-| 1229 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Meeting Scheduler](https://leetcode.com/problems/meeting-scheduler/)<br>🏢G 6 | 🟡 M | Two Pointers Other | [C++](../problems/1229.md) | O(N × log N + M × log M) | O(1) | ⏳ 尚未同步 |
+| 360 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sort Transformed Array](https://leetcode.com/problems/sort-transformed-array/) | 🟡 M 🏢3 | Two Pointers Other | [C++](../problems/0360.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 408 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Valid Word Abbreviation](https://leetcode.com/problems/valid-word-abbreviation/) | 🟢 E 🏢6 | Two Pointers Other | [C++](../problems/0408.md) | O(N + M) | O(1) | ❌ 官方沒有解答 |
+| 1229 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Meeting Scheduler](https://leetcode.com/problems/meeting-scheduler/) | 🟡 M 🏢6 | Two Pointers Other | [C++](../problems/1229.md) | O(N × log N + M × log M) | O(1) | ⏳ 尚未同步 |
 | 1868 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Product of Two Run-Length Encoded Arrays](https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/) | 🟡 M | Two Pointers Other | [C++](../problems/1868.md) | O(N + M) | O(1) | ❌ 官方沒有解答 |
 | 1885 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Count Pairs in Two Arrays](https://leetcode.com/problems/count-pairs-in-two-arrays/) | 🟡 M | Two Pointers Other | [C++](../problems/1885.md) | O(N × log N) | O(N) | ⏳ 尚未同步 |
 
@@ -14,7 +14,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists)<br>🏢G 31 | 🟢 E | Two Pointers Other | [C++](../problems/0160.md) | O(N+M) | O(1) | ✅ 已同步官方解答 |
+| 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | 🟢 E 🏢31 | Two Pointers Other | [C++](../problems/0160.md) | O(N+M) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（1）
 
@@ -38,4 +38,4 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii)<br>🏢G 2 | 🟢 E | Two Pointers Other | [C++](../problems/0557.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii) | 🟢 E 🏢2 | Two Pointers Other | [C++](../problems/0557.md) | O(N) | O(1) | ✅ 已同步官方解答 |

@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 182 | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/)<br>🏢G 5 | 🟢 E | Sql, Database | [C++](../problems/0182.md) | O(N) | O(N) |  |
+| 182 | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | 🟢 E 🏢5 | Sql, Database | [C++](../problems/0182.md) | O(N) | O(N) |  |
 
 ## 🟠 再練習（0）
 

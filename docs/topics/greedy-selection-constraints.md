@@ -4,8 +4,8 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1392 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/)<br>🏢G 2 | 🔴 H | Greedy Selection Constraints | [C++](../problems/1392.md) | O(N) | O(N) | ❌ 官方沒有解答 |
-| 1696 | [Jump Game VI](https://leetcode.com/problems/jump-game-vi/)<br>🏢G 2 | 🟡 M | Greedy Selection Constraints | [C++](../problems/1696.md) | O(N) | O(N) |  |
+| 1392 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | 🔴 H 🏢2 | Greedy Selection Constraints | [C++](../problems/1392.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 1696 | [Jump Game VI](https://leetcode.com/problems/jump-game-vi/) | 🟡 M 🏢2 | Greedy Selection Constraints | [C++](../problems/1696.md) | O(N) | O(N) |  |
 | 1770 | [Maximum Score From Performing Multiplication Operations](https://leetcode.com/problems/maximum-score-from-performing-multiplication-operations/) | 🔴 H | Greedy Selection Constraints | [C++](../problems/1770.md) | O(M²) | O(M²) |  |
 | 1989 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Maximum Number of People That Can Be Caught in Tag](https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/) | 🟡 M | Greedy Selection Constraints | [C++](../problems/1989.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 2098 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Subsequence of Size K With the Largest Even Sum](https://leetcode.com/problems/subsequence-of-size-k-with-the-largest-even-sum/) | 🟡 M | Greedy Selection Constraints | [C++](../problems/2098.md) | O(N log N) | O(1) | ❌ 官方沒有解答 |

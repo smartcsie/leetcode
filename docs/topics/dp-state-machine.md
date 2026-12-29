@@ -4,16 +4,16 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)<br>🏢G 17 | 🟢 E | Dp State Machine, Dynamic Programming State Machine | [C++](../problems/0121.md) | O(N) | O(1) |  |
-| 122 | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)<br>🏢G 2 | 🟡 M | Dp State Machine | [C++](../problems/0122.md) | O(N) | O(1) |  |
-| 123 | [Best Time to Buy and Sell Stock III](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/)<br>🏢G 4 | 🔴 H | Dp State Machine | [C++](../problems/0123.md) | O(N) | O(1) |  |
-| 188 | [Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/)<br>🏢G 14 | 🔴 H | Dp State Machine | [C++](../problems/0188.md) | O(N\*K) | O(K) |  |
-| 256 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Paint House](https://leetcode.com/problems/paint-house/)<br>🏢G 2 | 🟡 M | Dp State Machine | [C++](../problems/0256.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | 🟢 E 🏢17 | Dp State Machine, Dynamic Programming State Machine | [C++](../problems/0121.md) | O(N) | O(1) |  |
+| 122 | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | 🟡 M 🏢2 | Dp State Machine | [C++](../problems/0122.md) | O(N) | O(1) |  |
+| 123 | [Best Time to Buy and Sell Stock III](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/) | 🔴 H 🏢4 | Dp State Machine | [C++](../problems/0123.md) | O(N) | O(1) |  |
+| 188 | [Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | 🔴 H 🏢14 | Dp State Machine | [C++](../problems/0188.md) | O(N\*K) | O(K) |  |
+| 256 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Paint House](https://leetcode.com/problems/paint-house/) | 🟡 M 🏢2 | Dp State Machine | [C++](../problems/0256.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 265 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Paint House II](https://leetcode.com/problems/paint-house-ii/) | 🔴 H | Dp State Machine | [C++](../problems/0265.md) | O(N × K) | O(1) | ⏳ 尚未同步 |
-| 309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/)<br>🏢G 12 | 🟡 M | Dp State Machine | [C++](../problems/0309.md) | O(N) | O(1) |  |
-| 714 | [Best Time to Buy and Sell Stock with Transaction Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/)<br>🏢G 2 | 🟡 M | Dp State Machine | [C++](../problems/0714.md) | O(N) | O(1) |  |
-| 926 | [Flip String to Monotone Increasing](https://leetcode.com/problems/flip-string-to-monotone-increasing/)<br>🏢G 4 | 🟡 M | Dynamic Programming State Machine | [C++](../problems/0926.md) | O(N) | O(1) |  |
-| 1653 | [Minimum Deletions to Make String Balanced](https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/)<br>🏢G 8 | 🟡 M | Dp State Machine | [C++](../problems/1653.md) | O(N) | O(1) |  |
+| 309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 🟡 M 🏢12 | Dp State Machine | [C++](../problems/0309.md) | O(N) | O(1) |  |
+| 714 | [Best Time to Buy and Sell Stock with Transaction Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | 🟡 M 🏢2 | Dp State Machine | [C++](../problems/0714.md) | O(N) | O(1) |  |
+| 926 | [Flip String to Monotone Increasing](https://leetcode.com/problems/flip-string-to-monotone-increasing/) | 🟡 M 🏢4 | Dynamic Programming State Machine | [C++](../problems/0926.md) | O(N) | O(1) |  |
+| 1653 | [Minimum Deletions to Make String Balanced](https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/) | 🟡 M 🏢8 | Dp State Machine | [C++](../problems/1653.md) | O(N) | O(1) |  |
 
 ## 🟠 再練習（0）
 

@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/)<br>🏢G 2 | 🟡 M | Greedy Interval Scheduling | [C++](../problems/0452.md) | O(N log N) | O(1) |  |
+| 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | 🟡 M 🏢2 | Greedy Interval Scheduling | [C++](../problems/0452.md) | O(N log N) | O(1) |  |
 
 ## 🟠 再練習（0）
 

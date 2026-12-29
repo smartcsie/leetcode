@@ -6,8 +6,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 446 | [Arithmetic Slices II - Subsequence](https://leetcode.com/problems/arithmetic-slices-ii-subsequence/) | 🔴 H | Dp Subsequences | [C++](../problems/0446.md) | O(N²) | O(N²) |  |
 | 727 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimum Window Subsequence](https://leetcode.com/problems/minimum-window-subsequence/) | 🔴 H | Dp Subsequences | [C++](../problems/0727.md) | O(N × M) | O(M) | ❌ 官方沒有解答 |
-| 940 | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/)<br>🏢G 5 | 🔴 H | Dp Subsequences | [C++](../problems/0940.md) | O(N) | O(1) |  |
-| 1425 | [Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/)<br>🏢G 4 | 🔴 H | Dp Subsequences | [C++](../problems/1425.md) | O(N) | O(N) |  |
+| 940 | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | 🔴 H 🏢5 | Dp Subsequences | [C++](../problems/0940.md) | O(N) | O(1) |  |
+| 1425 | [Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/) | 🔴 H 🏢4 | Dp Subsequences | [C++](../problems/1425.md) | O(N) | O(N) |  |
 | 1682 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Longest Palindromic Subsequence II](https://leetcode.com/problems/longest-palindromic-subsequence-ii/) | 🟡 M | Dp Subsequences | [C++](../problems/1682.md) | O(26 × N^2) | O(26 × N^2) | ❌ 官方沒有解答 |
 | 1987 | [Number of Unique Good Subsequences](https://leetcode.com/problems/number-of-unique-good-subsequences/) | 🔴 H | Dp Subsequences | [C++](../problems/1987.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 

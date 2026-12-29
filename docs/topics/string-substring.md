@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 833 | [Find And Replace in String](https://leetcode.com/problems/find-and-replace-in-string/)<br>🏢G 2 | 🟡 M | String | [C++](../problems/0833.md) | O(N+M\*K) | O(N) | ❌ 官方沒有解答 |
+| 833 | [Find And Replace in String](https://leetcode.com/problems/find-and-replace-in-string/) | 🟡 M 🏢2 | String | [C++](../problems/0833.md) | O(N+M\*K) | O(N) | ❌ 官方沒有解答 |
 | 1065 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Index Pairs of a String](https://leetcode.com/problems/index-pairs-of-a-string/) | 🟢 E | String Substring | [C++](../problems/1065.md) | O(N^2 × L) | O(W × L) | ⏳ 尚未同步 |
 | 1180 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Count Substrings with Only One Distinct Letter](https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter/) | 🟢 E | String Substring | [C++](../problems/1180.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 1698 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Number of Distinct Substrings in a String](https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/) | 🟡 M | String Substring | [C++](../problems/1698.md) | O(N^2 × log N) | O(N) | ❌ 官方沒有解答 |
@@ -27,7 +27,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 796 | [Rotate String](https://leetcode.com/problems/rotate-string)<br>🏢G 4 | 🟢 E | String Substring | [C++](../problems/0796.md) | O(N) | O(N) | ✅ 已同步官方解答 |
+| 796 | [Rotate String](https://leetcode.com/problems/rotate-string) | 🟢 E 🏢4 | String Substring | [C++](../problems/0796.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
 ## ⚫ 背誦（0）
 
