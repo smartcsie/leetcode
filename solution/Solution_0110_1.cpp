@@ -16,18 +16,18 @@
  */
 
 class Solution {
-    // 回傳子樹高度；如果子樹已經不平衡，回傳 -1
-    int check(TreeNode* node) {
-        if (!node) return 0;
-        int l = check(node->left);
-        if (l < 0) return -1;                  // 左子樹不平衡，直接往上回報，不用再看右邊
-        int r = check(node->right);
-        if (r < 0) return -1;
-        if (abs(l - r) > 1) return -1;         // 這個節點左右高度差超過 1
-        return 1 + max(l, r);
+    int balanced(TreeNode* root) {
+        if(!root) return 0;
+        int left = balanced(root->left);
+        if(left == -1) return -1;
+        int right = balanced(root->right);
+        if(right == -1) return -1;
+        if(abs(left - right) > 1) return -1;
+        return 1 + max(left, right);
     }
+
 public:
     bool isBalanced(TreeNode* root) {
-        return check(root) >= 0;
+        return balanced(root) >= 0;
     }
 };
