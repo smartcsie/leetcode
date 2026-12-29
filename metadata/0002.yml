@@ -6,12 +6,11 @@ solutions:
   difficulty: 🟡 Medium
   tags:
   - Linked List
-  - Math
   topics:
   - linked-list
   time: O(max(N,M))
   space: O(max(N,M))
-  familiarity: 生疏
+  familiarity: 鞏固中
   note: '> **建一個dummy node，cur 指向他**<br>
 
     > **ListNode* dummy = new ListNode(0);**<br>
@@ -19,6 +18,7 @@ solutions:
     > **ListNode* cur = dummy;**<br>
 
     > **cur->next = new ListNode(carry % 10);**<br>'
+  official_solution: null
   related:
   - 66
   - 67
@@ -32,6 +32,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-10-17'
+    result: 對
+    reason: null
+  - date: '2026-12-29'
     result: 對
     reason: null
   is_representative: true

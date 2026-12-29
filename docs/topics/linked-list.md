@@ -1,10 +1,9 @@
 # linked-list
 
-## 🔴 生疏（16）
+## 🔴 生疏（15）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | 🟡 M | Linked List, Math | [C++](../problems/0002.md) | O(max(N,M)) | O(max(N,M)) |  |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 E | Linked List | [C++](../problems/0021.md) | O(N+M) | O(1) |  |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | 🔴 H | Linked List | [C++](../problems/0025.md) | O(N) | O(1) |  |
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii) | 🟡 M | Linked List, Two Pointers | [C++](../problems/0082.md) | O(N) | O(1) |  |
@@ -39,10 +38,11 @@
 | 1634 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M | Linked List | [C++](../problems/1634.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
 | 2046 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M | Linked List | [C++](../problems/2046.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
-## 🔵 鞏固中（1）
+## 🔵 鞏固中（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | 🟡 M | Linked List | [C++](../problems/0002.md) | O(max(N,M)) | O(max(N,M)) |  |
 | 1265 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Print Immutable Linked List in Reverse](https://leetcode.com/problems/print-immutable-linked-list-in-reverse/) | 🟡 M | Linked List | [C++](../problems/1265.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（1）

@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：734 題　🟠 再練習：100 題　🟣 易忘：37 題　🔵 鞏固中：65 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：733 題　🟠 再練習：100 題　🟣 易忘：37 題　🔵 鞏固中：66 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -533,7 +533,6 @@
 | 🟠 再練習 | 369 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/) | 🟡 M | Linked List | [C++](problems/0369.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 708 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Insert into a Sorted Circular Linked List](https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/) | 🟡 M | Linked List Circular | [C++](problems/0708.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2181 | [Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | 🟡 M | Linked List | [C++](problems/2181.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 🔴 生疏 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | 🟡 M | Linked List, Math | [C++](problems/0002.md) | O(max(N,M)) | O(max(N,M)) |  |
 | 🔴 生疏 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 E | Linked List | [C++](problems/0021.md) | O(N+M) | O(1) |  |
 | 🔴 生疏 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | 🔴 H | Linked List | [C++](problems/0025.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list) | 🟡 M | Linked List, Two Pointers | [C++](problems/0061.md) | O(N) | O(1) |  |
@@ -553,6 +552,7 @@
 | 🟣 易忘 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs) | 🟡 M | Linked List | [C++](problems/0024.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1634 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Add Two Polynomials Represented as Linked Lists](https://leetcode.com/problems/add-two-polynomials-represented-as-linked-lists/) | 🟡 M | Linked List | [C++](problems/1634.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 2046 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sort Linked List Already Sorted Using Absolute Values](https://leetcode.com/problems/sort-linked-list-already-sorted-using-absolute-values/) | 🟡 M | Linked List | [C++](problems/2046.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 🔵 鞏固中 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | 🟡 M | Linked List | [C++](problems/0002.md) | O(max(N,M)) | O(max(N,M)) |  |
 | 🔵 鞏固中 | 1265 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Print Immutable Linked List in Reverse](https://leetcode.com/problems/print-immutable-linked-list-in-reverse/) | 🟡 M | Linked List | [C++](problems/1265.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Linked List | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
@@ -1264,7 +1264,7 @@
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 0 | 0 | 13 | 0 | 15 |
 | [hash-table-mapping](topics/hash-table-mapping.md) | 5 | 4 | 0 | 0 | 0 | 1 | 4 | 0 | 14 |
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 3 | 0 | 0 | 15 | 0 | 22 |
-| [linked-list](topics/linked-list.md) | 14 | 5 | 2 | 1 | 1 | 0 | 1 | 0 | 24 |
+| [linked-list](topics/linked-list.md) | 13 | 5 | 2 | 2 | 1 | 0 | 1 | 0 | 24 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [math](topics/math.md) | 14 | 2 | 4 | 5 | 0 | 4 | 17 | 0 | 46 |
 | [math-combination](topics/math-combination.md) | 1 | 0 | 3 | 0 | 0 | 1 | 0 | 0 | 5 |
