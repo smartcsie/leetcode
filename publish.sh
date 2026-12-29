@@ -53,7 +53,7 @@ if [ -f "tools/generate_error_stats.py" ]; then
 fi
 if [ -f "tools/daily_queue.py" ]; then
   step "重新產生今日題單頁 (daily_queue.py)"
-  python3 tools/daily_queue.py --review 8 --new 5 --target 0.75 --deadline 2027-06-27 --md docs/today.md --archive docs/daily --freeze > /dev/null && ok "今日題單頁已更新" || echo "（今日題單頁產生失敗，已略過）"
+  python3 tools/daily_queue.py --company google --review 8 --new 5 --target 0.75 --deadline 2027-06-27 --md docs/today.md --archive docs/daily --freeze > /dev/null && ok "今日題單頁已更新" || echo "（今日題單頁產生失敗，已略過）"
 fi
 
 step "Git add + commit"
