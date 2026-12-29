@@ -14,8 +14,8 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 357 | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/) | 🟡 M | Math Combination | [C++](../problems/0357.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E | Math Combination | [C++](../problems/1588.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 357 | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/)<br>🏢G 7 | 🟡 M | Math Combination | [C++](../problems/0357.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/)<br>🏢G 3 | 🟢 E | Math Combination | [C++](../problems/1588.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2063 | [Vowels of All Substrings](https://leetcode.com/problems/vowels-of-all-substrings/) | 🟡 M | Math Combination | [C++](../problems/2063.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
 ## 🔵 鞏固中（0）
@@ -30,7 +30,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 M | Math Combination | [C++](../problems/0062.md) | O(min(M,N)) | O(1) |  |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/)<br>🏢G 2 | 🟡 M | Math Combination | [C++](../problems/0062.md) | O(min(M,N)) | O(1) |  |
 
 ## 🟢 熟悉（0）
 

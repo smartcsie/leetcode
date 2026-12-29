@@ -29,11 +29,11 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | 🟢 E | Math Game Theory | [C++](../problems/1025.md) | O(1) | O(1) | ❌ 官方沒有解答 |
+| 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/)<br>🏢G 10 | 🟢 E | Math Game Theory | [C++](../problems/1025.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟢 熟悉（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | 🟢 E | Math Game Theory | [C++](../problems/0292.md) | O(1) | O(1) | ✅ 已同步官方解答 |
-| 3227 | [Vowels Game in a String](https://leetcode.com/problems/vowels-game-in-a-string/) | 🟡 M | Math Game Theory | [C++](../problems/3227.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 292 | [Nim Game](https://leetcode.com/problems/nim-game/)<br>🏢G 3 | 🟢 E | Math Game Theory | [C++](../problems/0292.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| 3227 | [Vowels Game in a String](https://leetcode.com/problems/vowels-game-in-a-string/)<br>🏢G 3 | 🟡 M | Math Game Theory | [C++](../problems/3227.md) | O(N) | O(1) | ✅ 已同步官方解答 |

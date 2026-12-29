@@ -28,4 +28,4 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses) | 🟢 E | Stack Parentheses | [C++](../problems/0020.md) | O(N) | O(N) | ✅ 已同步官方解答 |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses)<br>🏢G 13 | 🟢 E | Stack Parentheses | [C++](../problems/0020.md) | O(N) | O(N) | ✅ 已同步官方解答 |

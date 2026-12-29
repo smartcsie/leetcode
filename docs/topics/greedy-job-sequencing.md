@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 502 | [IPO](https://leetcode.com/problems/ipo/) | 🔴 H | Greedy Job Sequencing | [C++](../problems/0502.md) | O(N log N) | O(N) |  |
+| 502 | [IPO](https://leetcode.com/problems/ipo/)<br>🏢G 2 | 🔴 H | Greedy Job Sequencing | [C++](../problems/0502.md) | O(N log N) | O(N) |  |
 | 630 | [Course Schedule III](https://leetcode.com/problems/course-schedule-iii/) | 🔴 H | Greedy Job Sequencing | [C++](../problems/0630.md) | O(N log N) | O(N) |  |
 
 ## 🟠 再練習（0）

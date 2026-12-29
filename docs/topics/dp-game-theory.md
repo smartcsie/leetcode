@@ -4,12 +4,12 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 464 | [Can I Win](https://leetcode.com/problems/can-i-win/) | 🟡 M | Dp Game Theory | [C++](../problems/0464.md) | O(2^N \* N) | O(2^N) | ❌ 官方沒有解答 |
-| 486 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner/) | 🟡 M | Dp Game Theory | [C++](../problems/0486.md) | O(N²) | O(N²) |  |
-| 877 | [Stone Game](https://leetcode.com/problems/stone-game/) | 🟡 M | Dp Game Theory | [C++](../problems/0877.md) | O(N²) | O(N²) |  |
-| 1140 | [Stone Game II](https://leetcode.com/problems/stone-game-ii/) | 🟡 M | Dp Game Theory | [C++](../problems/1140.md) | O(N³) | O(N²) |  |
-| 1406 | [Stone Game III](https://leetcode.com/problems/stone-game-iii/) | 🔴 H | Dp Game Theory | [C++](../problems/1406.md) | O(N) | O(N) |  |
-| 1510 | [Stone Game IV](https://leetcode.com/problems/stone-game-iv/) | 🔴 H | Dp Game Theory | [C++](../problems/1510.md) | O(N \* √N) | O(N) |  |
+| 464 | [Can I Win](https://leetcode.com/problems/can-i-win/)<br>🏢G 4 | 🟡 M | Dp Game Theory | [C++](../problems/0464.md) | O(2^N \* N) | O(2^N) | ❌ 官方沒有解答 |
+| 486 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner/)<br>🏢G 7 | 🟡 M | Dp Game Theory | [C++](../problems/0486.md) | O(N²) | O(N²) |  |
+| 877 | [Stone Game](https://leetcode.com/problems/stone-game/)<br>🏢G 10 | 🟡 M | Dp Game Theory | [C++](../problems/0877.md) | O(N²) | O(N²) |  |
+| 1140 | [Stone Game II](https://leetcode.com/problems/stone-game-ii/)<br>🏢G 5 | 🟡 M | Dp Game Theory | [C++](../problems/1140.md) | O(N³) | O(N²) |  |
+| 1406 | [Stone Game III](https://leetcode.com/problems/stone-game-iii/)<br>🏢G 2 | 🔴 H | Dp Game Theory | [C++](../problems/1406.md) | O(N) | O(N) |  |
+| 1510 | [Stone Game IV](https://leetcode.com/problems/stone-game-iv/)<br>🏢G 3 | 🔴 H | Dp Game Theory | [C++](../problems/1510.md) | O(N \* √N) | O(N) |  |
 | 1908 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Game of Nim](https://leetcode.com/problems/game-of-nim/) | 🟡 M | Dp Game Theory | [C++](../problems/1908.md) | O(N) | O(1) | ⏳ 尚未同步 |
 
 ## 🟠 再練習（0）
@@ -32,7 +32,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | 🟢 E | Dp Game Theory | [C++](../problems/1025.md) | O(n^2) | O(n) | ❌ 官方沒有解答 |
+| 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/)<br>🏢G 10 | 🟢 E | Dp Game Theory | [C++](../problems/1025.md) | O(n^2) | O(n) | ❌ 官方沒有解答 |
 
 ## 🟢 熟悉（0）
 

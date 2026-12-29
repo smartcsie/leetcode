@@ -4,15 +4,15 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 767 | [Reorganize String](https://leetcode.com/problems/reorganize-string/) | 🟡 M | Greedy Frequency Merging | [C++](../problems/0767.md) | O(N log K) | O(K) |  |
-| 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | 🟡 M | Greedy Frequency Merging | [C++](../problems/0846.md) | O(N log N) | O(N) |  |
-| 1296 | [Divide Array in Sets of K Consecutive Numbers](https://leetcode.com/problems/divide-array-in-sets-of-k-consecutive-numbers/) | 🟡 M | Greedy Frequency Merging | [C++](../problems/1296.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
+| 767 | [Reorganize String](https://leetcode.com/problems/reorganize-string/)<br>🏢G 2 | 🟡 M | Greedy Frequency Merging | [C++](../problems/0767.md) | O(N log K) | O(K) |  |
+| 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/)<br>🏢G 2 | 🟡 M | Greedy Frequency Merging | [C++](../problems/0846.md) | O(N log N) | O(N) |  |
+| 1296 | [Divide Array in Sets of K Consecutive Numbers](https://leetcode.com/problems/divide-array-in-sets-of-k-consecutive-numbers/)<br>🏢G 10 | 🟡 M | Greedy Frequency Merging | [C++](../problems/1296.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | 🟢 E | Greedy Frequency Merging | [C++](../problems/0409.md) | O(N) | O(K) | ✅ 已同步官方解答 |
+| 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/)<br>🏢G 9 | 🟢 E | Greedy Frequency Merging | [C++](../problems/0409.md) | O(N) | O(K) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（0）
 

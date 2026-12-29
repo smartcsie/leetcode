@@ -30,4 +30,4 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 848 | [Shifting Letters](https://leetcode.com/problems/shifting-letters/) | 🟡 M | Array Suffix Sum | [C++](../problems/0848.md) | O(N) | O(1) | 🌟 優於官方解答 |
+| 848 | [Shifting Letters](https://leetcode.com/problems/shifting-letters/)<br>🏢G 2 | 🟡 M | Array Suffix Sum | [C++](../problems/0848.md) | O(N) | O(1) | 🌟 優於官方解答 |

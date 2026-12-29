@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 866 | [Prime Palindrome](https://leetcode.com/problems/prime-palindrome/) | 🟡 M | Math Prime | [C++](../problems/0866.md) | O(sqrt(10^9)) | O(1) | 🌟 優於官方解答 |
+| 866 | [Prime Palindrome](https://leetcode.com/problems/prime-palindrome/)<br>🏢G 4 | 🟡 M | Math Prime | [C++](../problems/0866.md) | O(sqrt(10^9)) | O(1) | 🌟 優於官方解答 |
 
 ## 🟠 再練習（1）
 
@@ -34,11 +34,11 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 204 | [Count Primes](https://leetcode.com/problems/count-primes/) | 🟡 M | Math Prime | [C++](../problems/0204.md) | O(NloglogN) | O(N) | ✅ 已同步官方解答 |
-| 762 | [Prime Number of Set Bits](https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation/) | 🟢 E | Math Prime | [C++](../problems/0762.md) | O(NlogK) | O(1) | ❌ 官方沒有解答 |
-| 1952 | [Three Divisors](https://leetcode.com/problems/three-divisors) | 🟢 E | Math Prime | [C++](../problems/1952.md) | O(√N) | O(1) | ❌ 官方沒有解答 |
+| 204 | [Count Primes](https://leetcode.com/problems/count-primes/)<br>🏢G 5 | 🟡 M | Math Prime | [C++](../problems/0204.md) | O(NloglogN) | O(N) | ✅ 已同步官方解答 |
+| 762 | [Prime Number of Set Bits](https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation/)<br>🏢G 4 | 🟢 E | Math Prime | [C++](../problems/0762.md) | O(NlogK) | O(1) | ❌ 官方沒有解答 |
+| 1952 | [Three Divisors](https://leetcode.com/problems/three-divisors)<br>🏢G 3 | 🟢 E | Math Prime | [C++](../problems/1952.md) | O(√N) | O(1) | ❌ 官方沒有解答 |
 | 2523 | [Closest Prime Numbers in Range](https://leetcode.com/problems/closest-prime-numbers-in-range/) | 🟡 M | Math Prime | [C++](../problems/2523.md) | O(NloglogN) | O(N) | ✅ 已同步官方解答 |
-| 2614 | [Prime In Diagonal](https://leetcode.com/problems/prime-in-diagonal/) | 🟢 E | Math Prime | [C++](../problems/2614.md) | O(N\*sqrt(M)) | O(1) | ❌ 官方沒有解答 |
+| 2614 | [Prime In Diagonal](https://leetcode.com/problems/prime-in-diagonal/)<br>🏢G 3 | 🟢 E | Math Prime | [C++](../problems/2614.md) | O(N\*sqrt(M)) | O(1) | ❌ 官方沒有解答 |
 | 2761 | [Prime Pairs With Target Sum](https://leetcode.com/problems/prime-pairs-with-target-sum/) | 🟡 M | Math Prime | [C++](../problems/2761.md) | O(NloglogN) | O(N) | ❌ 官方沒有解答 |
 | 3556 | [Sum of Largest Prime Substrings](https://leetcode.com/problems/sum-of-largest-prime-substrings/) | 🟡 M | Math Prime | [C++](../problems/3556.md) | O(N²\*sqrt(M)) | O(1) | ❌ 官方沒有解答 |
 | 3591 | [Check if Any Element Has Prime Frequency](https://leetcode.com/problems/check-if-any-element-has-prime-frequency/) | 🟢 E | Math Prime | [C++](../problems/3591.md) | O(N+KloglogK) | O(K) | ❌ 官方沒有解答 |

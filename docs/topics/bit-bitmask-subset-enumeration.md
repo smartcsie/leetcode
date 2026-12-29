@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 78 | [Subsets](https://leetcode.com/problems/subsets) | 🟡 M | Bit Bitmask Subset Enumeration | [C++](../problems/0078.md) | O(n2ᴺ) | O(n) | ✅ 已同步官方解答 |
+| 78 | [Subsets](https://leetcode.com/problems/subsets)<br>🏢G 4 | 🟡 M | Bit Bitmask Subset Enumeration | [C++](../problems/0078.md) | O(n2ᴺ) | O(n) | ✅ 已同步官方解答 |
 | 2397 | [Maximum Rows Covered by Columns](https://leetcode.com/problems/maximum-rows-covered-by-columns/) | 🟡 M | Bit Bitmask Subset Enumeration | [C++](../problems/2397.md) | O(2ᴺ\*M+M\*N) | O(M) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（0）

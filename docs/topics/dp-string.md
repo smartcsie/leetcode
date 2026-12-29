@@ -4,8 +4,8 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | 🔴 H | Dp String | [C++](../problems/0010.md) | O(M) | O(M) |  |
-| 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | 🔴 H | Dp String | [C++](../problems/0044.md) | O(M) | O(M) |  |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/)<br>🏢G 3 | 🔴 H | Dp String | [C++](../problems/0010.md) | O(M) | O(M) |  |
+| 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/)<br>🏢G 31 | 🔴 H | Dp String | [C++](../problems/0044.md) | O(M) | O(M) |  |
 
 ## 🟠 再練習（0）
 

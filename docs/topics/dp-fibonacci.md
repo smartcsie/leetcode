@@ -4,19 +4,19 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | 🟡 M | Dp Fibonacci | [C++](../problems/0091.md) | O(N) | O(N) |  |
-| 198 | [House Robber](https://leetcode.com/problems/house-robber/) | 🟡 M | Dp Fibonacci | [C++](../problems/0198.md) | O(N) | O(1) |  |
-| 198 | [House Robber](https://leetcode.com/problems/house-robber/) | 🟡 M | Dp Fibonacci | [C++](../problems/0198.md) | O(N) | O(N) |  |
-| 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | 🟡 M | Dp Fibonacci | [C++](../problems/0213.md) | O(N) | O(1) |  |
-| 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | 🟡 M | Dp Fibonacci | [C++](../problems/0213.md) | O(N) | O(N) |  |
-| 276 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Paint Fence](https://leetcode.com/problems/paint-fence/) | 🟡 M | Dp Fibonacci | [C++](../problems/0276.md) | O(N) | O(1) | ⏳ 尚未同步 |
-| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | 🟢 E | Dynamic Programming, Dynamic Programming Fibonacci | [C++](../problems/0509.md) | O(N) | O(1) |  |
-| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | 🟢 E | Dynamic Programming Fibonacci | [C++](../problems/0509.md) | O(N) | O(N) |  |
+| 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/)<br>🏢G 2 | 🟡 M | Dp Fibonacci | [C++](../problems/0091.md) | O(N) | O(N) |  |
+| 198 | [House Robber](https://leetcode.com/problems/house-robber/)<br>🏢G 7 | 🟡 M | Dp Fibonacci | [C++](../problems/0198.md) | O(N) | O(1) |  |
+| 198 | [House Robber](https://leetcode.com/problems/house-robber/)<br>🏢G 7 | 🟡 M | Dp Fibonacci | [C++](../problems/0198.md) | O(N) | O(N) |  |
+| 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/)<br>🏢G 4 | 🟡 M | Dp Fibonacci | [C++](../problems/0213.md) | O(N) | O(1) |  |
+| 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/)<br>🏢G 4 | 🟡 M | Dp Fibonacci | [C++](../problems/0213.md) | O(N) | O(N) |  |
+| 276 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Paint Fence](https://leetcode.com/problems/paint-fence/)<br>🏢G 2 | 🟡 M | Dp Fibonacci | [C++](../problems/0276.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number)<br>🏢G 6 | 🟢 E | Dynamic Programming, Dynamic Programming Fibonacci | [C++](../problems/0509.md) | O(N) | O(1) |  |
+| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number)<br>🏢G 6 | 🟢 E | Dynamic Programming Fibonacci | [C++](../problems/0509.md) | O(N) | O(N) |  |
 | 634 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Find the Derangement of An Array](https://leetcode.com/problems/find-the-derangement-of-an-array/) | 🟡 M | Dp Fibonacci | [C++](../problems/0634.md) | O(N) | O(1) | ⏳ 尚未同步 |
-| 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 🟢 E | Dp Fibonacci | [C++](../problems/0746.md) | O(N) | O(N) |  |
-| 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 🟢 E | Dp Fibonacci | [C++](../problems/0746.md) | O(N) | O(1) |  |
-| 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | 🟢 E | Dp Fibonacci, Dynamic Programming Fibonacci, DP | [C++](../problems/1137.md) | O(N) | O(1) |  |
-| 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | 🟢 E | Dp Fibonacci, Dynamic Programming Fibonacci | [C++](../problems/1137.md) | O(N) | O(N) |  |
+| 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/)<br>🏢G 18 | 🟢 E | Dp Fibonacci | [C++](../problems/0746.md) | O(N) | O(N) |  |
+| 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/)<br>🏢G 18 | 🟢 E | Dp Fibonacci | [C++](../problems/0746.md) | O(N) | O(1) |  |
+| 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/)<br>🏢G 3 | 🟢 E | Dp Fibonacci, Dynamic Programming Fibonacci, DP | [C++](../problems/1137.md) | O(N) | O(1) |  |
+| 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/)<br>🏢G 3 | 🟢 E | Dp Fibonacci, Dynamic Programming Fibonacci | [C++](../problems/1137.md) | O(N) | O(N) |  |
 | 2266 | [Count Number of Texts](https://leetcode.com/problems/count-number-of-texts/) | 🟡 M | Dp Fibonacci | [C++](../problems/2266.md) | O(N) | O(最長連續按鍵長度) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（0）
@@ -39,14 +39,14 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E | Dp Fibonacci | [C++](../problems/0070.md) |  |  | ✅ 已同步官方解答 |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs)<br>🏢G 11 | 🟢 E | Dp Fibonacci | [C++](../problems/0070.md) |  |  | ✅ 已同步官方解答 |
 
 ## 🟢 熟悉（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E | Dp Fibonacci | [C++](../problems/0070.md) | O(N) | O(1) |  |
-| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E | Dp Fibonacci | [C++](../problems/0070.md) | O(N) | O(N) |  |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs)<br>🏢G 11 | 🟢 E | Dp Fibonacci | [C++](../problems/0070.md) | O(N) | O(1) |  |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs)<br>🏢G 11 | 🟢 E | Dp Fibonacci | [C++](../problems/0070.md) | O(N) | O(N) |  |
 
 ---
 

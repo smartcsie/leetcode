@@ -30,4 +30,4 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | 🟢 E | Math Simulation | [C++](../problems/3894.md) | O(1) | O(1) | ❌ 官方沒有解答 |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/)<br>🏢G 2 | 🟢 E | Math Simulation | [C++](../problems/3894.md) | O(1) | O(1) | ❌ 官方沒有解答 |

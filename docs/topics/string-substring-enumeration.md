@@ -4,7 +4,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3713 | [Longest Balanced Substring I](https://leetcode.com/problems/longest-balanced-substring-i/) | 🟡 M | Math, Brute Force | [C++](../problems/3713.md) | O(N^2) | O(1) |  |
+| 3713 | [Longest Balanced Substring I](https://leetcode.com/problems/longest-balanced-substring-i/)<br>🏢G 2 | 🟡 M | Math, Brute Force | [C++](../problems/3713.md) | O(N^2) | O(1) |  |
 
 ## 🟠 再練習（0）
 

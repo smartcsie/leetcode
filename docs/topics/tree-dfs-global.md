@@ -4,15 +4,15 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum) | 🔴 H | Tree Dfs Global, Recursion, DP | [C++](../problems/0124.md) | O(N) | O(H) |  |
+| 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum)<br>🏢G 5 | 🔴 H | Tree Dfs Global, Recursion, DP | [C++](../problems/0124.md) | O(N) | O(H) |  |
 | 250 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Count Univalue Subtrees](https://leetcode.com/problems/count-univalue-subtrees/) | 🟡 M | Tree Dfs Global | [C++](../problems/0250.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 333 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Largest BST Subtree](https://leetcode.com/problems/largest-bst-subtree/) | 🟡 M | Tree Dfs Global | [C++](../problems/0333.md) | O(N) | O(H) | ⏳ 尚未同步 |
-| 339 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Nested List Weight Sum](https://leetcode.com/problems/nested-list-weight-sum/) | 🟡 M | Tree Dfs Global | [C++](../problems/0339.md) | O(N) | O(D) | ⏳ 尚未同步 |
-| 364 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Nested List Weight Sum II](https://leetcode.com/problems/nested-list-weight-sum-ii/) | 🟡 M | Tree Dfs Global | [C++](../problems/0364.md) | O(N) | O(D) | ⏳ 尚未同步 |
-| 366 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/) | 🟡 M | Tree Dfs Global | [C++](../problems/0366.md) | O(N) | O(N) | ⏳ 尚未同步 |
-| 437 | [Path Sum III](https://leetcode.com/problems/path-sum-iii/) | 🟡 M | Tree Dfs Global, DFS, Prefix Sum | [C++](../problems/0437.md) | O(N) | O(H) |  |
+| 339 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Nested List Weight Sum](https://leetcode.com/problems/nested-list-weight-sum/)<br>🏢G 8 | 🟡 M | Tree Dfs Global | [C++](../problems/0339.md) | O(N) | O(D) | ⏳ 尚未同步 |
+| 364 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Nested List Weight Sum II](https://leetcode.com/problems/nested-list-weight-sum-ii/)<br>🏢G 3 | 🟡 M | Tree Dfs Global | [C++](../problems/0364.md) | O(N) | O(D) | ⏳ 尚未同步 |
+| 366 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/)<br>🏢G 3 | 🟡 M | Tree Dfs Global | [C++](../problems/0366.md) | O(N) | O(N) | ⏳ 尚未同步 |
+| 437 | [Path Sum III](https://leetcode.com/problems/path-sum-iii/)<br>🏢G 3 | 🟡 M | Tree Dfs Global, DFS, Prefix Sum | [C++](../problems/0437.md) | O(N) | O(H) |  |
 | 549 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Binary Tree Longest Consecutive Sequence II](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence-ii/) | 🟡 M | Tree Dfs Global | [C++](../problems/0549.md) | O(N) | O(H) | ⏳ 尚未同步 |
-| 652 | [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) | 🟡 M | Tree Dfs Global, DFS, Hash Table, Serialization | [C++](../problems/0652.md) | O(N²) | O(N²) |  |
+| 652 | [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/)<br>🏢G 8 | 🟡 M | Tree Dfs Global, DFS, Hash Table, Serialization | [C++](../problems/0652.md) | O(N²) | O(N²) |  |
 | 663 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Equal Tree Partition](https://leetcode.com/problems/equal-tree-partition/) | 🟡 M | Tree Dfs Global | [C++](../problems/0663.md) | O(N) | O(N) | ⏳ 尚未同步 |
 | 687 | [Longest Univalue Path](https://leetcode.com/problems/longest-univalue-path/) | 🟡 M | Tree Dfs Global, DFS | [C++](../problems/0687.md) | O(N) | O(H) |  |
 | 1120 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Maximum Average Subtree](https://leetcode.com/problems/maximum-average-subtree/) | 🟡 M | Tree Dfs Global | [C++](../problems/1120.md) | O(N) | O(H) | ⏳ 尚未同步 |

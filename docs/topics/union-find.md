@@ -4,12 +4,12 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 261 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | 🟡 M | Union Find | [C++](../problems/0261.md) | O(E × α(N)) | O(N) | ⏳ 尚未同步 |
-| 305 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/) | 🔴 H | Union Find | [C++](../problems/0305.md) | O(K × α(M × N)) | O(M × N) | ⏳ 尚未同步 |
-| 323 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | 🟡 M | Union Find | [C++](../problems/0323.md) | O(E × α(N)) | O(N) | ⏳ 尚未同步 |
-| 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | 🟡 M | Union Find | [C++](../problems/0547.md) | O(N²·α(N)) | O(N) |  |
-| 737 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/) | 🟡 M | Union Find | [C++](../problems/0737.md) | O(P + L) | O(P) | ⏳ 尚未同步 |
-| 1101 [🔒](https://smartcsie.github.io/leetcode/premium/) | [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) | 🟡 M | Union Find | [C++](../problems/1101.md) | O(L × log L) | O(N) | ⏳ 尚未同步 |
+| 261 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/)<br>🏢G 2 | 🟡 M | Union Find | [C++](../problems/0261.md) | O(E × α(N)) | O(N) | ⏳ 尚未同步 |
+| 305 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/)<br>🏢G 21 | 🔴 H | Union Find | [C++](../problems/0305.md) | O(K × α(M × N)) | O(M × N) | ⏳ 尚未同步 |
+| 323 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/)<br>🏢G 2 | 🟡 M | Union Find | [C++](../problems/0323.md) | O(E × α(N)) | O(N) | ⏳ 尚未同步 |
+| 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/)<br>🏢G 2 | 🟡 M | Union Find | [C++](../problems/0547.md) | O(N²·α(N)) | O(N) |  |
+| 737 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/)<br>🏢G 2 | 🟡 M | Union Find | [C++](../problems/0737.md) | O(P + L) | O(P) | ⏳ 尚未同步 |
+| 1101 [🔒](https://smartcsie.github.io/leetcode/premium/) | [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/)<br>🏢G 11 | 🟡 M | Union Find | [C++](../problems/1101.md) | O(L × log L) | O(N) | ⏳ 尚未同步 |
 | 1135 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | 🟡 M | Union Find | [C++](../problems/1135.md) | O(E × log E) | O(N) | ⏳ 尚未同步 |
 | 1168 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | 🔴 H | Union Find | [C++](../problems/1168.md) | O((N + P) × log(N + P)) | O(N + P) | ⏳ 尚未同步 |
 | 1258 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Synonymous Sentences](https://leetcode.com/problems/synonymous-sentences/) | 🟡 M | Union Find | [C++](../problems/1258.md) | O(K^W × W) | O(W) | ❌ 官方沒有解答 |
