@@ -12,22 +12,17 @@
  * 3. 我們不斷更新 res 為每一層的第一個節點值。
  * 4. 當遍歷結束後，res 儲存的自然就是「最後一層」的「第一個節點值」。
  */
-
 class Solution {
 public:
     int findBottomLeftValue(TreeNode* root) {
-        if(!root) return 0;
         queue<TreeNode*> q({root});
-        int leftmost = 0;
+        TreeNode* node = nullptr;
         while(!q.empty()) {
-            leftmost = q.front()->val;
-            for(int i = q.size() - 1; i >= 0; i--) {
-                TreeNode* node = q.front();
-                q.pop();
-                if(node->left) q.push(node->left);
-                if(node->right) q.push(node->right);
-            }
+            node = q.front();
+            q.pop();
+            if(node->right) q.push(node->right);
+            if(node->left) q.push(node->left);
         }
-        return leftmost;
+        return node->val;;
     }
 };

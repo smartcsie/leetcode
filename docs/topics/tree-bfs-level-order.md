@@ -25,9 +25,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0662.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 
-## 🔵 鞏固中（0）
+## 🔵 鞏固中（1）
 
-目前沒有標記為鞏固中的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 513 | [Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0513.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（1）
 
@@ -35,14 +37,13 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Bfs Level Order | [C++](../problems/0404.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 
-## 🟢 熟悉（10）
+## 🟢 熟悉（9）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 M | Tree Bfs Level Order, BFS | [C++](../problems/0102.md) | O(N) | O(W) |  |
 | 107 | [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii) | 🟢 E | Tree Bfs Level Order | [C++](../problems/0107.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0199.md) | O(N) | O(W) | ✅ 已同步官方解答 |
-| 513 | [Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0513.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 515 | [Find Largest Value in Each Tree Row](https://leetcode.com/problems/find-largest-value-in-each-tree-row/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0515.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree) | 🟢 E | Tree Bfs Level Order | [C++](../problems/0637.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 958 | [Check Completeness of a Binary Tree](https://leetcode.com/problems/check-completeness-of-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/0958.md) | O(N) | O(N) | ✅ 已同步官方解答 |

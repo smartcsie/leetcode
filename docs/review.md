@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：739 題　🟠 再練習：101 題　🟣 易忘：41 題　🔵 鞏固中：63 題　🟤 準熟練：9 題　🟢 熟練：356 題　⚪ 未標記：11 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：739 題　🟠 再練習：101 題　🟣 易忘：40 題　🔵 鞏固中：64 題　🟤 準熟練：9 題　🟢 熟練：356 題　⚪ 未標記：11 題
 
 ---
 
@@ -434,7 +434,6 @@
 | 🟣 易忘 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal) | 🟢 E | Tree Traversal | [C++](problems/0145.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Dfs Path | [C++](problems/0404.md) | O(N) | O(H) |  |
 | 🟣 易忘 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Dfs Path | [C++](problems/0404.md) | O(n) | O(1) | ✅ 已同步官方解答 |
-| 🟣 易忘 | 513 | [Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value) | 🟡 M | Tree Dfs Path | [C++](problems/0513.md) | O(n) | O(n) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/0662.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1214 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Two Sum BSTs](https://leetcode.com/problems/two-sum-bsts/) | 🟡 M | Binary Search Tree | [C++](problems/1214.md) | O(N1 + N2) | O(H1 + H2) | ⏳ 尚未同步 |
 | 🔵 鞏固中 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 M | Binary Search Tree | [C++](problems/0098.md) | O(N) | O(H) | ✅ 已同步官方解答 |
@@ -443,6 +442,7 @@
 | 🔵 鞏固中 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](problems/0235.md) | O(H) | O(H) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](problems/0235.md) | O(H) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree) | 🟡 M | Tree Dfs Path | [C++](problems/0236.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 513 | [Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value) | 🟡 M | Tree Bfs Level Order | [C++](problems/0513.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 1469 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Find All The Lonely Nodes](https://leetcode.com/problems/find-all-the-lonely-nodes/) | 🟢 E | Tree Dfs Path | [C++](problems/1469.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 🔵 鞏固中 | 1490 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Clone N-ary Tree](https://leetcode.com/problems/clone-n-ary-tree/) | 🟡 M | Tree Construction | [C++](problems/1490.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Bfs Level Order | [C++](problems/0404.md) | O(N) | O(W) | ✅ 已同步官方解答 |
@@ -1278,11 +1278,11 @@
 | [string-substring-enumeration](topics/string-substring-enumeration.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [topological-sort](topics/topological-sort.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [tree](topics/tree.md) | 0 | 2 | 0 | 0 | 0 | 3 | 0 | 5 |
-| [tree-bfs-level-order](topics/tree-bfs-level-order.md) | 6 | 3 | 3 | 0 | 0 | 8 | 0 | 20 |
+| [tree-bfs-level-order](topics/tree-bfs-level-order.md) | 6 | 3 | 2 | 1 | 0 | 8 | 0 | 20 |
 | [tree-construction](topics/tree-construction.md) | 3 | 0 | 0 | 1 | 0 | 0 | 0 | 4 |
 | [tree-dfs-backtracking](topics/tree-dfs-backtracking.md) | 1 | 0 | 0 | 0 | 0 | 2 | 0 | 3 |
 | [tree-dfs-global](topics/tree-dfs-global.md) | 19 | 1 | 0 | 0 | 0 | 0 | 0 | 20 |
-| [tree-dfs-path](topics/tree-dfs-path.md) | 14 | 7 | 2 | 3 | 0 | 16 | 0 | 42 |
+| [tree-dfs-path](topics/tree-dfs-path.md) | 14 | 7 | 1 | 4 | 0 | 16 | 0 | 42 |
 | [tree-traversal](topics/tree-traversal.md) | 8 | 0 | 2 | 0 | 0 | 4 | 0 | 14 |
 | [trie](topics/trie.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | [two-pointers-center-expansion](topics/two-pointers-center-expansion.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
