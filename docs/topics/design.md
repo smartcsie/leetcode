@@ -7,7 +7,7 @@
 | 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | 🟡 M | Design, Hash Table, Doubly Linked List, Design | [C++](../problems/0146.md) | O(1) | O(C) |  |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack) | 🟡 M | Design, Design | [C++](../problems/0155.md) | O(1) | O(N) |  |
 | 173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | 🟡 M | Design, Stack | [C++](../problems/0173.md) | O(1) | O(H) |  |
-| 208 | [Implement Trie](https://leetcode.com/problems/implement-trie/) | 🟡 M | Design | [C++](../problems/0208.md) | O(L) | O(N \* L) |  |
+| 208 | [Implement Trie](https://leetcode.com/problems/implement-trie-prefix-tree/) | 🟡 M | Design | [C++](../problems/0208.md) | O(L) | O(N \* L) |  |
 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues) | 🟢 E | Design, Queue | [C++](../problems/0225.md) | O(N) | O(N) |  |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) | 🟢 E | Design | [C++](../problems/0232.md) | O(1) | O(N) |  |
 | 251 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Flatten 2D Vector](https://leetcode.com/problems/flatten-2d-vector/) | 🟡 M | Design | [C++](../problems/0251.md) | O(1) | O(1) | ⏳ 尚未同步 |

@@ -1,6 +1,6 @@
 number: 119
 title: Pascal's Triangle II
-url: https://leetcode.com/problems/pascal-triangle-ii/
+url: https://leetcode.com/problems/pascals-triangle-ii/
 solutions:
 - file: Solution_0119.cpp
   difficulty: 🟢 Easy

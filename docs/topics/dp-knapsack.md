@@ -9,7 +9,7 @@
 | 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](../problems/0322.md) | O(A\*N) | O(A) |  |
 | 377 | [Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](../problems/0377.md) | O(A\*N) | O(A) |  |
 | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | 🟡 M | Dp Knapsack, 0-1 Knapsack | [C++](../problems/0416.md) | O(N\*S) | O(NS) | ✅ 已同步官方解答 |
-| 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeros/) | 🟡 M | Dp Knapsack, 0-1 Knapsack | [C++](../problems/0474.md) | O(LM\*N) | O(M\*N) |  |
+| 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | 🟡 M | Dp Knapsack, 0-1 Knapsack | [C++](../problems/0474.md) | O(LM\*N) | O(M\*N) |  |
 | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | 🟡 M | Dp Knapsack, 0-1 Knapsack | [C++](../problems/0494.md) | O(N\*S) | O(S) |  |
 | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](../problems/0518.md) | O(N\*A) | O(A) |  |
 | 983 | [Minimum Cost For Tickets](https://leetcode.com/problems/minimum-cost-for-tickets/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](../problems/0983.md) | O(D log D) | O(D) |  |

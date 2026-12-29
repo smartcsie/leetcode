@@ -1,6 +1,6 @@
 number: 2485
 title: Find the Pivot Integer
-url: https://leetcode.com/problems/pivot-integer/
+url: https://leetcode.com/problems/find-the-pivot-integer/
 solutions:
 - file: Solution_2485.cpp
   difficulty: 🟢 Easy

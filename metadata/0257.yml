@@ -1,6 +1,6 @@
 number: 257
 title: Binary Tree Paths
-url: https://leetcode.com/problems/binary-tree-path
+url: https://leetcode.com/problems/binary-tree-paths/
 solutions:
 - file: Solution_0257.cpp
   difficulty: 🟢 Easy

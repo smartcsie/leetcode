@@ -15,7 +15,7 @@
 | 62 | 👑 **DP on Grid**<br>[Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 M | Math Combination | [C++](problems/0062.md) | O(min(M,N)) | O(1) |
 | 67 | 👑 **String Number Addition**<br>[Add Binary](https://leetcode.com/problems/add-binary) | 🟢 E | Math | [C++](problems/0067.md) | O(max(M,N)) | O(1) |
 | 89 | 👑 **Gray code**<br>[Gray Code](https://leetcode.com/problems/gray-code/) | 🟡 M | Math Formula | [C++](problems/0089.md) | O(2ᴺ) | O(1) |
-| 119 | 👑 **Combination C(n,2)**<br>[Pascal's Triangle II](https://leetcode.com/problems/pascal-triangle-ii/) | 🟢 E | Math Combination | [C++](problems/0119.md) | O(N) | O(1) |
+| 119 | 👑 **Combination C(n,2)**<br>[Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | 🟢 E | Math Combination | [C++](problems/0119.md) | O(N) | O(1) |
 | 204 | 👑 **Prime / Sieve**<br>[Count Primes](https://leetcode.com/problems/count-primes/) | 🟡 M | Math Prime | [C++](problems/0204.md) | O(NloglogN) | O(N) |
 | 231 | 👑 **Brian Kernighan**<br>[Power of Two](https://leetcode.com/problems/power-of-two/) | 🟢 E | Math | [C++](problems/0231.md) | O(1) | O(1) |
 | 365 | 👑 **Bézout's Identity**<br>[Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | 🟡 M | Math Gcd | [C++](problems/0365.md) | O(log(min(x,y))) | O(1) |
@@ -266,7 +266,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1584 | 👑 **MST**<br>[Minimum Cost to Connect All Points](https://leetcode.com/problems/minimum-cost-to-connect-all-points/) | 🟡 M | Graph Mst | [C++](problems/1584.md) | O(N²) | O(N) |
+| 1584 | 👑 **MST**<br>[Minimum Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | 🟡 M | Graph Mst | [C++](problems/1584.md) | O(N²) | O(N) |
 
 ---
 
@@ -274,7 +274,7 @@
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 208 | 👑 **Trie**<br>[Implement Trie](https://leetcode.com/problems/implement-trie/) | 🟡 M | Design | [C++](problems/0208.md) | O(L) | O(N \* L) |
+| 208 | 👑 **Trie**<br>[Implement Trie](https://leetcode.com/problems/implement-trie-prefix-tree/) | 🟡 M | Design | [C++](problems/0208.md) | O(L) | O(N \* L) |
 
 ---
 

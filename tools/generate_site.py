@@ -103,6 +103,59 @@ def number_cell(number, title):
 
 
 
+
+# ===== 公司出現次數（company_tags.json，由 fetch_company_tags.py --all --save 產生）=====
+COMPANY_TAGS_PATH = 'company_tags.json'
+COMPANY_TARGET = 'google'     # 目標公司：會加粗並排在最前面（比對公司名稱或 slug，不分大小寫）
+COMPANY_SHOW_TOP = 6          # 每個時間區間最多顯示幾家
+_COMPANY_BUCKETS = [('three_months', '近 3 個月'), ('six_months', '3-6 個月'), ('more_than_six_months', '6 個月以前')]
+_COMPANY_BY_NUMBER = {}
+
+
+def load_company_tags(path=None):
+    """讀取 company_tags.json；檔案不存在就當作沒有資料。回傳有資料的題數。"""
+    _COMPANY_BY_NUMBER.clear()
+    path = path or COMPANY_TAGS_PATH
+    if not os.path.exists(path):
+        return 0
+    try:
+        with open(path, encoding='utf-8') as f:
+            data = json.load(f)
+    except Exception:
+        return 0
+    for rec in data.values():
+        if rec.get('number') is not None and rec.get('buckets'):
+            _COMPANY_BY_NUMBER[int(rec['number'])] = rec['buckets']
+    return len(_COMPANY_BY_NUMBER)
+
+
+def company_line(number):
+    """題目頁的「🏢 公司出現次數」一行；沒有資料回傳空字串。"""
+    try:
+        buckets = _COMPANY_BY_NUMBER.get(int(number))
+    except (TypeError, ValueError):
+        return ''
+    if not buckets:
+        return ''
+    target = COMPANY_TARGET.lower()
+    parts = []
+    for key, label in _COMPANY_BUCKETS:
+        lst = [c for c in buckets.get(key, []) if c.get('times')]
+        if not lst:
+            continue
+        lst.sort(key=lambda c: (not (str(c.get('name', '')).lower() == target or str(c.get('slug', '')).lower() == target),
+                                -c['times'], c.get('name', '')))
+        shown = lst[:COMPANY_SHOW_TOP]
+        # 目標公司就算排不進前幾名也一定顯示
+        names = []
+        for c in shown:
+            is_target = str(c.get('name', '')).lower() == target or str(c.get('slug', '')).lower() == target
+            text = f"{escape_cell(c.get('name', ''))} {c['times']}"
+            names.append(f"**{text}**" if is_target else text)
+        parts.append(f"**{label}：** " + '、'.join(names))
+    return ('🏢 ' + '　'.join(parts)) if parts else ''
+
+
 def md_row(cells):
     return '| ' + ' | '.join(cells) + ' |'
 
@@ -246,6 +299,10 @@ def build_problem_page(problem, solution_dir):
     lines = [f"# {number}. {title}{lock}", '']
     if url:
         lines.append(f"[在 LeetCode 上查看]({url})")
+        lines.append('')
+    _company = company_line(number)
+    if _company:
+        lines.append(_company)
         lines.append('')
 
     multi = len(solutions) > 1
@@ -903,6 +960,9 @@ def main():
 
     problems = load_metadata(meta_dir)
     premium_count = load_premium_titles()
+    company_count = load_company_tags()
+    if company_count:
+        print(f"公司出現次數：{company_count} 題有資料（題目頁會顯示 🏢）")
     print(f"Premium 清單：{premium_count} 題（題號後面會加 🔒）")
     print(f"讀取到 {len(problems)} 題 metadata")
 

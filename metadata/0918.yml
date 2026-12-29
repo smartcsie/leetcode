@@ -1,6 +1,6 @@
 number: 918
 title: Maximum Sum Circular Subarray
-url: https://leetcode.com/problems/maximum-subarray-sum-circular/
+url: https://leetcode.com/problems/maximum-sum-circular-subarray/
 solutions:
 - file: Solution_0918.cpp
   difficulty: 🟡 Medium

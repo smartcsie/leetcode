@@ -272,6 +272,8 @@ def build_problem_page(problem, solution_dir):
             familiarity_badge = '　**熟悉度:** 🔵 鞏固中'
         elif familiarity == '準熟練':
             familiarity_badge = '　**熟悉度:** 🟤 準熟練'
+        elif familiarity == '背誦':
+            familiarity_badge = '　**熟悉度:** ⚫ 背誦'
 
         best_badge = '　🏆 **最佳解**' if sol.get('is_best') else ''
         crown_badge = '　👑 **代表題**' if sol.get('is_representative') else ''
@@ -405,7 +407,8 @@ def build_topic_indexes(problems, topics_out_dir):
         forgetful_rows = [r for r in rows if r['familiarity'] == '易忘']
         consolidating_rows = [r for r in rows if r['familiarity'] == '鞏固中']
         near_rows = [r for r in rows if r['familiarity'] == '準熟練']
-        familiar_rows = [r for r in rows if r['familiarity'] not in ('生疏', '再練習', '易忘', '鞏固中', '準熟練')]
+        memo_rows = [r for r in rows if r['familiarity'] == '背誦']
+        familiar_rows = [r for r in rows if r['familiarity'] not in ('生疏', '再練習', '易忘', '鞏固中', '準熟練', '背誦')]
 
         lines = [f"# {topic}", '']
 
@@ -447,6 +450,14 @@ def build_topic_indexes(problems, topics_out_dir):
             lines.extend(render_table(near_rows))
         else:
             lines.append('目前沒有標記為準熟練的解法。')
+        lines.append('')
+
+        lines.append(f"## ⚫ 背誦（{len(memo_rows)}）")
+        lines.append('')
+        if memo_rows:
+            lines.extend(render_table(memo_rows))
+        else:
+            lines.append('目前沒有標記為背誦的解法。')
         lines.append('')
 
         lines.append(f"## 🟢 熟悉（{len(familiar_rows)}）")
@@ -535,8 +546,9 @@ _FAMILIARITY_BADGE = {
     '易忘': '🟣 易忘',
     '鞏固中': '🔵 鞏固中',
     '準熟練': '🟤 準熟練',
+    '背誦': '⚫ 背誦',
 }
-_FAMILIARITY_RANK = {'再練習': 0, '生疏': 1, '易忘': 2, '鞏固中': 3, '準熟練': 4}
+_FAMILIARITY_RANK = {'再練習': 0, '生疏': 1, '易忘': 2, '鞏固中': 3, '準熟練': 4, '背誦': 5}
 
 
 def _build_combined_review_section(rows, id_prefix):
@@ -549,7 +561,7 @@ def _build_combined_review_section(rows, id_prefix):
     for group_rows in grouped.values():
         group_rows.sort(key=lambda r: (_FAMILIARITY_RANK.get(r['familiarity'], 99), r['number']))
 
-    lines = [f'目前共有 {len(rows)} 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。', '']
+    lines = [f'目前共有 {len(rows)} 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。', '']
 
     quick_links = []
     for group in _GROUP_ORDER:
@@ -623,6 +635,7 @@ def build_review_page(problems, docs_dir, ac_cache_path='leetcode_ac_cache.json'
     forgetful_rows = collect_rows('易忘')
     consolidating_rows = collect_rows('鞏固中')
     near_rows = collect_rows('準熟練')
+    memo_rows = collect_rows('背誦')
 
     # 每一題的整體熟悉度：生疏 > 再練習 > 易忘 > 鞏固中 > 準熟練 > 熟練 > 未標記（優先度由左到右，只要任一解法符合就算該題）
     problem_status = {}
@@ -641,6 +654,8 @@ def build_review_page(problems, docs_dir, ac_cache_path='leetcode_ac_cache.json'
             status = '鞏固中'
         elif '準熟練' in statuses:
             status = '準熟練'
+        elif '背誦' in statuses:
+            status = '背誦'
         elif '熟練' in statuses:
             status = '熟練'
         else:
@@ -652,7 +667,7 @@ def build_review_page(problems, docs_dir, ac_cache_path='leetcode_ac_cache.json'
             for topic in to_list(sol.get('topics')):
                 problem_topics.add(topic)
         for topic in problem_topics:
-            stat = topic_stats.setdefault(topic, {'生疏': 0, '再練習': 0, '易忘': 0, '鞏固中': 0, '準熟練': 0, '熟練': 0, '未標記': 0})
+            stat = topic_stats.setdefault(topic, {'生疏': 0, '再練習': 0, '易忘': 0, '鞏固中': 0, '準熟練': 0, '背誦': 0, '熟練': 0, '未標記': 0})
             stat[status] += 1
 
     total_problems = len(problems)
@@ -661,9 +676,10 @@ def build_review_page(problems, docs_dir, ac_cache_path='leetcode_ac_cache.json'
     total_yiwang = sum(1 for s in problem_status.values() if s == '易忘')
     total_gonggu = sum(1 for s in problem_status.values() if s == '鞏固中')
     total_near = sum(1 for s in problem_status.values() if s == '準熟練')
+    total_memo = sum(1 for s in problem_status.values() if s == '背誦')
     total_shulian = sum(1 for s in problem_status.values() if s == '熟練')
     total_unmarked = (total_problems - total_shengshu - total_zailianxi - total_yiwang
-                      - total_gonggu - total_near - total_shulian)
+                      - total_gonggu - total_near - total_memo - total_shulian)
 
     ac_info = load_ac_cache(ac_cache_path)
 
@@ -672,7 +688,7 @@ def build_review_page(problems, docs_dir, ac_cache_path='leetcode_ac_cache.json'
     combined_rows = []
     for familiarity, flist in (('生疏', rows), ('再練習', zailianxi_rows),
                                ('易忘', forgetful_rows), ('鞏固中', consolidating_rows),
-                               ('準熟練', near_rows)):
+                               ('準熟練', near_rows), ('背誦', memo_rows)):
         for r in flist:
             r2 = dict(r)
             r2['familiarity'] = familiarity
@@ -694,7 +710,7 @@ def build_review_page(problems, docs_dir, ac_cache_path='leetcode_ac_cache.json'
     lines.append(f"- **目前收錄總題目數：** {total_problems} 題　"
                  f"🔴 生疏：{total_shengshu} 題　🟠 再練習：{total_zailianxi} 題　"
                  f"🟣 易忘：{total_yiwang} 題　🔵 鞏固中：{total_gonggu} 題　"
-                 f"🟤 準熟練：{total_near} 題　🟢 熟練：{total_shulian} 題　"
+                 f"🟤 準熟練：{total_near} 題　⚫ 背誦：{total_memo} 題　🟢 熟練：{total_shulian} 題　"
                  f"⚪ 未標記：{total_unmarked} 題")
     lines.append('')
     lines.append('---')
@@ -708,13 +724,13 @@ def build_review_page(problems, docs_dir, ac_cache_path='leetcode_ac_cache.json'
     lines.append('')
     lines.append('## 📊 各分類生疏 / 再練習 / 易忘 / 鞏固中 / 準熟練 / 熟練統計')
     lines.append('')
-    lines.append('| 分類 | 🔴 生疏 | 🟠 再練習 | 🟣 易忘 | 🔵 鞏固中 | 🟤 準熟練 | 🟢 熟練 | ⚪ 未標記 | 總數 |')
-    lines.append('| --- | --- | --- | --- | --- | --- | --- | --- | --- |')
+    lines.append('| 分類 | 🔴 生疏 | 🟠 再練習 | 🟣 易忘 | 🔵 鞏固中 | 🟤 準熟練 | ⚫ 背誦 | 🟢 熟練 | ⚪ 未標記 | 總數 |')
+    lines.append('| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |')
     for topic, stat in sorted(topic_stats.items()):
         topic_total = (stat['生疏'] + stat['再練習'] + stat['易忘'] +
-                       stat['鞏固中'] + stat['準熟練'] + stat['熟練'] + stat['未標記'])
+                       stat['鞏固中'] + stat['準熟練'] + stat['背誦'] + stat['熟練'] + stat['未標記'])
         lines.append(f"| [{topic}](topics/{topic}.md) | {stat['生疏']} | {stat['再練習']} | "
-                     f"{stat['易忘']} | {stat['鞏固中']} | {stat['準熟練']} | {stat['熟練']} | "
+                     f"{stat['易忘']} | {stat['鞏固中']} | {stat['準熟練']} | {stat['背誦']} | {stat['熟練']} | "
                      f"{stat['未標記']} | {topic_total} |")
     lines.append('')
 

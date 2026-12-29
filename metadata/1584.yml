@@ -1,6 +1,6 @@
 number: 1584
 title: Minimum Cost to Connect All Points
-url: https://leetcode.com/problems/minimum-cost-to-connect-all-points/
+url: https://leetcode.com/problems/min-cost-to-connect-all-points/
 solutions:
 - file: Solution_1584.cpp
   difficulty: 🟡 Medium

@@ -1,6 +1,6 @@
 number: 898
 title: Bitwise ORs of Subarrays
-url: https://leetcode.com/problems/bitwise-or-s-of-subarrays/
+url: https://leetcode.com/problems/bitwise-ors-of-subarrays/
 solutions:
 - file: Solution_0898.cpp
   difficulty: 🟡 Medium

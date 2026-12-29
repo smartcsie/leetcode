@@ -1,6 +1,6 @@
 number: 474
 title: Ones and Zeroes
-url: https://leetcode.com/problems/ones-and-zeros/
+url: https://leetcode.com/problems/ones-and-zeroes/
 solutions:
 - file: Solution_0474.cpp
   difficulty: 🟡 Medium

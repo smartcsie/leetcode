@@ -9,7 +9,7 @@
 | 568 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Maximum Vacation Days](https://leetcode.com/problems/maximum-vacation-days/) | 🔴 H | Dynamic Programming | [C++](../problems/0568.md) | O(K × N^2) | O(N) | ⏳ 尚未同步 |
 | 651 [🔒](https://smartcsie.github.io/leetcode/premium/) | [4 Keys Keyboard](https://leetcode.com/problems/4-keys-keyboard/) | 🟡 M | Dynamic Programming | [C++](../problems/0651.md) | O(N^2) | O(N) | ⏳ 尚未同步 |
 | 656 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Coin Path](https://leetcode.com/problems/coin-path/) | 🔴 H | Dynamic Programming | [C++](../problems/0656.md) | O(N × maxJump) | O(N) | ⏳ 尚未同步 |
-| 898 | [Bitwise ORs of Subarrays](https://leetcode.com/problems/bitwise-or-s-of-subarrays/) | 🟡 M | Bit Manipulation, Dynamic Programming | [C++](../problems/0898.md) | O(N\*30) | O(N\*30) |  |
+| 898 | [Bitwise ORs of Subarrays](https://leetcode.com/problems/bitwise-ors-of-subarrays/) | 🟡 M | Bit Manipulation, Dynamic Programming | [C++](../problems/0898.md) | O(N\*30) | O(N\*30) |  |
 | 1259 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Handshakes That Don't Cross](https://leetcode.com/problems/handshakes-that-dont-cross/) | 🔴 H | Dynamic Programming | [C++](../problems/1259.md) | O(N^2) | O(N) | ⏳ 尚未同步 |
 | 1548 [🔒](https://smartcsie.github.io/leetcode/premium/) | [The Most Similar Path in a Graph](https://leetcode.com/problems/the-most-similar-path-in-a-graph/) | 🔴 H | Dynamic Programming | [C++](../problems/1548.md) | O(M × E) | O(M × N) | ⏳ 尚未同步 |
 | 1641 | [Count Sorted Vowel Strings](https://leetcode.com/problems/count-sorted-vowel-strings/) | 🟡 M | Math, Dynamic Programming | [C++](../problems/1641.md) | O(1) | O(1) |  |
