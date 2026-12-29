@@ -1,10 +1,9 @@
 # math-combination
 
-## 🔴 生疏（2）
+## 🔴 生疏（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 M | Math Combination | [C++](../problems/0062.md) | O(min(M,N)) | O(1) |  |
 | 119 | [Pascal's Triangle II](https://leetcode.com/problems/pascal-triangle-ii/) | 🟢 E | Math Combination | [C++](../problems/0119.md) | O(N) | O(1) |  |
 
 ## 🟠 再練習（0）
@@ -27,9 +26,11 @@
 
 目前沒有標記為準熟練的解法。
 
-## ⚫ 背誦（0）
+## ⚫ 背誦（1）
 
-目前沒有標記為背誦的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | 🟡 M | Math Combination | [C++](../problems/0062.md) | O(min(M,N)) | O(1) |  |
 
 ## 🟢 熟悉（0）
 
