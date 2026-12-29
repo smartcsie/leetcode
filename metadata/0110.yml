@@ -35,6 +35,9 @@ solutions:
   - date: '2026-12-29'
     result: 對
     reason: null
+  - date: '2026-12-29'
+    result: 對
+    reason: null
 - file: Solution_0110_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -55,3 +58,8 @@ solutions:
   - date: '2026-12-29'
     result: 對
     reason: null
+  - date: '2026-12-29'
+    result: 對
+    reason: null
+  is_representative: true
+  representative_tag: Check Tree Balanced
