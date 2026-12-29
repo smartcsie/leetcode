@@ -49,11 +49,16 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（18）
+## ⚫ 背誦（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M | Hash Table Counting | [C++](../problems/0049.md) | O(N\*K) | O(N\*K) | 🌟 優於官方解答 |
+
+## 🟢 熟悉（17）
+
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | 748 | [Shortest Completing Word](https://leetcode.com/problems/shortest-completing-word/) | 🟢 E | Hash Table Counting | [C++](../problems/0748.md) | O(L + W) | O(1) | ❌ 官方沒有解答 |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | 🟢 E | Hash Table Counting | [C++](../problems/0771.md) | O(J+S) | O(J) | 🌟 優於官方解答 |
 | 1002 | [Find Common Characters](https://leetcode.com/problems/find-common-characters) | 🟢 E | Hash Table Counting | [C++](../problems/1002.md) | O(N\*K) | O(1) | ✅ 已同步官方解答 |

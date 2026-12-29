@@ -38,7 +38,13 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1017 | [Convert to Base -2](https://leetcode.com/problems/convert-to-base-2) | 🟡 M | Math Digit Decomposition | [C++](../problems/1017.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 
-## 🟢 熟悉（38）
+## ⚫ 背誦（1）
+
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0989.md) | O(max(n, d)) | O(1) | ✅ 已同步官方解答 |
+
+## 🟢 熟悉（37）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -48,7 +54,6 @@
 | 504 | [Base 7](https://leetcode.com/problems/base-7) | 🟢 E | Math Digit Decomposition | [C++](../problems/0504.md) | O(log₇N) | O(1) | ❌ 官方沒有解答 |
 | 728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0728.md) | O(N\*D) | O(1) | ✅ 已同步官方解答 |
 | 868 | [Binary Gap](https://leetcode.com/problems/binary-gap/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0868.md) | O(logN) | O(1) | 🌟 優於官方解答 |
-| 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | 🟢 E | Math Digit Decomposition | [C++](../problems/0989.md) | O(max(n, d)) | O(1) | ✅ 已同步官方解答 |
 | 1085 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1085.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1134 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Armstrong Number](https://leetcode.com/problems/armstrong-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1134.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1281.md) | O(logN) | O(1) | ❌ 官方沒有解答 |

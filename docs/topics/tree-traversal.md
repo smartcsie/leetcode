@@ -33,11 +33,16 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（7）
+## ⚫ 背誦（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+
+## 🟢 熟悉（6）
+
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0144.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal) | 🟢 E | Tree Traversal | [C++](../problems/0145.md) | O(N) | O(H) | ✅ 已同步官方解答 |

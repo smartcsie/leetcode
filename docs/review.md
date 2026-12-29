@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：735 題　🟠 再練習：102 題　🟣 易忘：39 題　🔵 鞏固中：64 題　🟤 準熟練：10 題　🟢 熟練：356 題　⚪ 未標記：14 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：735 題　🟠 再練習：102 題　🟣 易忘：39 題　🔵 鞏固中：64 題　🟤 準熟練：10 題　⚫ 背誦：21 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1016 個解法標記為生疏／再練習／易忘／鞏固中／準熟練，依分類整理如下。
+目前共有 1046 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（78）](#review-math)　[📊 Bit Manipulation（48）](#review-bit-manipulation)　[🔗 String（49）](#review-string)　[🍱 Array（90）](#review-array)　[🌳 Tree（106）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（49）](#review-pointers)　[🔑 Hash Table（57）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（40）](#review-sorting)　[🧩 Dynamic Programming（134）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（90）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（110）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（136）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -43,7 +43,7 @@
 | 🔴 生疏 | 2667 | [Create Hello World Function](https://leetcode.com/problems/create-hello-world-function/) | 🟢 E | Greedy, Closure, Function Design | [C++](problems/2667.md) | O(1) | O(1) |  |
 
 <a id="review-math"></a>
-#### 🔢 Math（78）
+#### 🔢 Math（90）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -125,9 +125,21 @@
 | 🔵 鞏固中 | 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | 🟢 E | Math Gcd | [C++](problems/2427.md) | O(min(A,B)) | O(1) | ❌ 官方沒有解答 |
 | 🔵 鞏固中 | 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | 🟢 E | Math | [C++](problems/2894.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 1017 | [Convert to Base -2](https://leetcode.com/problems/convert-to-base-2) | 🟡 M | Math Digit Decomposition | [C++](problems/1017.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
+| ⚫ 背誦 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | 🟡 M | Math | [C++](problems/0137.md) | O(N) | O(N) |  |
+| ⚫ 背誦 | 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes) | 🟡 M | Math Formula | [C++](problems/0172.md) | O(log₅N) | O(1) |  |
+| ⚫ 背誦 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E | Math Formula | [C++](problems/0258.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E | Math | [C++](problems/0258.md) | O(logn) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E | Math Formula | [C++](problems/0812.md) | O(N³) | O(1) | ❌ 官方沒有解答 |
+| ⚫ 背誦 | 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E | Math Geometry | [C++](problems/0812.md) | O(N log N + H^3) | O(N) | ⏳ 尚未同步 |
+| ⚫ 背誦 | 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | 🟢 E | Math Digit Decomposition | [C++](problems/0989.md) | O(max(n, d)) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | 🟢 E | Math Game Theory | [C++](problems/1025.md) | O(1) | O(1) | ❌ 官方沒有解答 |
+| ⚫ 背誦 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | 🟢 E | Math Gcd | [C++](problems/1071.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 1250 | [Check If It Is a Good Array](https://leetcode.com/problems/check-if-it-is-a-good-array/) | 🔴 H | Math Gcd | [C++](problems/1250.md) | O(N log M) | O(1) | ❌ 官方沒有解答 |
+| ⚫ 背誦 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E | Math | [C++](problems/1925.md) | O(N²) | O(1) |  |
+| ⚫ 背誦 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-bit-manipulation"></a>
-#### 📊 Bit Manipulation（48）
+#### 📊 Bit Manipulation（53）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -179,9 +191,14 @@
 | 🟤 準熟練 | 3226 | [Number of Bit Changes to Make Two Integers Equal](https://leetcode.com/problems/number-of-bit-changes-to-make-two-integers-equal/) | 🟢 E | Hamming Distance | [C++](problems/3226.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🟤 準熟練 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E | Bit Manipulation | [C++](problems/3370.md) |  |  | 🌟 優於官方解答 |
 | 🟤 準熟練 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E | Bit Manipulation | [C++](problems/3370.md) | O(1) | O(1) | ⏳ 尚未同步 |
+| ⚫ 背誦 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | 🟡 M | Bit Manipulation | [C++](problems/0137.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 693 | [Binary Number with Alternating Bits](https://leetcode.com/problems/binary-number-with-alternating-bits/) | 🟢 E | Bit Manipulation | [C++](problems/0693.md) | O(1) | O(1) | 🌟 優於官方解答 |
+| ⚫ 背誦 | 1318 | [Minimum Flips to Make a OR b Equal to c](https://leetcode.com/problems/minimum-flips-to-make-a-or-b-equal-to-c/) | 🟡 M | Bit Manipulation Or | [C++](problems/1318.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers) | 🟢 E | Bit Manipulation | [C++](problems/2235.md) | O(1) | O(1) | ❌ 官方沒有解答 |
+| ⚫ 背誦 | 2317 | [Maximum XOR After Operations](https://leetcode.com/problems/maximum-xor-after-operations) | 🟡 M | Bit Manipulation Or | [C++](problems/2317.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-string"></a>
-#### 🔗 String（49）
+#### 🔗 String（51）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -234,9 +251,11 @@
 | 🔵 鞏固中 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words) | 🟢 E | String | [C++](problems/2828.md) |  |  | ❌ 官方沒有解答 |
 | 🟤 準熟練 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii) | 🟢 E | String | [C++](problems/0557.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string) | 🟢 E | String Substring | [C++](problems/0796.md) | O(N) | O(N) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string) | 🟢 E | String Kmp | [C++](problems/0028.md) | O(N\*M) | O(1) |  |
+| ⚫ 背誦 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string) | 🟢 E | String Kmp | [C++](problems/0796.md) | O(n) | O(n) | ✅ 已同步官方解答 |
 
 <a id="review-array"></a>
-#### 🍱 Array（90）
+#### 🍱 Array（91）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -330,9 +349,10 @@
 | 🔵 鞏固中 | 531 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 2d Array | [C++](problems/0531.md) | O(M \* N) | O(M + N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | 🟢 E | Array | [C++](problems/0997.md) | O(n + T) | O(n) |  |
 | 🔵 鞏固中 | 2643 | [Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/) | 🟢 E | Array Linear Scan | [C++](problems/2643.md) | O(M\*N) | O(1) | ❌ 官方沒有解答 |
+| ⚫ 背誦 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E | 2d Array | [C++](problems/1260.md) | O(m × n) | O(1) | 🌟 優於官方解答 |
 
 <a id="review-tree"></a>
-#### 🌳 Tree（106）
+#### 🌳 Tree（110）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -442,6 +462,10 @@
 | 🔵 鞏固中 | 1490 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Clone N-ary Tree](https://leetcode.com/problems/clone-n-ary-tree/) | 🟡 M | Tree Construction | [C++](problems/1490.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Bfs Level Order | [C++](problems/0404.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree | [C++](problems/0653.md) | O(N) | O(N) |  |
+| ⚫ 背誦 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | 🟢 E | Tree Traversal | [C++](problems/0094.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers) | 🟡 M | Tree Dfs Path | [C++](problems/0129.md) | O(n) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 513 | [Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value) | 🟡 M | Tree Dfs Path | [C++](problems/0513.md) | O(n) | O(n) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree | [C++](problems/0653.md) | O(n) | O(n) |  |
 
 <a id="review-binary-search"></a>
 #### 🔍 Binary Search（50）
@@ -534,7 +558,7 @@
 | 🟤 準熟練 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Linked List | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-pointers"></a>
-#### 👥 Pointers（49）
+#### 👥 Pointers（50）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -587,9 +611,10 @@
 | 🔵 鞏固中 | 1119 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | Two Pointers Same | [C++](problems/1119.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same | [C++](problems/2109.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Fast Slow Pointers | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M | Fast Slow Pointers | [C++](problems/0287.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-hash-table"></a>
-#### 🔑 Hash Table（57）
+#### 🔑 Hash Table（59）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -650,6 +675,8 @@
 | 🔵 鞏固中 | 1647 | [Minimum Deletions...](https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/) | 🟡 M | Hash Table Counting | [C++](problems/1647.md) | O(N+KlogK) | O(K) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2229 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Check if an Array Is Consecutive](https://leetcode.com/problems/check-if-an-array-is-consecutive/) | 🟢 E | Hash Table Uniqueness | [C++](problems/2229.md) | O(N) | O(V) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good) | 🟢 E | Hash Table Uniqueness | [C++](problems/2784.md) | O(N) | O(N) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M | Hash Table Counting | [C++](problems/0049.md) | O(N\*K) | O(N\*K) | 🌟 優於官方解答 |
+| ⚫ 背誦 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M | Hash Table Mapping | [C++](problems/0049.md) | O(N\*logK) | O(N\*K) |  |
 
 <a id="review-stack"></a>
 #### 📚 Stack（31）
@@ -780,7 +807,7 @@
 | 🔴 生疏 | 2307 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | 🔴 H | Union Find | [C++](problems/2307.md) | O(N + E) | O(N + E) | ❌ 官方沒有解答 |
 
 <a id="review-sorting"></a>
-#### 📊 Sorting（40）
+#### 📊 Sorting（41）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -824,9 +851,10 @@
 | 🔴 生疏 | 3769 | [Sort Integers by Binary Reflection](https://leetcode.com/problems/sort-integers-by-binary-reflection/) | 🟡 M | Sorting Custom Comparator | [C++](problems/3769.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 3913 | [Sort Vowels by Frequency](https://leetcode.com/problems/sort-vowels-by-frequency/) | 🟡 M | Sorting Custom Comparator | [C++](problems/3913.md) | O(NlogN) | O(N) | ❌ 官方沒有解答 |
 | 🔵 鞏固中 | 1099 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | 🟢 E | Sorting | [C++](problems/1099.md) | O(NlogN) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | 🟢 E | Sorting Counting Sort | [C++](problems/0561.md) |  |  | ⏳ 尚未同步 |
 
 <a id="review-dynamic-programming"></a>
-#### 🧩 Dynamic Programming（134）
+#### 🧩 Dynamic Programming（136）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -964,6 +992,8 @@
 | 🔴 生疏 | 2707 | [Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string/) | 🟡 M | Dp Knapsack, Unbounded Knapsack | [C++](problems/2707.md) | O(N³) | O(N+D) |  |
 | 🔴 生疏 | 2826 | [Sorting Three Groups](https://leetcode.com/problems/sorting-three-groups/) | 🟡 M | Dp Lis, Dynamic Programming Lis, Longest Non-Decreasing Subsequence | [C++](problems/2826.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 E | Dp Lcs | [C++](problems/0392.md) | O(S\*T) | O(S\*T) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E | Dp Fibonacci | [C++](problems/0070.md) |  |  | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | 🟢 E | Dp Game Theory | [C++](problems/1025.md) | O(n^2) | O(n) | ❌ 官方沒有解答 |
 
 <a id="review-greedy"></a>
 #### 🧩 Greedy（86）
@@ -1159,133 +1189,133 @@
 
 ## 📊 各分類生疏 / 再練習 / 易忘 / 鞏固中 / 準熟練 / 熟練統計
 
-| 分類 | 🔴 生疏 | 🟠 再練習 | 🟣 易忘 | 🔵 鞏固中 | 🟤 準熟練 | 🟢 熟練 | ⚪ 未標記 | 總數 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [2d-array](topics/2d-array.md) | 8 | 3 | 0 | 2 | 0 | 14 | 0 | 27 |
-| [array](topics/array.md) | 11 | 2 | 0 | 3 | 0 | 15 | 0 | 31 |
-| [array-boyer-moore](topics/array-boyer-moore.md) | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 2 |
-| [array-continuous-counting](topics/array-continuous-counting.md) | 6 | 1 | 0 | 0 | 0 | 8 | 0 | 15 |
-| [array-difference-array](topics/array-difference-array.md) | 4 | 0 | 0 | 0 | 0 | 3 | 0 | 7 |
-| [array-interval](topics/array-interval.md) | 7 | 0 | 2 | 1 | 0 | 0 | 0 | 10 |
-| [array-linear-scan](topics/array-linear-scan.md) | 10 | 1 | 0 | 1 | 0 | 17 | 0 | 29 |
-| [array-min-max](topics/array-min-max.md) | 3 | 1 | 0 | 0 | 0 | 6 | 0 | 10 |
-| [array-negative-marking](topics/array-negative-marking.md) | 1 | 1 | 1 | 0 | 0 | 4 | 0 | 7 |
-| [array-prefix-sum](topics/array-prefix-sum.md) | 17 | 2 | 1 | 0 | 0 | 3 | 0 | 23 |
-| [array-suffix-sum](topics/array-suffix-sum.md) | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 2 |
-| [backtracking-combination](topics/backtracking-combination.md) | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 23 |
-| [backtracking-constraint](topics/backtracking-constraint.md) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 11 |
-| [backtracking-grid](topics/backtracking-grid.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
-| [backtracking-permutation](topics/backtracking-permutation.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| [binary-search](topics/binary-search.md) | 8 | 1 | 1 | 1 | 0 | 2 | 0 | 13 |
-| [binary-search-build-in](topics/binary-search-build-in.md) | 6 | 0 | 2 | 3 | 0 | 1 | 0 | 12 |
-| [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 4 | 2 | 2 | 5 | 0 | 0 | 0 | 13 |
-| [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [binary-search-on-answer](topics/binary-search-on-answer.md) | 10 | 1 | 0 | 0 | 0 | 1 | 0 | 12 |
-| [binary-search-tree](topics/binary-search-tree.md) | 11 | 3 | 1 | 3 | 1 | 5 | 0 | 24 |
-| [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [bit-manipulation](topics/bit-manipulation.md) | 7 | 5 | 6 | 4 | 1 | 13 | 2 | 38 |
-| [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 1 | 0 | 1 | 1 | 2 | 0 | 7 |
-| [bit-manipulation-mask](topics/bit-manipulation-mask.md) | 0 | 0 | 0 | 0 | 2 | 1 | 0 | 3 |
-| [bit-manipulation-or](topics/bit-manipulation-or.md) | 2 | 0 | 1 | 0 | 1 | 4 | 1 | 9 |
-| [bit-manipulation-xor](topics/bit-manipulation-xor.md) | 5 | 0 | 0 | 1 | 1 | 11 | 0 | 18 |
-| [design](topics/design.md) | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 23 |
-| [dp-bitmask](topics/dp-bitmask.md) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
-| [dp-digit](topics/dp-digit.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [dp-fibonacci](topics/dp-fibonacci.md) | 9 | 0 | 0 | 0 | 0 | 1 | 0 | 10 |
-| [dp-game-theory](topics/dp-game-theory.md) | 7 | 0 | 0 | 0 | 0 | 0 | 1 | 8 |
-| [dp-greedy-pointer](topics/dp-greedy-pointer.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [dp-grid-path](topics/dp-grid-path.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
-| [dp-interval](topics/dp-interval.md) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
-| [dp-kadane](topics/dp-kadane.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
-| [dp-knapsack](topics/dp-knapsack.md) | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
-| [dp-lcs](topics/dp-lcs.md) | 10 | 0 | 1 | 0 | 0 | 0 | 0 | 11 |
-| [dp-lis](topics/dp-lis.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
-| [dp-probability](topics/dp-probability.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
-| [dp-state-machine](topics/dp-state-machine.md) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
-| [dp-string](topics/dp-string.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [dp-subsequences](topics/dp-subsequences.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| [dp-tree](topics/dp-tree.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [dynamic-programming](topics/dynamic-programming.md) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
-| [fast-slow-pointers](topics/fast-slow-pointers.md) | 1 | 4 | 0 | 0 | 1 | 7 | 0 | 13 |
-| [fixed-size-sliding-window](topics/fixed-size-sliding-window.md) | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 17 |
-| [graph-bfs](topics/graph-bfs.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
-| [graph-dfs](topics/graph-dfs.md) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
-| [graph-mst](topics/graph-mst.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [graph-shortest-path](topics/graph-shortest-path.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| [greedy](topics/greedy.md) | 12 | 3 | 2 | 0 | 0 | 6 | 0 | 23 |
-| [greedy-coin-change](topics/greedy-coin-change.md) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [greedy-digit-construction](topics/greedy-digit-construction.md) | 7 | 0 | 0 | 0 | 0 | 1 | 0 | 8 |
-| [greedy-exchange-argument](topics/greedy-exchange-argument.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [greedy-fractional-knapsack](topics/greedy-fractional-knapsack.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [greedy-frequency-merging](topics/greedy-frequency-merging.md) | 3 | 1 | 0 | 0 | 0 | 1 | 0 | 5 |
-| [greedy-graph](topics/greedy-graph.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [greedy-interval-scheduling](topics/greedy-interval-scheduling.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [greedy-job-sequencing](topics/greedy-job-sequencing.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [greedy-optimal-partitioning](topics/greedy-optimal-partitioning.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [greedy-parity-contribution](topics/greedy-parity-contribution.md) | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 2 |
-| [greedy-prefix-suffix](topics/greedy-prefix-suffix.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [greedy-priority-queue](topics/greedy-priority-queue.md) | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 6 |
-| [greedy-selection-constraints](topics/greedy-selection-constraints.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| [greedy-sorting-decision](topics/greedy-sorting-decision.md) | 16 | 3 | 0 | 0 | 0 | 2 | 0 | 21 |
-| [greedy-string-construction](topics/greedy-string-construction.md) | 5 | 2 | 0 | 0 | 0 | 1 | 0 | 8 |
-| [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [hamming-distance](topics/hamming-distance.md) | 0 | 0 | 0 | 1 | 1 | 2 | 0 | 4 |
-| [hash-table-counting](topics/hash-table-counting.md) | 20 | 6 | 0 | 1 | 0 | 16 | 1 | 44 |
-| [hash-table-existence](topics/hash-table-existence.md) | 8 | 7 | 1 | 0 | 0 | 7 | 0 | 23 |
-| [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 0 | 13 | 0 | 15 |
-| [hash-table-mapping](topics/hash-table-mapping.md) | 5 | 4 | 0 | 0 | 0 | 4 | 1 | 14 |
-| [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 3 | 0 | 15 | 0 | 22 |
-| [linked-list](topics/linked-list.md) | 14 | 5 | 2 | 1 | 1 | 1 | 0 | 24 |
-| [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [math](topics/math.md) | 14 | 2 | 4 | 5 | 0 | 17 | 4 | 46 |
-| [math-combination](topics/math-combination.md) | 2 | 0 | 3 | 0 | 0 | 0 | 0 | 5 |
-| [math-digit-decomposition](topics/math-digit-decomposition.md) | 8 | 1 | 2 | 1 | 1 | 36 | 1 | 50 |
-| [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 0 | 4 |
-| [math-formula](topics/math-formula.md) | 1 | 2 | 2 | 2 | 0 | 1 | 3 | 11 |
-| [math-game-theory](topics/math-game-theory.md) | 4 | 0 | 0 | 0 | 0 | 2 | 1 | 7 |
-| [math-gcd](topics/math-gcd.md) | 1 | 0 | 1 | 1 | 0 | 5 | 2 | 10 |
-| [math-geometry](topics/math-geometry.md) | 3 | 0 | 0 | 0 | 0 | 2 | 1 | 6 |
-| [math-palindrome](topics/math-palindrome.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [math-permutation](topics/math-permutation.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [math-prime](topics/math-prime.md) | 1 | 1 | 1 | 0 | 0 | 10 | 0 | 13 |
-| [math-simulation](topics/math-simulation.md) | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 2 |
-| [monotonic-queue](topics/monotonic-queue.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [monotonic-stack](topics/monotonic-stack.md) | 10 | 3 | 0 | 0 | 0 | 0 | 0 | 13 |
-| [priority-queue](topics/priority-queue.md) | 8 | 1 | 0 | 0 | 0 | 0 | 0 | 9 |
-| [queue](topics/queue.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
-| [quick-select](topics/quick-select.md) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
-| [sorting](topics/sorting.md) | 13 | 0 | 0 | 1 | 0 | 1 | 0 | 15 |
-| [sorting-bucket-sort](topics/sorting-bucket-sort.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [sorting-counting-sort](topics/sorting-counting-sort.md) | 4 | 0 | 0 | 0 | 0 | 1 | 0 | 5 |
-| [sorting-custom-comparator](topics/sorting-custom-comparator.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
-| [sorting-cycle-decomposition](topics/sorting-cycle-decomposition.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
-| [sorting-implementation](topics/sorting-implementation.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [sorting-radix-sort](topics/sorting-radix-sort.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [sql](topics/sql.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [stack](topics/stack.md) | 7 | 3 | 0 | 3 | 0 | 1 | 0 | 14 |
-| [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 1 | 1 | 4 | 0 | 1 | 0 | 7 |
-| [stack-parentheses](topics/stack-parentheses.md) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
-| [string](topics/string.md) | 22 | 7 | 0 | 2 | 1 | 22 | 0 | 54 |
-| [string-character-classification](topics/string-character-classification.md) | 1 | 3 | 1 | 1 | 0 | 24 | 0 | 30 |
-| [string-kmp](topics/string-kmp.md) | 1 | 0 | 0 | 0 | 1 | 0 | 1 | 3 |
-| [string-state-machine](topics/string-state-machine.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [string-substring](topics/string-substring.md) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 7 |
-| [string-substring-enumeration](topics/string-substring-enumeration.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| [topological-sort](topics/topological-sort.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
-| [tree](topics/tree.md) | 0 | 2 | 0 | 0 | 0 | 3 | 0 | 5 |
-| [tree-bfs-level-order](topics/tree-bfs-level-order.md) | 6 | 3 | 2 | 1 | 0 | 8 | 0 | 20 |
-| [tree-construction](topics/tree-construction.md) | 3 | 0 | 0 | 1 | 0 | 0 | 0 | 4 |
-| [tree-dfs-backtracking](topics/tree-dfs-backtracking.md) | 1 | 0 | 0 | 0 | 0 | 2 | 0 | 3 |
-| [tree-dfs-global](topics/tree-dfs-global.md) | 19 | 1 | 0 | 0 | 0 | 0 | 0 | 20 |
-| [tree-dfs-path](topics/tree-dfs-path.md) | 14 | 7 | 1 | 4 | 0 | 16 | 0 | 42 |
-| [tree-traversal](topics/tree-traversal.md) | 8 | 0 | 2 | 0 | 0 | 4 | 0 | 14 |
-| [trie](topics/trie.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| [two-pointers-center-expansion](topics/two-pointers-center-expansion.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [two-pointers-opposite](topics/two-pointers-opposite.md) | 6 | 3 | 0 | 3 | 0 | 5 | 0 | 17 |
-| [two-pointers-other](topics/two-pointers-other.md) | 5 | 1 | 1 | 0 | 1 | 0 | 0 | 8 |
-| [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 3 |
-| [two-pointers-same](topics/two-pointers-same.md) | 6 | 6 | 1 | 4 | 0 | 4 | 0 | 21 |
-| [two-pointers-swap](topics/two-pointers-swap.md) | 1 | 0 | 0 | 2 | 0 | 12 | 0 | 15 |
-| [union-find](topics/union-find.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
-| [variable-size-sliding-window](topics/variable-size-sliding-window.md) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
+| 分類 | 🔴 生疏 | 🟠 再練習 | 🟣 易忘 | 🔵 鞏固中 | 🟤 準熟練 | ⚫ 背誦 | 🟢 熟練 | ⚪ 未標記 | 總數 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [2d-array](topics/2d-array.md) | 8 | 3 | 0 | 2 | 0 | 1 | 13 | 0 | 27 |
+| [array](topics/array.md) | 11 | 2 | 0 | 3 | 0 | 0 | 15 | 0 | 31 |
+| [array-boyer-moore](topics/array-boyer-moore.md) | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 |
+| [array-continuous-counting](topics/array-continuous-counting.md) | 6 | 1 | 0 | 0 | 0 | 0 | 8 | 0 | 15 |
+| [array-difference-array](topics/array-difference-array.md) | 4 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 7 |
+| [array-interval](topics/array-interval.md) | 7 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 10 |
+| [array-linear-scan](topics/array-linear-scan.md) | 10 | 1 | 0 | 1 | 0 | 0 | 17 | 0 | 29 |
+| [array-min-max](topics/array-min-max.md) | 3 | 1 | 0 | 0 | 0 | 0 | 6 | 0 | 10 |
+| [array-negative-marking](topics/array-negative-marking.md) | 1 | 1 | 1 | 0 | 0 | 1 | 3 | 0 | 7 |
+| [array-prefix-sum](topics/array-prefix-sum.md) | 17 | 2 | 1 | 0 | 0 | 0 | 3 | 0 | 23 |
+| [array-suffix-sum](topics/array-suffix-sum.md) | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 2 |
+| [backtracking-combination](topics/backtracking-combination.md) | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 |
+| [backtracking-constraint](topics/backtracking-constraint.md) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 11 |
+| [backtracking-grid](topics/backtracking-grid.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
+| [backtracking-permutation](topics/backtracking-permutation.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
+| [binary-search](topics/binary-search.md) | 8 | 1 | 1 | 1 | 0 | 0 | 2 | 0 | 13 |
+| [binary-search-build-in](topics/binary-search-build-in.md) | 6 | 0 | 2 | 3 | 0 | 0 | 1 | 0 | 12 |
+| [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 4 | 2 | 2 | 5 | 0 | 0 | 0 | 0 | 13 |
+| [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| [binary-search-on-answer](topics/binary-search-on-answer.md) | 10 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 12 |
+| [binary-search-tree](topics/binary-search-tree.md) | 11 | 3 | 1 | 3 | 1 | 0 | 5 | 0 | 24 |
+| [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [bit-manipulation](topics/bit-manipulation.md) | 7 | 5 | 6 | 4 | 1 | 3 | 12 | 0 | 38 |
+| [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 1 | 0 | 1 | 1 | 0 | 2 | 0 | 7 |
+| [bit-manipulation-mask](topics/bit-manipulation-mask.md) | 0 | 0 | 0 | 0 | 2 | 0 | 1 | 0 | 3 |
+| [bit-manipulation-or](topics/bit-manipulation-or.md) | 2 | 0 | 1 | 0 | 1 | 1 | 4 | 0 | 9 |
+| [bit-manipulation-xor](topics/bit-manipulation-xor.md) | 5 | 0 | 0 | 1 | 1 | 0 | 11 | 0 | 18 |
+| [design](topics/design.md) | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 |
+| [dp-bitmask](topics/dp-bitmask.md) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
+| [dp-digit](topics/dp-digit.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| [dp-fibonacci](topics/dp-fibonacci.md) | 9 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 10 |
+| [dp-game-theory](topics/dp-game-theory.md) | 7 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 8 |
+| [dp-greedy-pointer](topics/dp-greedy-pointer.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [dp-grid-path](topics/dp-grid-path.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
+| [dp-interval](topics/dp-interval.md) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
+| [dp-kadane](topics/dp-kadane.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
+| [dp-knapsack](topics/dp-knapsack.md) | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
+| [dp-lcs](topics/dp-lcs.md) | 10 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 11 |
+| [dp-lis](topics/dp-lis.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
+| [dp-probability](topics/dp-probability.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
+| [dp-state-machine](topics/dp-state-machine.md) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
+| [dp-string](topics/dp-string.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [dp-subsequences](topics/dp-subsequences.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
+| [dp-tree](topics/dp-tree.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| [dynamic-programming](topics/dynamic-programming.md) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
+| [fast-slow-pointers](topics/fast-slow-pointers.md) | 1 | 4 | 0 | 0 | 1 | 1 | 6 | 0 | 13 |
+| [fixed-size-sliding-window](topics/fixed-size-sliding-window.md) | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 |
+| [graph-bfs](topics/graph-bfs.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
+| [graph-dfs](topics/graph-dfs.md) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
+| [graph-mst](topics/graph-mst.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| [graph-shortest-path](topics/graph-shortest-path.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
+| [greedy](topics/greedy.md) | 12 | 3 | 2 | 0 | 0 | 0 | 6 | 0 | 23 |
+| [greedy-coin-change](topics/greedy-coin-change.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
+| [greedy-digit-construction](topics/greedy-digit-construction.md) | 7 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 8 |
+| [greedy-exchange-argument](topics/greedy-exchange-argument.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| [greedy-fractional-knapsack](topics/greedy-fractional-knapsack.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| [greedy-frequency-merging](topics/greedy-frequency-merging.md) | 3 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 5 |
+| [greedy-graph](topics/greedy-graph.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| [greedy-interval-scheduling](topics/greedy-interval-scheduling.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| [greedy-job-sequencing](topics/greedy-job-sequencing.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [greedy-optimal-partitioning](topics/greedy-optimal-partitioning.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| [greedy-parity-contribution](topics/greedy-parity-contribution.md) | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 |
+| [greedy-prefix-suffix](topics/greedy-prefix-suffix.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| [greedy-priority-queue](topics/greedy-priority-queue.md) | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 6 |
+| [greedy-selection-constraints](topics/greedy-selection-constraints.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
+| [greedy-sorting-decision](topics/greedy-sorting-decision.md) | 16 | 3 | 0 | 0 | 0 | 0 | 2 | 0 | 21 |
+| [greedy-string-construction](topics/greedy-string-construction.md) | 5 | 2 | 0 | 0 | 0 | 0 | 1 | 0 | 8 |
+| [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| [hamming-distance](topics/hamming-distance.md) | 0 | 0 | 0 | 1 | 1 | 0 | 2 | 0 | 4 |
+| [hash-table-counting](topics/hash-table-counting.md) | 20 | 6 | 0 | 1 | 0 | 1 | 16 | 0 | 44 |
+| [hash-table-existence](topics/hash-table-existence.md) | 8 | 7 | 1 | 0 | 0 | 0 | 7 | 0 | 23 |
+| [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 0 | 0 | 13 | 0 | 15 |
+| [hash-table-mapping](topics/hash-table-mapping.md) | 5 | 4 | 0 | 0 | 0 | 1 | 4 | 0 | 14 |
+| [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 3 | 0 | 0 | 15 | 0 | 22 |
+| [linked-list](topics/linked-list.md) | 14 | 5 | 2 | 1 | 1 | 0 | 1 | 0 | 24 |
+| [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [math](topics/math.md) | 14 | 2 | 4 | 5 | 0 | 4 | 17 | 0 | 46 |
+| [math-combination](topics/math-combination.md) | 2 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 5 |
+| [math-digit-decomposition](topics/math-digit-decomposition.md) | 8 | 1 | 2 | 1 | 1 | 1 | 36 | 0 | 50 |
+| [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 4 |
+| [math-formula](topics/math-formula.md) | 1 | 2 | 2 | 2 | 0 | 3 | 1 | 0 | 11 |
+| [math-game-theory](topics/math-game-theory.md) | 4 | 0 | 0 | 0 | 0 | 1 | 2 | 0 | 7 |
+| [math-gcd](topics/math-gcd.md) | 1 | 0 | 1 | 1 | 0 | 2 | 5 | 0 | 10 |
+| [math-geometry](topics/math-geometry.md) | 3 | 0 | 0 | 0 | 0 | 1 | 2 | 0 | 6 |
+| [math-palindrome](topics/math-palindrome.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| [math-permutation](topics/math-permutation.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [math-prime](topics/math-prime.md) | 1 | 1 | 1 | 0 | 0 | 0 | 10 | 0 | 13 |
+| [math-simulation](topics/math-simulation.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 2 |
+| [monotonic-queue](topics/monotonic-queue.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| [monotonic-stack](topics/monotonic-stack.md) | 10 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 13 |
+| [priority-queue](topics/priority-queue.md) | 8 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
+| [queue](topics/queue.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
+| [quick-select](topics/quick-select.md) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
+| [sorting](topics/sorting.md) | 13 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 15 |
+| [sorting-bucket-sort](topics/sorting-bucket-sort.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| [sorting-counting-sort](topics/sorting-counting-sort.md) | 4 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 5 |
+| [sorting-custom-comparator](topics/sorting-custom-comparator.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
+| [sorting-cycle-decomposition](topics/sorting-cycle-decomposition.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| [sorting-implementation](topics/sorting-implementation.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [sorting-radix-sort](topics/sorting-radix-sort.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| [sql](topics/sql.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| [stack](topics/stack.md) | 7 | 3 | 0 | 3 | 0 | 0 | 1 | 0 | 14 |
+| [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 1 | 1 | 4 | 0 | 0 | 1 | 0 | 7 |
+| [stack-parentheses](topics/stack-parentheses.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
+| [string](topics/string.md) | 22 | 7 | 0 | 2 | 1 | 0 | 22 | 0 | 54 |
+| [string-character-classification](topics/string-character-classification.md) | 1 | 3 | 1 | 1 | 0 | 0 | 24 | 0 | 30 |
+| [string-kmp](topics/string-kmp.md) | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 3 |
+| [string-state-machine](topics/string-state-machine.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| [string-substring](topics/string-substring.md) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 7 |
+| [string-substring-enumeration](topics/string-substring-enumeration.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| [topological-sort](topics/topological-sort.md) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| [tree](topics/tree.md) | 0 | 2 | 0 | 0 | 0 | 0 | 3 | 0 | 5 |
+| [tree-bfs-level-order](topics/tree-bfs-level-order.md) | 6 | 3 | 2 | 1 | 0 | 0 | 8 | 0 | 20 |
+| [tree-construction](topics/tree-construction.md) | 3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 4 |
+| [tree-dfs-backtracking](topics/tree-dfs-backtracking.md) | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 3 |
+| [tree-dfs-global](topics/tree-dfs-global.md) | 19 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 20 |
+| [tree-dfs-path](topics/tree-dfs-path.md) | 14 | 7 | 1 | 4 | 0 | 1 | 15 | 0 | 42 |
+| [tree-traversal](topics/tree-traversal.md) | 8 | 0 | 2 | 0 | 0 | 1 | 3 | 0 | 14 |
+| [trie](topics/trie.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
+| [two-pointers-center-expansion](topics/two-pointers-center-expansion.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| [two-pointers-opposite](topics/two-pointers-opposite.md) | 6 | 3 | 0 | 3 | 0 | 0 | 5 | 0 | 17 |
+| [two-pointers-other](topics/two-pointers-other.md) | 5 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 8 |
+| [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 3 |
+| [two-pointers-same](topics/two-pointers-same.md) | 6 | 6 | 1 | 4 | 0 | 0 | 4 | 0 | 21 |
+| [two-pointers-swap](topics/two-pointers-swap.md) | 1 | 0 | 0 | 2 | 0 | 0 | 12 | 0 | 15 |
+| [union-find](topics/union-find.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
+| [variable-size-sliding-window](topics/variable-size-sliding-window.md) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |
 

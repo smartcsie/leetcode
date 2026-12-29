@@ -35,13 +35,18 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（3）
+## ⚫ 背誦（1）
+
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E | Dp Fibonacci | [C++](../problems/0070.md) |  |  | ✅ 已同步官方解答 |
+
+## 🟢 熟悉（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E | Dp Fibonacci | [C++](../problems/0070.md) | O(N) | O(1) |  |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E | Dp Fibonacci | [C++](../problems/0070.md) | O(N) | O(N) |  |
-| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E | Dp Fibonacci | [C++](../problems/0070.md) |  |  | ✅ 已同步官方解答 |
 
 ---
 

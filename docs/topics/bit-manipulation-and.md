@@ -29,6 +29,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 201 | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range) | 🟡 M | Bit Manipulation | [C++](../problems/0201.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 
+## ⚫ 背誦（0）
+
+目前沒有標記為背誦的解法。
+
 ## 🟢 熟悉（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

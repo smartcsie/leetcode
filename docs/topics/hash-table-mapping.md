@@ -31,11 +31,16 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（5）
+## ⚫ 背誦（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M | Hash Table Mapping | [C++](../problems/0049.md) | O(N\*logK) | O(N\*K) |  |
+
+## 🟢 熟悉（4）
+
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings) | 🟢 E | Hash Table Mapping | [C++](../problems/0205.md) | O(N) | O(1) |  |
 | 760 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) | 🟢 E | Hash Table Mapping | [C++](../problems/0760.md) | O(N + V) | O(V) | ✅ 已同步官方解答 |
 | 804 | [Unique Morse Code Words](https://leetcode.com/problems/unique-morse-code-words/) | 🟢 E | Hash Table Mapping | [C++](../problems/0804.md) | O(S) | O(S) | ✅ 已同步官方解答 |

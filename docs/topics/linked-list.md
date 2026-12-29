@@ -51,6 +51,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M | Linked List | [C++](../problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
+## ⚫ 背誦（0）
+
+目前沒有標記為背誦的解法。
+
 ## 🟢 熟悉（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

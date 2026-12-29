@@ -22,6 +22,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 318 | [Maximum Product of Word Lengths](https://leetcode.com/problems/maximum-product-of-word-lengths/) | 🟡 M | Bit Manipulation | [C++](../problems/0318.md) | O(N\*L+N^2) | O(N) |  |
 
+## ⚫ 背誦（0）
+
+目前沒有標記為背誦的解法。
+
 ## 🟢 熟悉（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

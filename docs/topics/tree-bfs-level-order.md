@@ -37,6 +37,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Bfs Level Order | [C++](../problems/0404.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 
+## ⚫ 背誦（0）
+
+目前沒有標記為背誦的解法。
+
 ## 🟢 熟悉（9）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |

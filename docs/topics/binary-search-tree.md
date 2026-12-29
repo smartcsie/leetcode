@@ -47,13 +47,18 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree | [C++](../problems/0653.md) | O(N) | O(N) |  |
 
-## 🟢 熟悉（6）
+## ⚫ 背誦（1）
+
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree | [C++](../problems/0653.md) | O(n) | O(n) |  |
+
+## 🟢 熟悉（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst) | 🟡 M | Binary Search Tree | [C++](../problems/0230.md) | O(K) | O(H) | ✅ 已同步官方解答 |
 | 501 | [Find Mode in Binary Search Tree](https://leetcode.com/problems/find-mode-in-binary-search-tree) | 🟢 E | Binary Search Tree | [C++](../problems/0501.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 530 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst) | 🟢 E | Binary Search Tree | [C++](../problems/0530.md) | O(N) | O(H) | ✅ 已同步官方解答 |
-| 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree | [C++](../problems/0653.md) | O(n) | O(n) |  |
 | 783 | [Minimum Distance Between BST Nodes](https://leetcode.com/problems/minimum-distance-between-bst-nodes) | 🟢 E | Binary Search Tree | [C++](../problems/0783.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 1382 | [Balance a Binary Search Tree](https://leetcode.com/problems/balance-a-binary-search-tree/) | 🟡 M | Binary Search Tree | [C++](../problems/1382.md) | O(N) | O(N) | ✅ 已同步官方解答 |

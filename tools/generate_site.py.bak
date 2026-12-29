@@ -66,6 +66,43 @@ def official_solution_badge(value):
 SHOW_REVIEW_DATE = False
 
 
+# ---- Premium 🔒 標記（由 patch_premium_lock.py 加入）----
+PREMIUM_LIST_PATH = os.path.join('tools', 'premium_list.txt')
+PREMIUM_PAGE_URL = 'https://smartcsie.github.io/leetcode/premium/'
+_PREMIUM_LINE_RE = re.compile(r"""^\s*\d+\s+(['"])(.*)\1\s+(['"])(\w+)\3\s*$""")
+_PREMIUM_NORM_TITLES = set()
+
+
+def _norm_title(title):
+    return re.sub(r'[^a-z0-9]+', '', str(title).lower())
+
+
+def load_premium_titles(path=None):
+    """讀取 premium_list.txt，記下所有 Premium 題目的正規化標題；檔案不存在就當作沒有。"""
+    _PREMIUM_NORM_TITLES.clear()
+    path = path or PREMIUM_LIST_PATH
+    if not os.path.exists(path):
+        return 0
+    with open(path, encoding='utf-8') as f:
+        for line in f:
+            m = _PREMIUM_LINE_RE.match(line)
+            if m:
+                _PREMIUM_NORM_TITLES.add(_norm_title(m.group(2)))
+    return len(_PREMIUM_NORM_TITLES)
+
+
+def is_premium_title(title):
+    return _norm_title(title) in _PREMIUM_NORM_TITLES
+
+
+def number_cell(number, title):
+    """題號欄位：Premium 題在後面加 [🔒] 連到 Premium 頁。"""
+    if is_premium_title(title):
+        return f"{number} [🔒]({PREMIUM_PAGE_URL})"
+    return str(number)
+
+
+
 def md_row(cells):
     return '| ' + ' | '.join(cells) + ' |'
 
@@ -205,7 +242,8 @@ def build_problem_page(problem, solution_dir):
     url = problem.get('url', '')
     solutions = sorted(problem['solutions'], key=lambda s: complexity_rank(s.get('time', '')))
 
-    lines = [f"# {number}. {title}", '']
+    lock = f" [🔒]({PREMIUM_PAGE_URL})" if is_premium_title(title) else ''
+    lines = [f"# {number}. {title}{lock}", '']
     if url:
         lines.append(f"[在 LeetCode 上查看]({url})")
         lines.append('')
@@ -351,7 +389,7 @@ def build_topic_indexes(problems, topics_out_dir):
             page_link = f"../problems/{r['number']:04d}.md"
             title_cell = f"[{escape_cell(r['title'])}]({r['url']})" if r['url'] else escape_cell(r['title'])
             file_cell = f"[C++]({page_link})" if r['file'] else ''
-            cells = [str(r['number']), title_cell, escape_cell(short_difficulty(r['difficulty'])),
+            cells = [number_cell(r['number'], r['title']), title_cell, escape_cell(short_difficulty(r['difficulty'])),
                      tags_str, file_cell, escape_cell(r['time']), escape_cell(r['space'])]
             if SHOW_REVIEW_DATE:
                 cells.append(escape_cell(r['date']))
@@ -542,7 +580,7 @@ def _build_combined_review_section(rows, id_prefix):
             title_cell = f"[{escape_cell(r['title'])}]({r['url']})" if r['url'] else escape_cell(r['title'])
             file_cell = f"[C++]({page_link})" if r['file'] else ''
             badge = _FAMILIARITY_BADGE.get(r['familiarity'], escape_cell(r['familiarity']))
-            cells = [badge, str(r['number']), title_cell, escape_cell(short_difficulty(r['difficulty'])),
+            cells = [badge, number_cell(r['number'], r['title']), title_cell, escape_cell(short_difficulty(r['difficulty'])),
                      escape_cell(r['tags']), file_cell, escape_cell(r['time']), escape_cell(r['space'])]
             if SHOW_REVIEW_DATE:
                 cells.append(escape_cell(r.get('date', '')))
@@ -770,7 +808,7 @@ def build_topic_index_page(problems, docs_dir):
                 title_cell = link_part
             page_link = f"problems/{r['number']:04d}.md"
             file_cell = f"[C++]({page_link})" if r['file'] else ''
-            cells = [str(r['number']), title_cell, escape_cell(short_difficulty(r['difficulty'])),
+            cells = [number_cell(r['number'], r['title']), title_cell, escape_cell(short_difficulty(r['difficulty'])),
                      escape_cell(r['tags']), file_cell, escape_cell(r['time']), escape_cell(r['space'])]
             if SHOW_REVIEW_DATE:
                 cells.append(escape_cell(r['date']))
@@ -848,6 +886,8 @@ def main():
     os.makedirs(problems_out_dir, exist_ok=True)
 
     problems = load_metadata(meta_dir)
+    premium_count = load_premium_titles()
+    print(f"Premium 清單：{premium_count} 題（題號後面會加 🔒）")
     print(f"讀取到 {len(problems)} 題 metadata")
 
     all_missing = []

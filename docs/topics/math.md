@@ -53,15 +53,22 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（25）
+## ⚫ 背誦（4）
+
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | 🟡 M | Math | [C++](../problems/0137.md) | O(N) | O(N) |  |
+| 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E | Math | [C++](../problems/0258.md) | O(logn) | O(1) | ✅ 已同步官方解答 |
+| 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E | Math | [C++](../problems/1925.md) | O(N²) | O(1) |  |
+| 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](../problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
+
+## 🟢 熟悉（21）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 67 | [Add Binary](https://leetcode.com/problems/add-binary) | 🟢 E | Math | [C++](../problems/0067.md) | O(max(M,N)) | O(1) | 🌟 優於官方解答 |
-| 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | 🟡 M | Math | [C++](../problems/0137.md) | O(N) | O(N) |  |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | 🟢 E | Math | [C++](../problems/0231.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | 🟢 E | Math | [C++](../problems/0231.md) | O(1) | O(1) | ✅ 已同步官方解答 |
-| 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E | Math | [C++](../problems/0258.md) | O(logn) | O(1) | ✅ 已同步官方解答 |
 | 263 | [Ugly Number](https://leetcode.com/problems/ugly-number) | 🟢 E | Math | [C++](../problems/0263.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | 🟢 E | Math | [C++](../problems/0326.md) | O(log₃N) | O(1) | ✅ 已同步官方解答 |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | 🟢 E | Math | [C++](../problems/0326.md) | O(1) | O(1) | ✅ 已同步官方解答 |
@@ -72,7 +79,6 @@
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits) | 🟢 E | Math | [C++](../problems/1295.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1344 | [Angle Between Hands of a Clock](https://leetcode.com/problems/angle-between-hands-of-a-clock/) | 🟡 M | Math | [C++](../problems/1344.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1374 | [Generate a String With Characters That Have Odd Counts](https://leetcode.com/problems/generate-a-string-with-characters-that-have-odd-counts/) | 🟢 E | Math | [C++](../problems/1374.md) | O(N) | O(N) | ❌ 官方沒有解答 |
-| 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E | Math | [C++](../problems/1925.md) | O(N²) | O(1) |  |
 | 1980 | [Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string) | 🟡 M | Math | [C++](../problems/1980.md) | O(N²) | O(N) | ✅ 已同步官方解答 |
 | 2119 | [A Number After a Double Reversal](https://leetcode.com/problems/a-number-after-a-double-reversal/) | 🟢 E | Math | [C++](../problems/2119.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 2177 | [Find Three Consecutive Integers That Sum to a Given Number](https://leetcode.com/problems/find-three-consecutive-integers-that-sum-to-a-given-number) | 🟡 M | Math | [C++](../problems/2177.md) | O(1) | O(1) | ❌ 官方沒有解答 |
@@ -81,4 +87,3 @@
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/pivot-integer/) | 🟢 E | Math | [C++](../problems/2485.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | 🟢 E | Math | [C++](../problems/2652.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 3131 | [Find the Integer Added to Array I](https://leetcode.com/problems/find-the-integer-added-to-array-i/) | 🟢 E | Math | [C++](../problems/3131.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](../problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
