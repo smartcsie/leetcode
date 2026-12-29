@@ -11,14 +11,15 @@
  * 對每個節點計算左右子樹高度，若差值超過 1 或子樹不平衡則回傳 false。
  **/
 class Solution {
-public:
-    int depth(TreeNode* root) {
+    int height(TreeNode* root) {
         if(!root) return 0;
-        else return 1 + max(depth(root->left),depth(root->right));
+        return 1 + max(height(root->left), height(root->right));
     }
+public:
     bool isBalanced(TreeNode* root) {
         if(!root) return true;
-        else if(abs(depth(root->left) - depth(root->right)) > 1) return false;
+        if(abs(height(root->left) - height(root->right)) > 1) return false;
         return isBalanced(root->left) && isBalanced(root->right);
     }
+
 };

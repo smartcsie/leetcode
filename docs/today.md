@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-29）
 
-🧊 題單已固定（完成 16/40）
+🧊 題單已固定（完成 17/40）
 
 🔁 **複習**（到期共 208 題）
 
@@ -15,7 +15,7 @@
 - [x] ⚫ [2317. Maximum XOR After Operations](problems/2317.md) · 🟡 Medium · bit-manipulation-or · 最後練習 2026-12-29
 - [x] 🟢 [129. Sum Root to Leaf Numbers](problems/0129.md) · 🟡 Medium · tree-dfs-path · 最後練習 2026-12-29
 - [ ] 🟣 [662. Maximum Width of Binary Tree](problems/0662.md) · 🟡 Medium · tree-bfs-level-order · 最後練習 2026-11-27
-- [ ] 🟠 [110. Balanced Binary Tree](problems/0110.md) · 🟢 Easy · tree-dfs-path · 最後練習 2026-11-30
+- [x] 🟢 [110. Balanced Binary Tree](problems/0110.md) · 🟢 Easy · tree-dfs-path · 最後練習 2026-12-29
 - [x] ⚫ [144. Binary Tree Preorder Traversal](problems/0144.md) · 🟢 Easy · tree-traversal · 最後練習 2026-12-29
 - [x] ⚫ [145. Binary Tree Postorder Traversal](problems/0145.md) · 🟢 Easy · tree-traversal · 最後練習 2026-12-29
 - [x] 🔵 [222. Count Complete Tree Nodes](problems/0222.md) · 🟢 Easy · tree-dfs-path · 最後練習 2026-12-29
@@ -48,6 +48,6 @@
 - [ ] 👑 [113. Path Sum II](problems/0113.md) · 🟡 Medium · tree-dfs-backtracking
 - [ ] 👑 [200. Number of Islands](problems/0200.md) · 🟡 Medium · graph-dfs
 
-📊 目前分布：🔴生疏 768　🟢熟練 419　🟠再練習 109　🔵鞏固中 78　🟣易忘 44　⚫背誦 34　🟤準熟練 13　（共 1465 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 768　🟢熟練 420　🟠再練習 108　🔵鞏固中 78　🟣易忘 43　⚫背誦 35　🟤準熟練 13　（共 1465 個解法，熟練 28.7%）
 
-🎯 目標 75% 熟練（1099 題），截止 2027-06-27：還差 680 題，剩 180 天，平均每天要新增 3.8 題（每週 26.4 題）熟練。
+🎯 目標 75% 熟練（1099 題），截止 2027-06-27：還差 679 題，剩 180 天，平均每天要新增 3.8 題（每週 26.4 題）熟練。

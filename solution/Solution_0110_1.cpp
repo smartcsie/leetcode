@@ -14,20 +14,20 @@
  *   5. 左右高度差大於 1，目前節點不平衡，回傳 -1；否則回傳 max(左, 右) + 1
  *   6. 最後 height(root) >= 0 即為平衡
  */
+
 class Solution {
+    // 回傳子樹高度；如果子樹已經不平衡，回傳 -1
+    int check(TreeNode* node) {
+        if (!node) return 0;
+        int l = check(node->left);
+        if (l < 0) return -1;                  // 左子樹不平衡，直接往上回報，不用再看右邊
+        int r = check(node->right);
+        if (r < 0) return -1;
+        if (abs(l - r) > 1) return -1;         // 這個節點左右高度差超過 1
+        return 1 + max(l, r);
+    }
 public:
     bool isBalanced(TreeNode* root) {
-        return height(root) >= 0;   // 非負數代表整棵樹平衡
-    }
-
-private:
-    // 回傳樹高；若子樹不平衡，回傳 -1
-    int height(TreeNode* root) {
-        if(!root) return 0;                        // 空樹高度為 0
-        int l = height(root->left);
-        if(l < 0) return -1;                       // 左子樹已不平衡，直接往上傳
-        int r = height(root->right);
-        if(r < 0) return -1;                       // 右子樹已不平衡
-        return abs(l - r) > 1 ? -1 : max(l, r) + 1;   // 高度差超過 1 → 不平衡；否則回傳高度
+        return check(root) >= 0;
     }
 };
