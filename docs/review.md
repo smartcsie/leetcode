@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：735 題　🟠 再練習：102 題　🟣 易忘：38 題　🔵 鞏固中：64 題　🟤 準熟練：10 題　⚫ 背誦：22 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：735 題　🟠 再練習：102 題　🟣 易忘：37 題　🔵 鞏固中：64 題　🟤 準熟練：10 題　⚫ 背誦：23 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -444,7 +444,6 @@
 | 🔴 生疏 | 1973 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Count Nodes Equal to Sum of Descendants](https://leetcode.com/problems/count-nodes-equal-to-sum-of-descendants/) | 🟡 M | Tree Dfs Global | [C++](problems/1973.md) | O(N) | O(H) | ⏳ 尚未同步 |
 | 🔴 生疏 | 2277 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) | 🔴 H | Tree Dfs Path | [C++](problems/2277.md) | O(Q × N) | O(N) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | 🟢 E | Tree Dfs Path | [C++](problems/0110.md) | O(n) | O(h) | ✅ 已同步官方解答 |
-| 🟣 易忘 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal) | 🟢 E | Tree Traversal | [C++](problems/0145.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Dfs Path | [C++](problems/0404.md) | O(N) | O(H) |  |
 | 🟣 易忘 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | 🟢 E | Tree Dfs Path | [C++](problems/0404.md) | O(n) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/0662.md) | O(N) | O(W) | ✅ 已同步官方解答 |
@@ -464,6 +463,7 @@
 | ⚫ 背誦 | 129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers) | 🟡 M | Tree Dfs Path | [C++](problems/0129.md) | O(n) | O(1) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal) | 🟢 E | Tree Traversal | [C++](problems/0144.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal) | 🟢 E | Tree Traversal | [C++](problems/0144.md) | O(N) | O(H) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal) | 🟢 E | Tree Traversal | [C++](problems/0145.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 513 | [Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value) | 🟡 M | Tree Dfs Path | [C++](problems/0513.md) | O(n) | O(n) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | 🟢 E | Binary Search Tree | [C++](problems/0653.md) | O(n) | O(n) |  |
 
@@ -1308,7 +1308,7 @@
 | [tree-dfs-backtracking](topics/tree-dfs-backtracking.md) | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 3 |
 | [tree-dfs-global](topics/tree-dfs-global.md) | 19 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 20 |
 | [tree-dfs-path](topics/tree-dfs-path.md) | 14 | 7 | 1 | 4 | 0 | 1 | 15 | 0 | 42 |
-| [tree-traversal](topics/tree-traversal.md) | 8 | 0 | 1 | 0 | 0 | 2 | 3 | 0 | 14 |
+| [tree-traversal](topics/tree-traversal.md) | 8 | 0 | 0 | 0 | 0 | 3 | 3 | 0 | 14 |
 | [trie](topics/trie.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | [two-pointers-center-expansion](topics/two-pointers-center-expansion.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [two-pointers-opposite](topics/two-pointers-opposite.md) | 6 | 3 | 0 | 3 | 0 | 0 | 5 | 0 | 17 |

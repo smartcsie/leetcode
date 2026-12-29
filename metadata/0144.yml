@@ -22,6 +22,12 @@ solutions:
   - date: '2026-12-29'
     result: 對
     reason: null
+  - date: '2026-12-29'
+    result: 對
+    reason: null
+  - date: '2026-12-29'
+    result: 對
+    reason: null
 - file: Solution_0144.cpp
   difficulty: 🟢 Easy
   tags:
@@ -45,6 +51,12 @@ solutions:
   - date: '2026-12-29'
     result: 對
     reason: null
+  - date: '2026-12-29'
+    result: 對
+    reason: null
+  - date: '2026-12-29'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Preorder
 - file: Solution_0144_2.cpp
@@ -62,6 +74,12 @@ solutions:
     result: 錯
     reason: 批次補紀錄：目前標記為「易忘」，先留一筆紀錄方便之後追蹤複習
   - date: '2026-11-30'
+    result: 對
+    reason: null
+  - date: '2026-12-29'
+    result: 對
+    reason: null
+  - date: '2026-12-29'
     result: 對
     reason: null
   - date: '2026-12-29'
