@@ -22,6 +22,7 @@
 | 367 | 👑 **Newton`s method**<br>[Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | 🟢 E | Math Formula | [C++](problems/0367.md) | O(logN) | O(1) |
 | 507 | 👑 **Mersenne Prime**<br>[Perfect Number](https://leetcode.com/problems/perfect-number/) | 🟢 E | Math | [C++](problems/0507.md) | O(1) | O(1) |
 | 812 | 👑 **Shoelace formula**<br>[Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E | Math Formula | [C++](problems/0812.md) | O(N³) | O(1) |
+| 812 | 👑 **Andrew monotone chain**<br>[Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E | Math Geometry | [C++](problems/0812.md) | O(N log N + H^3) | O(N) |
 | 866 | 👑 **Palindrome Construction**<br>[Prime Palindrome](https://leetcode.com/problems/prime-palindrome/) | 🟡 M | Math Prime | [C++](problems/0866.md) | O(sqrt(10^9)) | O(1) |
 | 949 | 👑 **next_permutation**<br>[Largest Time for Given Digits](https://leetcode.com/problems/largest-time-for-given-digits/) | 🟡 M | Math Permutation | [C++](problems/0949.md) | O(1) | O(1) |
 | 1071 | 👑 **Euclidean algorithm**<br>[Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | 🟢 E | Math Gcd | [C++](problems/1071.md) | O(N+M) | O(N+M) |

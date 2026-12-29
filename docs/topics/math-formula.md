@@ -1,11 +1,10 @@
 # math-formula
 
-## 🔴 生疏（2）
+## 🔴 生疏（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | 🟢 E | Math Formula | [C++](../problems/0441.md) | O(logN) | O(1) | ⏳ 尚未同步 |
-| 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E | Math Formula | [C++](../problems/0812.md) | O(N³) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟠 再練習（1）
 
@@ -32,10 +31,11 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（3）
+## 🟢 熟悉（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes) | 🟡 M | Math Formula | [C++](../problems/0172.md) | O(log₅N) | O(1) |  |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E | Math Formula | [C++](../problems/0258.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E | Math Formula | [C++](../problems/0812.md) | O(N³) | O(1) | ❌ 官方沒有解答 |
 | 1523 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | 🟢 E | Math Formula | [C++](../problems/1523.md) | O(1) | O(1) | ✅ 已同步官方解答 |

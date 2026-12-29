@@ -27,22 +27,17 @@ public:
     double largestTriangleArea(vector<vector<int>>& points) {
         vector<vector<int>>& pts = points;
         int n = pts.size();
-        double ans = 0.0;
+        int best = 0;
         for(int i = 0; i < n; i++) {
+            int x1 = pts[i][0], y1 = pts[i][1];
             for(int j = i + 1; j < n; j++) {
+                int x2 = pts[j][0], y2 = pts[j][1];
                 for(int k = j + 1; k < n; k++) {
-                    int x1 = pts[i][0], y1 = pts[i][1];
-                    int x2 = pts[j][0], y2 = pts[j][1];
                     int x3 = pts[k][0], y3 = pts[k][1];
-                    double area = 0.5 * abs(
-                            x1 * (y2 - y3) +
-                            x2 * (y3 - y1) +
-                            x3 * (y1 - y2)
-                        ) ;
-                    ans = max(ans, area);
+                    best = max(best, abs(x1 * (y2 - y3) + x2 * (y3 - y1) + x3 * (y1 - y2)));
                 }
             }
         }
-        return ans;
+        return best / 2.0;
     }
 };

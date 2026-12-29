@@ -24,9 +24,10 @@
 
 目前沒有標記為準熟練的解法。
 
-## 🟢 熟悉（2）
+## 🟢 熟悉（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E | Math Geometry | [C++](../problems/0812.md) | O(N log N + H^3) | O(N) | ⏳ 尚未同步 |
 | 836 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | 🟡 M | Math Geometry | [C++](../problems/0836.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1232 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | 🟢 E | Math Geometry | [C++](../problems/1232.md) | O(N) | O(1) | ✅ 已同步官方解答 |
