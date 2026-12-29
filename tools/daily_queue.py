@@ -91,10 +91,11 @@ def load_company_scores(path, company):
 
 
 def company_tag(it, company):
-    """顯示用：🏢 Google 近3月25、6月前3；沒有次數就回傳空字串。"""
+    """顯示用：· 🏢 近3月[7]、6月前[3]（不顯示公司名稱）；沒有次數就回傳空字串。"""
     by = it.get('cby') or {}
-    parts = [f"{COMPANY_BUCKET_LABEL.get(b, b)}{n}" for b, n in sorted(by.items(), key=lambda kv: list(COMPANY_BUCKET_WEIGHT).index(kv[0]) if kv[0] in COMPANY_BUCKET_WEIGHT else 9) if n]
-    return f" · 🏢 {company.title()} " + '、'.join(parts) if parts else ''
+    order = list(COMPANY_BUCKET_WEIGHT)
+    parts = [f"{COMPANY_BUCKET_LABEL.get(b, b)}[{n}]" for b, n in sorted(by.items(), key=lambda kv: order.index(kv[0]) if kv[0] in order else 9) if n]
+    return " · 🏢 " + '、'.join(parts) if parts else ''
 
 
 def load_items(meta_dir, ignore):
