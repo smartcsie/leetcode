@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：729 題　🟠 再練習：103 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：728 題　🟠 再練習：104 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -720,9 +720,9 @@
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟠 再練習 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | 🟡 M 🏢9 | Priority Queue | [C++](problems/0347.md) | O(NlogN) | O(N) |  |
 | 🟠 再練習 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | 🟢 E 🏢3 | Priority Queue | [C++](problems/1046.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists) | 🔴 H 🏢3 | Heap, Linked List | [C++](problems/0023.md) | O(NlogK) | O(K) |  |
-| 🔴 生疏 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | 🟡 M 🏢9 | Priority Queue | [C++](problems/0347.md) | O(NlogN) | O(N) |  |
 | 🔴 生疏 | 373 | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | 🟡 M | Heap, Greedy | [C++](problems/0373.md) | O(KlogK) | O(K) |  |
 | 🔴 生疏 | 692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words) | 🟡 M 🏢3 | Priority Queue | [C++](problems/0692.md) | O(NlogK) | O(N) |  |
 | 🔴 生疏 | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream) | 🟢 E 🏢2 | Priority Queue | [C++](problems/0703.md) | O(NlogK) | O(K) |  |
@@ -747,9 +747,9 @@
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟠 再練習 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | 🟡 M 🏢9 | Quick Select | [C++](problems/0347.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array) | 🟡 M 🏢3 | Quick Select | [C++](problems/0215.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 324 | [Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/) | 🟡 M 🏢2 | Sorting, Quickselect | [C++](problems/0324.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | 🟡 M 🏢9 | Quick Select | [C++](problems/0347.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) | 🟡 M 🏢11 | Quick Select, QuickSelect | [C++](problems/0973.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 1387 | [Sort Integers by The Power Value](https://leetcode.com/problems/sort-integers-by-the-power-value/) | 🟡 M 🏢5 | Quick Select | [C++](problems/1387.md) | O(N\*S) | O(N+S) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1985 | [Find the Kth Largest Integer in the Array](https://leetcode.com/problems/find-the-kth-largest-integer-in-the-array) | 🟡 M | Quick Select | [C++](problems/1985.md) | O(N) | O(1) | ❌ 官方沒有解答 |
@@ -1281,9 +1281,9 @@
 | [math-simulation](topics/math-simulation.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 2 |
 | [monotonic-queue](topics/monotonic-queue.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [monotonic-stack](topics/monotonic-stack.md) | 10 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 13 |
-| [priority-queue](topics/priority-queue.md) | 8 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
+| [priority-queue](topics/priority-queue.md) | 7 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
 | [queue](topics/queue.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
-| [quick-select](topics/quick-select.md) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
+| [quick-select](topics/quick-select.md) | 7 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 8 |
 | [sorting](topics/sorting.md) | 13 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 15 |
 | [sorting-bucket-sort](topics/sorting-bucket-sort.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [sorting-counting-sort](topics/sorting-counting-sort.md) | 4 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 5 |

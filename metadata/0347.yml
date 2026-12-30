@@ -10,7 +10,7 @@ solutions:
   - quick-select
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 再練習
   note: '> 題目 You may return the answer in any order.用 QuickSelect<br>
 
     > target 位置的元素是正確的第 k 個元素<br>
@@ -20,11 +20,15 @@ solutions:
     > target 右邊的元素都 ≥ target<br>
 
     > 如果結果是要有序的就要用sorting<br>'
+  official_solution: null
   attempts:
   - date: '2026-10-27'
     result: 對
     reason: null
   - date: '2026-10-27'
+    result: 對
+    reason: null
+  - date: '2026-12-30'
     result: 對
     reason: null
 - file: Solution_0347_1.cpp
@@ -35,11 +39,15 @@ solutions:
   - priority-queue
   time: O(NlogN)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 再練習
+  official_solution: null
   attempts:
   - date: '2026-10-27'
     result: 對
     reason: null
   - date: '2026-10-27'
+    result: 對
+    reason: null
+  - date: '2026-12-30'
     result: 對
     reason: null
