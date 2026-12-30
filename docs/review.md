@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：726 題　🟠 再練習：105 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：726 題　🟠 再練習：105 題　🟣 易忘：35 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：26 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -105,7 +105,6 @@
 | 🟣 易忘 | 1551 | [Minimum Operations to Make Array Equal](https://leetcode.com/problems/minimum-operations-to-make-array-equal/) | 🟡 M | Math Formula | [C++](problems/1551.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E 🏢3 | Math Combination | [C++](problems/1588.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Math | [C++](problems/1753.md) | O(1) | O(1) | ❌ 官方沒有解答 |
-| 🟣 易忘 | 2063 | [Vowels of All Substrings](https://leetcode.com/problems/vowels-of-all-substrings/) | 🟡 M | Math Combination | [C++](problems/2063.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 2169 | [Count Operations to Obtain Zero](https://leetcode.com/problems/count-operations-to-obtain-zero/) | 🟢 E 🏢6 | Math Factor Enumeration | [C++](problems/2169.md) | O(log(min(NUM1,NUM2))) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 2180 | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | 🟢 E | Math Digit Decomposition | [C++](problems/2180.md) | O(D) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Math Formula | [C++](problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
@@ -137,6 +136,7 @@
 | ⚫ 背誦 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | 🟢 E 🏢4 | Math Gcd | [C++](problems/1071.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 1250 | [Check If It Is a Good Array](https://leetcode.com/problems/check-if-it-is-a-good-array/) | 🔴 H 🏢3 | Math Gcd | [C++](problems/1250.md) | O(N log M) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E 🏢8 | Math | [C++](problems/1925.md) | O(N²) | O(1) |  |
+| ⚫ 背誦 | 2063 | [Vowels of All Substrings](https://leetcode.com/problems/vowels-of-all-substrings/) | 🟡 M | Math Combination | [C++](problems/2063.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-bit-manipulation"></a>
@@ -1269,7 +1269,7 @@
 | [linked-list](topics/linked-list.md) | 13 | 5 | 2 | 2 | 1 | 0 | 1 | 0 | 24 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [math](topics/math.md) | 13 | 3 | 3 | 6 | 0 | 4 | 17 | 0 | 46 |
-| [math-combination](topics/math-combination.md) | 1 | 0 | 3 | 0 | 0 | 1 | 0 | 0 | 5 |
+| [math-combination](topics/math-combination.md) | 1 | 0 | 2 | 0 | 0 | 2 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 7 | 2 | 2 | 1 | 1 | 1 | 36 | 0 | 50 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [math-formula](topics/math-formula.md) | 1 | 2 | 2 | 2 | 0 | 3 | 1 | 0 | 11 |
