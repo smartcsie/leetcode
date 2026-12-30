@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：730 題　🟠 再練習：102 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：729 題　🟠 再練習：103 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -357,6 +357,7 @@
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟠 再練習 | 99 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | 🟡 M 🏢22 | Binary Search Tree | [C++](problems/0099.md) | O(N) | O(1) |  |
 | 🟠 再練習 | 109 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | 🟡 M 🏢2 | Binary Search Tree | [C++](problems/0109.md) | O(NlogN) | O(logN) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 109 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | 🟡 M 🏢2 | Binary Search Tree | [C++](problems/0109.md) | O(n) | O(logn) | ⏳ 尚未同步 |
 | 🟠 再練習 | 156 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Binary Tree Upside Down](https://leetcode.com/problems/binary-tree-upside-down/) | 🟡 M | Tree | [C++](problems/0156.md) | O(N) | O(H) | ❌ 官方沒有解答 |
@@ -373,7 +374,6 @@
 | 🟠 再練習 | 1609 | [Even Odd Tree](https://leetcode.com/problems/even-odd-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/1609.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2415 | [Reverse Odd Levels of Binary Tree](https://leetcode.com/problems/reverse-odd-levels-of-binary-tree/) | 🟡 M 🏢3 | Tree Dfs Path | [C++](problems/2415.md) | O(N) | O(H) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2583 | [Kth Largest Sum in a Binary Tree](https://leetcode.com/problems/kth-largest-sum-in-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](problems/2583.md) | O(N) | O(N) | 🌟 優於官方解答 |
-| 🔴 生疏 | 99 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | 🟡 M 🏢22 | Binary Search Tree | [C++](problems/0099.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 103 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | 🟡 M | Tree Bfs Level Order, BFS | [C++](problems/0103.md) | O(N) | O(W) |  |
 | 🔴 生疏 | 103 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | 🟡 M | Tree Bfs Level Order | [C++](problems/0103.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | 🟡 M 🏢4 | Tree Construction, Recursion | [C++](problems/0105.md) | O(N) | O(N) |  |
@@ -1211,7 +1211,7 @@
 | [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 4 | 2 | 2 | 5 | 0 | 0 | 0 | 0 | 13 |
 | [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 10 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 12 |
-| [binary-search-tree](topics/binary-search-tree.md) | 11 | 3 | 1 | 3 | 1 | 0 | 5 | 0 | 24 |
+| [binary-search-tree](topics/binary-search-tree.md) | 10 | 4 | 1 | 3 | 1 | 0 | 5 | 0 | 24 |
 | [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [bit-manipulation](topics/bit-manipulation.md) | 7 | 5 | 6 | 4 | 1 | 3 | 12 | 0 | 38 |
 | [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 1 | 0 | 1 | 1 | 0 | 2 | 0 | 7 |

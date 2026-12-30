@@ -1,10 +1,9 @@
 # binary-search-tree
 
-## 🔴 生疏（11）
+## 🔴 生疏（10）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 99 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | 🟡 M 🏢22 | Binary Search Tree | [C++](../problems/0099.md) | O(N) | O(1) |  |
 | 270 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/) | 🟢 E | Binary Search Tree | [C++](../problems/0270.md) | O(H) | O(1) | ⏳ 尚未同步 |
 | 272 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Closest Binary Search Tree Value II](https://leetcode.com/problems/closest-binary-search-tree-value-ii/) | 🔴 H | Binary Search Tree | [C++](../problems/0272.md) | O(N) | O(H + K) | ⏳ 尚未同步 |
 | 285 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/) | 🟡 M 🏢3 | Binary Search Tree | [C++](../problems/0285.md) | O(H) | O(1) | ⏳ 尚未同步 |
@@ -16,10 +15,11 @@
 | 1586 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Binary Search Tree Iterator II](https://leetcode.com/problems/binary-search-tree-iterator-ii/) | 🟡 M | Binary Search Tree | [C++](../problems/1586.md) | O(1) | O(H + 已走訪個數) | ⏳ 尚未同步 |
 | 1902 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Depth of BST Given Insertion Order](https://leetcode.com/problems/depth-of-bst-given-insertion-order/) | 🟡 M | Binary Search Tree | [C++](../problems/1902.md) | O(N log N) | O(N) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（5）
+## 🟠 再練習（6）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 99 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | 🟡 M 🏢22 | Binary Search Tree | [C++](../problems/0099.md) | O(N) | O(1) |  |
 | 109 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | 🟡 M 🏢2 | Binary Search Tree | [C++](../problems/0109.md) | O(NlogN) | O(logN) | ✅ 已同步官方解答 |
 | 109 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | 🟡 M 🏢2 | Binary Search Tree | [C++](../problems/0109.md) | O(n) | O(logn) | ⏳ 尚未同步 |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree) | 🟡 M 🏢2 | Binary Search Tree | [C++](../problems/0701.md) | O(H) | O(H) | ✅ 已同步官方解答 |
