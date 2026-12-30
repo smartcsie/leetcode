@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：725 題　🟠 再練習：107 題　🟣 易忘：27 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：32 題　🟢 熟練：350 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：725 題　🟠 再練習：106 題　🟣 易忘：27 題　🔵 鞏固中：69 題　🟤 準熟練：11 題　⚫ 背誦：32 題　🟢 熟練：350 題　⚪ 未標記：0 題
 
 ---
 
@@ -264,7 +264,6 @@
 | 🟠 再練習 | 747 | [Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/) | 🟢 E 🏢2 | Array Min Max | [C++](problems/0747.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | 🟢 E 🏢4 | 2d Array | [C++](problems/0832.md) | O(N\*M) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1299 | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side) | 🟢 E 🏢3 | Array | [C++](problems/1299.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🟠 再練習 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | 🟢 E 🏢7 | Array | [C++](problems/1470.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | 🟢 E 🏢3 | Array Linear Scan | [C++](problems/2089.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2210 | [Count Hills and Valleys in an Array](https://leetcode.com/problems/count-hills-and-valleys-in-an-array/) | 🟢 E 🏢6 | Array Continuous Counting | [C++](problems/2210.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2559 | [Count Vowel Strings in Ranges](https://leetcode.com/problems/count-vowel-strings-in-ranges) | 🟡 M | Array Prefix Sum | [C++](problems/2559.md) | O(N+Q) | O(N) | ✅ 已同步官方解答 |
@@ -349,6 +348,7 @@
 | 🔵 鞏固中 | 252 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) | 🟢 E 🏢8 | Array Interval | [C++](problems/0252.md) | O(N log N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 531 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 2d Array | [C++](problems/0531.md) | O(M \* N) | O(M + N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | 🟢 E 🏢5 | Array | [C++](problems/0997.md) | O(n + T) | O(n) |  |
+| 🔵 鞏固中 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | 🟢 E 🏢7 | Array | [C++](problems/1470.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2643 | [Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/) | 🟢 E 🏢4 | Array Linear Scan | [C++](problems/2643.md) | O(M\*N) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E 🏢3 | 2d Array | [C++](problems/1260.md) | O(m × n) | O(1) | 🌟 優於官方解答 |
 
@@ -1193,7 +1193,7 @@
 | 分類 | 🔴 生疏 | 🟠 再練習 | 🟣 易忘 | 🔵 鞏固中 | 🟤 準熟練 | ⚫ 背誦 | 🟢 熟練 | ⚪ 未標記 | 總數 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [2d-array](topics/2d-array.md) | 8 | 3 | 0 | 2 | 0 | 1 | 13 | 0 | 27 |
-| [array](topics/array.md) | 11 | 2 | 0 | 3 | 0 | 0 | 15 | 0 | 31 |
+| [array](topics/array.md) | 11 | 1 | 0 | 4 | 0 | 0 | 15 | 0 | 31 |
 | [array-boyer-moore](topics/array-boyer-moore.md) | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 |
 | [array-continuous-counting](topics/array-continuous-counting.md) | 6 | 1 | 0 | 0 | 0 | 0 | 8 | 0 | 15 |
 | [array-difference-array](topics/array-difference-array.md) | 4 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 7 |

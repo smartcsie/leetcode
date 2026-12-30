@@ -26,15 +26,12 @@
 class Solution {
 public:
     vector<int> shuffle(vector<int>& nums, int n) {
-        // 打包：y_i 左移 10 位放高位，x_i 留在低 10 位
-        for (int i = 0; i < n; i++) {
-            nums[i] |= nums[i + n] << 10;
+        for(int i = 0 ; i < n ; i++) {
+            nums[i * 2] |= (nums[i] & 1023) << 10;  
+            nums[i * 2 + 1] |= (nums[i + n] & 1023) << 10;  
         }
-
-        // 還原：由後往前，才不會覆蓋到還沒處理的打包資料
-        for (int i = n - 1; i >= 0; i--) {
-            nums[2 * i + 1] = nums[i] >> 10;   // 取出高位：y_i
-            nums[2 * i] = nums[i] & 1023;      // 取出低 10 位：x_i（1023 = 0b1111111111）
+        for(int& x : nums) {
+            x = x >> 10;
         }
         return nums;
     }
