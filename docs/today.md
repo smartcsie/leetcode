@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-30）
 
-🧊 題單已固定（完成 21/40）
+🧊 題單已固定（完成 22/40）
 
 🔁 **複習**（到期共 195 題）
 
@@ -28,7 +28,7 @@
 🆕 **新題**（生疏池 765 題；👑 = 代表題；依 google 出現次數排序；🔒 Premium 另外標示在題號後）
 
 - [x] [9. Palindrome Number](problems/0009.md) · 🟢 Easy · math-palindrome · 🏢 近3月[24]
-- [ ] [15. 3Sum](problems/0015.md) · 🟡 Medium · two-pointers-opposite · 🏢 近3月[22]
+- [x] [15. 3Sum](problems/0015.md) · 🟡 Medium · two-pointers-opposite · 🏢 近3月[22]
 - [x] [4. Median of Two Sorted Arrays](problems/0004.md) · 🔴 Hard · two-pointers-same · 🏢 近3月[19]
 - [ ] 👑 [121. Best Time to Buy and Sell Stock](problems/0121.md) · 🟢 Easy · dp-state-machine · 🏢 近3月[17]
 - [ ] [5. Longest Palindromic Substring](problems/0005.md) · 🟡 Medium · two-pointers-center-expansion · 🏢 近3月[16]
@@ -48,6 +48,6 @@
 - [x] [99. Recover Binary Search Tree](problems/0099.md) · 🟡 Medium · binary-search-tree · 🏢 6月前[22]
 - [ ] [305. Number of Islands II](problems/0305.md) · 🔴 Hard · union-find · 🏢 6月前[21]
 
-📊 目前分布：🔴生疏 755　🟢熟練 419　🟠再練習 114　🔵鞏固中 82　⚫背誦 51　🟣易忘 31　🟤準熟練 15　（共 1467 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 754　🟢熟練 419　🟠再練習 114　🔵鞏固中 82　⚫背誦 52　🟣易忘 31　🟤準熟練 15　（共 1467 個解法，熟練 28.6%）
 
 🎯 目標 75% 熟練（1101 題），截止 2027-06-27：還差 682 題，剩 179 天，平均每天要新增 3.8 題（每週 26.7 題）熟練。

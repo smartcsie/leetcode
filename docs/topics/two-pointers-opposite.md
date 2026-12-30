@@ -1,10 +1,9 @@
 # two-pointers-opposite
 
-## 🔴 生疏（6）
+## 🔴 生疏（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 15 | [3Sum](https://leetcode.com/problems/3sum) | 🟡 M 🏢22 | Two Pointers Opposite, Two Pointers, Sorting | [C++](../problems/0015.md) | O(N²) | O(logN) |  |
 | 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest) | 🟡 M 🏢2 | Array, Two Pointers, Sorting | [C++](../problems/0016.md) | O(N²) | O(1) |  |
 | 18 | [4Sum](https://leetcode.com/problems/4sum/) | 🟡 M 🏢5 | Two Pointers Opposite, Two Pointers | [C++](../problems/0018.md) | O(N³) | O(1) |  |
 | 611 | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | 🟡 M 🏢7 | Two Pointers Opposite | [C++](../problems/0611.md) | O(N²) | O(1) |  |
@@ -35,9 +34,11 @@
 
 目前沒有標記為準熟練的解法。
 
-## ⚫ 背誦（0）
+## ⚫ 背誦（1）
 
-目前沒有標記為背誦的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 | [3Sum](https://leetcode.com/problems/3sum) | 🟡 M 🏢22 | Two Pointers Opposite | [C++](../problems/0015.md) | O(N²) | O(logN) |  |
 
 ## 🟢 熟悉（5）
 

@@ -19,6 +19,9 @@ solutions:
   - date: '2026-12-30'
     result: 對
     reason: null
+  - date: '2026-12-30'
+    result: 對
+    reason: null
 - file: Solution_0031_1.cpp
   difficulty: 🟡 Medium
   tags:
@@ -30,6 +33,9 @@ solutions:
   familiarity: 背誦
   official_solution: pending
   attempts:
+  - date: '2026-12-30'
+    result: 對
+    reason: null
   - date: '2026-12-30'
     result: 對
     reason: null
