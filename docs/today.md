@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-30）
 
-🧊 題單已固定（完成 11/40）
+🧊 題單已固定（完成 12/40）
 
 🔁 **複習**（到期共 195 題）
 
@@ -15,7 +15,7 @@
 - [x] ⚫ [357. Count Numbers with Unique Digits](problems/0357.md) · 🟡 Medium · math-combination · 最後練習 2026-12-30 · 🏢 6月前[7]
 - [ ] 🟣 [1492. The kth Factor of n](problems/1492.md) · 🟡 Medium · math-factor-enumeration · 最後練習 2026-12-02 · 🏢 6月前[6]
 - [x] 🟠 [2169. Count Operations to Obtain Zero](problems/2169.md) · 🟢 Easy · math-factor-enumeration · 最後練習 2026-12-30 · 🏢 6月前[6]
-- [ ] 🟣 [1404. Number of Steps to Reduce a Number in Binary Representation to One](problems/1404.md) · 🟡 Medium · math-digit-decomposition · 最後練習 2026-12-02 · 🏢 6月前[5]
+- [x] ⚫ [1404. Number of Steps to Reduce a Number in Binary Representation to One](problems/1404.md) · 🟡 Medium · math-digit-decomposition · 最後練習 2026-12-30 · 🏢 6月前[5]
 - [ ] 🟣 [1185. Day of the Week](problems/1185.md) · 🟢 Easy · math · 最後練習 2026-12-02 · 🏢 3-6月[2]
 - [ ] 🟣 [1753. Maximum Score From Removing Stones](problems/1753.md) · 🟡 Medium · greedy-priority-queue · 最後練習 2026-12-02
 - [x] ⚫ [2063. Vowels of All Substrings](problems/2063.md) · 🟡 Medium · math-combination · 最後練習 2026-12-30
@@ -48,6 +48,6 @@
 - [x] [99. Recover Binary Search Tree](problems/0099.md) · 🟡 Medium · binary-search-tree · 🏢 6月前[22]
 - [ ] [305. Number of Islands II](problems/0305.md) · 🔴 Hard · union-find · 🏢 6月前[21]
 
-📊 目前分布：🔴生疏 758　🟢熟練 418　🟠再練習 115　🔵鞏固中 81　⚫背誦 42　🟣易忘 38　🟤準熟練 14　（共 1466 個解法，熟練 28.5%）
+📊 目前分布：🔴生疏 758　🟢熟練 418　🟠再練習 115　🔵鞏固中 81　⚫背誦 43　🟣易忘 37　🟤準熟練 14　（共 1466 個解法，熟練 28.5%）
 
 🎯 目標 75% 熟練（1100 題），截止 2027-06-27：還差 682 題，剩 179 天，平均每天要新增 3.8 題（每週 26.7 題）熟練。
