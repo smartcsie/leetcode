@@ -21,12 +21,11 @@
 class Solution {
 public:
     int addMinimum(string word) {
-        int n = word.size();
-        constexpr array<unsigned char, 3> chs = {'a', 'b', 'c'};
+        constexpr array<char, 3> chs = {'a', 'b', 'c'};
         int addition = 0;
-        for(int i = 0; i < n;) {
-            for(const unsigned char c : chs) {
-                if(i < n && word[i] == c) i++;
+        for(auto it = word.begin(); it != word.end();) {
+            for(char c : chs) {
+                if(*it == c) it++;
                 else addition++;
             }
         }
