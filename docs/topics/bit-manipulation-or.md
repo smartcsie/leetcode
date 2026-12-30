@@ -11,11 +11,9 @@
 
 目前沒有標記為再練習的解法。
 
-## 🟣 易忘（1）
+## 🟣 易忘（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1863 | [Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals/) | 🟢 E 🏢5 | Bit Manipulation Or | [C++](../problems/1863.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+目前沒有標記為易忘的解法。
 
 ## 🔵 鞏固中（0）
 
@@ -25,11 +23,12 @@
 
 目前沒有標記為準熟練的解法。
 
-## ⚫ 背誦（2）
+## ⚫ 背誦（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1318 | [Minimum Flips to Make a OR b Equal to c](https://leetcode.com/problems/minimum-flips-to-make-a-or-b-equal-to-c/) | 🟡 M 🏢2 | Bit Manipulation Or | [C++](../problems/1318.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| 1863 | [Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals/) | 🟢 E 🏢5 | Bit Manipulation Or | [C++](../problems/1863.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2317 | [Maximum XOR After Operations](https://leetcode.com/problems/maximum-xor-after-operations) | 🟡 M | Bit Manipulation Or | [C++](../problems/2317.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟢 熟悉（4）
