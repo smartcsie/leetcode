@@ -10,8 +10,7 @@ solutions:
   - greedy
   time: O(N+26log26)
   space: O(1)
-  familiarity: 熟練
-  mastered_date: '2026-12-03'
+  familiarity: 背誦
   official_solution: synced
   attempts:
   - date: '2026-09-25'
@@ -30,6 +29,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-03'
+    result: 對
+    reason: null
+  - date: '2026-12-30'
     result: 對
     reason: null
 - file: Solution_3014_1.cpp
@@ -62,6 +64,9 @@ solutions:
   - date: '2026-12-03'
     result: 對
     reason: null
+  - date: '2026-12-30'
+    result: 對
+    reason: null
 - file: Solution_3014_2.cpp
   difficulty: 🟡 Medium
   tags:
@@ -70,9 +75,12 @@ solutions:
   - greedy
   time: O(n)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   official_solution: pending
   attempts:
   - date: '2026-12-03'
+    result: 對
+    reason: null
+  - date: '2026-12-30'
     result: 對
     reason: null

@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-30）
 
-🧊 題單已固定（完成 8/40）
+🧊 題單已固定（完成 9/40）
 
 🔁 **複習**（到期共 195 題）
 
@@ -19,7 +19,7 @@
 - [ ] 🟣 [1185. Day of the Week](problems/1185.md) · 🟢 Easy · math · 最後練習 2026-12-02 · 🏢 3-6月[2]
 - [ ] 🟣 [1753. Maximum Score From Removing Stones](problems/1753.md) · 🟡 Medium · greedy-priority-queue · 最後練習 2026-12-02
 - [x] ⚫ [2063. Vowels of All Substrings](problems/2063.md) · 🟡 Medium · math-combination · 最後練習 2026-12-30
-- [ ] 🟢 [3014. Minimum Number of Pushes to Type Word I](problems/3014.md) · 🟡 Medium · greedy · 最後練習 2026-12-03 · 🏢 3-6月[5]
+- [x] ⚫ [3014. Minimum Number of Pushes to Type Word I](problems/3014.md) · 🟡 Medium · greedy · 最後練習 2026-12-30 · 🏢 3-6月[5]
 - [ ] 🟣 [1545. Find Kth Bit in Nth Binary String](problems/1545.md) · 🟡 Medium · bit-manipulation · 最後練習 2026-12-03 · 🏢 6月前[7]
 - [ ] 🟠 [1470. Shuffle the Array](problems/1470.md) · 🟢 Easy · array · 最後練習 2026-11-14 · 🏢 3-6月[7]
 - [ ] 🟠 [2645. Minimum Additions to Make Valid String](problems/2645.md) · 🟡 Medium · greedy-validity-repair · 最後練習 2026-12-03
@@ -48,6 +48,6 @@
 - [x] [99. Recover Binary Search Tree](problems/0099.md) · 🟡 Medium · binary-search-tree · 🏢 6月前[22]
 - [ ] [305. Number of Islands II](problems/0305.md) · 🔴 Hard · union-find · 🏢 6月前[21]
 
-📊 目前分布：🔴生疏 758　🟢熟練 419　🟠再練習 114　🔵鞏固中 81　🟣易忘 41　⚫背誦 39　🟤準熟練 14　（共 1466 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 758　🟢熟練 418　🟠再練習 114　🔵鞏固中 81　⚫背誦 41　🟣易忘 40　🟤準熟練 14　（共 1466 個解法，熟練 28.5%）
 
-🎯 目標 75% 熟練（1100 題），截止 2027-06-27：還差 681 題，剩 179 天，平均每天要新增 3.8 題（每週 26.6 題）熟練。
+🎯 目標 75% 熟練（1100 題），截止 2027-06-27：還差 682 題，剩 179 天，平均每天要新增 3.8 題（每週 26.7 題）熟練。
