@@ -10,7 +10,7 @@ solutions:
   - math
   time: O(K)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 再練習
   official_solution: synced
   tricks:
   - module
@@ -22,5 +22,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-02'
+    result: 對
+    reason: null
+  - date: '2026-12-30'
     result: 對
     reason: null

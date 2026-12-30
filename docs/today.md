@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-30）
 
-🧊 題單已固定（完成 1/40）
+🧊 題單已固定（完成 2/40）
 
 🔁 **複習**（到期共 195 題）
 
@@ -10,7 +10,7 @@
 - [ ] 🟣 [1588. Sum of All Odd Length Subarrays](problems/1588.md) · 🟢 Easy · math-combination · 最後練習 2026-12-01 · 🏢 6月前[3]
 - [ ] 🟣 [2180. Count Integers With Even Digit Sum](problems/2180.md) · 🟢 Easy · math-digit-decomposition · 最後練習 2026-12-01
 - [ ] 🟣 [343. Integer Break](problems/0343.md) · 🟡 Medium · math · 最後練習 2026-12-02 · 🏢 6月前[9]
-- [ ] 🟣 [1015. Smallest Integer Divisible by K](problems/1015.md) · 🟡 Medium · math · 最後練習 2026-12-02 · 🏢 6月前[9]
+- [x] 🟠 [1015. Smallest Integer Divisible by K](problems/1015.md) · 🟡 Medium · math · 最後練習 2026-12-30 · 🏢 6月前[9]
 - [ ] 🟣 [365. Water and Jug Problem](problems/0365.md) · 🟡 Medium · math-gcd · 最後練習 2026-12-02 · 🏢 6月前[8]
 - [ ] 🟣 [357. Count Numbers with Unique Digits](problems/0357.md) · 🟡 Medium · math-combination · 最後練習 2026-12-02 · 🏢 6月前[7]
 - [ ] 🟣 [1492. The kth Factor of n](problems/1492.md) · 🟡 Medium · math-factor-enumeration · 最後練習 2026-12-02 · 🏢 6月前[6]
@@ -48,6 +48,6 @@
 - [ ] [99. Recover Binary Search Tree](problems/0099.md) · 🟡 Medium · binary-search-tree · 🏢 6月前[22]
 - [ ] [305. Number of Islands II](problems/0305.md) · 🔴 Hard · union-find · 🏢 6月前[21]
 
-📊 目前分布：🔴生疏 764　🟢熟練 420　🟠再練習 108　🔵鞏固中 81　🟣易忘 43　⚫背誦 37　🟤準熟練 13　（共 1466 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 764　🟢熟練 420　🟠再練習 109　🔵鞏固中 81　🟣易忘 42　⚫背誦 37　🟤準熟練 13　（共 1466 個解法，熟練 28.6%）
 
 🎯 目標 75% 熟練（1100 題），截止 2027-06-27：還差 680 題，剩 179 天，平均每天要新增 3.8 題（每週 26.6 題）熟練。
