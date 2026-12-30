@@ -22,19 +22,20 @@
 class Solution {
 public:
     int widthOfBinaryTree(TreeNode* root) {
-        if(!root) return 0;
-        queue<pair<TreeNode*, unsigned int>> q;
+        queue<pair<TreeNode*, unsigned>> q;
         q.push({root, 1});
-        int width = 0;
+        int mx = 0;
         while(!q.empty()) {
-            int curWidth = q.back().second - q.front().second + 1;
-            width = max(width, curWidth);
-            for(int i = q.size() - 1; i >= 0; i--) {
-                auto [node, idx] = q.front(); q.pop();
+            unsigned idx1 = q.front().second;
+            unsigned idx2 = q.back().second;
+            mx = max(mx, static_cast<int>(idx2 - idx1 + 1));
+            for(int i = q.size() - 1; i >= 0 ;i--) {
+                auto [node, idx] = q.front();
+                q.pop();
                 if(node->left) q.push({node->left, idx * 2});
-                if(node->right) q.push({node->right, idx* 2 + 1});
+                if(node->right) q.push({node->right, idx * 2 + 1});
             }
         }
-        return width;
+        return mx;
     }
 };

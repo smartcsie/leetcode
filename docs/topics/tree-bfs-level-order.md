@@ -19,11 +19,9 @@
 | 1609 | [Even Odd Tree](https://leetcode.com/problems/even-odd-tree/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/1609.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 2583 | [Kth Largest Sum in a Binary Tree](https://leetcode.com/problems/kth-largest-sum-in-a-binary-tree/) | 🟡 M | Tree Bfs Level Order | [C++](../problems/2583.md) | O(N) | O(N) | 🌟 優於官方解答 |
 
-## 🟣 易忘（1）
+## 🟣 易忘（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | 🟡 M 🏢2 | Tree Bfs Level Order | [C++](../problems/0662.md) | O(N) | O(W) | ✅ 已同步官方解答 |
+目前沒有標記為易忘的解法。
 
 ## 🔵 鞏固中（1）
 
@@ -41,7 +39,7 @@
 
 目前沒有標記為背誦的解法。
 
-## 🟢 熟悉（9）
+## 🟢 熟悉（10）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -50,6 +48,7 @@
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | 🟡 M 🏢2 | Tree Bfs Level Order | [C++](../problems/0199.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 515 | [Find Largest Value in Each Tree Row](https://leetcode.com/problems/find-largest-value-in-each-tree-row/) | 🟡 M 🏢2 | Tree Bfs Level Order | [C++](../problems/0515.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree) | 🟢 E 🏢5 | Tree Bfs Level Order | [C++](../problems/0637.md) | O(N) | O(W) | ✅ 已同步官方解答 |
+| 662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | 🟡 M 🏢2 | Tree Bfs Level Order | [C++](../problems/0662.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 958 | [Check Completeness of a Binary Tree](https://leetcode.com/problems/check-completeness-of-a-binary-tree/) | 🟡 M 🏢4 | Tree Bfs Level Order | [C++](../problems/0958.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 993 | [Cousins in Binary Tree](https://leetcode.com/problems/cousins-in-binary-tree/) | 🟢 E 🏢4 | Tree Bfs Level Order | [C++](../problems/0993.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 1161 | [Maximum Level Sum of a Binary Tree](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree) | 🟡 M 🏢9 | Tree Bfs Level Order | [C++](../problems/1161.md) | O(N) | O(W) |  |
