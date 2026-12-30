@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：725 題　🟠 再練習：106 題　🟣 易忘：27 題　🔵 鞏固中：69 題　🟤 準熟練：11 題　⚫ 背誦：32 題　🟢 熟練：350 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：725 題　🟠 再練習：106 題　🟣 易忘：26 題　🔵 鞏固中：69 題　🟤 準熟練：11 題　⚫ 背誦：33 題　🟢 熟練：350 題　⚪ 未標記：0 題
 
 ---
 
@@ -100,7 +100,6 @@
 | 🟣 易忘 | 343 | [Integer Break](https://leetcode.com/problems/integer-break/) | 🟡 M 🏢9 | Math | [C++](problems/0343.md) | O(logn) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 365 | [Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | 🟡 M 🏢8 | Math Gcd | [C++](problems/0365.md) | O(log(min(x,y))) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | 🟢 E 🏢2 | Math Formula | [C++](problems/0367.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
-| 🟣 易忘 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | 🟢 E 🏢2 | Math | [C++](problems/1185.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 1551 | [Minimum Operations to Make Array Equal](https://leetcode.com/problems/minimum-operations-to-make-array-equal/) | 🟡 M | Math Formula | [C++](problems/1551.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E 🏢3 | Math Combination | [C++](problems/1588.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Math | [C++](problems/1753.md) | O(1) | O(1) | ❌ 官方沒有解答 |
@@ -132,6 +131,7 @@
 | ⚫ 背誦 | 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | 🟢 E 🏢5 | Math Digit Decomposition | [C++](problems/0989.md) | O(max(n, d)) | O(1) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | 🟢 E 🏢10 | Math Game Theory | [C++](problems/1025.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | 🟢 E 🏢4 | Math Gcd | [C++](problems/1071.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | 🟢 E 🏢2 | Math | [C++](problems/1185.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 1250 | [Check If It Is a Good Array](https://leetcode.com/problems/check-if-it-is-a-good-array/) | 🔴 H 🏢3 | Math Gcd | [C++](problems/1250.md) | O(N log M) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 1404 | [Number of Steps to Reduce a Number in Binary Representation to One](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one/) | 🟡 M 🏢5 | Bit Manipulation | [C++](problems/1404.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E 🏢8 | Math | [C++](problems/1925.md) | O(N²) | O(1) |  |
@@ -1268,7 +1268,7 @@
 | [hash-table-uniqueness](topics/hash-table-uniqueness.md) | 3 | 1 | 0 | 3 | 0 | 0 | 15 | 0 | 22 |
 | [linked-list](topics/linked-list.md) | 13 | 5 | 2 | 2 | 1 | 0 | 1 | 0 | 24 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [math](topics/math.md) | 13 | 3 | 3 | 6 | 0 | 4 | 17 | 0 | 46 |
+| [math](topics/math.md) | 13 | 3 | 2 | 6 | 0 | 5 | 17 | 0 | 46 |
 | [math-combination](topics/math-combination.md) | 1 | 0 | 1 | 0 | 0 | 3 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 7 | 2 | 0 | 1 | 1 | 3 | 36 | 0 | 50 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
