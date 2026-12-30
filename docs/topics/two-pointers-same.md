@@ -1,10 +1,9 @@
 # two-pointers-same
 
-## 🔴 生疏（5）
+## 🔴 生疏（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 M 🏢9 | Array, Two Pointers | [C++](../problems/0031.md) | O(N) | O(1) |  |
 | 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges) | 🟢 E 🏢2 | Array, Two Pointers | [C++](../problems/0228.md) | O(N) | O(1) |  |
 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | 🟡 M 🏢2 | Two Pointers | [C++](../problems/0443.md) | O(N) | O(1) |  |
 | 777 | [Swap Adjacent in LR String](https://leetcode.com/problems/swap-adjacent-in-lr-string/) | 🟡 M 🏢7 | Two Pointers Same, Two Pointers | [C++](../problems/0777.md) | O(N) | O(1) | ❌ 官方沒有解答 |
@@ -39,11 +38,12 @@
 
 目前沒有標記為準熟練的解法。
 
-## ⚫ 背誦（1）
+## ⚫ 背誦（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H 🏢19 | Two Pointers Same | [C++](../problems/0004.md) | O(log(M+N)) | O(1) |  |
+| 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 M 🏢9 | Two Pointers Same | [C++](../problems/0031.md) | O(N) | O(1) |  |
 
 ## 🟢 熟悉（5）
 

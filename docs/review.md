@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：725 題　🟠 再練習：105 題　🟣 易忘：26 題　🔵 鞏固中：69 題　🟤 準熟練：12 題　⚫ 背誦：33 題　🟢 熟練：350 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：724 題　🟠 再練習：105 題　🟣 易忘：26 題　🔵 鞏固中：69 題　🟤 準熟練：12 題　⚫ 背誦：34 題　🟢 熟練：350 題　⚪ 未標記：0 題
 
 ---
 
@@ -580,7 +580,6 @@
 | 🔴 生疏 | 15 | [3Sum](https://leetcode.com/problems/3sum) | 🟡 M 🏢22 | Two Pointers Opposite, Two Pointers, Sorting | [C++](problems/0015.md) | O(N²) | O(logN) |  |
 | 🔴 生疏 | 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest) | 🟡 M 🏢2 | Array, Two Pointers, Sorting | [C++](problems/0016.md) | O(N²) | O(1) |  |
 | 🔴 生疏 | 18 | [4Sum](https://leetcode.com/problems/4sum/) | 🟡 M 🏢5 | Two Pointers Opposite, Two Pointers | [C++](problems/0018.md) | O(N³) | O(1) |  |
-| 🔴 生疏 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 M 🏢9 | Array, Two Pointers | [C++](problems/0031.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | 🟡 M 🏢2 | Linked List, Fast-Slow Pointers | [C++](problems/0142.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges) | 🟢 E 🏢2 | Array, Two Pointers | [C++](problems/0228.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 360 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sort Transformed Array](https://leetcode.com/problems/sort-transformed-array/) | 🟡 M 🏢3 | Two Pointers Other | [C++](problems/0360.md) | O(N) | O(N) | ⏳ 尚未同步 |
@@ -610,6 +609,7 @@
 | 🔵 鞏固中 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same | [C++](problems/2109.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M 🏢8 | Fast Slow Pointers | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H 🏢19 | Two Pointers Same | [C++](problems/0004.md) | O(log(M+N)) | O(1) |  |
+| ⚫ 背誦 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 M 🏢9 | Two Pointers Same | [C++](problems/0031.md) | O(N) | O(1) |  |
 | ⚫ 背誦 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M 🏢5 | Fast Slow Pointers | [C++](problems/0287.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-hash-table"></a>
@@ -1315,7 +1315,7 @@
 | [two-pointers-opposite](topics/two-pointers-opposite.md) | 6 | 3 | 0 | 3 | 0 | 0 | 5 | 0 | 17 |
 | [two-pointers-other](topics/two-pointers-other.md) | 5 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 8 |
 | [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 3 |
-| [two-pointers-same](topics/two-pointers-same.md) | 5 | 6 | 1 | 4 | 0 | 1 | 4 | 0 | 21 |
+| [two-pointers-same](topics/two-pointers-same.md) | 4 | 6 | 1 | 4 | 0 | 2 | 4 | 0 | 21 |
 | [two-pointers-swap](topics/two-pointers-swap.md) | 1 | 0 | 0 | 2 | 0 | 0 | 12 | 0 | 15 |
 | [union-find](topics/union-find.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
 | [variable-size-sliding-window](topics/variable-size-sliding-window.md) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |

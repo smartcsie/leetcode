@@ -14,31 +14,14 @@
 
 class Solution {
 public:
-    void nextPermutation(std::vector<int>& nums) {
-        int n = nums.size();
-        int i = n - 2;
-
-        // 1. 尋找轉折點：找到第一個逆序對，nums[i] < nums[i+1]
-        while (i >= 0 && nums[i] >= nums[i + 1]) {
-            --i;
-        }
-
-        // 2. 若找到轉折點，尋找交換對象
+    void nextPermutation(vector<int>& nums) {
+        int n = nums.size(), i = n - 2;
+        while (i >= 0 && nums[i] >= nums[i + 1]) i--;          // ① 從右找第一個「變小」的位置 i
         if (i >= 0) {
             int j = n - 1;
-            // 尋找第一個大於 nums[i] 的元素，因為右側已遞減，由右往左找即可
-            while (nums[j] <= nums[i]) {
-                --j;
-            }
-            std::swap(nums[i], nums[j]);
+            while (nums[j] <= nums[i]) j--;                    // ② 從右找第一個比 nums[i] 大的 j
+            swap(nums[i], nums[j]);                            //    交換
         }
-
-        // 3. 反轉 i 之後的所有元素，將遞減序列變為遞增序列
-        // 這是因為 i 之後原本是遞減的，反轉後是該位置能達到的最小值
-        int left = i + 1;
-        int right = n - 1;
-        while (left < right) {
-            std::swap(nums[left++], nums[right--]);
-        }
+        reverse(nums.begin() + i + 1, nums.end());             // ③ i 右邊整段反轉（i = -1 時剛好整個反轉）
     }
 };
