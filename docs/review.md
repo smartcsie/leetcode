@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：728 題　🟠 再練習：104 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：727 題　🟠 再練習：105 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -47,6 +47,7 @@
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟠 再練習 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 M 🏢10 | Math Digit Decomposition | [C++](problems/0007.md) | O(logN) | O(1) |  |
 | 🟠 再練習 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 E 🏢3 | Math | [C++](problems/0066.md) | O(N) | O(1) |  |
 | 🟠 再練習 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 E 🏢3 | Math | [C++](problems/0066.md) | O(n) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 625 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimum Factorization](https://leetcode.com/problems/minimum-factorization/) | 🟡 M | Math Digit Decomposition | [C++](problems/0625.md) | O(log num) | O(1) | ✅ 已同步官方解答 |
@@ -55,7 +56,6 @@
 | 🟠 再練習 | 2001 | [Number of Pairs of Interchangeable Rectangles](https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles) | 🟡 M 🏢2 | Math | [C++](problems/2001.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2521 | [Distinct Prime Factors of Product of Array](https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/) | 🟡 M | Math Factor Enumeration | [C++](problems/2521.md) | O(N\*sqrt(M)) | O(K) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 3765 | [Complete Prime Number](https://leetcode.com/problems/complete-prime-number/) | 🟢 E | Math Prime | [C++](problems/3765.md) | O(D\*sqrt(N)) | O(D) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 M 🏢10 | Math Digit Decomposition | [C++](problems/0007.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi) | 🟡 M 🏢3 | Math Digit Decomposition, Math | [C++](problems/0008.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 60 | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | 🟡 M 🏢4 | Math Permutation, Factorial | [C++](problems/0060.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 60 | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | 🟡 M 🏢4 | Math Permutation | [C++](problems/0060.md) | O(N × N!) | O(N) |  |
@@ -1269,7 +1269,7 @@
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [math](topics/math.md) | 13 | 3 | 3 | 6 | 0 | 4 | 17 | 0 | 46 |
 | [math-combination](topics/math-combination.md) | 1 | 0 | 3 | 0 | 0 | 1 | 0 | 0 | 5 |
-| [math-digit-decomposition](topics/math-digit-decomposition.md) | 8 | 1 | 2 | 1 | 1 | 1 | 36 | 0 | 50 |
+| [math-digit-decomposition](topics/math-digit-decomposition.md) | 7 | 2 | 2 | 1 | 1 | 1 | 36 | 0 | 50 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [math-formula](topics/math-formula.md) | 1 | 2 | 2 | 2 | 0 | 3 | 1 | 0 | 11 |
 | [math-game-theory](topics/math-game-theory.md) | 4 | 0 | 0 | 0 | 0 | 1 | 2 | 0 | 7 |

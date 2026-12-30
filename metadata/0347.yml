@@ -31,6 +31,9 @@ solutions:
   - date: '2026-12-30'
     result: 對
     reason: null
+  - date: '2026-12-30'
+    result: 對
+    reason: null
 - file: Solution_0347_1.cpp
   difficulty: 🟡 Medium
   tags:
@@ -46,6 +49,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-10-27'
+    result: 對
+    reason: null
+  - date: '2026-12-30'
     result: 對
     reason: null
   - date: '2026-12-30'

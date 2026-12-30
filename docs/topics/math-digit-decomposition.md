@@ -1,10 +1,9 @@
 # math-digit-decomposition
 
-## 🔴 生疏（8）
+## 🔴 生疏（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 M 🏢10 | Math Digit Decomposition | [C++](../problems/0007.md) | O(logN) | O(1) |  |
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi) | 🟡 M 🏢3 | Math Digit Decomposition, Math | [C++](../problems/0008.md) | O(N) | O(1) |  |
 | 1056 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Confusing Number](https://leetcode.com/problems/confusing-number/) | 🟢 E | Math Digit Decomposition | [C++](../problems/1056.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 1067 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Digit Count in Range](https://leetcode.com/problems/digit-count-in-range/) | 🔴 H | Math Digit Decomposition | [C++](../problems/1067.md) | O(log N) | O(1) | ❌ 官方沒有解答 |
@@ -13,10 +12,11 @@
 | 2843 | [Count Symmetric Integers](https://leetcode.com/problems/count-symmetric-integers/) | 🟢 E 🏢5 | Math Digit Decomposition, Simulation | [C++](../problems/2843.md) | O(N\*D) | O(1) |  |
 | 3982 | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | 🟢 E | Math Digit Decomposition, Array | [C++](../problems/3982.md) | O(N\*D) | O(N) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（1）
+## 🟠 再練習（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 M 🏢10 | Math Digit Decomposition | [C++](../problems/0007.md) | O(logN) | O(1) |  |
 | 625 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimum Factorization](https://leetcode.com/problems/minimum-factorization/) | 🟡 M | Math Digit Decomposition | [C++](../problems/0625.md) | O(log num) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（2）
