@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：725 題　🟠 再練習：106 題　🟣 易忘：28 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：32 題　🟢 熟練：350 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：725 題　🟠 再練習：107 題　🟣 易忘：27 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：32 題　🟢 熟練：350 題　⚪ 未標記：0 題
 
 ---
 
@@ -53,6 +53,7 @@
 | 🟠 再練習 | 625 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimum Factorization](https://leetcode.com/problems/minimum-factorization/) | 🟡 M | Math Digit Decomposition | [C++](problems/0625.md) | O(log num) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 800 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Similar RGB Color](https://leetcode.com/problems/similar-rgb-color/) | 🟢 E | Math Formula | [C++](problems/0800.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1015 | [Smallest Integer Divisible by K](https://leetcode.com/problems/smallest-integer-divisible-by-k/) | 🟡 M 🏢9 | Math | [C++](problems/1015.md) | O(K) | O(1) | ✅ 已同步官方解答 |
+| 🟠 再練習 | 1492 | [The kth Factor of n](https://leetcode.com/problems/the-kth-factor-of-n/) | 🟡 M 🏢6 | Math Factor Enumeration | [C++](problems/1492.md) | O(√N) | O(1) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2001 | [Number of Pairs of Interchangeable Rectangles](https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles) | 🟡 M 🏢2 | Math | [C++](problems/2001.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2169 | [Count Operations to Obtain Zero](https://leetcode.com/problems/count-operations-to-obtain-zero/) | 🟢 E 🏢6 | Math Factor Enumeration | [C++](problems/2169.md) | O(log(min(NUM1,NUM2))) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2521 | [Distinct Prime Factors of Product of Array](https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/) | 🟡 M | Math Factor Enumeration | [C++](problems/2521.md) | O(N\*sqrt(M)) | O(K) | ❌ 官方沒有解答 |
@@ -100,7 +101,6 @@
 | 🟣 易忘 | 365 | [Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | 🟡 M 🏢8 | Math Gcd | [C++](problems/0365.md) | O(log(min(x,y))) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | 🟢 E 🏢2 | Math Formula | [C++](problems/0367.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | 🟢 E 🏢2 | Math | [C++](problems/1185.md) | O(1) | O(1) | ❌ 官方沒有解答 |
-| 🟣 易忘 | 1492 | [The kth Factor of n](https://leetcode.com/problems/the-kth-factor-of-n/) | 🟡 M 🏢6 | Math Factor Enumeration | [C++](problems/1492.md) | O(√N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 1551 | [Minimum Operations to Make Array Equal](https://leetcode.com/problems/minimum-operations-to-make-array-equal/) | 🟡 M | Math Formula | [C++](problems/1551.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E 🏢3 | Math Combination | [C++](problems/1588.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Math | [C++](problems/1753.md) | O(1) | O(1) | ❌ 官方沒有解答 |
@@ -1271,7 +1271,7 @@
 | [math](topics/math.md) | 13 | 3 | 3 | 6 | 0 | 4 | 17 | 0 | 46 |
 | [math-combination](topics/math-combination.md) | 1 | 0 | 1 | 0 | 0 | 3 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 7 | 2 | 0 | 1 | 1 | 3 | 36 | 0 | 50 |
-| [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 4 |
+| [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [math-formula](topics/math-formula.md) | 1 | 2 | 2 | 2 | 0 | 3 | 1 | 0 | 11 |
 | [math-game-theory](topics/math-game-theory.md) | 4 | 0 | 0 | 0 | 0 | 1 | 2 | 0 | 7 |
 | [math-gcd](topics/math-gcd.md) | 1 | 0 | 1 | 1 | 0 | 2 | 5 | 0 | 10 |
