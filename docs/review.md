@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：727 題　🟠 再練習：105 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：726 題　🟠 再練習：105 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1046 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
+目前共有 1047 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（109）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（136）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（109）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（86）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -854,13 +854,12 @@
 | ⚫ 背誦 | 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | 🟢 E 🏢9 | Sorting Counting Sort | [C++](problems/0561.md) |  |  | ⏳ 尚未同步 |
 
 <a id="review-dynamic-programming"></a>
-#### 🧩 Dynamic Programming（136）
+#### 🧩 Dynamic Programming（137）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🔴 生疏 | 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | 🔴 H 🏢3 | Dp String | [C++](problems/0010.md) | O(M) | O(M) |  |
 | 🔴 生疏 | 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | 🔴 H 🏢31 | Dp String | [C++](problems/0044.md) | O(M) | O(M) |  |
-| 🔴 生疏 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) | 🟡 M 🏢9 | Dp Kadane | [C++](problems/0053.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii) | 🟡 M 🏢3 | Dp Grid Path, Dynamic Programming Grid Path, DP | [C++](problems/0063.md) | O(M\*N) | O(N) |  |
 | 🔴 生疏 | 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | 🟡 M 🏢5 | Dp Grid Path | [C++](problems/0064.md) | O(M\*N) | O(1) |  |
 | 🔴 生疏 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | 🟡 M 🏢5 | Dp Lcs | [C++](problems/0072.md) | O(N\*M) | O(N\*M) |  |
@@ -992,6 +991,8 @@
 | 🔴 生疏 | 2707 | [Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string/) | 🟡 M 🏢4 | Dp Knapsack, Unbounded Knapsack | [C++](problems/2707.md) | O(N³) | O(N+D) |  |
 | 🔴 生疏 | 2826 | [Sorting Three Groups](https://leetcode.com/problems/sorting-three-groups/) | 🟡 M | Dp Lis, Dynamic Programming Lis, Longest Non-Decreasing Subsequence | [C++](problems/2826.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 E 🏢3 | Dp Lcs | [C++](problems/0392.md) | O(S\*T) | O(S\*T) | ✅ 已同步官方解答 |
+| 🟤 準熟練 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) | 🟡 M 🏢9 | Dp Kadane | [C++](problems/0053.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) | 🟡 M 🏢9 | Dp Kadane | [C++](problems/0053.md) | O(N) | O(N) |  |
 | ⚫ 背誦 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | 🟢 E 🏢11 | Dp Fibonacci | [C++](problems/0070.md) |  |  | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | 🟢 E 🏢10 | Dp Game Theory | [C++](problems/1025.md) | O(n^2) | O(n) | ❌ 官方沒有解答 |
 
@@ -1226,7 +1227,7 @@
 | [dp-greedy-pointer](topics/dp-greedy-pointer.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [dp-grid-path](topics/dp-grid-path.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
 | [dp-interval](topics/dp-interval.md) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
-| [dp-kadane](topics/dp-kadane.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
+| [dp-kadane](topics/dp-kadane.md) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 7 |
 | [dp-knapsack](topics/dp-knapsack.md) | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
 | [dp-lcs](topics/dp-lcs.md) | 10 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 11 |
 | [dp-lis](topics/dp-lis.md) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |

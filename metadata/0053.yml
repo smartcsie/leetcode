@@ -10,8 +10,7 @@ solutions:
   - dp-kadane
   time: O(N)
   space: O(1)
-  familiarity: 熟練
-  mastered_date: '2026-11-18'
+  familiarity: 準熟練
   official_solution: synced
   tricks:
   - Kadane Algorithm
@@ -31,6 +30,9 @@ solutions:
   - date: '2026-11-18'
     result: 對
     reason: null
+  - date: '2026-12-30'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: Kadane
 - file: Solution_0053_1.cpp
@@ -41,7 +43,7 @@ solutions:
   - dp-kadane
   time: O(N)
   space: O(N)
-  familiarity: 生疏
+  familiarity: 背誦
   official_solution: null
   attempts:
   - date: '2026-10-04'
@@ -57,5 +59,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-18'
+    result: 對
+    reason: null
+  - date: '2026-12-30'
     result: 對
     reason: null

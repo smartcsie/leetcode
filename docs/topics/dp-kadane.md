@@ -1,10 +1,9 @@
 # dp-kadane
 
-## 🔴 生疏（7）
+## 🔴 生疏（6）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) | 🟡 M 🏢9 | Dp Kadane | [C++](../problems/0053.md) | O(N) | O(N) |  |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | 🟡 M 🏢9 | Dp Kadane, Array | [C++](../problems/0152.md) | O(N) | O(1) |  |
 | 674 | [Longest Continuous Increasing Subsequence](https://leetcode.com/problems/longest-continuous-increasing-subsequence/) | 🟢 E 🏢9 | Dp Kadane | [C++](../problems/0674.md) | O(N) | O(N) |  |
 | 918 | [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | 🟡 M | Array, Kadane's Algorithm | [C++](../problems/0918.md) | O(N) | O(1) |  |
@@ -24,19 +23,21 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟤 準熟練（0）
-
-目前沒有標記為準熟練的解法。
-
-## ⚫ 背誦（0）
-
-目前沒有標記為背誦的解法。
-
-## 🟢 熟悉（1）
+## 🟤 準熟練（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) | 🟡 M 🏢9 | Dp Kadane | [C++](../problems/0053.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+
+## ⚫ 背誦（1）
+
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) | 🟡 M 🏢9 | Dp Kadane | [C++](../problems/0053.md) | O(N) | O(N) |  |
+
+## 🟢 熟悉（0）
+
+目前沒有標記為熟悉的解法。
 
 ---
 
