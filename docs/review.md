@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：732 題　🟠 再練習：100 題　🟣 易忘：37 題　🔵 鞏固中：67 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：731 題　🟠 再練習：100 題　🟣 易忘：37 題　🔵 鞏固中：68 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -56,7 +56,6 @@
 | 🟠 再練習 | 3765 | [Complete Prime Number](https://leetcode.com/problems/complete-prime-number/) | 🟢 E | Math Prime | [C++](problems/3765.md) | O(D\*sqrt(N)) | O(D) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 M 🏢10 | Math Digit Decomposition | [C++](problems/0007.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi) | 🟡 M 🏢3 | Math Digit Decomposition, Math | [C++](problems/0008.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | 🟢 E 🏢24 | Math Palindrome | [C++](problems/0009.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 60 | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | 🟡 M 🏢4 | Math Permutation, Factorial | [C++](problems/0060.md) | O(N²) | O(N) |  |
 | 🔴 生疏 | 60 | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | 🟡 M 🏢4 | Math Permutation | [C++](problems/0060.md) | O(N × N!) | O(N) |  |
 | 🔴 生疏 | 119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | 🟢 E | Math Combination | [C++](problems/0119.md) | O(N) | O(1) |  |
@@ -111,6 +110,7 @@
 | 🟣 易忘 | 2180 | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | 🟢 E | Math Digit Decomposition | [C++](problems/2180.md) | O(D) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Math Formula | [C++](problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 3770 | [Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/) | 🟡 M | Math Prime | [C++](problems/3770.md) | O(RloglogR) | O(R) | ❌ 官方沒有解答 |
+| 🔵 鞏固中 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | 🟢 E 🏢24 | Math Palindrome | [C++](problems/0009.md) | O(logN) | O(1) |  |
 | 🔵 鞏固中 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n) | 🟡 M 🏢6 | Math | [C++](problems/0050.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 89 | [Gray Code](https://leetcode.com/problems/gray-code/) | 🟡 M 🏢7 | Math Formula | [C++](problems/0089.md) | O(2ᴺ) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | 🟢 E 🏢17 | Math Digit Decomposition | [C++](problems/0168.md) | O(log26N) | O(1) | ✅ 已同步官方解答 |
@@ -1275,7 +1275,7 @@
 | [math-game-theory](topics/math-game-theory.md) | 4 | 0 | 0 | 0 | 0 | 1 | 2 | 0 | 7 |
 | [math-gcd](topics/math-gcd.md) | 1 | 0 | 1 | 1 | 0 | 2 | 5 | 0 | 10 |
 | [math-geometry](topics/math-geometry.md) | 3 | 0 | 0 | 0 | 0 | 1 | 2 | 0 | 6 |
-| [math-palindrome](topics/math-palindrome.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| [math-palindrome](topics/math-palindrome.md) | 2 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 3 |
 | [math-permutation](topics/math-permutation.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [math-prime](topics/math-prime.md) | 1 | 1 | 1 | 0 | 0 | 0 | 10 | 0 | 13 |
 | [math-simulation](topics/math-simulation.md) | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 2 |
