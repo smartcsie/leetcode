@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：726 題　🟠 再練習：105 題　🟣 易忘：34 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：27 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：726 題　🟠 再練習：105 題　🟣 易忘：33 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：28 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -96,7 +96,6 @@
 | 🔴 生疏 | 3982 | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | 🟢 E | Math Digit Decomposition, Array | [C++](problems/3982.md) | O(N\*D) | O(N) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 343 | [Integer Break](https://leetcode.com/problems/integer-break/) | 🟡 M 🏢9 | Math | [C++](problems/0343.md) | O(1) | O(1) | 🌟 優於官方解答 |
 | 🟣 易忘 | 343 | [Integer Break](https://leetcode.com/problems/integer-break/) | 🟡 M 🏢9 | Math | [C++](problems/0343.md) | O(logn) | O(1) | ✅ 已同步官方解答 |
-| 🟣 易忘 | 357 | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/) | 🟡 M 🏢7 | Math Combination | [C++](problems/0357.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 365 | [Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | 🟡 M 🏢8 | Math Gcd | [C++](problems/0365.md) | O(log(min(x,y))) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | 🟢 E 🏢2 | Math Formula | [C++](problems/0367.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | 🟢 E 🏢2 | Math | [C++](problems/1185.md) | O(1) | O(1) | ❌ 官方沒有解答 |
@@ -129,6 +128,7 @@
 | ⚫ 背誦 | 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes) | 🟡 M 🏢2 | Math Formula | [C++](problems/0172.md) | O(log₅N) | O(1) |  |
 | ⚫ 背誦 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E 🏢4 | Math Formula | [C++](problems/0258.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E 🏢4 | Math | [C++](problems/0258.md) | O(logn) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 357 | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/) | 🟡 M 🏢7 | Math Combination | [C++](problems/0357.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E 🏢10 | Math Formula | [C++](problems/0812.md) | O(N³) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | 🟢 E 🏢10 | Math Geometry | [C++](problems/0812.md) | O(N log N + H^3) | O(N) | ⏳ 尚未同步 |
 | ⚫ 背誦 | 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | 🟢 E 🏢5 | Math Digit Decomposition | [C++](problems/0989.md) | O(max(n, d)) | O(1) | ✅ 已同步官方解答 |
@@ -1270,7 +1270,7 @@
 | [linked-list](topics/linked-list.md) | 13 | 5 | 2 | 2 | 1 | 0 | 1 | 0 | 24 |
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [math](topics/math.md) | 13 | 3 | 3 | 6 | 0 | 4 | 17 | 0 | 46 |
-| [math-combination](topics/math-combination.md) | 1 | 0 | 2 | 0 | 0 | 2 | 0 | 0 | 5 |
+| [math-combination](topics/math-combination.md) | 1 | 0 | 1 | 0 | 0 | 3 | 0 | 0 | 5 |
 | [math-digit-decomposition](topics/math-digit-decomposition.md) | 7 | 2 | 2 | 1 | 1 | 1 | 36 | 0 | 50 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [math-formula](topics/math-formula.md) | 1 | 2 | 2 | 2 | 0 | 3 | 1 | 0 | 11 |
