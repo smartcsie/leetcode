@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：726 題　🟠 再練習：106 題　🟣 易忘：31 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：29 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：726 題　🟠 再練習：106 題　🟣 易忘：30 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：30 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -104,7 +104,6 @@
 | 🟣 易忘 | 1551 | [Minimum Operations to Make Array Equal](https://leetcode.com/problems/minimum-operations-to-make-array-equal/) | 🟡 M | Math Formula | [C++](problems/1551.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E 🏢3 | Math Combination | [C++](problems/1588.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Math | [C++](problems/1753.md) | O(1) | O(1) | ❌ 官方沒有解答 |
-| 🟣 易忘 | 2180 | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | 🟢 E | Math Digit Decomposition | [C++](problems/2180.md) | O(D) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Math Formula | [C++](problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 3770 | [Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/) | 🟡 M | Math Prime | [C++](problems/3770.md) | O(RloglogR) | O(R) | ❌ 官方沒有解答 |
 | 🔵 鞏固中 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | 🟢 E 🏢24 | Math Palindrome | [C++](problems/0009.md) | O(logN) | O(1) |  |
@@ -137,6 +136,7 @@
 | ⚫ 背誦 | 1404 | [Number of Steps to Reduce a Number in Binary Representation to One](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one/) | 🟡 M 🏢5 | Bit Manipulation | [C++](problems/1404.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E 🏢8 | Math | [C++](problems/1925.md) | O(N²) | O(1) |  |
 | ⚫ 背誦 | 2063 | [Vowels of All Substrings](https://leetcode.com/problems/vowels-of-all-substrings/) | 🟡 M | Math Combination | [C++](problems/2063.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| ⚫ 背誦 | 2180 | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | 🟢 E | Math Digit Decomposition | [C++](problems/2180.md) | O(D) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-bit-manipulation"></a>
@@ -1271,7 +1271,7 @@
 | [linked-list-circular](topics/linked-list-circular.md) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [math](topics/math.md) | 13 | 3 | 3 | 6 | 0 | 4 | 17 | 0 | 46 |
 | [math-combination](topics/math-combination.md) | 1 | 0 | 1 | 0 | 0 | 3 | 0 | 0 | 5 |
-| [math-digit-decomposition](topics/math-digit-decomposition.md) | 7 | 2 | 1 | 1 | 1 | 2 | 36 | 0 | 50 |
+| [math-digit-decomposition](topics/math-digit-decomposition.md) | 7 | 2 | 0 | 1 | 1 | 3 | 36 | 0 | 50 |
 | [math-factor-enumeration](topics/math-factor-enumeration.md) | 1 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [math-formula](topics/math-formula.md) | 1 | 2 | 2 | 2 | 0 | 3 | 1 | 0 | 11 |
 | [math-game-theory](topics/math-game-theory.md) | 4 | 0 | 0 | 0 | 0 | 1 | 2 | 0 | 7 |

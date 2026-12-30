@@ -10,7 +10,7 @@ solutions:
   - math-digit-decomposition
   time: O(D)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   note: '**如果digit sum是odd，return (sum - 1) / 2**<br>
 
     **如果digit sum是even，return sum / 2**<br>'
@@ -23,5 +23,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-01'
+    result: 對
+    reason: null
+  - date: '2026-12-30'
     result: 對
     reason: null
