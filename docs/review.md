@@ -9,9 +9,9 @@
 
 ## 📝 複習清單（依分類）
 
-目前共有 1047 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
+目前共有 1048 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（87）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（92）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（87）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -256,7 +256,7 @@
 | ⚫ 背誦 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string) | 🟢 E 🏢4 | String Kmp | [C++](problems/0796.md) | O(n) | O(n) | ✅ 已同步官方解答 |
 
 <a id="review-array"></a>
-#### 🍱 Array（91）
+#### 🍱 Array（92）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -350,6 +350,7 @@
 | 🔵 鞏固中 | 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | 🟢 E 🏢5 | Array | [C++](problems/0997.md) | O(n + T) | O(n) |  |
 | 🔵 鞏固中 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | 🟢 E 🏢7 | Array | [C++](problems/1470.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2643 | [Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/) | 🟢 E 🏢4 | Array Linear Scan | [C++](problems/2643.md) | O(M\*N) | O(1) | ❌ 官方沒有解答 |
+| ⚫ 背誦 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 M 🏢9 | Array | [C++](problems/0031.md) | O(n) | O(1) | ⏳ 尚未同步 |
 | ⚫ 背誦 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E 🏢3 | 2d Array | [C++](problems/1260.md) | O(m × n) | O(1) | 🌟 優於官方解答 |
 
 <a id="review-tree"></a>
@@ -1193,7 +1194,7 @@
 | 分類 | 🔴 生疏 | 🟠 再練習 | 🟣 易忘 | 🔵 鞏固中 | 🟤 準熟練 | ⚫ 背誦 | 🟢 熟練 | ⚪ 未標記 | 總數 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [2d-array](topics/2d-array.md) | 8 | 3 | 0 | 2 | 0 | 1 | 13 | 0 | 27 |
-| [array](topics/array.md) | 11 | 1 | 0 | 4 | 0 | 0 | 15 | 0 | 31 |
+| [array](topics/array.md) | 11 | 1 | 0 | 4 | 0 | 1 | 15 | 0 | 32 |
 | [array-boyer-moore](topics/array-boyer-moore.md) | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 |
 | [array-continuous-counting](topics/array-continuous-counting.md) | 6 | 1 | 0 | 0 | 0 | 0 | 8 | 0 | 15 |
 | [array-difference-array](topics/array-difference-array.md) | 4 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 7 |

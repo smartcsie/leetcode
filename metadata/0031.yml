@@ -16,3 +16,20 @@ solutions:
   - date: '2026-12-30'
     result: 對
     reason: null
+  - date: '2026-12-30'
+    result: 對
+    reason: null
+- file: Solution_0031_1.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Array
+  topics:
+  - array
+  time: O(n)
+  space: O(1)
+  familiarity: 背誦
+  official_solution: pending
+  attempts:
+  - date: '2026-12-30'
+    result: 對
+    reason: null
