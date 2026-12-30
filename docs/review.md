@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：731 題　🟠 再練習：101 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：730 題　🟠 再練習：102 題　🟣 易忘：36 題　🔵 鞏固中：68 題　🟤 準熟練：10 題　⚫ 背誦：25 題　🟢 熟練：349 題　⚪ 未標記：0 題
 
 ---
 
@@ -1000,6 +1000,7 @@
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟠 再練習 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 M 🏢9 | Greedy | [C++](problems/0055.md) | O(N) | O(1) |  |
 | 🟠 再練習 | 280 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Wiggle Sort](https://leetcode.com/problems/wiggle-sort/) | 🟡 M | Greedy | [C++](problems/0280.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | 🟢 E 🏢9 | Greedy Frequency Merging | [C++](problems/0409.md) | O(N) | O(K) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 🟢 E 🏢5 | Greedy | [C++](problems/0605.md) | O(N) | O(1) | 🌟 優於官方解答 |
@@ -1010,7 +1011,6 @@
 | 🟠 再練習 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Greedy Validity Repair | [C++](problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 3016 | [Minimum Number of Pushes to Type Word II](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | 🟡 M | Greedy Sorting Decision | [C++](problems/3016.md) | O(N+26log26) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | 🟡 M 🏢2 | Greedy | [C++](problems/0045.md) | O(N) | O(1) |  |
-| 🔴 生疏 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 M 🏢9 | Greedy | [C++](problems/0055.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | 🟡 M 🏢3 | Greedy Prefix Suffix | [C++](problems/0134.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 135 | [Candy](https://leetcode.com/problems/candy/) | 🔴 H 🏢4 | Greedy Fractional Knapsack | [C++](problems/0135.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 358 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/) | 🔴 H | Greedy Priority Queue | [C++](problems/0358.md) | O(N log 26) | O(1) | ⏳ 尚未同步 |
@@ -1242,7 +1242,7 @@
 | [graph-dfs](topics/graph-dfs.md) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |
 | [graph-mst](topics/graph-mst.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [graph-shortest-path](topics/graph-shortest-path.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| [greedy](topics/greedy.md) | 12 | 3 | 2 | 0 | 0 | 0 | 6 | 0 | 23 |
+| [greedy](topics/greedy.md) | 11 | 4 | 2 | 0 | 0 | 0 | 6 | 0 | 23 |
 | [greedy-coin-change](topics/greedy-coin-change.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [greedy-digit-construction](topics/greedy-digit-construction.md) | 7 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 8 |
 | [greedy-exchange-argument](topics/greedy-exchange-argument.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |

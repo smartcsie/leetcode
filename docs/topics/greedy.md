@@ -1,11 +1,10 @@
 # greedy
 
-## 🔴 生疏（12）
+## 🔴 生疏（11）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | 🟡 M 🏢2 | Greedy | [C++](../problems/0045.md) | O(N) | O(1) |  |
-| 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 M 🏢9 | Greedy | [C++](../problems/0055.md) | O(N) | O(1) |  |
 | 397 | [Integer Replacement](https://leetcode.com/problems/integer-replacement/) | 🟡 M 🏢5 | Greedy, Bit Manipulation | [C++](../problems/0397.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 1055 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Shortest Way to Form String](https://leetcode.com/problems/shortest-way-to-form-string/) | 🟡 M | Greedy | [C++](../problems/1055.md) | O(S × T) | O(1) | ⏳ 尚未同步 |
 | 1210 | [Minimum Moves to Reach Target With Rotations](https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations/) | 🔴 H | Greedy Coin Change | [C++](../problems/1210.md) | O(N²) | O(N²) | ❌ 官方沒有解答 |
@@ -17,10 +16,11 @@
 | 2214 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Minimum Health to Beat Game](https://leetcode.com/problems/minimum-health-to-beat-game/) | 🟡 M | Greedy | [C++](../problems/2214.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 2571 | [Minimum Operations to Reduce an Integer to 0](https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/) | 🟡 M | Greedy | [C++](../problems/2571.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（3）
+## 🟠 再練習（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 M 🏢9 | Greedy | [C++](../problems/0055.md) | O(N) | O(1) |  |
 | 280 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Wiggle Sort](https://leetcode.com/problems/wiggle-sort/) | 🟡 M | Greedy | [C++](../problems/0280.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 🟢 E 🏢5 | Greedy | [C++](../problems/0605.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays) | 🟡 M 🏢3 | Greedy | [C++](../problems/0624.md) | O(N) | O(1) | ✅ 已同步官方解答 |
