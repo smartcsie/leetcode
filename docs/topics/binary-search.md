@@ -1,10 +1,9 @@
 # binary-search
 
-## 🔴 生疏（8）
+## 🔴 生疏（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H 🏢19 | Binary Search | [C++](../problems/0004.md) | O(log(min(M,N))) | O(1) |  |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) | 🟡 M 🏢6 | Binary Search, Binary Search | [C++](../problems/0033.md) | O(logN) | O(1) |  |
 | 81 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii) | 🟡 M 🏢3 | Binary Search | [C++](../problems/0081.md) | O(N) | O(1) |  |
 | 302 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Smallest Rectangle Enclosing Black Pixels](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/) | 🔴 H 🏢3 | Binary Search | [C++](../problems/0302.md) | O(M × log N + N × log M) | O(1) | ⏳ 尚未同步 |
@@ -32,10 +31,11 @@
 
 目前沒有標記為準熟練的解法。
 
-## ⚫ 背誦（1）
+## ⚫ 背誦（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H 🏢19 | Binary Search | [C++](../problems/0004.md) | O(log(min(M,N))) | O(1) |  |
 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E 🏢3 | Binary Search | [C++](../problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟢 熟悉（3）

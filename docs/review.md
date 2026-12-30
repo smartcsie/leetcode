@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：726 題　🟠 再練習：106 題　🟣 易忘：29 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：30 題　🟢 熟練：350 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：725 題　🟠 再練習：106 題　🟣 易忘：29 題　🔵 鞏固中：68 題　🟤 準熟練：11 題　⚫ 背誦：31 題　🟢 熟練：350 題　⚪ 未標記：0 題
 
 ---
 
@@ -474,7 +474,6 @@
 | 🟠 再練習 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | 🟢 E 🏢6 | Binary Search | [C++](problems/0069.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1060 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Missing Element in Sorted Array](https://leetcode.com/problems/missing-element-in-sorted-array/) | 🟡 M 🏢2 | Binary Search Find Left Bound | [C++](problems/1060.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1064 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Fixed Point](https://leetcode.com/problems/fixed-point/) | 🟢 E | Binary Search Find Left Bound | [C++](problems/1064.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
-| 🔴 生疏 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H 🏢19 | Binary Search | [C++](problems/0004.md) | O(log(min(M,N))) | O(1) |  |
 | 🔴 生疏 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) | 🟡 M 🏢6 | Binary Search, Binary Search | [C++](problems/0033.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 81 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii) | 🟡 M 🏢3 | Binary Search | [C++](problems/0081.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 154 | [Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii) | 🔴 H 🏢3 | Binary Search | [C++](problems/0154.md) | O(N) | O(1) |  |
@@ -520,6 +519,7 @@
 | 🔵 鞏固中 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | 🟡 M 🏢38 | Binary Search Find Left Bound | [C++](problems/0852.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 1351 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | 🟢 E 🏢8 | Binary Search Build In | [C++](problems/1351.md) | O(RlogC) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2529 | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer) | 🟢 E 🏢4 | Binary Search Find Left Bound | [C++](problems/2529.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H 🏢19 | Binary Search | [C++](problems/0004.md) | O(log(min(M,N))) | O(1) |  |
 | ⚫ 背誦 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E 🏢3 | Binary Search | [C++](problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-linked-list"></a>
@@ -576,7 +576,6 @@
 | 🟠 再練習 | 2864 | [Maximum Odd Binary Number](https://leetcode.com/problems/maximum-odd-binary-number/) | 🟢 E 🏢3 | Fast Slow Pointers | [C++](problems/2864.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 3637 | [Trionic Array I](https://leetcode.com/problems/trionic-array-i/) | 🟢 E 🏢9 | Two Pointers Same | [C++](problems/3637.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 3940 | [Limit Occurrences in Sorted Array](https://leetcode.com/problems/limit-occurrences-in-sorted-array/) | 🟢 E | Two Pointers Same | [C++](problems/3940.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🔴 生疏 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H 🏢19 | Two Pointers Same | [C++](problems/0004.md) | O(log(M+N)) | O(1) |  |
 | 🔴 生疏 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | 🟡 M 🏢16 | Two Pointers Center Expansion, Expand Around Center, Two Pointers | [C++](problems/0005.md) | O(N²) | O(1) |  |
 | 🔴 生疏 | 15 | [3Sum](https://leetcode.com/problems/3sum) | 🟡 M 🏢22 | Two Pointers Opposite, Two Pointers, Sorting | [C++](problems/0015.md) | O(N²) | O(logN) |  |
 | 🔴 生疏 | 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest) | 🟡 M 🏢2 | Array, Two Pointers, Sorting | [C++](problems/0016.md) | O(N²) | O(1) |  |
@@ -610,6 +609,7 @@
 | 🔵 鞏固中 | 1119 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Remove Vowels from a String](https://leetcode.com/problems/remove-vowels-from-a-string/) | 🟢 E | Two Pointers Same | [C++](problems/1119.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | Two Pointers Same | [C++](problems/2109.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | 🟡 M 🏢8 | Fast Slow Pointers | [C++](problems/2130.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H 🏢19 | Two Pointers Same | [C++](problems/0004.md) | O(log(M+N)) | O(1) |  |
 | ⚫ 背誦 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M 🏢5 | Fast Slow Pointers | [C++](problems/0287.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-hash-table"></a>
@@ -1207,7 +1207,7 @@
 | [backtracking-constraint](topics/backtracking-constraint.md) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 11 |
 | [backtracking-grid](topics/backtracking-grid.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
 | [backtracking-permutation](topics/backtracking-permutation.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| [binary-search](topics/binary-search.md) | 8 | 0 | 1 | 2 | 0 | 0 | 2 | 0 | 13 |
+| [binary-search](topics/binary-search.md) | 7 | 0 | 1 | 2 | 0 | 1 | 2 | 0 | 13 |
 | [binary-search-build-in](topics/binary-search-build-in.md) | 6 | 0 | 2 | 3 | 0 | 0 | 1 | 0 | 12 |
 | [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 4 | 2 | 2 | 5 | 0 | 0 | 0 | 0 | 13 |
 | [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
@@ -1315,7 +1315,7 @@
 | [two-pointers-opposite](topics/two-pointers-opposite.md) | 6 | 3 | 0 | 3 | 0 | 0 | 5 | 0 | 17 |
 | [two-pointers-other](topics/two-pointers-other.md) | 5 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 8 |
 | [two-pointers-partition](topics/two-pointers-partition.md) | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 3 |
-| [two-pointers-same](topics/two-pointers-same.md) | 6 | 6 | 1 | 4 | 0 | 0 | 4 | 0 | 21 |
+| [two-pointers-same](topics/two-pointers-same.md) | 5 | 6 | 1 | 4 | 0 | 1 | 4 | 0 | 21 |
 | [two-pointers-swap](topics/two-pointers-swap.md) | 1 | 0 | 0 | 2 | 0 | 0 | 12 | 0 | 15 |
 | [union-find](topics/union-find.md) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 |
 | [variable-size-sliding-window](topics/variable-size-sliding-window.md) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 |

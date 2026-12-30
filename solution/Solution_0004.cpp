@@ -20,45 +20,19 @@
 class Solution {
 public:
     double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {
-        // 1. 確保 nums1 是較短的陣列，減少二分搜尋的次數
-        if (nums1.size() > nums2.size()) {
-            return findMedianSortedArrays(nums2, nums1);
-        }
-
-        int m = nums1.size();
-        int n = nums2.size();
+        if (nums1.size() > nums2.size()) return findMedianSortedArrays(nums2, nums1); 
+        int m = nums1.size(), n = nums2.size();
         int left = 0, right = m;
-        int halfLen = (m + n + 1) / 2;
-
+        int mid = (m + n + 1) / 2;
         while (left <= right) {
-            int i = left + (right - left) / 2;
-            int j = halfLen - i;
-
-            // 取得切分點兩側的四個數值，注意邊界檢查
-            int L1 = (i == 0) ? INT_MIN : nums1[i - 1];
-            int R1 = (i == m) ? INT_MAX : nums1[i];
-            int L2 = (j == 0) ? INT_MIN : nums2[j - 1];
-            int R2 = (j == n) ? INT_MAX : nums2[j];
-
-            // 判斷是否達成中位數條件
-            if (L1 <= R2 && L2 <= R1) {
-                // 找到正確切分點
-                if ((m + n) % 2 == 1) {
-                    // 總數為奇數，中位數是左側最大的那一個
-                    return max(L1, L2);
-                } else {
-                    // 總數為偶數，中位數是左側最大與右側最小的平均
-                    return (max(L1, L2) + min(R1, R2)) / 2.0;
-                }
-            } else if (L1 > R2) {
-                // nums1 切分點太靠右，需要往左移
-                right = i - 1;
-            } else {
-                // nums1 切分點太靠左，需要往右移
-                left = i + 1;
-            }
+            int i = (left + right) / 2, j = mid - i;       
+            int L1 = i ? nums1[i - 1] : INT_MIN, R1 = i < m ? nums1[i] : INT_MAX;
+            int L2 = j ? nums2[j - 1] : INT_MIN, R2 = j < n ? nums2[j] : INT_MAX;
+            if (L1 > R2) right = i - 1;                   
+            else if (L2 > R1) left = i + 1;               
+            else return (m + n) % 2 ? max(L1, L2)
+                                    : (max(L1, L2) + min(R1, R2)) / 2.0;
         }
-
-        return 0.0;
+        return 0;
     }
 };

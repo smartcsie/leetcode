@@ -10,8 +10,12 @@ solutions:
   - two-pointers-same
   time: O(log(M+N))
   space: O(1)
-  familiarity: 生疏
-  tricks: null
+  familiarity: 背誦
+  official_solution: null
+  attempts:
+  - date: '2026-12-30'
+    result: 對
+    reason: null
 - file: Solution_0004_1.cpp
   difficulty: 🔴 Hard
   tags:
@@ -20,5 +24,9 @@ solutions:
   - binary-search
   time: O(log(min(M,N)))
   space: O(1)
-  familiarity: 生疏
-  tricks: null
+  familiarity: 背誦
+  official_solution: null
+  attempts:
+  - date: '2026-12-30'
+    result: 對
+    reason: null
