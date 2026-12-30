@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-30）
 
-🧊 題單已固定（完成 1/20）
+🧊 題單已固定（完成 1/40）
 
 🔁 **複習**（到期共 195 題）
 
@@ -14,6 +14,16 @@
 - [ ] 🟣 [365. Water and Jug Problem](problems/0365.md) · 🟡 Medium · math-gcd · 最後練習 2026-12-02 · 🏢 6月前[8]
 - [ ] 🟣 [357. Count Numbers with Unique Digits](problems/0357.md) · 🟡 Medium · math-combination · 最後練習 2026-12-02 · 🏢 6月前[7]
 - [ ] 🟣 [1492. The kth Factor of n](problems/1492.md) · 🟡 Medium · math-factor-enumeration · 最後練習 2026-12-02 · 🏢 6月前[6]
+- [ ] 🟣 [2169. Count Operations to Obtain Zero](problems/2169.md) · 🟢 Easy · math-factor-enumeration · 最後練習 2026-12-02 · 🏢 6月前[6]
+- [ ] 🟣 [1404. Number of Steps to Reduce a Number in Binary Representation to One](problems/1404.md) · 🟡 Medium · math-digit-decomposition · 最後練習 2026-12-02 · 🏢 6月前[5]
+- [ ] 🟣 [1185. Day of the Week](problems/1185.md) · 🟢 Easy · math · 最後練習 2026-12-02 · 🏢 3-6月[2]
+- [ ] 🟣 [1753. Maximum Score From Removing Stones](problems/1753.md) · 🟡 Medium · greedy-priority-queue · 最後練習 2026-12-02
+- [ ] 🟣 [2063. Vowels of All Substrings](problems/2063.md) · 🟡 Medium · math-combination · 最後練習 2026-12-02
+- [ ] 🟢 [3014. Minimum Number of Pushes to Type Word I](problems/3014.md) · 🟡 Medium · greedy · 最後練習 2026-12-03 · 🏢 3-6月[5]
+- [ ] 🟣 [1545. Find Kth Bit in Nth Binary String](problems/1545.md) · 🟡 Medium · bit-manipulation · 最後練習 2026-12-03 · 🏢 6月前[7]
+- [ ] 🟠 [1470. Shuffle the Array](problems/1470.md) · 🟢 Easy · array · 最後練習 2026-11-14 · 🏢 3-6月[7]
+- [ ] 🟠 [2645. Minimum Additions to Make Valid String](problems/2645.md) · 🟡 Medium · greedy-validity-repair · 最後練習 2026-12-03
+- [ ] 🟠 [1299. Replace Elements with Greatest Element on Right Side](problems/1299.md) · 🟢 Easy · array · 最後練習 2026-11-14 · 🏢 3-6月[3]
 
 🆕 **新題**（生疏池 765 題；👑 = 代表題；依 google 出現次數排序；🔒 Premium 另外標示在題號後）
 
@@ -27,6 +37,16 @@
 - [ ] 👑 [560. Subarray Sum Equals K](problems/0560.md) · 🟡 Medium · array-prefix-sum · 🏢 近3月[11]
 - [ ] [128. Longest Consecutive Sequence](problems/0128.md) · 🟡 Medium · hash-table-existence · 🏢 近3月[11]
 - [ ] [1101. The Earliest Moment When Everyone Become Friends](problems/1101.md) · 🟡 Medium · union-find · 🏢 近3月[11]
+- [ ] [7. Reverse Integer](problems/0007.md) · 🟡 Medium · math-digit-decomposition · 🏢 近3月[10]
+- [ ] [43. Multiply Strings](problems/0043.md) · 🟡 Medium · string · 🏢 6月前[25]
+- [ ] [120. Triangle](problems/0120.md) · 🟡 Medium · dp-grid-path · 🏢 6月前[24]
+- [ ] [13. Roman to Integer](problems/0013.md) · 🟢 Easy · hash-table-mapping · 🏢 近3月[9]
+- [ ] [31. Next Permutation](problems/0031.md) · 🟡 Medium · two-pointers-same · 🏢 近3月[9]
+- [ ] 👑 [53. Maximum Subarray](problems/0053.md) · 🟡 Medium · dp-kadane · 🏢 近3月[9]
+- [ ] [55. Jump Game](problems/0055.md) · 🟡 Medium · greedy · 🏢 近3月[9]
+- [ ] [347. Top K Frequent Elements](problems/0347.md) · 🟡 Medium · quick-select · 🏢 近3月[9]
+- [ ] [99. Recover Binary Search Tree](problems/0099.md) · 🟡 Medium · binary-search-tree · 🏢 6月前[22]
+- [ ] [305. Number of Islands II](problems/0305.md) · 🔴 Hard · union-find · 🏢 6月前[21]
 
 📊 目前分布：🔴生疏 764　🟢熟練 420　🟠再練習 108　🔵鞏固中 81　🟣易忘 43　⚫背誦 37　🟤準熟練 13　（共 1466 個解法，熟練 28.6%）
 
