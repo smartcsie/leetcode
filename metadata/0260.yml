@@ -10,7 +10,7 @@ solutions:
   - bit-manipulation
   time: O(N)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   official_solution: synced
   attempts:
   - date: '2026-10-04'
@@ -20,5 +20,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-07'
+    result: 對
+    reason: null
+  - date: '2026-12-31'
     result: 對
     reason: null

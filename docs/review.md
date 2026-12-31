@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：99 題　🟣 易忘：24 題　🔵 鞏固中：71 題　🟤 準熟練：15 題　⚫ 背誦：37 題　🟢 熟練：351 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：99 題　🟣 易忘：23 題　🔵 鞏固中：71 題　🟤 準熟練：15 題　⚫ 背誦：38 題　🟢 熟練：351 題　⚪ 未標記：0 題
 
 ---
 
@@ -169,7 +169,6 @@
 | 🔴 生疏 | 3314 | [Construct the Minimum Bitwise Array I](https://leetcode.com/problems/construct-the-minimum-bitwise-array-i/) | 🟢 E 🏢3 | Bit Manipulation, Math | [C++](problems/3314.md) | O(N) | O(N) |  |
 | 🔴 生疏 | 3513 | [Number of Unique XOR Triplets I](https://leetcode.com/problems/number-of-unique-xor-triplets-i/) | 🟡 M 🏢2 | Bit Manipulation | [C++](problems/3513.md) | O(logN) | O(1) |  |
 | 🔴 生疏 | 3514 | [Number of Unique XOR Triplets II](https://leetcode.com/problems/number-of-unique-xor-triplets-ii/) | 🔴 H | Bit Manipulation Xor | [C++](problems/3514.md) | O(MlogM) | O(M) |  |
-| 🟣 易忘 | 260 | [Single Number III](https://leetcode.com/problems/single-number-iii) | 🟡 M 🏢6 | Bit Manipulation | [C++](problems/0260.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers) | 🟡 M 🏢2 | Bit Manipulation | [C++](problems/0371.md) | O(1) | O(1) |  |
 | 🟣 易忘 | 401 | [Binary Watch](https://leetcode.com/problems/binary-watch/) | 🟢 E 🏢4 | Bit Manipulation | [C++](problems/0401.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1256 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M | Bit Manipulation | [C++](problems/1256.md) | O(log N) | O(log N) | ❌ 官方沒有解答 |
@@ -192,6 +191,7 @@
 | 🟤 準熟練 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E 🏢6 | Bit Manipulation | [C++](problems/3370.md) |  |  | 🌟 優於官方解答 |
 | 🟤 準熟練 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E 🏢6 | Bit Manipulation | [C++](problems/3370.md) | O(1) | O(1) | ⏳ 尚未同步 |
 | ⚫ 背誦 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | 🟡 M 🏢7 | Bit Manipulation | [C++](problems/0137.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 260 | [Single Number III](https://leetcode.com/problems/single-number-iii) | 🟡 M 🏢6 | Bit Manipulation | [C++](problems/0260.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 693 | [Binary Number with Alternating Bits](https://leetcode.com/problems/binary-number-with-alternating-bits/) | 🟢 E 🏢2 | Bit Manipulation | [C++](problems/0693.md) | O(1) | O(1) | 🌟 優於官方解答 |
 | ⚫ 背誦 | 1318 | [Minimum Flips to Make a OR b Equal to c](https://leetcode.com/problems/minimum-flips-to-make-a-or-b-equal-to-c/) | 🟡 M 🏢2 | Bit Manipulation Or | [C++](problems/1318.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 1863 | [Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals/) | 🟢 E 🏢5 | Bit Manipulation Or | [C++](problems/1863.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -1216,7 +1216,7 @@
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 10 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 12 |
 | [binary-search-tree](topics/binary-search-tree.md) | 10 | 4 | 1 | 3 | 1 | 0 | 5 | 0 | 24 |
 | [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [bit-manipulation](topics/bit-manipulation.md) | 7 | 5 | 6 | 4 | 1 | 3 | 12 | 0 | 38 |
+| [bit-manipulation](topics/bit-manipulation.md) | 7 | 5 | 5 | 4 | 1 | 4 | 12 | 0 | 38 |
 | [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 1 | 0 | 1 | 1 | 0 | 2 | 0 | 7 |
 | [bit-manipulation-mask](topics/bit-manipulation-mask.md) | 0 | 0 | 0 | 0 | 2 | 0 | 1 | 0 | 3 |
 | [bit-manipulation-or](topics/bit-manipulation-or.md) | 2 | 0 | 0 | 0 | 1 | 2 | 4 | 0 | 9 |
