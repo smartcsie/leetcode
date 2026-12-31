@@ -21,12 +21,12 @@
 class Solution {
 public:
     std::vector<int> findIntersectionValues(std::vector<int>& nums1, std::vector<int>& nums2) {
-        bitset<101> seen1, seen2;
-        vector<int> count(2, 0);
-        for(const int& x : nums1) seen1.set(x);
-        for(const int& x : nums2) seen2.set(x);
-        for(const int& x : nums1) if(seen2.test(x)) count[0]++;
-        for(const int& x : nums2) if(seen1.test(x)) count[1]++;
-        return count;
+        bitset<101> counts1, counts2;
+        for(const int& x : nums1) counts1.set(x);
+        for(const int& x : nums2) counts2.set(x);
+        vector<int> ans(2, 0);
+        for(const int& x : nums1) ans[0] += counts2[x];
+        for(const int& x : nums2) ans[1] += counts1[x];
+        return ans;
     }
 };

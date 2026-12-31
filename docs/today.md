@@ -21,7 +21,7 @@
 - [ ] 🟠 [3083. Existence of a Substring in a String and Its Reverse](problems/3083.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-11-21
 - [ ] 🟠 [2574. Left and Right Sum Differences](problems/2574.md) · 🟢 Easy · array-prefix-sum · 最後練習 2026-11-22 · 🏢 6月前[11]
 - [ ] 🟠 [3442. Maximum Difference Between Even and Odd Frequency I](problems/3442.md) · 🟢 Easy · hash-table-counting · 最後練習 2026-11-22 · 🏢 6月前[4]
-- [ ] 🟠 [2956. Find Common Elements Between Two Arrays](problems/2956.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-11-22 · 🏢 3-6月[2]
+- [ ] 🟢 [2956. Find Common Elements Between Two Arrays](problems/2956.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-12-31 · 🏢 3-6月[2]
 - [ ] 🟢 [3120. Count the Number of Special Characters I](problems/3120.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-11-22 · 🏢 6月前[2]
 - [ ] 🟠 [3838. Weighted Word Mapping](problems/3838.md) · 🟢 Easy · hash-table-mapping · 最後練習 2026-11-22 · 🏢 6月前[2]
 
@@ -48,6 +48,6 @@
 - [ ] [209. Minimum Size Subarray Sum](problems/0209.md) · 🟡 Medium · variable-size-sliding-window · 🏢 近3月[7]
 - [ ] [462. Minimum Moves to Equal Array Elements II](problems/0462.md) · 🟡 Medium · greedy-sorting-decision · 🏢 近3月[7]
 
-📊 目前分布：🔴生疏 754　🟢熟練 420　🟠再練習 106　🔵鞏固中 85　⚫背誦 62　🟣易忘 24　🟤準熟練 18　（共 1469 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 754　🟢熟練 421　🟠再練習 105　🔵鞏固中 85　⚫背誦 62　🟣易忘 24　🟤準熟練 18　（共 1469 個解法，熟練 28.7%）
 
-🎯 目標 75% 熟練（1102 題），截止 2027-06-27：還差 682 題，剩 177 天，平均每天要新增 3.9 題（每週 27.0 題）熟練。
+🎯 目標 75% 熟練（1102 題），截止 2027-06-27：還差 681 題，剩 177 天，平均每天要新增 3.8 題（每週 26.9 題）熟練。
