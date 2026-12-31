@@ -5,12 +5,12 @@ solutions:
 - file: Solution_1545.cpp
   difficulty: 🟡 Medium
   tags:
-  - Backtracking Permutation
+  - Bit Manipulation
   topics:
   - bit-manipulation
   time: O(1)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   official_solution: synced
   attempts:
   - date: '2026-10-04'
@@ -25,6 +25,9 @@ solutions:
   - date: '2026-12-03'
     result: 對
     reason: null
+  - date: '2026-12-31'
+    result: 對
+    reason: null
 - file: Solution_1545_1.cpp
   difficulty: 🟡 Medium
   tags:
@@ -33,12 +36,15 @@ solutions:
   - bit-manipulation
   time: O(n)
   space: O(n)
-  familiarity: 易忘
+  familiarity: 背誦
   official_solution: pending
   attempts:
   - date: '2026-12-03'
     result: 對
     reason: null
   - date: '2026-12-03'
+    result: 對
+    reason: null
+  - date: '2026-12-31'
     result: 對
     reason: null

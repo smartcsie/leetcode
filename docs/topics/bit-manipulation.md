@@ -23,15 +23,13 @@
 | 2956 | [Find Common Elements Between Two Arrays](https://leetcode.com/problems/find-common-elements-between-two-arrays/) | 🟢 E 🏢2 | Bit Manipulation | [C++](../problems/2956.md) | O(N+M) | O(1) | ❌ 官方沒有解答 |
 | 3083 | [Existence of a Substring in a String and Its Reverse](https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse/) | 🟢 E | Bit Manipulation | [C++](../problems/3083.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
-## 🟣 易忘（5）
+## 🟣 易忘（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers) | 🟡 M 🏢2 | Bit Manipulation | [C++](../problems/0371.md) | O(1) | O(1) |  |
 | 401 | [Binary Watch](https://leetcode.com/problems/binary-watch/) | 🟢 E 🏢4 | Bit Manipulation | [C++](../problems/0401.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1256 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M | Bit Manipulation | [C++](../problems/1256.md) | O(log N) | O(log N) | ❌ 官方沒有解答 |
-| 1545 | [Find Kth Bit in Nth Binary String](https://leetcode.com/problems/find-kth-bit-in-nth-binary-string/) | 🟡 M 🏢7 | Backtracking Permutation | [C++](../problems/1545.md) | O(1) | O(1) | ✅ 已同步官方解答 |
-| 1545 | [Find Kth Bit in Nth Binary String](https://leetcode.com/problems/find-kth-bit-in-nth-binary-string/) | 🟡 M 🏢7 | Bit Manipulation | [C++](../problems/1545.md) | O(n) | O(n) | ⏳ 尚未同步 |
 
 ## 🔵 鞏固中（7）
 
@@ -52,13 +50,15 @@
 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E 🏢6 | Bit Manipulation | [C++](../problems/3370.md) |  |  | 🌟 優於官方解答 |
 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E 🏢6 | Bit Manipulation | [C++](../problems/3370.md) | O(1) | O(1) | ⏳ 尚未同步 |
 
-## ⚫ 背誦（4）
+## ⚫ 背誦（6）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | 🟡 M 🏢7 | Bit Manipulation | [C++](../problems/0137.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 260 | [Single Number III](https://leetcode.com/problems/single-number-iii) | 🟡 M 🏢6 | Bit Manipulation | [C++](../problems/0260.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 693 | [Binary Number with Alternating Bits](https://leetcode.com/problems/binary-number-with-alternating-bits/) | 🟢 E 🏢2 | Bit Manipulation | [C++](../problems/0693.md) | O(1) | O(1) | 🌟 優於官方解答 |
+| 1545 | [Find Kth Bit in Nth Binary String](https://leetcode.com/problems/find-kth-bit-in-nth-binary-string/) | 🟡 M 🏢7 | Bit Manipulation | [C++](../problems/1545.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| 1545 | [Find Kth Bit in Nth Binary String](https://leetcode.com/problems/find-kth-bit-in-nth-binary-string/) | 🟡 M 🏢7 | Bit Manipulation | [C++](../problems/1545.md) | O(n) | O(n) | ⏳ 尚未同步 |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers) | 🟢 E 🏢9 | Bit Manipulation | [C++](../problems/2235.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟢 熟悉（25）
