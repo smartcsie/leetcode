@@ -42,15 +42,16 @@
 
 目前沒有標記為準熟練的解法。
 
-## ⚫ 背誦（0）
+## ⚫ 背誦（1）
 
-目前沒有標記為背誦的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E 🏢3 | Array Prefix Sum | [C++](../problems/1588.md) | O(N²) | O(N) | ✅ 已同步官方解答 |
 
-## 🟢 熟悉（4）
+## 🟢 熟悉（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index) | 🟢 E 🏢5 | Array Prefix Sum | [C++](../problems/0724.md) | O(N) | O(1) |  |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | 🟢 E 🏢2 | Array Prefix Sum | [C++](../problems/1365.md) | O(N+K) | O(K) | ❌ 官方沒有解答 |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array) | 🟢 E 🏢7 | Array Prefix Sum | [C++](../problems/1480.md) | O(N) | O(1) | ✅ 已同步官方解答 |
-| 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E 🏢3 | Array Prefix Sum | [C++](../problems/1588.md) | O(N²) | O(N) | ✅ 已同步官方解答 |
