@@ -19,11 +19,11 @@ class Solution {
 public:
     bool isAnagram(string s, string t) {
         if(s.size() != t.size()) return false;
-        array<uint16_t, 26> counts{};
-        for(int i = 0; i < s.size(); i++) {
-            counts[s[i] - 'a']++;
-            counts[t[i] - 'a']--;
-        }
-        return count(counts.begin(), counts.end(), 0) == 26;
+        array<int, 26> counts{};
+        for(char& c : s) counts[c - 'a']++;
+        for(char& c : t) counts[c - 'a']--;
+        return all_of(counts.begin(), counts.end(),[](const int& x) {
+            return x == 0;
+        });
     }
 };

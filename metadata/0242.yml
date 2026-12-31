@@ -10,7 +10,7 @@ solutions:
   - hash-table-intersection
   time: O(N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 準熟練
   official_solution: synced
   related:
   - 2068
@@ -24,4 +24,8 @@ solutions:
   - date: '2026-11-17'
     result: 對
     reason: null
+  - date: '2026-12-31'
+    result: 對
+    reason: null
   is_representative: true
+  representative_tag: all_of

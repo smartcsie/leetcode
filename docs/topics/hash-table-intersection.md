@@ -4,11 +4,10 @@
 
 目前沒有標記為生疏的解法。
 
-## 🟠 再練習（2）
+## 🟠 再練習（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram) | 🟢 E 🏢11 | Hash Table Intersection | [C++](../problems/0242.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | 🟡 M 🏢4 | Hash Table Intersection | [C++](../problems/2352.md) | O(N³logN) | O(N²) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（0）
@@ -19,9 +18,11 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟤 準熟練（0）
+## 🟤 準熟練（1）
 
-目前沒有標記為準熟練的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram) | 🟢 E 🏢11 | Hash Table Intersection | [C++](../problems/0242.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 ## ⚫ 背誦（0）
 
