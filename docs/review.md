@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：105 題　🟣 易忘：26 題　🔵 鞏固中：69 題　🟤 準熟練：12 題　⚫ 背誦：35 題　🟢 熟練：350 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：104 題　🟣 易忘：26 題　🔵 鞏固中：69 題　🟤 準熟練：12 題　⚫ 背誦：35 題　🟢 熟練：351 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1048 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
+目前共有 1047 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（92）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（87）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（91）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（87）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -256,12 +256,11 @@
 | ⚫ 背誦 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string) | 🟢 E 🏢4 | String Kmp | [C++](problems/0796.md) | O(n) | O(n) | ✅ 已同步官方解答 |
 
 <a id="review-array"></a>
-#### 🍱 Array（92）
+#### 🍱 Array（91）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🟠 再練習 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | 🟡 M 🏢3 | 2d Array | [C++](problems/0048.md) | O(N²) | O(1) |  |
-| 🟠 再練習 | 747 | [Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/) | 🟢 E 🏢2 | Array Min Max | [C++](problems/0747.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | 🟢 E 🏢4 | 2d Array | [C++](problems/0832.md) | O(N\*M) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1299 | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side) | 🟢 E 🏢3 | Array | [C++](problems/1299.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | 🟢 E 🏢3 | Array Linear Scan | [C++](problems/2089.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -1200,7 +1199,7 @@
 | [array-difference-array](topics/array-difference-array.md) | 4 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 7 |
 | [array-interval](topics/array-interval.md) | 7 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 10 |
 | [array-linear-scan](topics/array-linear-scan.md) | 10 | 1 | 0 | 1 | 0 | 0 | 17 | 0 | 29 |
-| [array-min-max](topics/array-min-max.md) | 3 | 1 | 0 | 0 | 0 | 0 | 6 | 0 | 10 |
+| [array-min-max](topics/array-min-max.md) | 3 | 0 | 0 | 0 | 0 | 0 | 7 | 0 | 10 |
 | [array-negative-marking](topics/array-negative-marking.md) | 1 | 1 | 1 | 0 | 0 | 1 | 3 | 0 | 7 |
 | [array-prefix-sum](topics/array-prefix-sum.md) | 17 | 2 | 1 | 0 | 0 | 0 | 3 | 0 | 23 |
 | [array-suffix-sum](topics/array-suffix-sum.md) | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 2 |
