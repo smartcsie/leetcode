@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：98 題　🟣 易忘：22 題　🔵 鞏固中：71 題　🟤 準熟練：15 題　⚫ 背誦：40 題　🟢 熟練：351 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：97 題　🟣 易忘：22 題　🔵 鞏固中：72 題　🟤 準熟練：15 題　⚫ 背誦：40 題　🟢 熟練：351 題　⚪ 未標記：0 題
 
 ---
 
@@ -1008,7 +1008,6 @@
 | 🟠 再練習 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | 🟢 E 🏢5 | Greedy | [C++](problems/0605.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 624 | [Maximum Distance in Arrays](https://leetcode.com/problems/maximum-distance-in-arrays) | 🟡 M 🏢3 | Greedy | [C++](problems/0624.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 976 | [Largest Perimeter Triangle](https://leetcode.com/problems/largest-perimeter-triangle/) | 🟢 E 🏢8 | Greedy Sorting Decision | [C++](problems/0976.md) | O(N log N) | O(1) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 984 | [String Without AAA or BBB](https://leetcode.com/problems/string-without-aaa-or-bbb/) | 🟡 M 🏢3 | Greedy String Construction | [C++](problems/0984.md) | O(A + B) | O(A + B) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 3016 | [Minimum Number of Pushes to Type Word II](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | 🟡 M | Greedy Sorting Decision | [C++](problems/3016.md) | O(N+26log26) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | 🟡 M 🏢2 | Greedy | [C++](problems/0045.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | 🟡 M 🏢3 | Greedy Prefix Suffix | [C++](problems/0134.md) | O(N) | O(1) |  |
@@ -1085,6 +1084,7 @@
 | 🔴 生疏 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | 🟡 M 🏢3 | Greedy Sorting Decision | [C++](problems/3727.md) | O(nlogn) | O(1) |  |
 | 🟣 易忘 | 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Greedy Priority Queue | [C++](problems/1753.md) | O((a+b+c) log 3) | O(1) | ❌ 官方沒有解答 |
 | 🔵 鞏固中 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | 🟢 E 🏢6 | Greedy Parity Contribution | [C++](problems/0453.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 984 | [String Without AAA or BBB](https://leetcode.com/problems/string-without-aaa-or-bbb/) | 🟡 M 🏢3 | Greedy String Construction | [C++](problems/0984.md) | O(A + B) | O(A + B) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | 🟡 M | Greedy Validity Repair | [C++](problems/2645.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 1005 | [Maximize Sum Of Array After K Negations](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | 🟢 E 🏢2 | Greedy Sorting Decision | [C++](problems/1005.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 3014 | [Minimum Number of Pushes to Type Word I](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/) | 🟡 M 🏢5 | Greedy | [C++](problems/3014.md) | O(N+26log26) | O(1) | ✅ 已同步官方解答 |
@@ -1260,7 +1260,7 @@
 | [greedy-priority-queue](topics/greedy-priority-queue.md) | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 6 |
 | [greedy-selection-constraints](topics/greedy-selection-constraints.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | [greedy-sorting-decision](topics/greedy-sorting-decision.md) | 16 | 2 | 0 | 0 | 0 | 1 | 2 | 0 | 21 |
-| [greedy-string-construction](topics/greedy-string-construction.md) | 5 | 2 | 0 | 0 | 0 | 0 | 1 | 0 | 8 |
+| [greedy-string-construction](topics/greedy-string-construction.md) | 5 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 8 |
 | [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 3 |
 | [hamming-distance](topics/hamming-distance.md) | 0 | 0 | 0 | 1 | 1 | 0 | 2 | 0 | 4 |
 | [hash-table-counting](topics/hash-table-counting.md) | 20 | 5 | 0 | 1 | 1 | 1 | 16 | 0 | 44 |

@@ -10,19 +10,19 @@
 | 2182 | [Construct String With Repeat Limit](https://leetcode.com/problems/construct-string-with-repeat-limit/) | 🟡 M | Greedy String Construction | [C++](../problems/2182.md) | O(N) | O(1) |  |
 | 3216 | [Lexicographically Smallest String After a Swap](https://leetcode.com/problems/lexicographically-smallest-string-after-a-swap/) | 🟢 E | Greedy String Construction, String | [C++](../problems/3216.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（1）
+## 🟠 再練習（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 984 | [String Without AAA or BBB](https://leetcode.com/problems/string-without-aaa-or-bbb/) | 🟡 M 🏢3 | Greedy String Construction | [C++](../problems/0984.md) | O(A + B) | O(A + B) | ✅ 已同步官方解答 |
+目前沒有標記為再練習的解法。
 
 ## 🟣 易忘（0）
 
 目前沒有標記為易忘的解法。
 
-## 🔵 鞏固中（0）
+## 🔵 鞏固中（1）
 
-目前沒有標記為鞏固中的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 984 | [String Without AAA or BBB](https://leetcode.com/problems/string-without-aaa-or-bbb/) | 🟡 M 🏢3 | Greedy String Construction | [C++](../problems/0984.md) | O(A + B) | O(A + B) | ✅ 已同步官方解答 |
 
 ## 🟤 準熟練（0）
 

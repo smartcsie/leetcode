@@ -10,7 +10,7 @@ solutions:
   - greedy-string-construction
   time: O(A + B)
   space: O(A + B)
-  familiarity: 再練習
+  familiarity: 鞏固中
   is_best: true
   official_solution: synced
   related:
@@ -20,5 +20,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-17'
+    result: 對
+    reason: null
+  - date: '2026-12-31'
     result: 對
     reason: null
