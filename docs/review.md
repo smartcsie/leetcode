@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：101 題　🟣 易忘：24 題　🔵 鞏固中：70 題　🟤 準熟練：15 題　⚫ 背誦：36 題　🟢 熟練：351 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：100 題　🟣 易忘：24 題　🔵 鞏固中：70 題　🟤 準熟練：15 題　⚫ 背誦：37 題　🟢 熟練：351 題　⚪ 未標記：0 題
 
 ---
 
@@ -262,7 +262,6 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🟠 再練習 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | 🟢 E 🏢4 | 2d Array | [C++](problems/0832.md) | O(N\*M) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1299 | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side) | 🟢 E 🏢3 | Array | [C++](problems/1299.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🟠 再練習 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | 🟢 E 🏢3 | Array Linear Scan | [C++](problems/2089.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2210 | [Count Hills and Valleys in an Array](https://leetcode.com/problems/count-hills-and-valleys-in-an-array/) | 🟢 E 🏢6 | Array Continuous Counting | [C++](problems/2210.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2559 | [Count Vowel Strings in Ranges](https://leetcode.com/problems/count-vowel-strings-in-ranges) | 🟡 M | Array Prefix Sum | [C++](problems/2559.md) | O(N+Q) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2574 | [Left and Right Sum Differences](https://leetcode.com/problems/left-and-right-sum-differences/) | 🟢 E 🏢11 | Array Prefix Sum | [C++](problems/2574.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -353,6 +352,7 @@
 | ⚫ 背誦 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | 🟢 E 🏢4 | 2d Array | [C++](problems/0832.md) | O(n^2) | O(1) | ⏳ 尚未同步 |
 | ⚫ 背誦 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E 🏢3 | 2d Array | [C++](problems/1260.md) | O(m × n) | O(1) | 🌟 優於官方解答 |
 | ⚫ 背誦 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E 🏢3 | Array Prefix Sum | [C++](problems/1588.md) | O(N²) | O(N) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | 🟢 E 🏢3 | Array Linear Scan | [C++](problems/2089.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-tree"></a>
 #### 🌳 Tree（108）
@@ -1200,7 +1200,7 @@
 | [array-continuous-counting](topics/array-continuous-counting.md) | 6 | 1 | 0 | 0 | 0 | 0 | 8 | 0 | 15 |
 | [array-difference-array](topics/array-difference-array.md) | 4 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 7 |
 | [array-interval](topics/array-interval.md) | 7 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 10 |
-| [array-linear-scan](topics/array-linear-scan.md) | 10 | 1 | 0 | 1 | 0 | 0 | 17 | 0 | 29 |
+| [array-linear-scan](topics/array-linear-scan.md) | 10 | 0 | 0 | 1 | 0 | 1 | 17 | 0 | 29 |
 | [array-min-max](topics/array-min-max.md) | 3 | 0 | 0 | 0 | 0 | 0 | 7 | 0 | 10 |
 | [array-negative-marking](topics/array-negative-marking.md) | 1 | 1 | 1 | 0 | 0 | 1 | 3 | 0 | 7 |
 | [array-prefix-sum](topics/array-prefix-sum.md) | 17 | 2 | 0 | 0 | 0 | 1 | 3 | 0 | 23 |

@@ -10,7 +10,7 @@ solutions:
   - array-linear-scan
   time: O(N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 背誦
   official_solution: synced
   tricks:
   - iota
@@ -21,5 +21,23 @@ solutions:
   - date: '2026-11-17'
     result: 對
     reason: null
+  - date: '2026-12-31'
+    result: 對
+    reason: null
   is_representative: true
   representative_tag: vector iota
+- file: Solution_2089_1.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Array Linear Scan
+  topics:
+  - array-linear-scan
+  time: O(n + V)
+  space: O(V)
+  familiarity: 熟練
+  mastered_date: '2026-12-31'
+  official_solution: pending
+  attempts:
+  - date: '2026-12-31'
+    result: 對
+    reason: null
