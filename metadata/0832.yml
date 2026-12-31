@@ -23,3 +23,21 @@ solutions:
   - date: '2026-11-15'
     result: 對
     reason: null
+  - date: '2026-12-31'
+    result: 對
+    reason: null
+- file: Solution_0832_1.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - 2d Array
+  topics:
+  - 2d-array
+  time: O(n^2)
+  space: O(1)
+  familiarity: 背誦
+  is_best: true
+  official_solution: pending
+  attempts:
+  - date: '2026-12-31'
+    result: 對
+    reason: null

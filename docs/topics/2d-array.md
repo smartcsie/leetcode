@@ -37,10 +37,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | 🟡 M 🏢3 | 2d Array | [C++](../problems/0048.md) | O(N²) | O(1) |  |
 
-## ⚫ 背誦（1）
+## ⚫ 背誦（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | 🟢 E 🏢4 | 2d Array | [C++](../problems/0832.md) | O(n^2) | O(1) | ⏳ 尚未同步 |
 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E 🏢3 | 2d Array | [C++](../problems/1260.md) | O(m × n) | O(1) | 🌟 優於官方解答 |
 
 ## 🟢 熟悉（14）
