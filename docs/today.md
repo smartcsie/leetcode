@@ -1,29 +1,29 @@
-# 📅 今日題單（2026-12-31）
+# 📅 今日題單（2027-01-01）
 
-🧊 題單已固定（完成 14/40）
+🧊 題單已固定（完成 0/40）
 
-🔁 **複習**（到期共 182 題）
+🔁 **複習**（到期共 172 題）
 
 - [ ] 🟢 [1551. Minimum Operations to Make Array Equal](problems/1551.md) · 🟡 Medium · greedy · 最後練習 2026-11-22
-- [x] ⚫ [1588. Sum of All Odd Length Subarrays](problems/1588.md) · 🟢 Easy · math-combination · 最後練習 2026-12-31 · 🏢 6月前[3]
 - [ ] 🟣 [343. Integer Break](problems/0343.md) · 🟡 Medium · math · 最後練習 2026-12-02 · 🏢 6月前[9]
 - [ ] 🟣 [365. Water and Jug Problem](problems/0365.md) · 🟡 Medium · math-gcd · 最後練習 2026-12-02 · 🏢 6月前[8]
-- [x] ⚫ [1753. Maximum Score From Removing Stones](problems/1753.md) · 🟡 Medium · greedy-priority-queue · 最後練習 2026-12-31
-- [x] ⚫ [1545. Find Kth Bit in Nth Binary String](problems/1545.md) · 🟡 Medium · bit-manipulation · 最後練習 2026-12-31 · 🏢 6月前[7]
-- [x] 🔵 [1299. Replace Elements with Greatest Element on Right Side](problems/1299.md) · 🟢 Easy · array · 最後練習 2026-12-31 · 🏢 3-6月[3]
-- [x] 🟤 [48. Rotate Image](problems/0048.md) · 🟡 Medium · 2d-array · 最後練習 2026-12-31 · 🏢 近3月[3]
-- [x] 🟠 [832. Flipping an Image](problems/0832.md) · 🟢 Easy · 2d-array · 最後練習 2026-12-31 · 🏢 3-6月[4]
-- [x] 🟤 [242. Valid Anagram](problems/0242.md) · 🟢 Easy · hash-table-intersection · 最後練習 2026-12-31 · 🏢 近3月[11]
 - [ ] 🟠 [3417. Zigzag Grid Traversal With Skip](problems/3417.md) · 🟢 Easy · 2d-array · 最後練習 2026-11-15 · 🏢 6月前[3]
-- [x] 🟤 [2225. Find Players With Zero or One Losses](problems/2225.md) · 🟡 Medium · hash-table-counting · 最後練習 2026-12-31 · 🏢 6月前[5]
-- [x] 🟢 [747. Largest Number At Least Twice of Others](problems/0747.md) · 🟢 Easy · array-min-max · 最後練習 2026-12-31 · 🏢 3-6月[2]
-- [x] ⚫ [2089. Find Target Indices After Sorting Array](problems/2089.md) · 🟢 Easy · array-linear-scan · 最後練習 2026-12-31 · 🏢 近3月[3]
-- [x] 🔵 [984. String Without AAA or BBB](problems/0984.md) · 🟡 Medium · greedy-string-construction · 最後練習 2026-12-31 · 🏢 6月前[3]
-- [x] ⚫ [1005. Maximize Sum Of Array After K Negations](problems/1005.md) · 🟢 Easy · greedy-sorting-decision · 最後練習 2026-12-31 · 🏢 6月前[2]
 - [ ] 🟠 [1078. Occurrences After Bigram](problems/1078.md) · 🟢 Easy · stack · 最後練習 2026-11-17
 - [ ] 🟠 [819. Most Common Word](problems/0819.md) · 🟢 Easy · hash-table-counting · 最後練習 2026-11-18 · 🏢 6月前[4]
-- [x] 🔵 [1047. Remove All Adjacent Duplicates In String](problems/1047.md) · 🟢 Easy · stack-adjacent-removal · 最後練習 2026-12-31 · 🏢 3-6月[7]
-- [x] ⚫ [260. Single Number III](problems/0260.md) · 🟡 Medium · bit-manipulation · 最後練習 2026-12-31 · 🏢 6月前[6]
+- [ ] 🟣 [392. Is Subsequence](problems/0392.md) · 🟢 Easy · dp-lcs · 最後練習 2026-12-07 · 🏢 3-6月[3]
+- [ ] 🟣 [371. Sum of Two Integers](problems/0371.md) · 🟡 Medium · bit-manipulation · 最後練習 2026-12-07 · 🏢 近3月[2]
+- [ ] 🟣 [401. Binary Watch](problems/0401.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-12-07 · 🏢 6月前[4]
+- [ ] 🟢 [2133. Check if Every Row and Column Contains All Numbers](problems/2133.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-12-07
+- [ ] 🟠 [11. Container With Most Water](problems/0011.md) · 🟡 Medium · two-pointers-opposite · 最後練習 2026-11-22 · 🏢 近3月[13]
+- [ ] 🟢 [2309. Greatest English Letter in Upper and Lower Case](problems/2309.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-11-20
+- [ ] 🟠 [3121. Count the Number of Special Characters II](problems/3121.md) · 🟡 Medium · string-character-classification · 最後練習 2026-11-21 · 🏢 6月前[6]
+- [ ] 🟠 [1784. Check if Binary String Has at Most One Segment of Ones](problems/1784.md) · 🟢 Easy · string-character-classification · 最後練習 2026-11-21 · 🏢 6月前[2]
+- [ ] 🟠 [3083. Existence of a Substring in a String and Its Reverse](problems/3083.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-11-21
+- [ ] 🟠 [2574. Left and Right Sum Differences](problems/2574.md) · 🟢 Easy · array-prefix-sum · 最後練習 2026-11-22 · 🏢 6月前[11]
+- [ ] 🟠 [3442. Maximum Difference Between Even and Odd Frequency I](problems/3442.md) · 🟢 Easy · hash-table-counting · 最後練習 2026-11-22 · 🏢 6月前[4]
+- [ ] 🟠 [2956. Find Common Elements Between Two Arrays](problems/2956.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-11-22 · 🏢 3-6月[2]
+- [ ] 🟢 [3120. Count the Number of Special Characters I](problems/3120.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-11-22 · 🏢 6月前[2]
+- [ ] 🟠 [3838. Weighted Word Mapping](problems/3838.md) · 🟢 Easy · hash-table-mapping · 最後練習 2026-11-22 · 🏢 6月前[2]
 
 🆕 **新題**（生疏池 754 題；👑 = 代表題；依 google 出現次數排序；🔒 Premium 另外標示在題號後）
 
@@ -50,4 +50,4 @@
 
 📊 目前分布：🔴生疏 754　🟢熟練 420　🟠再練習 106　🔵鞏固中 85　⚫背誦 62　🟣易忘 24　🟤準熟練 18　（共 1469 個解法，熟練 28.6%）
 
-🎯 目標 75% 熟練（1102 題），截止 2027-06-27：還差 682 題，剩 178 天，平均每天要新增 3.8 題（每週 26.8 題）熟練。
+🎯 目標 75% 熟練（1102 題），截止 2027-06-27：還差 682 題，剩 177 天，平均每天要新增 3.9 題（每週 27.0 題）熟練。
