@@ -21,12 +21,11 @@
 | 3011 | [Find if Array Can Be Sorted](https://leetcode.com/problems/find-if-array-can-be-sorted/) | 🟡 M | Array, Greedy, Bit Manipulation | [C++](../problems/3011.md) | O(N) | O(1) |  |
 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | 🟡 M 🏢3 | Greedy Sorting Decision | [C++](../problems/3727.md) | O(nlogn) | O(1) |  |
 
-## 🟠 再練習（3）
+## 🟠 再練習（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 976 | [Largest Perimeter Triangle](https://leetcode.com/problems/largest-perimeter-triangle/) | 🟢 E 🏢8 | Greedy Sorting Decision | [C++](../problems/0976.md) | O(N log N) | O(1) | ✅ 已同步官方解答 |
-| 1005 | [Maximize Sum Of Array After K Negations](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | 🟢 E 🏢2 | Greedy Sorting Decision | [C++](../problems/1005.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
 | 3016 | [Minimum Number of Pushes to Type Word II](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | 🟡 M | Greedy Sorting Decision | [C++](../problems/3016.md) | O(N+26log26) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（0）
@@ -41,9 +40,11 @@
 
 目前沒有標記為準熟練的解法。
 
-## ⚫ 背誦（0）
+## ⚫ 背誦（1）
 
-目前沒有標記為背誦的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1005 | [Maximize Sum Of Array After K Negations](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | 🟢 E 🏢2 | Greedy Sorting Decision | [C++](../problems/1005.md) | O(NlogN) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟢 熟悉（2）
 
