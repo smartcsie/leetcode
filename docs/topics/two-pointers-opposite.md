@@ -10,11 +10,10 @@
 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | 🟢 E 🏢6 | Two Pointers Opposite | [C++](../problems/0680.md) | O(N) | O(1) |  |
 | 1332 | [Remove Palindromic Subsequences](https://leetcode.com/problems/remove-palindromic-subsequences/) | 🟢 E | Two Pointers Opposite | [C++](../problems/1332.md) | O(N) | O(1) |  |
 
-## 🟠 再練習（3）
+## 🟠 再練習（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water) | 🟡 M 🏢13 | Two Pointers Opposite | [C++](../problems/0011.md) | O(N) | O(1) |  |
 | 259 [🔒](https://smartcsie.github.io/leetcode/premium/) | [3Sum Smaller](https://leetcode.com/problems/3sum-smaller/) | 🟡 M 🏢2 | Two Pointers Opposite | [C++](../problems/0259.md) | O(N^2) | O(1) | ✅ 已同步官方解答 |
 | 1750 | [Minimum Length of String After Deleting Similar Ends](https://leetcode.com/problems/minimum-length-of-string-after-deleting-similar-ends) | 🟡 M | Two Pointers Opposite | [C++](../problems/1750.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
@@ -30,9 +29,11 @@
 | 633 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | 🟡 M 🏢4 | Two Pointers Opposite | [C++](../problems/0633.md) | O(√C) | O(1) | ✅ 已同步官方解答 |
 | 941 | [Valid Mountain Array](https://leetcode.com/problems/valid-mountain-array) | 🟢 E 🏢4 | Two Pointers Opposite | [C++](../problems/0941.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
-## 🟤 準熟練（0）
+## 🟤 準熟練（1）
 
-目前沒有標記為準熟練的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water) | 🟡 M 🏢13 | Two Pointers Opposite | [C++](../problems/0011.md) | O(N) | O(1) |  |
 
 ## ⚫ 背誦（1）
 
