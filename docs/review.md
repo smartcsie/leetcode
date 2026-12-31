@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：104 題　🟣 易忘：26 題　🔵 鞏固中：69 題　🟤 準熟練：12 題　⚫ 背誦：35 題　🟢 熟練：351 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：103 題　🟣 易忘：26 題　🔵 鞏固中：69 題　🟤 準熟練：13 題　⚫ 背誦：35 題　🟢 熟練：351 題　⚪ 未標記：0 題
 
 ---
 
@@ -628,7 +628,6 @@
 | 🟠 再練習 | 1346 | [Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist) | 🟢 E 🏢3 | Hash Table Existence | [C++](problems/1346.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1497 | [Check If Array Pairs Are Divisible by k](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) | 🟡 M 🏢2 | Hash Table Counting | [C++](problems/1497.md) | O(N+K) | O(K) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1640 | [Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) | 🟢 E | Hash Table Existence | [C++](problems/1640.md) | O(N) | O(N) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 2225 | [Find Players With Zero or One Losses](https://leetcode.com/problems/find-players-with-zero-or-one-losses) | 🟡 M 🏢5 | Hash Table Counting | [C++](problems/2225.md) | O(NlogN) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | 🟡 M 🏢4 | Hash Table Intersection | [C++](problems/2352.md) | O(N³logN) | O(N²) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 3442 | [Maximum Difference Between Even and Odd Frequency I](https://leetcode.com/problems/maximum-difference-between-even-and-odd-frequency-i/) | 🟢 E 🏢4 | Hash Table Counting | [C++](problems/3442.md) | O(N) | O(1) |  |
 | 🟠 再練習 | 3663 | [Find The Least Frequent Digit](https://leetcode.com/problems/find-the-least-frequent-digit/) | 🟢 E | Hash Table Counting | [C++](problems/3663.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
@@ -674,6 +673,7 @@
 | 🔵 鞏固中 | 1647 | [Minimum Deletions...](https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/) | 🟡 M | Hash Table Counting | [C++](problems/1647.md) | O(N+KlogK) | O(K) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2229 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Check if an Array Is Consecutive](https://leetcode.com/problems/check-if-an-array-is-consecutive/) | 🟢 E | Hash Table Uniqueness | [C++](problems/2229.md) | O(N) | O(V) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good) | 🟢 E 🏢5 | Hash Table Uniqueness | [C++](problems/2784.md) | O(N) | O(N) | ✅ 已同步官方解答 |
+| 🟤 準熟練 | 2225 | [Find Players With Zero or One Losses](https://leetcode.com/problems/find-players-with-zero-or-one-losses) | 🟡 M 🏢5 | Hash Table Counting | [C++](problems/2225.md) | O(NlogN) | O(N) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M 🏢8 | Hash Table Counting | [C++](problems/0049.md) | O(N\*K) | O(N\*K) | 🌟 優於官方解答 |
 | ⚫ 背誦 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M 🏢8 | Hash Table Mapping | [C++](problems/0049.md) | O(N\*logK) | O(N\*K) |  |
 
@@ -1261,7 +1261,7 @@
 | [greedy-string-construction](topics/greedy-string-construction.md) | 5 | 2 | 0 | 0 | 0 | 0 | 1 | 0 | 8 |
 | [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 3 |
 | [hamming-distance](topics/hamming-distance.md) | 0 | 0 | 0 | 1 | 1 | 0 | 2 | 0 | 4 |
-| [hash-table-counting](topics/hash-table-counting.md) | 20 | 6 | 0 | 1 | 0 | 1 | 16 | 0 | 44 |
+| [hash-table-counting](topics/hash-table-counting.md) | 20 | 5 | 0 | 1 | 1 | 1 | 16 | 0 | 44 |
 | [hash-table-existence](topics/hash-table-existence.md) | 8 | 7 | 1 | 0 | 0 | 0 | 7 | 0 | 23 |
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 2 | 0 | 0 | 0 | 0 | 13 | 0 | 15 |
 | [hash-table-mapping](topics/hash-table-mapping.md) | 5 | 4 | 0 | 0 | 0 | 1 | 4 | 0 | 14 |

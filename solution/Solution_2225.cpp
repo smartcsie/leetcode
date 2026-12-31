@@ -14,16 +14,17 @@
 class Solution {
 public:
     vector<vector<int>> findWinners(vector<vector<int>>& matches) {
-        vector<int> loses(100001, -1);
-        for(const vector<int>& v : matches) {
-            if(loses[v[0]] == -1) loses[v[0]] = 0;
-            if(loses[v[1]] == -1) loses[v[1]] = 0;
-            loses[v[1]]++;
+        array<int, 100001> lose{};
+        lose.fill(-1);
+        for(vector<int>& v : matches) {
+            if(lose[v.front()] == -1) lose[v.front()] = 0;
+            if(lose[v.back()] == -1) lose[v.back()] = 1;
+            else lose[v.back()]++;
         }
         vector<vector<int>> ans(2);
-        for(int i = 1; i <= 100000; i++) {
-            if(loses[i] == 0) ans[0].push_back(i);
-            if(loses[i] == 1) ans[1].push_back(i);
+        for(int i = 1; i <= 1e5; i++) {
+            if(lose[i] == 0) ans[0].push_back(i);
+            else if(lose[i] == 1) ans[1].push_back(i);
         }
         return ans;
     }
