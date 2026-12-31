@@ -1,6 +1,6 @@
 # 📅 今日題單（2026-12-31）
 
-🧊 題單已固定（完成 13/40）
+🧊 題單已固定（完成 14/40）
 
 🔁 **複習**（到期共 182 題）
 
@@ -8,7 +8,7 @@
 - [x] ⚫ [1588. Sum of All Odd Length Subarrays](problems/1588.md) · 🟢 Easy · math-combination · 最後練習 2026-12-31 · 🏢 6月前[3]
 - [ ] 🟣 [343. Integer Break](problems/0343.md) · 🟡 Medium · math · 最後練習 2026-12-02 · 🏢 6月前[9]
 - [ ] 🟣 [365. Water and Jug Problem](problems/0365.md) · 🟡 Medium · math-gcd · 最後練習 2026-12-02 · 🏢 6月前[8]
-- [ ] 🟣 [1753. Maximum Score From Removing Stones](problems/1753.md) · 🟡 Medium · greedy-priority-queue · 最後練習 2026-12-02
+- [x] ⚫ [1753. Maximum Score From Removing Stones](problems/1753.md) · 🟡 Medium · greedy-priority-queue · 最後練習 2026-12-31
 - [x] ⚫ [1545. Find Kth Bit in Nth Binary String](problems/1545.md) · 🟡 Medium · bit-manipulation · 最後練習 2026-12-31 · 🏢 6月前[7]
 - [x] 🔵 [1299. Replace Elements with Greatest Element on Right Side](problems/1299.md) · 🟢 Easy · array · 最後練習 2026-12-31 · 🏢 3-6月[3]
 - [x] 🟤 [48. Rotate Image](problems/0048.md) · 🟡 Medium · 2d-array · 最後練習 2026-12-31 · 🏢 近3月[3]
@@ -48,6 +48,6 @@
 - [ ] [209. Minimum Size Subarray Sum](problems/0209.md) · 🟡 Medium · variable-size-sliding-window · 🏢 近3月[7]
 - [ ] [462. Minimum Moves to Equal Array Elements II](problems/0462.md) · 🟡 Medium · greedy-sorting-decision · 🏢 近3月[7]
 
-📊 目前分布：🔴生疏 754　🟢熟練 420　🟠再練習 106　🔵鞏固中 85　⚫背誦 60　🟣易忘 26　🟤準熟練 18　（共 1469 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 754　🟢熟練 420　🟠再練習 106　🔵鞏固中 85　⚫背誦 62　🟣易忘 24　🟤準熟練 18　（共 1469 個解法，熟練 28.6%）
 
 🎯 目標 75% 熟練（1102 題），截止 2027-06-27：還差 682 題，剩 178 天，平均每天要新增 3.8 題（每週 26.8 題）熟練。

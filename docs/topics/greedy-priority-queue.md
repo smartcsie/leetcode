@@ -14,11 +14,9 @@
 
 目前沒有標記為再練習的解法。
 
-## 🟣 易忘（1）
+## 🟣 易忘（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Greedy Priority Queue | [C++](../problems/1753.md) | O((a+b+c) log 3) | O(1) | ❌ 官方沒有解答 |
+目前沒有標記為易忘的解法。
 
 ## 🔵 鞏固中（0）
 
@@ -28,9 +26,11 @@
 
 目前沒有標記為準熟練的解法。
 
-## ⚫ 背誦（0）
+## ⚫ 背誦（1）
 
-目前沒有標記為背誦的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Greedy Priority Queue | [C++](../problems/1753.md) | O((a+b+c) log 3) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟢 熟悉（0）
 

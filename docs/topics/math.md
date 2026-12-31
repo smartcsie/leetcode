@@ -27,13 +27,12 @@
 | 1015 | [Smallest Integer Divisible by K](https://leetcode.com/problems/smallest-integer-divisible-by-k/) | 🟡 M 🏢9 | Math | [C++](../problems/1015.md) | O(K) | O(1) | ✅ 已同步官方解答 |
 | 2001 | [Number of Pairs of Interchangeable Rectangles](https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles) | 🟡 M 🏢2 | Math | [C++](../problems/2001.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 
-## 🟣 易忘（3）
+## 🟣 易忘（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 343 | [Integer Break](https://leetcode.com/problems/integer-break/) | 🟡 M 🏢9 | Math | [C++](../problems/0343.md) | O(1) | O(1) | 🌟 優於官方解答 |
 | 343 | [Integer Break](https://leetcode.com/problems/integer-break/) | 🟡 M 🏢9 | Math | [C++](../problems/0343.md) | O(logn) | O(1) | ✅ 已同步官方解答 |
-| 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Math | [C++](../problems/1753.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 ## 🔵 鞏固中（8）
 
@@ -52,7 +51,7 @@
 
 目前沒有標記為準熟練的解法。
 
-## ⚫ 背誦（6）
+## ⚫ 背誦（7）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -60,6 +59,7 @@
 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | 🟡 M 🏢7 | Math | [C++](../problems/0137.md) | O(N) | O(N) |  |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 E 🏢4 | Math | [C++](../problems/0258.md) | O(logn) | O(1) | ✅ 已同步官方解答 |
 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | 🟢 E 🏢2 | Math | [C++](../problems/1185.md) | O(1) | O(1) | ❌ 官方沒有解答 |
+| 1753 | [Maximum Score From Removing Stones](https://leetcode.com/problems/maximum-score-from-removing-stones/) | 🟡 M | Math | [C++](../problems/1753.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 1925 | [Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | 🟢 E 🏢8 | Math | [C++](../problems/1925.md) | O(N²) | O(1) |  |
 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](../problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
