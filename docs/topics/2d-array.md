@@ -13,11 +13,10 @@
 | 1428 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Leftmost Column with at Least a One](https://leetcode.com/problems/leftmost-column-with-at-least-a-one/) | 🟡 M | 2d Array | [C++](../problems/1428.md) | O(M + N) | O(1) | ✅ 已同步官方解答 |
 | 2061 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) | 🟡 M | 2d Array | [C++](../problems/2061.md) | O(M × N) | O(M × N) | ⏳ 尚未同步 |
 
-## 🟠 再練習（3）
+## 🟠 再練習（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | 🟡 M 🏢3 | 2d Array | [C++](../problems/0048.md) | O(N²) | O(1) |  |
 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | 🟢 E 🏢4 | 2d Array | [C++](../problems/0832.md) | O(N\*M) | O(1) | ✅ 已同步官方解答 |
 | 3417 | [Zigzag Grid Traversal With Skip](https://leetcode.com/problems/zigzag-grid-traversal-with-skip/) | 🟢 E 🏢3 | 2d Array | [C++](../problems/3417.md) | O(M\*N) | O(M\*N) | ❌ 官方沒有解答 |
 
@@ -32,9 +31,11 @@
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | 🟡 M 🏢3 | 2d Array | [C++](../problems/0073.md) | O(M\*N) | O(1) | ✅ 已同步官方解答 |
 | 531 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | 🟡 M | 2d Array | [C++](../problems/0531.md) | O(M \* N) | O(M + N) | ✅ 已同步官方解答 |
 
-## 🟤 準熟練（0）
+## 🟤 準熟練（1）
 
-目前沒有標記為準熟練的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | 🟡 M 🏢3 | 2d Array | [C++](../problems/0048.md) | O(N²) | O(1) |  |
 
 ## ⚫ 背誦（1）
 

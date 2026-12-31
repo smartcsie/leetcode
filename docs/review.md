@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：103 題　🟣 易忘：26 題　🔵 鞏固中：69 題　🟤 準熟練：13 題　⚫ 背誦：35 題　🟢 熟練：351 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：102 題　🟣 易忘：26 題　🔵 鞏固中：69 題　🟤 準熟練：14 題　⚫ 背誦：35 題　🟢 熟練：351 題　⚪ 未標記：0 題
 
 ---
 
@@ -260,7 +260,6 @@
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🟠 再練習 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | 🟡 M 🏢3 | 2d Array | [C++](problems/0048.md) | O(N²) | O(1) |  |
 | 🟠 再練習 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | 🟢 E 🏢4 | 2d Array | [C++](problems/0832.md) | O(N\*M) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1299 | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side) | 🟢 E 🏢3 | Array | [C++](problems/1299.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | 🟢 E 🏢3 | Array Linear Scan | [C++](problems/2089.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -349,6 +348,7 @@
 | 🔵 鞏固中 | 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | 🟢 E 🏢5 | Array | [C++](problems/0997.md) | O(n + T) | O(n) |  |
 | 🔵 鞏固中 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | 🟢 E 🏢7 | Array | [C++](problems/1470.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2643 | [Row With Maximum Ones](https://leetcode.com/problems/row-with-maximum-ones/) | 🟢 E 🏢4 | Array Linear Scan | [C++](problems/2643.md) | O(M\*N) | O(1) | ❌ 官方沒有解答 |
+| 🟤 準熟練 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | 🟡 M 🏢3 | 2d Array | [C++](problems/0048.md) | O(N²) | O(1) |  |
 | ⚫ 背誦 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 M 🏢9 | Array | [C++](problems/0031.md) | O(n) | O(1) | ⏳ 尚未同步 |
 | ⚫ 背誦 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E 🏢3 | 2d Array | [C++](problems/1260.md) | O(m × n) | O(1) | 🌟 優於官方解答 |
 
@@ -1192,7 +1192,7 @@
 
 | 分類 | 🔴 生疏 | 🟠 再練習 | 🟣 易忘 | 🔵 鞏固中 | 🟤 準熟練 | ⚫ 背誦 | 🟢 熟練 | ⚪ 未標記 | 總數 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [2d-array](topics/2d-array.md) | 8 | 3 | 0 | 2 | 0 | 1 | 13 | 0 | 27 |
+| [2d-array](topics/2d-array.md) | 8 | 2 | 0 | 2 | 1 | 1 | 13 | 0 | 27 |
 | [array](topics/array.md) | 11 | 1 | 0 | 4 | 0 | 1 | 15 | 0 | 32 |
 | [array-boyer-moore](topics/array-boyer-moore.md) | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 |
 | [array-continuous-counting](topics/array-continuous-counting.md) | 6 | 1 | 0 | 0 | 0 | 0 | 8 | 0 | 15 |
