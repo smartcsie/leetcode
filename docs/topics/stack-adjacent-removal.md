@@ -10,17 +10,16 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare) | 🟢 E 🏢4 | Stack Adjacent Removal | [C++](../problems/0844.md) | O(N+M) | O(1) | ✅ 已同步官方解答 |
 
-## 🟣 易忘（1）
+## 🟣 易忘（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | 🟢 E 🏢7 | Stack Adjacent Removal | [C++](../problems/1047.md) | O(N) | O(N) |  |
+目前沒有標記為易忘的解法。
 
-## 🔵 鞏固中（4）
+## 🔵 鞏固中（5）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1003 | [Check If Word Is Valid After Substitutions](https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/) | 🟡 M | Stack Adjacent Removal | [C++](../problems/1003.md) | O(N) | O(N) | ❌ 官方沒有解答 |
+| 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | 🟢 E 🏢7 | Stack Adjacent Removal | [C++](../problems/1047.md) | O(N) | O(N) |  |
 | 2390 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string) | 🟡 M 🏢2 | Stack Adjacent Removal | [C++](../problems/2390.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 2696 | [Minimum String Length After Removing Substrings](https://leetcode.com/problems/minimum-string-length-after-removing-substrings/) | 🟢 E 🏢3 | Stack Adjacent Removal | [C++](../problems/2696.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 3174 | [Clear Digits](https://leetcode.com/problems/clear-digits/) | 🟢 E 🏢11 | Stack Adjacent Removal | [C++](../problems/3174.md) | O(N) | O(1) | ✅ 已同步官方解答 |

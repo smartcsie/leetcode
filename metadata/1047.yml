@@ -10,7 +10,7 @@ solutions:
   - stack-adjacent-removal
   time: O(N)
   space: O(N)
-  familiarity: 易忘
+  familiarity: 鞏固中
   official_solution: null
   tricks:
   - string stack
@@ -28,6 +28,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-07'
+    result: 對
+    reason: null
+  - date: '2026-12-31'
     result: 對
     reason: null
   is_representative: true

@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：101 題　🟣 易忘：26 題　🔵 鞏固中：69 題　🟤 準熟練：15 題　⚫ 背誦：35 題　🟢 熟練：351 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：101 題　🟣 易忘：25 題　🔵 鞏固中：70 題　🟤 準熟練：15 題　⚫ 背誦：35 題　🟢 熟練：351 題　⚪ 未標記：0 題
 
 ---
 
@@ -706,11 +706,11 @@
 | 🔴 生疏 | 1950 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Maximum of Minimum Values in All Subarrays](https://leetcode.com/problems/maximum-of-minimum-values-in-all-subarrays/) | 🔴 H | Monotonic Stack | [C++](problems/1950.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 1963 | [Minimum Number of Swaps to Make the String Balanced](https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced) | 🟡 M 🏢2 | Stack, Greedy | [C++](problems/1963.md) | O(N) | O(1) |  |
 | 🔴 生疏 | 2282 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Number of People That Can Be Seen in a Grid](https://leetcode.com/problems/number-of-people-that-can-be-seen-in-a-grid/) | 🟡 M | Monotonic Stack | [C++](problems/2282.md) | O(M × N) | O(M + N) | ❌ 官方沒有解答 |
-| 🟣 易忘 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | 🟢 E 🏢7 | Stack Adjacent Removal | [C++](problems/1047.md) | O(N) | O(N) |  |
 | 🔵 鞏固中 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | 🟡 M 🏢3 | Stack | [C++](problems/0150.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | 🟡 M 🏢2 | Stack | [C++](problems/0921.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 1003 | [Check If Word Is Valid After Substitutions](https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/) | 🟡 M | Stack Adjacent Removal | [C++](problems/1003.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🔵 鞏固中 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | 🟢 E 🏢2 | Stack | [C++](problems/1021.md) | O(N) | O(1) |  |
+| 🔵 鞏固中 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string) | 🟢 E 🏢7 | Stack Adjacent Removal | [C++](problems/1047.md) | O(N) | O(N) |  |
 | 🔵 鞏固中 | 2390 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string) | 🟡 M 🏢2 | Stack Adjacent Removal | [C++](problems/2390.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2696 | [Minimum String Length After Removing Substrings](https://leetcode.com/problems/minimum-string-length-after-removing-substrings/) | 🟢 E 🏢3 | Stack Adjacent Removal | [C++](problems/2696.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 3174 | [Clear Digits](https://leetcode.com/problems/clear-digits/) | 🟢 E 🏢11 | Stack Adjacent Removal | [C++](problems/3174.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -1295,7 +1295,7 @@
 | [sorting-radix-sort](topics/sorting-radix-sort.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [sql](topics/sql.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [stack](topics/stack.md) | 7 | 3 | 0 | 3 | 0 | 0 | 1 | 0 | 14 |
-| [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 1 | 1 | 4 | 0 | 0 | 1 | 0 | 7 |
+| [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 1 | 0 | 5 | 0 | 0 | 1 | 0 | 7 |
 | [stack-parentheses](topics/stack-parentheses.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [string](topics/string.md) | 22 | 7 | 0 | 2 | 1 | 0 | 22 | 0 | 54 |
 | [string-character-classification](topics/string-character-classification.md) | 1 | 3 | 1 | 1 | 0 | 0 | 24 | 0 | 30 |
