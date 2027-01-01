@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：95 題　🟣 易忘：21 題　🔵 鞏固中：72 題　🟤 準熟練：16 題　⚫ 背誦：41 題　🟢 熟練：352 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：94 題　🟣 易忘：21 題　🔵 鞏固中：73 題　🟤 準熟練：16 題　⚫ 背誦：41 題　🟢 熟練：352 題　⚪ 未標記：0 題
 
 ---
 
@@ -207,7 +207,6 @@
 | 🟠 再練習 | 884 | [Uncommon Words from Two Sentences](https://leetcode.com/problems/uncommon-words-from-two-sentences) | 🟢 E 🏢2 | String | [C++](problems/0884.md) | O(N+M) | O(N+M) | 🌟 優於官方解答 |
 | 🟠 再練習 | 944 | [Delete Columns to Make Sorted](https://leetcode.com/problems/delete-columns-to-make-sorted/) | 🟢 E 🏢5 | String | [C++](problems/0944.md) | O(N\*M) | O(M) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1592 | [Rearrange Spaces Between Words](https://leetcode.com/problems/rearrange-spaces-between-words/) | 🟢 E | String | [C++](problems/1592.md) | O(N) | O(N) | ❌ 官方沒有解答 |
-| 🟠 再練習 | 1784 | [Check if Binary String Has at Most One Segment of Ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/) | 🟢 E 🏢2 | String Character Classification | [C++](problems/1784.md) | O(N) | O(1) |  |
 | 🟠 再練習 | 1910 | [Remove All Occurrences of a Substring](https://leetcode.com/problems/remove-all-occurrences-of-a-substring/) | 🟡 M 🏢2 | String | [C++](problems/1910.md) | O(N\*M) | O(N) |  |
 | 🟠 再練習 | 1957 | [Delete Characters...](https://leetcode.com/problems/delete-characters-to-make-fancy-string/) | 🟢 E 🏢6 | String Character Classification | [C++](problems/1957.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 3121 | [Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | 🟡 M 🏢6 | String Character Classification | [C++](problems/3121.md) | O(N) | O(1) | 🌟 優於官方解答 |
@@ -247,6 +246,7 @@
 | 🔴 生疏 | 3775 | [Reverse Words With Same Vowel Count](https://leetcode.com/problems/reverse-words-with-same-vowel-count/) | 🟢 E | String Character Classification, Two Pointers | [C++](problems/3775.md) | O(N\*L) | O(N) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string) | 🟢 E 🏢2 | String Character Classification | [C++](problems/0434.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 1455 | [Check If a Word Occurs As a Prefix](https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | 🟢 E | String Character Classification | [C++](problems/1455.md) | O(N) | O(W) | ✅ 已同步官方解答 |
+| 🔵 鞏固中 | 1784 | [Check if Binary String Has at Most One Segment of Ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/) | 🟢 E 🏢2 | String Character Classification | [C++](problems/1784.md) | O(N) | O(1) |  |
 | 🔵 鞏固中 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | 🟡 M | String | [C++](problems/2109.md) | O(n + m) | O(n + m) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words) | 🟢 E | String | [C++](problems/2828.md) |  |  | ❌ 官方沒有解答 |
 | 🟤 準熟練 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii) | 🟢 E 🏢2 | String | [C++](problems/0557.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -1298,7 +1298,7 @@
 | [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 1 | 0 | 5 | 0 | 0 | 1 | 0 | 7 |
 | [stack-parentheses](topics/stack-parentheses.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [string](topics/string.md) | 22 | 7 | 0 | 2 | 1 | 0 | 22 | 0 | 54 |
-| [string-character-classification](topics/string-character-classification.md) | 1 | 3 | 1 | 1 | 0 | 0 | 24 | 0 | 30 |
+| [string-character-classification](topics/string-character-classification.md) | 1 | 2 | 1 | 2 | 0 | 0 | 24 | 0 | 30 |
 | [string-kmp](topics/string-kmp.md) | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 3 |
 | [string-state-machine](topics/string-state-machine.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [string-substring](topics/string-substring.md) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 7 |

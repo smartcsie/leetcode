@@ -6,11 +6,10 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3775 | [Reverse Words With Same Vowel Count](https://leetcode.com/problems/reverse-words-with-same-vowel-count/) | 🟢 E | String Character Classification, Two Pointers | [C++](../problems/3775.md) | O(N\*L) | O(N) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（3）
+## 🟠 再練習（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1784 | [Check if Binary String Has at Most One Segment of Ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/) | 🟢 E 🏢2 | String Character Classification | [C++](../problems/1784.md) | O(N) | O(1) |  |
 | 1957 | [Delete Characters...](https://leetcode.com/problems/delete-characters-to-make-fancy-string/) | 🟢 E 🏢6 | String Character Classification | [C++](../problems/1957.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 3121 | [Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | 🟡 M 🏢6 | String Character Classification | [C++](../problems/3121.md) | O(N) | O(1) | 🌟 優於官方解答 |
 
@@ -20,11 +19,12 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string) | 🟢 E 🏢2 | String Character Classification | [C++](../problems/0434.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
-## 🔵 鞏固中（1）
+## 🔵 鞏固中（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1455 | [Check If a Word Occurs As a Prefix](https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | 🟢 E | String Character Classification | [C++](../problems/1455.md) | O(N) | O(W) | ✅ 已同步官方解答 |
+| 1784 | [Check if Binary String Has at Most One Segment of Ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/) | 🟢 E 🏢2 | String Character Classification | [C++](../problems/1784.md) | O(N) | O(1) |  |
 
 ## 🟤 準熟練（0）
 

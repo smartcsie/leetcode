@@ -10,7 +10,7 @@ solutions:
   - string-character-classification
   time: O(N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 鞏固中
   official_solution: null
   related:
   - 2124
@@ -25,5 +25,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-21'
+    result: 對
+    reason: null
+  - date: '2027-01-01'
     result: 對
     reason: null
