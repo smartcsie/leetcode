@@ -22,19 +22,19 @@
 | 2309 | [Greatest English Letter in Upper and Lower Case](https://leetcode.com/problems/greatest-english-letter-in-upper-and-lower-case/) | 🟢 E | Bit Manipulation | [C++](../problems/2309.md) |  |  | ⏳ 尚未同步 |
 | 3083 | [Existence of a Substring in a String and Its Reverse](https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse/) | 🟢 E | Bit Manipulation | [C++](../problems/3083.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 
-## 🟣 易忘（3）
+## 🟣 易忘（2）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers) | 🟡 M 🏢2 | Bit Manipulation | [C++](../problems/0371.md) | O(1) | O(1) |  |
 | 401 | [Binary Watch](https://leetcode.com/problems/binary-watch/) | 🟢 E 🏢4 | Bit Manipulation | [C++](../problems/0401.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 1256 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Encode Number](https://leetcode.com/problems/encode-number/) | 🟡 M | Bit Manipulation | [C++](../problems/1256.md) | O(log N) | O(log N) | ❌ 官方沒有解答 |
 
-## 🔵 鞏固中（7）
+## 🔵 鞏固中（8）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits) | 🟢 E 🏢16 | Bit Manipulation | [C++](../problems/0190.md) | O(1) | O(1) | ✅ 已同步官方解答 |
+| 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers) | 🟡 M 🏢2 | Bit Manipulation | [C++](../problems/0371.md) | O(1) | O(1) |  |
 | 476 | [Number Complement](https://leetcode.com/problems/number-complement) | 🟢 E 🏢3 | Bit Manipulation | [C++](../problems/0476.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | 476 | [Number Complement](https://leetcode.com/problems/number-complement) | 🟢 E 🏢3 | Bit Manipulation | [C++](../problems/0476.md) | O(1) | O(1) | ⏳ 尚未同步 |
 | 476 | [Number Complement](https://leetcode.com/problems/number-complement) | 🟢 E 🏢3 | Bit Manipulation | [C++](../problems/0476.md) | O(1) | O(1) | ⏳ 尚未同步 |

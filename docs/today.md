@@ -1,6 +1,6 @@
 # 📅 今日題單（2027-01-01）
 
-🧊 題單已固定（完成 2/40）
+🧊 題單已固定（完成 3/40）
 
 🔁 **複習**（到期共 172 題）
 
@@ -11,7 +11,7 @@
 - [ ] 🟠 [1078. Occurrences After Bigram](problems/1078.md) · 🟢 Easy · stack · 最後練習 2026-11-17
 - [ ] 🟠 [819. Most Common Word](problems/0819.md) · 🟢 Easy · hash-table-counting · 最後練習 2026-11-18 · 🏢 6月前[4]
 - [ ] 🟣 [392. Is Subsequence](problems/0392.md) · 🟢 Easy · dp-lcs · 最後練習 2026-12-07 · 🏢 3-6月[3]
-- [ ] 🟣 [371. Sum of Two Integers](problems/0371.md) · 🟡 Medium · bit-manipulation · 最後練習 2026-12-07 · 🏢 近3月[2]
+- [x] 🔵 [371. Sum of Two Integers](problems/0371.md) · 🟡 Medium · bit-manipulation · 最後練習 2027-01-01 · 🏢 近3月[2]
 - [ ] 🟣 [401. Binary Watch](problems/0401.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-12-07 · 🏢 6月前[4]
 - [ ] 🟢 [2133. Check if Every Row and Column Contains All Numbers](problems/2133.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-12-07
 - [x] 🟤 [11. Container With Most Water](problems/0011.md) · 🟡 Medium · two-pointers-opposite · 最後練習 2027-01-01 · 🏢 近3月[13]
@@ -48,6 +48,6 @@
 - [ ] [209. Minimum Size Subarray Sum](problems/0209.md) · 🟡 Medium · variable-size-sliding-window · 🏢 近3月[7]
 - [ ] [462. Minimum Moves to Equal Array Elements II](problems/0462.md) · 🟡 Medium · greedy-sorting-decision · 🏢 近3月[7]
 
-📊 目前分布：🔴生疏 754　🟢熟練 421　🟠再練習 103　🔵鞏固中 86　⚫背誦 62　🟣易忘 24　🟤準熟練 19　（共 1469 個解法，熟練 28.7%）
+📊 目前分布：🔴生疏 754　🟢熟練 421　🟠再練習 103　🔵鞏固中 87　⚫背誦 62　🟣易忘 23　🟤準熟練 19　（共 1469 個解法，熟練 28.7%）
 
 🎯 目標 75% 熟練（1102 題），截止 2027-06-27：還差 681 題，剩 177 天，平均每天要新增 3.8 題（每週 26.9 題）熟練。
