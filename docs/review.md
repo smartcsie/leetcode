@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：89 題　🟣 易忘：17 題　🔵 鞏固中：75 題　🟤 準熟練：20 題　⚫ 背誦：43 題　🟢 熟練：353 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：88 題　🟣 易忘：17 題　🔵 鞏固中：75 題　🟤 準熟練：21 題　⚫ 背誦：43 題　🟢 熟練：353 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1050 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
+目前共有 1051 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（55）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（93）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（58）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（87）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（57）](#review-bit-manipulation)　[🔗 String（50）](#review-string)　[🍱 Array（93）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（58）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（87）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -140,7 +140,7 @@
 | ⚫ 背誦 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-bit-manipulation"></a>
-#### 📊 Bit Manipulation（55）
+#### 📊 Bit Manipulation（57）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -184,6 +184,8 @@
 | 🟤 準熟練 | 2309 | [Greatest English Letter in Upper and Lower Case](https://leetcode.com/problems/greatest-english-letter-in-upper-and-lower-case/) | 🟢 E | Bit Manipulation | [C++](problems/2309.md) |  |  | ⏳ 尚未同步 |
 | 🟤 準熟練 | 3083 | [Existence of a Substring in a String and Its Reverse](https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse/) | 🟢 E | Bit Manipulation | [C++](problems/3083.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | 🟤 準熟練 | 3083 | [Existence of a Substring in a String and Its Reverse](https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse/) | 🟢 E | Bit Manipulation | [C++](problems/3083.md) | O(N) | O(1) | ⏳ 尚未同步 |
+| 🟤 準熟練 | 3121 | [Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | 🟡 M 🏢6 | Bit Manipulation | [C++](problems/3121.md) | O(N) | O(1) | 🌟 優於官方解答 |
+| 🟤 準熟練 | 3121 | [Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | 🟡 M 🏢6 | Bit Manipulation | [C++](problems/3121.md) | O(N) | O(1) | ⏳ 尚未同步 |
 | 🟤 準熟練 | 3226 | [Number of Bit Changes to Make Two Integers Equal](https://leetcode.com/problems/number-of-bit-changes-to-make-two-integers-equal/) | 🟢 E | Hamming Distance | [C++](problems/3226.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🟤 準熟練 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E 🏢6 | Bit Manipulation | [C++](problems/3370.md) |  |  | 🌟 優於官方解答 |
 | 🟤 準熟練 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 E 🏢6 | Bit Manipulation | [C++](problems/3370.md) | O(1) | O(1) | ⏳ 尚未同步 |
@@ -201,7 +203,7 @@
 | ⚫ 背誦 | 3120 | [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/) | 🟢 E 🏢2 | Bit Manipulation And | [C++](problems/3120.md) | O(N) | O(1) | 🌟 優於官方解答 |
 
 <a id="review-string"></a>
-#### 🔗 String（51）
+#### 🔗 String（50）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -212,7 +214,6 @@
 | 🟠 再練習 | 1592 | [Rearrange Spaces Between Words](https://leetcode.com/problems/rearrange-spaces-between-words/) | 🟢 E | String | [C++](problems/1592.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 1910 | [Remove All Occurrences of a Substring](https://leetcode.com/problems/remove-all-occurrences-of-a-substring/) | 🟡 M 🏢2 | String | [C++](problems/1910.md) | O(N\*M) | O(N) |  |
 | 🟠 再練習 | 1957 | [Delete Characters...](https://leetcode.com/problems/delete-characters-to-make-fancy-string/) | 🟢 E 🏢6 | String Character Classification | [C++](problems/1957.md) | O(N) | O(N) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 3121 | [Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | 🟡 M 🏢6 | String Character Classification | [C++](problems/3121.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 3280 | [Convert Date to Binary](https://leetcode.com/problems/convert-date-to-binary/) | 🟢 E | String | [C++](problems/3280.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | 🔴 生疏 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | 🟡 M 🏢25 | String, String | [C++](problems/0043.md) | O(M\*N) | O(M+N) |  |
 | 🔴 生疏 | 65 | [Valid Number](https://leetcode.com/problems/valid-number/) | 🔴 H 🏢2 | String State Machine, State Machine | [C++](problems/0065.md) | O(N) | O(1) |  |
@@ -1217,7 +1218,7 @@
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 10 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 12 |
 | [binary-search-tree](topics/binary-search-tree.md) | 10 | 4 | 1 | 3 | 1 | 0 | 5 | 0 | 24 |
 | [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [bit-manipulation](topics/bit-manipulation.md) | 7 | 1 | 2 | 5 | 3 | 7 | 13 | 0 | 38 |
+| [bit-manipulation](topics/bit-manipulation.md) | 7 | 1 | 2 | 5 | 4 | 7 | 13 | 0 | 39 |
 | [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 0 | 0 | 1 | 1 | 1 | 2 | 0 | 7 |
 | [bit-manipulation-mask](topics/bit-manipulation-mask.md) | 0 | 0 | 0 | 0 | 2 | 0 | 1 | 0 | 3 |
 | [bit-manipulation-or](topics/bit-manipulation-or.md) | 2 | 0 | 0 | 0 | 1 | 2 | 4 | 0 | 9 |
@@ -1300,7 +1301,7 @@
 | [stack-adjacent-removal](topics/stack-adjacent-removal.md) | 0 | 1 | 0 | 5 | 0 | 0 | 1 | 0 | 7 |
 | [stack-parentheses](topics/stack-parentheses.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
 | [string](topics/string.md) | 22 | 7 | 0 | 2 | 1 | 0 | 22 | 0 | 54 |
-| [string-character-classification](topics/string-character-classification.md) | 1 | 2 | 0 | 2 | 1 | 0 | 24 | 0 | 30 |
+| [string-character-classification](topics/string-character-classification.md) | 1 | 1 | 0 | 2 | 1 | 0 | 24 | 0 | 29 |
 | [string-kmp](topics/string-kmp.md) | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 3 |
 | [string-state-machine](topics/string-state-machine.md) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [string-substring](topics/string-substring.md) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 7 |

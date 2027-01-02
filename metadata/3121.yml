@@ -5,17 +5,34 @@ solutions:
 - file: Solution_3121.cpp
   difficulty: 🟡 Medium
   tags:
-  - String Character Classification
+  - Bit Manipulation
   topics:
-  - string-character-classification
+  - bit-manipulation
   time: O(N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 準熟練
   official_solution: better
   attempts:
   - date: '2026-09-20'
     result: 對
     reason: null
   - date: '2026-11-21'
+    result: 對
+    reason: null
+  - date: '2027-01-02'
+    result: 對
+    reason: null
+- file: Solution_3121_1.cpp
+  difficulty: 🟡 Medium
+  tags:
+  - Bit Manipulation
+  topics:
+  - bit-manipulation
+  time: O(N)
+  space: O(1)
+  familiarity: 準熟練
+  official_solution: pending
+  attempts:
+  - date: '2027-01-02'
     result: 對
     reason: null
