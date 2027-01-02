@@ -31,6 +31,9 @@ solutions:
   - date: '2026-12-10'
     result: 對
     reason: null
+  - date: '2027-01-02'
+    result: 對
+    reason: null
 - file: Solution_1351_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -39,7 +42,7 @@ solutions:
   - binary-search-find-left-bound
   time: O(R*logC)
   space: O(1)
-  familiarity: 易忘
+  familiarity: 背誦
   official_solution: synced
   attempts:
   - date: '2026-09-24'
@@ -58,5 +61,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-10'
+    result: 對
+    reason: null
+  - date: '2027-01-02'
     result: 對
     reason: null

@@ -16,12 +16,11 @@
 | 1060 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Missing Element in Sorted Array](https://leetcode.com/problems/missing-element-in-sorted-array/) | 🟡 M 🏢2 | Binary Search Find Left Bound | [C++](../problems/1060.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 1064 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Fixed Point](https://leetcode.com/problems/fixed-point/) | 🟢 E | Binary Search Find Left Bound | [C++](../problems/1064.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 
-## 🟣 易忘（2）
+## 🟣 易忘（1）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1228 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) | 🟢 E | Binary Search Find Left Bound | [C++](../problems/1228.md) | O(log N) | O(1) | ⏳ 尚未同步 |
-| 1351 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | 🟢 E 🏢8 | Binary Search Find Left Bound | [C++](../problems/1351.md) | O(R\*logC) | O(1) | ✅ 已同步官方解答 |
 
 ## 🔵 鞏固中（5）
 
@@ -37,9 +36,11 @@
 
 目前沒有標記為準熟練的解法。
 
-## ⚫ 背誦（0）
+## ⚫ 背誦（1）
 
-目前沒有標記為背誦的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1351 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | 🟢 E 🏢8 | Binary Search Find Left Bound | [C++](../problems/1351.md) | O(R\*logC) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟢 熟悉（0）
 

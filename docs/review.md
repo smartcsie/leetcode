@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：89 題　🟣 易忘：18 題　🔵 鞏固中：74 題　🟤 準熟練：20 題　⚫ 背誦：43 題　🟢 熟練：353 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：89 題　🟣 易忘：17 題　🔵 鞏固中：75 題　🟤 準熟練：20 題　⚫ 背誦：43 題　🟢 熟練：353 題　⚪ 未標記：0 題
 
 ---
 
@@ -510,7 +510,6 @@
 | 🔴 生疏 | 2476 | [Closest Nodes Queries in a Binary Search Tree](https://leetcode.com/problems/closest-nodes-queries-in-a-binary-search-tree/) | 🟡 M 🏢2 | BST, Binary Search | [C++](problems/2476.md) | O(N+QlogN) | O(N) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 1150 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) | 🟢 E | Binary Search Build In | [C++](problems/1150.md) | O(log N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 1228 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Missing Number In Arithmetic Progression](https://leetcode.com/problems/missing-number-in-arithmetic-progression/) | 🟢 E | Binary Search Find Left Bound | [C++](problems/1228.md) | O(log N) | O(1) | ⏳ 尚未同步 |
-| 🟣 易忘 | 1351 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | 🟢 E 🏢8 | Binary Search Find Left Bound | [C++](problems/1351.md) | O(R\*logC) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M 🏢7 | Binary Search Build In | [C++](problems/0034.md) | O(logN) | O(1) |  |
 | 🔵 鞏固中 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | 🟡 M 🏢7 | Binary Search Build In | [C++](problems/0034.md) | O(logN) | O(logN) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | 🟡 M 🏢4 | Binary Search Find Left Bound | [C++](problems/0153.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
@@ -525,6 +524,7 @@
 | 🔵 鞏固中 | 2529 | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer) | 🟢 E 🏢4 | Binary Search Find Left Bound | [C++](problems/2529.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 H 🏢19 | Binary Search | [C++](problems/0004.md) | O(log(min(M,N))) | O(1) |  |
 | ⚫ 背誦 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | 🟢 E 🏢3 | Binary Search | [C++](problems/0222.md) | O(log²N) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 1351 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | 🟢 E 🏢8 | Binary Search Find Left Bound | [C++](problems/1351.md) | O(R\*logC) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-linked-list"></a>
 #### ⛓️ Linked List（28）
@@ -1211,8 +1211,8 @@
 | [backtracking-grid](topics/backtracking-grid.md) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
 | [backtracking-permutation](topics/backtracking-permutation.md) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | [binary-search](topics/binary-search.md) | 7 | 0 | 1 | 2 | 0 | 1 | 2 | 0 | 13 |
-| [binary-search-build-in](topics/binary-search-build-in.md) | 6 | 0 | 2 | 3 | 0 | 0 | 1 | 0 | 12 |
-| [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 4 | 2 | 2 | 5 | 0 | 0 | 0 | 0 | 13 |
+| [binary-search-build-in](topics/binary-search-build-in.md) | 6 | 0 | 1 | 4 | 0 | 0 | 1 | 0 | 12 |
+| [binary-search-find-left-bound](topics/binary-search-find-left-bound.md) | 4 | 2 | 1 | 6 | 0 | 0 | 0 | 0 | 13 |
 | [binary-search-find-right-bound](topics/binary-search-find-right-bound.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 10 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 12 |
 | [binary-search-tree](topics/binary-search-tree.md) | 10 | 4 | 1 | 3 | 1 | 0 | 5 | 0 | 24 |
