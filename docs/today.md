@@ -1,6 +1,6 @@
 # 📅 今日題單（2027-01-02）
 
-🧊 題單已固定（完成 5/40）
+🧊 題單已固定（完成 6/40）
 
 🔁 **複習**（到期共 177 題）
 
@@ -12,7 +12,7 @@
 - [ ] 🟣 [392. Is Subsequence](problems/0392.md) · 🟢 Easy · dp-lcs · 最後練習 2026-12-07 · 🏢 3-6月[3]
 - [ ] 🟣 [401. Binary Watch](problems/0401.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-12-07 · 🏢 6月前[4]
 - [ ] 🟠 [819. Most Common Word](problems/0819.md) · 🟢 Easy · hash-table-counting · 最後練習 2026-11-18 · 🏢 6月前[4]
-- [ ] 🟢 [2133. Check if Every Row and Column Contains All Numbers](problems/2133.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-12-07
+- [x] 🟢 [2133. Check if Every Row and Column Contains All Numbers](problems/2133.md) · 🟢 Easy · bit-manipulation · 最後練習 2027-01-02
 - [ ] 🟠 [3121. Count the Number of Special Characters II](problems/3121.md) · 🟡 Medium · string-character-classification · 最後練習 2026-11-21 · 🏢 6月前[6]
 - [x] 🟤 [3083. Existence of a Substring in a String and Its Reverse](problems/3083.md) · 🟢 Easy · bit-manipulation · 最後練習 2027-01-02
 - [ ] 🟠 [2574. Left and Right Sum Differences](problems/2574.md) · 🟢 Easy · array-prefix-sum · 最後練習 2026-11-22 · 🏢 6月前[11]
@@ -48,6 +48,6 @@
 - [ ] [209. Minimum Size Subarray Sum](problems/0209.md) · 🟡 Medium · variable-size-sliding-window · 🏢 近3月[7]
 - [ ] [462. Minimum Moves to Equal Array Elements II](problems/0462.md) · 🟡 Medium · greedy-sorting-decision · 🏢 近3月[7]
 
-📊 目前分布：🔴生疏 754　🟢熟練 421　🟠再練習 98　🔵鞏固中 87　⚫背誦 64　🟤準熟練 24　🟣易忘 22　（共 1470 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 754　🟢熟練 420　🟠再練習 98　🔵鞏固中 87　⚫背誦 66　🟤準熟練 24　🟣易忘 21　（共 1470 個解法，熟練 28.6%）
 
-🎯 目標 75% 熟練（1103 題），截止 2027-06-27：還差 682 題，剩 176 天，平均每天要新增 3.9 題（每週 27.1 題）熟練。
+🎯 目標 75% 熟練（1103 題），截止 2027-06-27：還差 683 題，剩 176 天，平均每天要新增 3.9 題（每週 27.2 題）熟練。

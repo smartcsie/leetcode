@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：89 題　🟣 易忘：19 題　🔵 鞏固中：74 題　🟤 準熟練：20 題　⚫ 背誦：42 題　🟢 熟練：353 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：89 題　🟣 易忘：18 題　🔵 鞏固中：74 題　🟤 準熟練：20 題　⚫ 背誦：43 題　🟢 熟練：353 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1049 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
+目前共有 1050 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（54）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（93）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（58）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（87）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（55）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（93）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（58）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（87）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -140,7 +140,7 @@
 | ⚫ 背誦 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | 🟢 E | Math | [C++](problems/3827.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-bit-manipulation"></a>
-#### 📊 Bit Manipulation（54）
+#### 📊 Bit Manipulation（55）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -194,6 +194,7 @@
 | ⚫ 背誦 | 1545 | [Find Kth Bit in Nth Binary String](https://leetcode.com/problems/find-kth-bit-in-nth-binary-string/) | 🟡 M 🏢7 | Bit Manipulation | [C++](problems/1545.md) | O(1) | O(1) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 1545 | [Find Kth Bit in Nth Binary String](https://leetcode.com/problems/find-kth-bit-in-nth-binary-string/) | 🟡 M 🏢7 | Bit Manipulation | [C++](problems/1545.md) | O(n) | O(n) | ⏳ 尚未同步 |
 | ⚫ 背誦 | 1863 | [Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals/) | 🟢 E 🏢5 | Bit Manipulation Or | [C++](problems/1863.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 2133 | [Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers) | 🟢 E | Bit Manipulation | [C++](problems/2133.md) | O(N²) | O(N) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers) | 🟢 E 🏢9 | Bit Manipulation | [C++](problems/2235.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 2309 | [Greatest English Letter in Upper and Lower Case](https://leetcode.com/problems/greatest-english-letter-in-upper-and-lower-case/) | 🟢 E | Bit Manipulation | [C++](problems/2309.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 2317 | [Maximum XOR After Operations](https://leetcode.com/problems/maximum-xor-after-operations) | 🟡 M | Bit Manipulation Or | [C++](problems/2317.md) | O(N) | O(1) | ❌ 官方沒有解答 |
@@ -338,7 +339,6 @@
 | 🔴 生疏 | 3969 | [Valid Subarrays With Matching Sum Digits I](https://leetcode.com/problems/valid-subarrays-with-matching-sum-digits-i/) | 🟢 E | Array, Brute Force | [C++](problems/3969.md) | O(N²) | O(1) | ❌ 官方沒有解答 |
 | 🟣 易忘 | 163 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Missing Ranges](https://leetcode.com/problems/missing-ranges/) | 🟢 E 🏢5 | Array Interval | [C++](problems/0163.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟣 易忘 | 253 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | 🟡 M 🏢9 | Array Interval | [C++](problems/0253.md) | O(N log N) | O(N) | ✅ 已同步官方解答 |
-| 🟣 易忘 | 2133 | [Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers) | 🟢 E | Array Negative Marking | [C++](problems/2133.md) | O(N²) | O(1) | ❌ 官方沒有解答 |
 | 🔵 鞏固中 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | 🟡 M 🏢3 | 2d Array | [C++](problems/0073.md) | O(M\*N) | O(1) | ✅ 已同步官方解答 |
 | 🔵 鞏固中 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 E 🏢8 | Array Boyer Moore | [C++](problems/0169.md) | O(N) | O(1) |  |
 | 🔵 鞏固中 | 243 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Shortest Word Distance](https://leetcode.com/problems/shortest-word-distance/) | 🟢 E | Array | [C++](problems/0243.md) | O(N) | O(1) | ✅ 已同步官方解答 |
@@ -354,6 +354,7 @@
 | ⚫ 背誦 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 E 🏢3 | 2d Array | [C++](problems/1260.md) | O(m × n) | O(1) | 🌟 優於官方解答 |
 | ⚫ 背誦 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | 🟢 E 🏢3 | Array Prefix Sum | [C++](problems/1588.md) | O(N²) | O(N) | ✅ 已同步官方解答 |
 | ⚫ 背誦 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | 🟢 E 🏢3 | Array Linear Scan | [C++](problems/2089.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+| ⚫ 背誦 | 2133 | [Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers) | 🟢 E | Array Negative Marking | [C++](problems/2133.md) | O(N²) | O(1) | ❌ 官方沒有解答 |
 
 <a id="review-tree"></a>
 #### 🌳 Tree（108）
@@ -1202,7 +1203,7 @@
 | [array-interval](topics/array-interval.md) | 7 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 10 |
 | [array-linear-scan](topics/array-linear-scan.md) | 10 | 0 | 0 | 1 | 0 | 1 | 17 | 0 | 29 |
 | [array-min-max](topics/array-min-max.md) | 3 | 0 | 0 | 0 | 0 | 0 | 7 | 0 | 10 |
-| [array-negative-marking](topics/array-negative-marking.md) | 1 | 1 | 1 | 0 | 0 | 1 | 3 | 0 | 7 |
+| [array-negative-marking](topics/array-negative-marking.md) | 1 | 1 | 0 | 0 | 0 | 2 | 3 | 0 | 7 |
 | [array-prefix-sum](topics/array-prefix-sum.md) | 17 | 2 | 0 | 0 | 0 | 1 | 3 | 0 | 23 |
 | [array-suffix-sum](topics/array-suffix-sum.md) | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 2 |
 | [backtracking-combination](topics/backtracking-combination.md) | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 |
@@ -1216,7 +1217,7 @@
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 10 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 12 |
 | [binary-search-tree](topics/binary-search-tree.md) | 10 | 4 | 1 | 3 | 1 | 0 | 5 | 0 | 24 |
 | [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [bit-manipulation](topics/bit-manipulation.md) | 7 | 1 | 3 | 5 | 3 | 6 | 13 | 0 | 38 |
+| [bit-manipulation](topics/bit-manipulation.md) | 7 | 1 | 2 | 5 | 3 | 7 | 13 | 0 | 38 |
 | [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 0 | 0 | 1 | 1 | 1 | 2 | 0 | 7 |
 | [bit-manipulation-mask](topics/bit-manipulation-mask.md) | 0 | 0 | 0 | 0 | 2 | 0 | 1 | 0 | 3 |
 | [bit-manipulation-or](topics/bit-manipulation-or.md) | 2 | 0 | 0 | 0 | 1 | 2 | 4 | 0 | 9 |

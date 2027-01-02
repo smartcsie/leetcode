@@ -22,6 +22,9 @@ solutions:
   - date: '2027-01-02'
     result: 對
     reason: null
+  - date: '2027-01-02'
+    result: 對
+    reason: null
 - file: Solution_3083_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -33,6 +36,9 @@ solutions:
   familiarity: 準熟練
   official_solution: pending
   attempts:
+  - date: '2027-01-02'
+    result: 對
+    reason: null
   - date: '2027-01-02'
     result: 對
     reason: null
