@@ -10,12 +10,29 @@ solutions:
   - bit-manipulation
   time: O(N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 準熟練
   official_solution: no-solution
   attempts:
   - date: '2026-09-26'
     result: 對
     reason: null
   - date: '2026-11-21'
+    result: 對
+    reason: null
+  - date: '2027-01-02'
+    result: 對
+    reason: null
+- file: Solution_3083_1.cpp
+  difficulty: 🟢 Easy
+  tags:
+  - Bit Manipulation
+  topics:
+  - bit-manipulation
+  time: O(N)
+  space: O(1)
+  familiarity: 準熟練
+  official_solution: pending
+  attempts:
+  - date: '2027-01-02'
     result: 對
     reason: null
