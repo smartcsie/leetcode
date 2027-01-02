@@ -40,6 +40,9 @@ solutions:
   - date: '2026-11-22'
     result: 對
     reason: null
+  - date: '2027-01-02'
+    result: 對
+    reason: null
 - file: Solution_3120_1.cpp
   difficulty: 🟢 Easy
   tags:
@@ -48,7 +51,7 @@ solutions:
   - bit-manipulation-and
   time: O(N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 背誦
   official_solution: better
   tricks:
   - accumulate lemma
@@ -66,6 +69,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-22'
+    result: 對
+    reason: null
+  - date: '2027-01-02'
     result: 對
     reason: null
   is_representative: true
@@ -94,5 +100,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-22'
+    result: 對
+    reason: null
+  - date: '2027-01-02'
     result: 對
     reason: null

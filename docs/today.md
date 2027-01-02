@@ -1,6 +1,6 @@
 # 📅 今日題單（2027-01-02）
 
-🧊 題單已固定（完成 0/40）
+🧊 題單已固定（完成 2/40）
 
 🔁 **複習**（到期共 177 題）
 
@@ -18,9 +18,9 @@
 - [ ] 🟠 [2574. Left and Right Sum Differences](problems/2574.md) · 🟢 Easy · array-prefix-sum · 最後練習 2026-11-22 · 🏢 6月前[11]
 - [ ] 🟣 [434. Number of Segments in a String](problems/0434.md) · 🟢 Easy · string-character-classification · 最後練習 2026-12-09 · 🏢 6月前[2]
 - [ ] 🟠 [3442. Maximum Difference Between Even and Odd Frequency I](problems/3442.md) · 🟢 Easy · hash-table-counting · 最後練習 2026-11-22 · 🏢 6月前[4]
-- [ ] 🟢 [3120. Count the Number of Special Characters I](problems/3120.md) · 🟢 Easy · bit-manipulation · 最後練習 2026-11-22 · 🏢 6月前[2]
+- [x] 🟢 [3120. Count the Number of Special Characters I](problems/3120.md) · 🟢 Easy · bit-manipulation · 最後練習 2027-01-02 · 🏢 6月前[2]
 - [ ] 🟠 [3838. Weighted Word Mapping](problems/3838.md) · 🟢 Easy · hash-table-mapping · 最後練習 2026-11-22 · 🏢 6月前[2]
-- [ ] 🟠 [3663. Find The Least Frequent Digit](problems/3663.md) · 🟢 Easy · hash-table-counting · 最後練習 2026-11-22
+- [x] 🟤 [3663. Find The Least Frequent Digit](problems/3663.md) · 🟢 Easy · hash-table-counting · 最後練習 2027-01-02
 - [ ] 🟠 [3678. Smallest Absent Positive Greater Than Average](problems/3678.md) · 🟢 Easy · hash-table-existence · 最後練習 2026-11-22
 - [ ] 🟠 [66. Plus One](problems/0066.md) · 🟢 Easy · math · 最後練習 2026-11-23 · 🏢 近3月[3]
 - [ ] 🔵 [1351. Count Negative Numbers in a Sorted Matrix](problems/1351.md) · 🟢 Easy · binary-search-build-in · 最後練習 2026-12-10 · 🏢 6月前[8]
@@ -48,6 +48,6 @@
 - [ ] [209. Minimum Size Subarray Sum](problems/0209.md) · 🟡 Medium · variable-size-sliding-window · 🏢 近3月[7]
 - [ ] [462. Minimum Moves to Equal Array Elements II](problems/0462.md) · 🟡 Medium · greedy-sorting-decision · 🏢 近3月[7]
 
-📊 目前分布：🔴生疏 754　🟢熟練 420　🟠再練習 102　🔵鞏固中 87　⚫背誦 63　🟣易忘 23　🟤準熟練 20　（共 1469 個解法，熟練 28.6%）
+📊 目前分布：🔴生疏 754　🟢熟練 420　🟠再練習 100　🔵鞏固中 87　⚫背誦 64　🟣易忘 23　🟤準熟練 21　（共 1469 個解法，熟練 28.6%）
 
 🎯 目標 75% 熟練（1102 題），截止 2027-06-27：還差 682 題，剩 176 天，平均每天要新增 3.9 題（每週 27.1 題）熟練。

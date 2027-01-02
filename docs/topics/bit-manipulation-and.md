@@ -7,11 +7,9 @@
 | 2419 | [Longest Subarray With Maximum Bitwise AND](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/) | 🟡 M 🏢2 | Bit Manipulation And, Greedy, Array | [C++](../problems/2419.md) | O(N) | O(1) |  |
 | 3133 | [Minimum Array End](https://leetcode.com/problems/minimum-array-end/) | 🟡 M 🏢3 | Bit Manipulation And | [C++](../problems/3133.md) | O(1) | O(1) |  |
 
-## 🟠 再練習（1）
+## 🟠 再練習（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 3120 | [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/) | 🟢 E 🏢2 | Bit Manipulation And | [C++](../problems/3120.md) | O(N) | O(1) | 🌟 優於官方解答 |
+目前沒有標記為再練習的解法。
 
 ## 🟣 易忘（0）
 
@@ -29,9 +27,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 201 | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range) | 🟡 M 🏢7 | Bit Manipulation | [C++](../problems/0201.md) | O(logN) | O(1) | ✅ 已同步官方解答 |
 
-## ⚫ 背誦（0）
+## ⚫ 背誦（1）
 
-目前沒有標記為背誦的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3120 | [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/) | 🟢 E 🏢2 | Bit Manipulation And | [C++](../problems/3120.md) | O(N) | O(1) | 🌟 優於官方解答 |
 
 ## 🟢 熟悉（3）
 

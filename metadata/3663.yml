@@ -10,7 +10,7 @@ solutions:
   - hash-table-counting
   time: O(logN)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 準熟練
   official_solution: no-solution
   attempts:
   - date: '2026-10-04'
@@ -23,6 +23,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-22'
+    result: 對
+    reason: null
+  - date: '2027-01-02'
     result: 對
     reason: null
   is_representative: true

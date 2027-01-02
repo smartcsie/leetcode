@@ -3,7 +3,7 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：93 題　🟣 易忘：20 題　🔵 鞏固中：74 題　🟤 準熟練：17 題　⚫ 背誦：41 題　🟢 熟練：352 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：91 題　🟣 易忘：20 題　🔵 鞏固中：74 題　🟤 準熟練：18 題　⚫ 背誦：42 題　🟢 熟練：352 題　⚪ 未標記：0 題
 
 ---
 
@@ -147,7 +147,6 @@
 | 🟠 再練習 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | 🟢 E 🏢2 | Bit Manipulation | [C++](problems/1342.md) | O(1) | O(1) | 🌟 優於官方解答 |
 | 🟠 再練習 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | 🟢 E 🏢2 | Bit Manipulation | [C++](problems/1342.md) | O(lognum) | O(1) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 3083 | [Existence of a Substring in a String and Its Reverse](https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse/) | 🟢 E | Bit Manipulation | [C++](problems/3083.md) | O(N) | O(1) | ❌ 官方沒有解答 |
-| 🟠 再練習 | 3120 | [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/) | 🟢 E 🏢2 | Bit Manipulation And | [C++](problems/3120.md) | O(N) | O(1) | 🌟 優於官方解答 |
 | 🔴 生疏 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | 🟡 M 🏢7 | Bit Manipulation, Math | [C++](problems/0029.md) | O(log²N) | O(1) |  |
 | 🔴 生疏 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | 🟡 M 🏢7 | Bit Manipulation | [C++](problems/0029.md) | O(log²N) | O(1) |  |
 | 🔴 生疏 | 78 | [Subsets](https://leetcode.com/problems/subsets) | 🟡 M 🏢4 | Bit Bitmask Subset Enumeration | [C++](problems/0078.md) | O(n2ᴺ) | O(n) | ✅ 已同步官方解答 |
@@ -197,6 +196,7 @@
 | ⚫ 背誦 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers) | 🟢 E 🏢9 | Bit Manipulation | [C++](problems/2235.md) | O(1) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 2309 | [Greatest English Letter in Upper and Lower Case](https://leetcode.com/problems/greatest-english-letter-in-upper-and-lower-case/) | 🟢 E | Bit Manipulation | [C++](problems/2309.md) | O(N) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 2317 | [Maximum XOR After Operations](https://leetcode.com/problems/maximum-xor-after-operations) | 🟡 M | Bit Manipulation Or | [C++](problems/2317.md) | O(N) | O(1) | ❌ 官方沒有解答 |
+| ⚫ 背誦 | 3120 | [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/) | 🟢 E 🏢2 | Bit Manipulation And | [C++](problems/3120.md) | O(N) | O(1) | 🌟 優於官方解答 |
 
 <a id="review-string"></a>
 #### 🔗 String（51）
@@ -631,7 +631,6 @@
 | 🟠 再練習 | 1640 | [Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) | 🟢 E | Hash Table Existence | [C++](problems/1640.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | 🟡 M 🏢4 | Hash Table Intersection | [C++](problems/2352.md) | O(N³logN) | O(N²) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 3442 | [Maximum Difference Between Even and Odd Frequency I](https://leetcode.com/problems/maximum-difference-between-even-and-odd-frequency-i/) | 🟢 E 🏢4 | Hash Table Counting | [C++](problems/3442.md) | O(N) | O(1) |  |
-| 🟠 再練習 | 3663 | [Find The Least Frequent Digit](https://leetcode.com/problems/find-the-least-frequent-digit/) | 🟢 E | Hash Table Counting | [C++](problems/3663.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 3678 | [Smallest Absent Positive Greater Than Average](https://leetcode.com/problems/smallest-absent-positive-greater-than-average/) | 🟢 E | Hash Table Existence | [C++](problems/3678.md) | O(n + V) | O(1) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | 🟢 E 🏢2 | Hash Table Mapping | [C++](problems/3838.md) | O(N\*L) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman) | 🟡 M 🏢2 | Hash Table Mapping, Hash Table, String | [C++](problems/0012.md) | O(1) | O(1) |  |
@@ -676,6 +675,7 @@
 | 🔵 鞏固中 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good) | 🟢 E 🏢5 | Hash Table Uniqueness | [C++](problems/2784.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram) | 🟢 E 🏢11 | Hash Table Intersection | [C++](problems/0242.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 🟤 準熟練 | 2225 | [Find Players With Zero or One Losses](https://leetcode.com/problems/find-players-with-zero-or-one-losses) | 🟡 M 🏢5 | Hash Table Counting | [C++](problems/2225.md) | O(NlogN) | O(N) | ✅ 已同步官方解答 |
+| 🟤 準熟練 | 3663 | [Find The Least Frequent Digit](https://leetcode.com/problems/find-the-least-frequent-digit/) | 🟢 E | Hash Table Counting | [C++](problems/3663.md) | O(logN) | O(1) | ❌ 官方沒有解答 |
 | ⚫ 背誦 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M 🏢8 | Hash Table Counting | [C++](problems/0049.md) | O(N\*K) | O(N\*K) | 🌟 優於官方解答 |
 | ⚫ 背誦 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 M 🏢8 | Hash Table Mapping | [C++](problems/0049.md) | O(N\*logK) | O(N\*K) |  |
 
@@ -1216,8 +1216,8 @@
 | [binary-search-on-answer](topics/binary-search-on-answer.md) | 10 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 12 |
 | [binary-search-tree](topics/binary-search-tree.md) | 10 | 4 | 1 | 3 | 1 | 0 | 5 | 0 | 24 |
 | [bit-bitmask-subset-enumeration](topics/bit-bitmask-subset-enumeration.md) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| [bit-manipulation](topics/bit-manipulation.md) | 7 | 3 | 3 | 5 | 2 | 5 | 13 | 0 | 38 |
-| [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 1 | 0 | 1 | 1 | 0 | 2 | 0 | 7 |
+| [bit-manipulation](topics/bit-manipulation.md) | 7 | 2 | 3 | 5 | 2 | 6 | 13 | 0 | 38 |
+| [bit-manipulation-and](topics/bit-manipulation-and.md) | 2 | 0 | 0 | 1 | 1 | 1 | 2 | 0 | 7 |
 | [bit-manipulation-mask](topics/bit-manipulation-mask.md) | 0 | 0 | 0 | 0 | 2 | 0 | 1 | 0 | 3 |
 | [bit-manipulation-or](topics/bit-manipulation-or.md) | 2 | 0 | 0 | 0 | 1 | 2 | 4 | 0 | 9 |
 | [bit-manipulation-xor](topics/bit-manipulation-xor.md) | 5 | 0 | 0 | 1 | 1 | 0 | 11 | 0 | 18 |
@@ -1263,7 +1263,7 @@
 | [greedy-string-construction](topics/greedy-string-construction.md) | 5 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 8 |
 | [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 3 |
 | [hamming-distance](topics/hamming-distance.md) | 0 | 0 | 0 | 1 | 1 | 0 | 2 | 0 | 4 |
-| [hash-table-counting](topics/hash-table-counting.md) | 20 | 5 | 0 | 1 | 1 | 1 | 16 | 0 | 44 |
+| [hash-table-counting](topics/hash-table-counting.md) | 20 | 4 | 0 | 1 | 2 | 1 | 16 | 0 | 44 |
 | [hash-table-existence](topics/hash-table-existence.md) | 8 | 7 | 1 | 0 | 0 | 0 | 7 | 0 | 23 |
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 1 | 0 | 0 | 1 | 0 | 13 | 0 | 15 |
 | [hash-table-mapping](topics/hash-table-mapping.md) | 5 | 4 | 0 | 0 | 0 | 1 | 4 | 0 | 14 |
