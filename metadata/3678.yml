@@ -10,7 +10,7 @@ solutions:
   - hash-table-existence
   time: O(n + V)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 準熟練
   note: '>**只需要檢查正數，所以bitset<102> seen;**<br>
 
     >**答案有可能是101，所以for(int x = max(1, (sum/n) + 1); x <= 101;x++)**<br>'
@@ -23,5 +23,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-22'
+    result: 對
+    reason: null
+  - date: '2027-01-02'
     result: 對
     reason: null

@@ -13,7 +13,7 @@
 | 2342 | [Max Sum of a Pair With Equal Sum of Digits](https://leetcode.com/problems/max-sum-of-a-pair-with-equal-sum-of-digits/) | 🟡 M 🏢4 | Hash Table Existence, Hash Table | [C++](../problems/2342.md) | O(N\*logM) | O(N) |  |
 | 2395 | [Find Subarrays With Equal Sum](https://leetcode.com/problems/find-subarrays-with-equal-sum/) | 🟢 E 🏢3 | Hash Table Existence, Hash Table | [C++](../problems/2395.md) | O(N) | O(N) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（5）
+## 🟠 再練習（4）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21,7 +21,6 @@
 | 734 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) | 🟢 E 🏢2 | Hash Table Existence | [C++](../problems/0734.md) | O(P + N) | O(P + N) | ⏳ 尚未同步 |
 | 1346 | [Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist) | 🟢 E 🏢3 | Hash Table Existence | [C++](../problems/1346.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 1640 | [Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) | 🟢 E | Hash Table Existence | [C++](../problems/1640.md) | O(N) | O(N) | ✅ 已同步官方解答 |
-| 3678 | [Smallest Absent Positive Greater Than Average](https://leetcode.com/problems/smallest-absent-positive-greater-than-average/) | 🟢 E | Hash Table Existence | [C++](../problems/3678.md) | O(n + V) | O(1) | ❌ 官方沒有解答 |
 
 ## 🟣 易忘（0）
 
@@ -31,9 +30,11 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟤 準熟練（0）
+## 🟤 準熟練（1）
 
-目前沒有標記為準熟練的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3678 | [Smallest Absent Positive Greater Than Average](https://leetcode.com/problems/smallest-absent-positive-greater-than-average/) | 🟢 E | Hash Table Existence | [C++](../problems/3678.md) | O(n + V) | O(1) | ❌ 官方沒有解答 |
 
 ## ⚫ 背誦（0）
 
