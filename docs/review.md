@@ -3,15 +3,15 @@
 ## 📊 總覽
 
 - **LeetCode 網站 AC 總數：** 1322 / 4151 題（最後更新：2026-12-22 14:17）
-- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：91 題　🟣 易忘：20 題　🔵 鞏固中：74 題　🟤 準熟練：18 題　⚫ 背誦：42 題　🟢 熟練：352 題　⚪ 未標記：0 題
+- **目前收錄總題目數：** 1320 題　🔴 生疏：723 題　🟠 再練習：90 題　🟣 易忘：20 題　🔵 鞏固中：74 題　🟤 準熟練：18 題　⚫ 背誦：42 題　🟢 熟練：353 題　⚪ 未標記：0 題
 
 ---
 
 ## 📝 複習清單（依分類）
 
-目前共有 1049 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
+目前共有 1048 個解法標記為生疏／再練習／易忘／鞏固中／準熟練／背誦，依分類整理如下。
 
-📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（93）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（59）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（87）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
+📌 **快速跳轉：** [🎨 Design（23）](#review-design)　[🔢 Math（91）](#review-math)　[📊 Bit Manipulation（53）](#review-bit-manipulation)　[🔗 String（51）](#review-string)　[🍱 Array（93）](#review-array)　[🌳 Tree（108）](#review-tree)　[🔍 Binary Search（50）](#review-binary-search)　[⛓️ Linked List（28）](#review-linked-list)　[👥 Pointers（50）](#review-pointers)　[🔑 Hash Table（58）](#review-hash-table)　[📚 Stack（31）](#review-stack)　[📚 Priority Queue（9）](#review-priority-queue)　[📚 Queue（6）](#review-queue)　[📚 Quick Select（8）](#review-quick-select)　[🕸️ Graph（44）](#review-graph)　[📊 Sorting（41）](#review-sorting)　[🧩 Dynamic Programming（137）](#review-dynamic-programming)　[🧩 Greedy（87）](#review-greedy)　[🔢 Backtracking（48）](#review-backtracking)　[🔢 Sliding Window（31）](#review-sliding-window)　[🔢 SQL（1）](#review-sql)
 
 <a id="review-design"></a>
 #### 🎨 Design（23）
@@ -615,7 +615,7 @@
 | ⚫ 背誦 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 M 🏢5 | Fast Slow Pointers | [C++](problems/0287.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 <a id="review-hash-table"></a>
-#### 🔑 Hash Table（59）
+#### 🔑 Hash Table（58）
 
 | 分類 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -630,7 +630,6 @@
 | 🟠 再練習 | 1497 | [Check If Array Pairs Are Divisible by k](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) | 🟡 M 🏢2 | Hash Table Counting | [C++](problems/1497.md) | O(N+K) | O(K) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 1640 | [Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) | 🟢 E | Hash Table Existence | [C++](problems/1640.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 🟠 再練習 | 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | 🟡 M 🏢4 | Hash Table Intersection | [C++](problems/2352.md) | O(N³logN) | O(N²) | ✅ 已同步官方解答 |
-| 🟠 再練習 | 3442 | [Maximum Difference Between Even and Odd Frequency I](https://leetcode.com/problems/maximum-difference-between-even-and-odd-frequency-i/) | 🟢 E 🏢4 | Hash Table Counting | [C++](problems/3442.md) | O(N) | O(1) |  |
 | 🟠 再練習 | 3678 | [Smallest Absent Positive Greater Than Average](https://leetcode.com/problems/smallest-absent-positive-greater-than-average/) | 🟢 E | Hash Table Existence | [C++](problems/3678.md) | O(n + V) | O(1) | ❌ 官方沒有解答 |
 | 🟠 再練習 | 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | 🟢 E 🏢2 | Hash Table Mapping | [C++](problems/3838.md) | O(N\*L) | O(1) | ✅ 已同步官方解答 |
 | 🔴 生疏 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman) | 🟡 M 🏢2 | Hash Table Mapping, Hash Table, String | [C++](problems/0012.md) | O(1) | O(1) |  |
@@ -1263,7 +1262,7 @@
 | [greedy-string-construction](topics/greedy-string-construction.md) | 5 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 8 |
 | [greedy-validity-repair](topics/greedy-validity-repair.md) | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 3 |
 | [hamming-distance](topics/hamming-distance.md) | 0 | 0 | 0 | 1 | 1 | 0 | 2 | 0 | 4 |
-| [hash-table-counting](topics/hash-table-counting.md) | 20 | 4 | 0 | 1 | 2 | 1 | 16 | 0 | 44 |
+| [hash-table-counting](topics/hash-table-counting.md) | 20 | 3 | 0 | 1 | 2 | 1 | 17 | 0 | 44 |
 | [hash-table-existence](topics/hash-table-existence.md) | 8 | 7 | 1 | 0 | 0 | 0 | 7 | 0 | 23 |
 | [hash-table-intersection](topics/hash-table-intersection.md) | 0 | 1 | 0 | 0 | 1 | 0 | 13 | 0 | 15 |
 | [hash-table-mapping](topics/hash-table-mapping.md) | 5 | 4 | 0 | 0 | 0 | 1 | 4 | 0 | 14 |

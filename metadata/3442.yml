@@ -10,7 +10,8 @@ solutions:
   - hash-table-counting
   time: O(N)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 熟練
+  mastered_date: '2027-01-02'
   note: '> **用 max even frequency 減去 min even frequency**<br>'
   official_solution: null
   attempts:
@@ -24,5 +25,8 @@ solutions:
     result: 對
     reason: null
   - date: '2026-11-22'
+    result: 對
+    reason: null
+  - date: '2027-01-02'
     result: 對
     reason: null
