@@ -18,11 +18,10 @@ public:
     string mapWordWeights(vector<string>& words, vector<int>& weights) {
         string ans;
         ans.reserve(words.size());
-        for(const string&  word : words) {
+        for(const string& word : words) {
             int sum = 0;
-            for(const char& c : word) sum += weights[c - 'a'];
-            char c = 'z' - (sum % 26);
-            ans.push_back(c);
+            for(const char& c : word) sum = (sum + weights[c - 'a']) % 26;
+            ans.push_back(25 - sum + 'a');
         }
         return ans;
     }

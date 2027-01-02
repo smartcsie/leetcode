@@ -10,12 +10,15 @@ solutions:
   - hash-table-mapping
   time: O(N*L)
   space: O(1)
-  familiarity: 再練習
+  familiarity: 準熟練
   official_solution: synced
   attempts:
   - date: '2026-09-19'
     result: 對
     reason: null
   - date: '2026-11-22'
+    result: 對
+    reason: null
+  - date: '2027-01-02'
     result: 對
     reason: null

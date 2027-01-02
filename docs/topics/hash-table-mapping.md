@@ -10,14 +10,13 @@
 | 1166 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Design File System](https://leetcode.com/problems/design-file-system/) | 🟡 M 🏢5 | Hash Table Mapping | [C++](../problems/1166.md) | O(L) | O(N × L) | ⏳ 尚未同步 |
 | 2451 | [Odd String Difference](https://leetcode.com/problems/odd-string-difference/) | 🟢 E | Hash Table Mapping | [C++](../problems/2451.md) | O(N \* L) | O(N \* L) | ❌ 官方沒有解答 |
 
-## 🟠 再練習（4）
+## 🟠 再練習（3）
 
 | # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern) | 🟢 E 🏢2 | Hash Table Mapping | [C++](../problems/0290.md) | O(N+M) | O(N+M) | ✅ 已同步官方解答 |
 | 1086 [🔒](https://smartcsie.github.io/leetcode/premium/) | [High Five](https://leetcode.com/problems/high-five/) | 🟢 E | Hash Table Mapping | [C++](../problems/1086.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 | 1165 [🔒](https://smartcsie.github.io/leetcode/premium/) | [Single-Row Keyboard](https://leetcode.com/problems/single-row-keyboard/) | 🟢 E 🏢2 | Hash Table Mapping | [C++](../problems/1165.md) | O(26 + W) | O(1) | ✅ 已同步官方解答 |
-| 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | 🟢 E 🏢2 | Hash Table Mapping | [C++](../problems/3838.md) | O(N\*L) | O(1) | ✅ 已同步官方解答 |
 
 ## 🟣 易忘（0）
 
@@ -27,9 +26,11 @@
 
 目前沒有標記為鞏固中的解法。
 
-## 🟤 準熟練（0）
+## 🟤 準熟練（1）
 
-目前沒有標記為準熟練的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | 🟢 E 🏢2 | Hash Table Mapping | [C++](../problems/3838.md) | O(N\*L) | O(1) | ✅ 已同步官方解答 |
 
 ## ⚫ 背誦（1）
 
