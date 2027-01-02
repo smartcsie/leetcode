@@ -13,11 +13,9 @@
 | 1957 | [Delete Characters...](https://leetcode.com/problems/delete-characters-to-make-fancy-string/) | 🟢 E 🏢6 | String Character Classification | [C++](../problems/1957.md) | O(N) | O(N) | ✅ 已同步官方解答 |
 | 3121 | [Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | 🟡 M 🏢6 | String Character Classification | [C++](../problems/3121.md) | O(N) | O(1) | 🌟 優於官方解答 |
 
-## 🟣 易忘（1）
+## 🟣 易忘（0）
 
-| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string) | 🟢 E 🏢2 | String Character Classification | [C++](../problems/0434.md) | O(N) | O(1) | ✅ 已同步官方解答 |
+目前沒有標記為易忘的解法。
 
 ## 🔵 鞏固中（2）
 
@@ -26,9 +24,11 @@
 | 1455 | [Check If a Word Occurs As a Prefix](https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | 🟢 E | String Character Classification | [C++](../problems/1455.md) | O(N) | O(W) | ✅ 已同步官方解答 |
 | 1784 | [Check if Binary String Has at Most One Segment of Ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/) | 🟢 E 🏢2 | String Character Classification | [C++](../problems/1784.md) | O(N) | O(1) |  |
 
-## 🟤 準熟練（0）
+## 🟤 準熟練（1）
 
-目前沒有標記為準熟練的解法。
+| # | 題目 | 難度 | 標籤 | 解法檔案 | 時間 | 空間 | 官方解答 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string) | 🟢 E 🏢2 | String Character Classification | [C++](../problems/0434.md) | O(N) | O(1) | ✅ 已同步官方解答 |
 
 ## ⚫ 背誦（0）
 

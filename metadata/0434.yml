@@ -10,10 +10,7 @@ solutions:
   - string-character-classification
   time: O(N)
   space: O(1)
-  familiarity: 易忘
-  note: '> **第一種case，i==0 && s[i] != '' ''**<br>
-
-    > **第二種case，s[i - 1] == '' '' && s[i] != '' '';**<br>'
+  familiarity: 準熟練
   official_solution: synced
   attempts:
   - date: '2026-09-21'
@@ -29,6 +26,9 @@ solutions:
     result: 對
     reason: null
   - date: '2026-12-09'
+    result: 對
+    reason: null
+  - date: '2027-01-02'
     result: 對
     reason: null
   is_representative: true
